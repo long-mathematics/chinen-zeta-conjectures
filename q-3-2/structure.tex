@@ -1,0 +1,368 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black]{hyperref}
+\hypersetup{pdftitle={Structural progress on the two q=3/2 zeta Riemann hypotheses}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\co}[2]{[#1^{#2}]}
+\setlength{\emergencystretch}{2em}
+\title{Structural progress on the two $q=3/2$ zeta Riemann hypotheses}
+\author{Research note}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove two additional statements in unbounded degree: a fixed quartic
+critical-circle factor for both signs in residue class $\nu=3$, and strict
+positivity in tetrahedral coordinates for all eight extremal families.
+We also identify exactly the parameter at which a saddle map for the octic
+transform becomes monotone on the unit circle. These are structural results;
+neither of the two full Riemann hypotheses is proved or disproved here.
+\end{abstract}
+
+\section{Notation and scope}
+Put $q=3/2$. The homogeneous forms used in the preceding notes are
+\begin{align*}
+G&=x^6+\tfrac52x^3y^3-\tfrac18y^6,\\
+B&=x^{12}-11x^9y^3-\tfrac{11}{8}x^3y^9-\tfrac1{64}y^{12},\\
+A&=xy(x^3-y^3)(x^3+y^3/8),\qquad D=A^3.
+\end{align*}
+They satisfy $B^2=G^4-32D$. Write
+\[
+n=24k+6\nu+12\epsilon,\qquad 0\le\nu\le3,
+\quad \epsilon\in\{0,1\},\quad k\ge0,
+\]
+and omit the degree-zero invariant. The normalized extremal enumerator $W$
+has MacWilliams sign $(-1)^\epsilon$ and first weight $d=3k+3$.
+Its existence, uniqueness, and sharp first weight are proved in
+\href{chinen.pdf}{the first note}. In particular,
+\[
+W=B^\epsilon G^{4k+\nu}\sum_{j=0}^k h_j(D/G^4)^j,
+\qquad W(1,y)=1+O(y^{3k+3}).
+\]
+Its zeta polynomial $P$ is defined by
+\[
+[T^{n-d}]\frac{P(T)(xT+y(1-T))^n}{(1-T)(1-qT)}
+=\frac{W(x,y)-x^n}{q-1}.
+\]
+The remaining question from \href{https://doi.org/10.18926/mjou/60873}{Chinen,
+Section 3} is whether every zero of every such $P$ lies on
+$|T|=\sqrt{2/3}$. The theorems below do not exhaust those zeros.
+
+\section{A fixed quartic factor for both signs}
+\begin{theorem}\label{thm:quartic}
+For every $k\ge0$ and $\epsilon\in\{0,1\}$, the extremal zeta polynomial
+at degree $n=24k+18+12\epsilon$ is divisible by
+\[
+K(T)=9T^4-18T^3+18T^2-12T+4.
+\]
+The four roots of $K$ are distinct and have modulus $\sqrt{2/3}$.
+In $z=\sqrt q\,T$ their arguments are $\pm\pi/12$ and $\pm5\pi/12$.
+\end{theorem}
+
+\subsection{The contour identity in the required degrees}
+For $k\ge2$ put
+\[
+m=3k-4,\qquad L=n-8,\qquad N=L-2m,\qquad J=L+1-m.
+\]
+The octic differential identity from the first note, valid for both signs
+and every residue, gives a nonzero homogeneous form
+\[
+\mathcal H=A^mB^\epsilon G^\nu(aG^4+bA^3),\qquad a\ne0,
+\qquad \deg\mathcal H=L.
+\]
+If $F(w)=w^{-m}\mathcal H(1+w,w)$, then
+\[
+R(z):=\sum_{j=0}^N\frac{\co{w}{j}F(w)}{\binom L{m+j}}
+       (z/\sqrt q)^j
+\ \propto\ E(z/\sqrt q)P(z/\sqrt q),
+\]
+where $E(T)=(3T^2-6T+4)(3T^2-3T+1)$ and proportionality means a
+nonzero constant independent of the displayed variable.
+
+Use the face coordinates of \href{face-count.pdf}{the second note}:
+\[
+\alpha=e^{5\pi i/12},\quad \beta=e^{-\pi i/12},\quad
+\eta=e^{\pi i/4},\quad h=(2-\sqrt3)^2,\quad \lambda=h^2,
+\qquad u=\frac{1+\alpha v}{1+\beta v}.
+\]
+At $(x,y)=(1+v/\sqrt q,v/\sqrt q)$, the transformed forms satisfy
+\begin{align*}
+\frac{A(x,y)}{(1+\beta v)^8}
+ &=c(1-u^4)(1-\lambda u^4),\\
+\frac{G(x,y)}{(1+\beta v)^6}
+ &=\frac{u(1+hu^4)}{1+h},
+\end{align*}
+where $c\ne0$ is constant. The corresponding transformed polynomial
+$b_0(u)=B(x,y)/(1+\beta v)^{12}$ is a polynomial in $u^4$.
+Indeed its square is a polynomial in $u^4$ by $B^2=G^4-32A^3$.
+Consequently $b_0(iu)=b_0(u)$ or $b_0(iu)=-b_0(u)$ as polynomial identities.
+Its constant term is nonzero, because the transformed $G$ vanishes at zero
+and the transformed $A$ does not. This forces the plus sign.
+
+For $\nu=3$ it follows that
+\[
+\frac{\mathcal H(x,y)}{(1+\beta v)^L}=p(u)=u^3 V(u^4)
+\]
+for some polynomial $V$. The substitution preserves homogeneity, so
+$\deg p\le L$. Since $L=24k+10+12\epsilon\equiv2\pmod4$, actually
+\begin{equation}\label{eq:degree}
+\deg p\le L-3.
+\end{equation}
+
+For completeness the beta integral and $v=zt/(1-t)$ give, initially for real
+$z>0$,
+\[
+R(z)\propto z^J\int_0^\infty
+\frac{\mathcal H(1+v/\sqrt q,v/\sqrt q)}{(v+z)^{L+2}}\,dv.
+\]
+The face substitution therefore gives the same identity in every degree
+under consideration, rather than only the degree-$24k$ class of the second note:
+\begin{align}
+S(X)&=\int_1^i\frac{p(u)}{(1-\bar\eta Xu)^{L+2}}\,du,
+\qquad X=\eta\frac{1-\beta z}{1-\alpha z},\notag\\
+\Delta(X)^J S(X)&\propto
+(\eta\beta-\alpha X)^N
+R\!\left(\frac{\eta-X}{\eta\beta-\alpha X}\right),
+\qquad \Delta(X)=X^2-\sqrt2X+1.\label{eq:projective}
+\end{align}
+The integrand has a rational primitive: its numerator has degree at most
+$L$ and its only possible finite pole has order $L+2$, with zero residue.
+Thus contour changes avoiding the pole and rational continuation are valid.
+The right side of \eqref{eq:projective} is a polynomial of degree at most $N$.
+
+\subsection{Vanishing at zero and infinity}
+Every monomial of $p$ has exponent $3+4j$, so
+\[
+S(0)=\int_1^i p(u)\,du=0.
+\]
+Equation \eqref{eq:projective} gives $R(1/\beta)=0$.
+To examine infinity, choose a fixed contour from $1$ to $i$ avoiding zero.
+Its leading Laurent coefficient is
+\[
+S(X)=(-\bar\eta X)^{-L-2}
+\int_1^i p(u)u^{-L-2}\,du+O(X^{-L-3}).
+\]
+For every monomial $u^a$ in $p$, the exponent $a-L-1$ of its antiderivative
+is a multiple of four, and \eqref{eq:degree} makes it nonzero. Hence this
+integral also vanishes. It follows that
+$\Delta^J S=O(X^{N-1})$ at infinity. The leading coefficient on the right
+of \eqref{eq:projective} is proportional to $R(1/\alpha)$, so this is zero.
+Thus $R$ vanishes at $e^{i\pi/12}$ and $e^{-5i\pi/12}$.
+Reality supplies their two conjugates. The roots contributed by $E$ have
+moduli $1/\sqrt3$ and $2/\sqrt3$, so these four circle roots belong to $P$.
+
+For $k=0,1$, the four normalized enumerators are
+\[
+G^3,\quad BG^3,\quad
+G^7-\tfrac{35}{2}G^3D,\quad
+B\bigl(G^7-\tfrac{13}{2}G^3D\bigr).
+\]
+Exact inversion of the defining coefficient identity and division by $K$
+give zero remainder in each case. The accompanying verifier performs these
+four rational calculations. Finally, with $Y=qT+1/T$,
+\[
+K(T)=2T^2(2Y^2-6Y+3).
+\]
+The two trace roots $(3\pm\sqrt3)/2$ equal $\sqrt6\cos(\pi/12)$ and
+$\sqrt6\cos(5\pi/12)$, respectively. This proves Theorem~\ref{thm:quartic}.
+
+\section{Positive coefficients in tetrahedral coordinates}
+Set
+\[
+F_0=x(x^3-y^3),\quad H_0=2y(x^3+y^3/8),\qquad
+U=F_0^3,\quad V=H_0^3.
+\]
+Direct multiplication gives
+\begin{equation}\label{eq:tetra}
+G^2=U+V,\qquad B=U-V,\qquad A=F_0H_0/2,\qquad D=UV/8.
+\end{equation}
+\begin{theorem}\label{thm:positive}
+Write $\nu=2r+\delta$ with $r,\delta\in\{0,1\}$. Every normalized extremal
+in the eight families has the form
+\[
+W=B^\epsilon G^\delta T(U,V),
+\]
+where $T$ is symmetric and homogeneous of degree $2k+r$, and every coefficient
+of $T$ is strictly positive.
+\end{theorem}
+
+The ring description and \eqref{eq:tetra} give $W=G^\delta S(U,V)$, where
+$S$ has degree $\ell=2k+r+\epsilon$ and
+$S(V,U)=(-1)^\epsilon S(U,V)$. Write
+\[
+S(U,V)=\sum_{j=0}^\ell c_j U^{\ell-j}V^j.
+\]
+At $x=1$, put $u=y^3$ and retain the notation $G(u)=1+5u/2-u^2/8$.
+Then $U=(1-u)^3$ and
+\[
+t=V/U=\frac{8u(1+u/8)^3}{(1-u)^3}=8u+O(u^2).
+\]
+Extremality makes $c_0,\ldots,c_k$ the first Taylor coefficients of
+$G(u(t))^{-\delta}(1-u(t))^{-3\ell}$. In particular $c_0=1$.
+It remains to show $c_j>0$ for $1\le j\le k$.
+
+\subsection{Even residue}
+Put $C=(1-u)(1+u/8)=1-7u/8-u^2/8$. For $\delta=0$, Lagrange inversion gives
+\[
+c_j=\frac{3\ell}{8^j j}\co{u}{j-1}
+(1-u)^{-(3\ell+1-6j)}C^{-3j}.
+\]
+Since $\ell\ge2j$, both inverse factors have nonnegative coefficients and
+the displayed coefficient is strictly positive.
+
+\subsection{Odd residue}
+We first record an elementary truncated positivity criterion. If
+\[
+(1-u)^{-a}(1+cu)^{-b}=\sum_{s\ge0}a_su^s,\qquad a,b,c>0,
+\]
+logarithmic differentiation gives, with $a_{-1}=0$,
+\begin{equation}\label{eq:recurrence}
+(s+1)a_{s+1}=(a-bc+(1-c)s)a_s+c(a+b+s-1)a_{s-1}.
+\end{equation}
+For $0<c<1$ and $a\ge bc$, all coefficients are nonnegative.
+For $c>1$, the condition
+$a\ge bc+(c-1)(M-1)$ makes the coefficients through degree $M\ge1$
+nonnegative; strict inequality makes them strictly positive. These assertions
+follow by induction in \eqref{eq:recurrence}; the second summand at $s=0$
+is zero.
+
+For $\delta=1$, Lagrange inversion gives
+\[
+c_j=\frac1{8^j j}\co{u}{j-1}R(u)N(u),
+\]
+where
+\begin{align*}
+a&=3\ell+1-6j\ge1,\qquad R=(1-u)^{-a}C^{-3j}G^{-2},\\
+N&=3\ell G-(1-u)G'
+ =\left(3\ell-\tfrac52\right)C
+  +\tfrac{81\ell}{8}u+\tfrac9{16}u(1-u).
+\end{align*}
+Factor $G=(1-\alpha_0u)(1+\beta_0u)$, where
+\[
+\alpha_0=(3\sqrt3-5)/4>0,\qquad
+\beta_0=(5+3\sqrt3)/4<21/8.
+\]
+For $RC$, pair $(1+u/8)^{-(3j-1)}$ with
+$(1-u)^{-(3j-1)/8}$. This pair is coefficientwise nonnegative by the
+criterion. Apart from $(1-\alpha_0u)^{-2}$, the remaining pair is
+$(1-u)^{-a_2}(1+\beta_0u)^{-2}$, where
+\[
+a_2=a+(21j-7)/8\ge(21j+1)/8.
+\]
+For $j\ge2$, the threshold through degree $j-1$ is
+\[
+2\beta_0+(\beta_0-1)(j-2)
+ <(13j+16)/8<(21j+1)/8.
+\]
+Thus $RC$ has strictly positive coefficients through degree $j-1$; for
+$j=1$ only its positive constant is used. The same follows for $R$ since
+$R=(RC)C^{-1}$.
+
+For $(1-u)R$, pair $(1+u/8)^{-3j}$ with $(1-u)^{-3j/8}$.
+The remaining exponent is $a_2=a+21j/8-1\ge21j/8$.
+For $j\ge3$, the threshold through degree $j-2$ is
+\[
+2\beta_0+(\beta_0-1)(j-3)<(13j+3)/8<21j/8.
+\]
+For $j=2$ only the constant is needed, and for $j=1$ this term contributes
+nothing. Therefore all three terms of $RN$ contribute nonnegatively, and
+the $RC$ term contributes strictly positively because $\ell\ge2$.
+This proves $c_j>0$ also for odd $\nu$.
+
+\subsection{Symmetry and the negative sign}
+For $\epsilon=0$, symmetry reflects $c_0,\ldots,c_k$ to all coefficients of
+$S$, proving the theorem with $T=S$. For $\epsilon=1$, antisymmetry gives
+$c_{\ell-j}=-c_j$; when $\ell$ is even the middle coefficient is zero.
+The coefficients of $S/(U-V)$ are the successive partial sums of the
+$c_j$. Up to the middle they are sums of positive numbers; thereafter they
+reflect symmetrically. Thus $T=S/(U-V)$ has strictly positive coefficients.
+The cases $k=0$ use just $c_0=1$ and the same symmetry argument.
+
+\section{The sharp monotonicity boundary of a saddle map}
+The base face integrand is
+\[
+\frac{[(1-u^4)(1-\lambda u^4)]^m}{(1-wu)^{8m+2}}.
+\]
+Its phase proportional to $m$ is
+$\log((1-u^4)(1-\lambda u^4))-8\log(1-wu)$.
+Its stationary equation, wherever these logarithmic derivatives are defined,
+can be written
+\[
+w=\frac{u^3(1+\lambda-2\lambda u^4)}{2-(1+\lambda)u^4}.
+\]
+For $0<\lambda<1$, set $v=\lambda^{1/8}u$ and
+$a=(\sqrt\lambda+1/\sqrt\lambda)/2>1$. The rescaled map is
+\[
+\mathcal F_a(v)=\frac{v^3(a-v^4)}{1-av^4}.
+\]
+\begin{proposition}\label{prop:phase}
+The map $\mathcal F_a$ takes the unit circle to itself. Its continuously
+lifted argument is nonincreasing around the circle if and only if $a\ge7$,
+equivalently $0<\lambda\le97-56\sqrt3$.
+At the repository's parameter $\lambda=(2-\sqrt3)^4$, $a=7$ and
+\[
+\mathcal F_7'(v)=\frac{21v^2(1+v^4)^2}{(1-7v^4)^2}.
+\]
+\end{proposition}
+\begin{proof}
+On $v=e^{it}$, numerator and denominator have the same absolute value after
+removing $v^3$. Direct logarithmic differentiation gives
+\[
+\frac{d}{dt}\arg\mathcal F_a(e^{it})
+=\frac{7-a^2-6a\cos4t}{a^2+1-2a\cos4t}.
+\]
+The denominator is positive. The maximum numerator is
+$(7-a)(a+1)$, giving exactly $a\ge7$. At $a=7$ the derivative is
+$-84\cos^2(2t)/(50-14\cos4t)$, and direct differentiation gives the
+displayed rational derivative. The map has winding number $3-4=-1$;
+when $a\ge7$ its strictly decreasing lifted argument, with isolated stationary
+points allowed at equality, makes it a circle homeomorphism reversing
+orientation. Finally $a=7$ is equivalent to
+$\sqrt\lambda=7-4\sqrt3$, hence $\lambda=97-56\sqrt3$.
+\end{proof}
+This proposition is an exact fact about a saddle map. It supplies no
+finite-$m$ zero count by itself. In particular, the equality case has
+degenerate stationary points, so an ordinary nondegenerate saddle estimate
+cannot be assumed there.
+
+\section{What remains to prove}
+Theorem~\ref{thm:quartic} locates four fixed zeros in two infinite residue
+families. Theorem~\ref{thm:positive} describes all eight extremals in a positive
+cone. Neither theorem proves that all remaining zeta zeros lie on the circle.
+
+There is a direct reason positivity alone is insufficient. For any $k\ge1$,
+the coefficient vector of $T$ is an interior point of the positive symmetric
+cone. A small generic perturbation inside that cone retains sign and
+divisibility but introduces a nonzero weight-three coefficient. Such a
+perturbation exists: adding a small multiple of
+$U^{2k+r-1}V+UV^{2k+r-1}$ changes weight three and preserves normalization.
+Using first weight three, the perturbed zeta polynomials converge,
+by coefficient inversion, to
+\[
+T^{d-3}P_{\mathrm{ext}}(T).
+\]
+Because $P_{\mathrm{ext}}(0)\ne0$, a sufficiently small nonzero perturbation
+has $d-3$ zeros near zero, off the critical circle. Thus a proof using
+Theorem~\ref{thm:positive} must also use extremality.
+
+The uniform target from the first note remains sufficient in all eight
+families: show that $E(T)P(T)$ has only its four prescribed off-circle zeros.
+For the invariant degree-$24k$ family, the available bound instead grows
+with $k$. The real-Euler-factor argument from the other rings therefore
+does not supply the required conclusion. A uniform positive-measure,
+stability, or zero-count theorem for the full transform is still missing.
+
+\paragraph{Verification and provenance.}
+The file \texttt{verify\_structure.py} checks the displayed polynomial
+identities, the four initial quartic divisibilities by independent rational
+coefficient inversion, all eight tetrahedral expansions for $k\le12$, and
+the rational derivative identities in Proposition~\ref{prop:phase}.
+These finite checks support the algebra in the proofs; they do not verify
+either full RH assertion. This note was developed with AI assistance under
+Christopher D. Long's direction and received separate internal mathematical
+cross-checks. It awaits independent external review.
+\end{document}

@@ -71,3 +71,26 @@ The combined report is generated from the three canonical LaTeX sources by
 written to the ignored `build/` directory. This avoids maintaining a second
 editable copy of the proofs. The published PDFs are checked for unresolved
 references and text overflow.
+
+## Follow-up: q=3/2 structural results
+
+The later December 5 proof attempt produced the standalone
+[`q-3-2/structure.tex`](../q-3-2/structure.tex) and
+[PDF](../q-3-2/structure.pdf). It proves the fixed quartic circle factor in
+both nu=3 families, positive tetrahedral coefficients for all eight extremal
+families, and the sharp monotonicity boundary of the base saddle map.
+Neither full RH assertion is claimed. The preceding combined research report
+remains the report on the three resolved conjecture groups.
+
+Independent internal reviews checked the all-degree quartic argument for
+both signs, the two endpoint cancellations, the four initial coefficient
+inversions, and the positivity proof including its small-index cases. No
+blocking mathematical issue was found.
+
+The new [`verify_structure.py`](../q-3-2/verify_structure.py), run with Python
+3.12.16, python-flint 0.9.0, and SymPy 1.14.0, checks the homogeneous identities,
+four exact initial quartic divisions, 103 complete tetrahedral expansions
+through k=12, and the rational saddle-map identities. It refuses optimized
+Python. The [recorded output](structure-verification-output.txt) includes its
+SHA-256 hash. The finite expansions check the algebra; the all-degree
+positivity conclusion comes from the displayed analytic proof.

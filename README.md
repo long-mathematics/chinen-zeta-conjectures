@@ -23,7 +23,7 @@ they await independent external review.
 | Question | Result | Proof and verification |
 |---|---|---|
 | $q=3/2$ first-weight bounds, Chinen Conjecture 5 | Proved, including sharpness and uniqueness. | [Original note](q-3-2/chinen.pdf) |
-| $q=3/2$ invariant and anti-invariant RH | **Both remain open in unbounded degree.** | [Remaining problem](q-3-2/open-problem.md) · [Uniform partial count](q-3-2/face-count.pdf) |
+| $q=3/2$ invariant and anti-invariant RH | **Both remain open in unbounded degree.** New fixed-factor and positivity theorems hold in all degrees. | [Remaining problem](q-3-2/open-problem.md) · [Structural progress](q-3-2/structure.pdf) · [Uniform partial count](q-3-2/face-count.pdf) |
 | Signed Type II RH, Chinen Problem 3.3 | Proved in every admissible degree. | [PDF](signed-classical/signed-classical.pdf) · [LaTeX](signed-classical/signed-classical.tex) · [Verifier](signed-classical/verify.py) |
 | Signed Types I and IV RH, Chinen Conjecture 3.7 | Both proved in every admissible degree. | [Same signed-classical proof](signed-classical/signed-classical.pdf) |
 | $q=4/3$ extremal invariant RH, Chinen Conjecture 4.5 | Proved in every positive even degree. | [PDF](q-4-3/chinen.pdf) · [LaTeX](q-4-3/chinen.tex) · [Verifier](q-4-3/verify.py) |
@@ -58,6 +58,20 @@ $$
 are the only off-circle zeros of $E(T)P_k(T)$, uniformly in $k$. The other
 degree classes and the negative sign also require all-degree arguments.
 [PDF](q-3-2/face-count.pdf) · [LaTeX](q-3-2/face-count.tex) · [Verifier](q-3-2/verify_face.py)
+
+The third note proves two further statements in unbounded degree. In both
+signs, every extremal at degree $n=24k+18+12\epsilon$ has the fixed zeta factor
+
+$$
+9T^4-18T^3+18T^2-12T+4,
+$$
+
+whose four roots lie on the critical circle. In all eight families, the
+extremal enumerator has strictly positive coefficients in a symmetric
+tetrahedral basis after its forced factors are removed. The note also proves
+the exact monotonicity boundary of a saddle map for the octic transform.
+These structural theorems do not locate all the remaining zeta zeros.
+[PDF](q-3-2/structure.pdf) · [LaTeX](q-3-2/structure.tex) · [Exact verifier](q-3-2/verify_structure.py)
 
 **Open:** prove the circle property for every zero in unbounded degree for each
 sign. See the [precise remaining problem and method obstructions](q-3-2/open-problem.md).
@@ -148,6 +162,7 @@ programs refuse `-O` or `PYTHONOPTIMIZE`.
 uv run --python 3.12 --with sympy==1.14.0 signed-classical/verify.py
 uv run --python 3.12 --with python-flint==0.9.0 q-4-3/verify.py
 uv run --python 3.12 --with sympy==1.14.0 chinen-imamura/verify.py
+uv run --python 3.12 --with python-flint==0.9.0 --with sympy==1.14.0 q-3-2/verify_structure.py
 ```
 
 The default q=4/3 command supplies the complete finite part of its theorem.
@@ -179,18 +194,20 @@ range through degree 2400.
 
 ## Build the PDFs
 
-The three new standalone LaTeX files are the canonical proof sources. With
+The standalone LaTeX files are the canonical proof sources. With
 [Tectonic](https://tectonic-typesetting.github.io/) installed:
 
 ```sh
 tectonic --outdir signed-classical signed-classical/signed-classical.tex
 tectonic --outdir q-4-3 q-4-3/chinen.tex
 tectonic --outdir chinen-imamura chinen-imamura/chinen-imamura.tex
+tectonic --outdir q-3-2 q-3-2/structure.tex
 python scripts/build_report.py
 tectonic --outdir audit build/chinen-conjectures-audit.tex
 ```
 
-The combined source is generated in the ignored `build/` directory from those
-three manuscripts, with separate labels and a shared bibliography. Its PDF is
+The combined source is generated in the ignored `build/` directory from the
+manuscripts for the three resolved groups, with separate labels and a shared
+bibliography. Its PDF is
 published in `audit/`. The original q=3/2 PDFs and their LaTeX sources remain in
 `q-3-2/`.

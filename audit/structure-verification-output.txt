@@ -1,0 +1,10 @@
+q=3/2 structural verification, December 5, 2026
+Python 3.12.16; python-flint 0.9.0; SymPy 1.14.0
+
+PASS: homogeneous tetrahedral, positivity, and quartic identities.
+PASS: four exact initial quartic divisions (n=18,30,42,54).
+PASS: 103 exact tetrahedral expansions, all eight families, k<=12.
+PASS: exact saddle map, circle phase, and critical-parameter identities.
+The all-degree q=3/2 RH assertions remain open for both signs.
+
+SHA-256 verify_structure.py: b6ce34a47159ed3ae84649021b552d8118cf2dbac68e5d6918962e2d5e129963
