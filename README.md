@@ -77,8 +77,10 @@ The same note now treats growing residual blocks. It proves that each atom
 in an exact decomposition has only real zeros, establishes real and simple
 zeros for the quartic local limiting function and eventual reality in every
 fixed scaled window, and gives an equivalent positive-semidefinite matrix
-criterion with a fixed rank-one correction. The alternating sum, growing
-windows, and all-degree matrix positivity remain uncontrolled. A separate
+criterion with a fixed rank-one correction. A diagonal argument also gives
+an unspecified growing window containing unboundedly many real zeros.
+The alternating sum, effective window growth, global count, and all-degree
+matrix positivity remain uncontrolled. A separate
 counterexample shows that positivity of an arbitrary residual multiplier is
 insufficient; it is not a counterexample to either zeta RH assertion.
 [Block checks](q-3-2/verify_block_criterion.py)

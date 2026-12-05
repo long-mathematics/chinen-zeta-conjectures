@@ -110,8 +110,12 @@ and all its derivatives have only simple real zeros. A locally uniform limit
 then proves eventual real and simple zeros of the base face transforms in
 every fixed bounded window of the variable $t=8m^{3/4}X$. The proof uses the
 exactly real-rooted deformation at $\lambda=0$, the Euler lemma, and Hurwitz's
-theorem. It gives no effective threshold, growing-window estimate, or global
-zero count. Applying the analogous local limits to the actual extremal
+theorem. A diagonal argument further gives radii $R_m\to\infty$ with
+$R_m=o(m^{3/4})$ such that the scaled disk contains unboundedly many zeros,
+all real and simple. The corresponding neighborhood in the original face
+coordinate shrinks to zero. These radii and thresholds are existential;
+there is no effective or prescribed rate and no global zero count.
+Applying the analogous local limits to the actual extremal
 residuals requires checking their coefficient hypotheses separately.
 
 ## An equivalent matrix target for both signs

@@ -101,7 +101,8 @@ The structural note now includes four further statements with explicit scope:
 real-rooted atoms in an exact decomposition of the base residual; a
 counterexample to an unrestricted positive-residual preservation claim; a
 real and simple zero theorem for the quartic limiting function, with eventual
-reality in each fixed scaled window; and an equivalent weighted Hermite
+reality in each fixed scaled window and an unspecified growing window
+obtained diagonally; and an equivalent weighted Hermite
 matrix criterion for both signs, with one fixed rank-one correction.
 The first, second, and local statements do not prove all-degree zeta RH.
 The last is an exact reformulation whose uniform positivity remains unproved.
@@ -120,8 +121,10 @@ SHA-256 hash. The program refuses optimized Python.
 The local theorem is analytic: an exact Euler identity at parameter zero
 provides real-rooted rational approximants, a dominated-convergence argument
 gives the quartic Wright limit, and Hadamard factorization and a differential
-equation establish reality and simplicity. It provides no numerical degree
-threshold and no growing-window bound. Separate internal reviews checked
+equation establish reality and simplicity. A separately checked diagonal
+argument controls unboundedly many zeros in a shrinking original-coordinate
+neighborhood, but provides no numerical degree threshold or effective
+window-growth rate. Separate internal reviews checked
 the block formulas, local proof, matrix criterion, and their stated limits.
 The updated PDF was rebuilt and reviewed; both all-degree RH assertions
 remain open.

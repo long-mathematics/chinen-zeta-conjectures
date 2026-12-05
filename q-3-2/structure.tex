@@ -580,6 +580,21 @@ each small disk and none in the remaining compact region. Conjugation
 forces each unique zero to be real; it is simple because its multiplicity
 is one. This proves the final assertion of Theorem~\ref{thm:local}.
 
+\paragraph{A qualitative growing-window consequence.}
+For each fixed $\lambda$, there exist radii $R_m\to\infty$ with
+$R_m=o(m^{3/4})$ such that, for all sufficiently large $m$, every zero in
+$|t|<R_m$ is real and simple, and their number tends to infinity.
+Indeed $f$ has infinitely many zeros: otherwise its Hadamard product would
+be a polynomial times a linear exponential, of order at most one.
+Choose increasing radii $r_j$ whose boundaries avoid limiting zeros and
+whose disks contain at least $j$ zeros. Choose increasing integer thresholds
+$N_j$ for the fixed-disk conclusion, enlarged so that
+$r_j/N_j^{3/4}\le1/j$. For $N_j\le m<N_{j+1}$ put $R_m=r_j$.
+These choices prove all the assertions. Thus an unbounded number of zeros
+can be controlled in an original-coordinate neighborhood
+$|X|<R_m/(8m^{3/4})$ that shrinks to zero. The radii and thresholds are
+existential; no effective or prescribed growth rate has been obtained.
+
 \subsection{Fixed residue factors and the limit's scope}
 For fixed nonnegative integer $\nu$ and fixed integer $\ell$, the same proof
 gives
@@ -600,8 +615,9 @@ requires the finite transforms to preserve conjugation after division by
 the fixed phase; a real polynomial in $u^4$ preserves this symmetry,
 whereas an arbitrary polynomial in $u$ need not.
 
-The theorem gives no effective threshold in $m$, no growing window
-$R=R(m)$, and no control outside the local region. Moreover, every fixed
+The theorem and its diagonal consequence give no effective threshold in
+$m$, no prescribed rate for the growing window, and no control outside the
+local region. Moreover, every fixed
 $\lambda\in[0,1]$ has the same limiting function up to real scaling, so
 this local limit alone does not account for the sharp parameter in
 Proposition~\ref{prop:phase}.
@@ -702,7 +718,8 @@ families: show that $E(T)P(T)$ has only its four prescribed off-circle zeros.
 For the invariant degree-$24k$ family, the available bound instead grows
 with $k$. Proposition~\ref{prop:atoms} handles growing individual blocks,
 but not their required alternating sum. Theorem~\ref{thm:local} handles
-fixed windows at the quartic scaling, but not a window growing with $m$.
+fixed windows at the quartic scaling and yields an unspecified growing
+window by a diagonal argument, but gives no rate or global zero count.
 Theorem~\ref{thm:matrix} is an exact whole-degree target whose positivity
 remains unproved. A uniform stability, positive-form, or zero-count argument
 for the actual combined transform is still needed.
