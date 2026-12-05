@@ -89,9 +89,21 @@ A further [conditional closure criterion](q-3-2/uniform-closure.md) treats the
 actual extremal pencil in all eight degree/sign families. It gives an exact
 fourth-order relation, a complete interlacing implication, and an explicit
 first-step obstruction to a universal continuant induction for every
-$m\ge25$. The needed auxiliary root-support, residue-sign, and endpoint
-conditions are still unproved in unbounded degree.
+$m\ge25$. The needed auxiliary root-support and residue-sign conditions
+are still unproved in unbounded degree.
 [Exact identities and finite diagnostics](q-3-2/verify_uniform_closure.py)
+
+The [uniform endpoint theorem](q-3-2/endpoint-signs.md) now proves both
+endpoint conditions in all eight classes. More precisely, it establishes
+$0<\mu<2$, $\mathcal H/\mathcal A(-\sqrt6)<-5/2$, and
+$\mathcal H/\mathcal A((3-\sqrt3)/2)>0$, after the required common-factor
+cancellation. Explicit integral estimates cover $M\ge150$; an essential
+exact certificate covers the remaining 392 cases. A separate
+[quartic-operator note](q-3-2/quartic-gram.md) proves an all-degree positive
+Fischer Gram identity. Its connection to the required trace-residue
+positivity remains unproved.
+[Endpoint verifier](q-3-2/verify_endpoints.py) ·
+[Exact certificate](audit/endpoint-verification.json)
 
 The [Mellin localization note](q-3-2/mellin-localization.pdf) proves at least
 $4m$ positive sign changes for the octic face transform with any nonzero
@@ -192,6 +204,8 @@ uv run --python 3.12 --with sympy==1.14.0 chinen-imamura/verify.py
 uv run --python 3.12 --with python-flint==0.9.0 --with sympy==1.14.0 q-3-2/verify_structure.py
 uv run --python 3.12 --with python-flint==0.9.0 q-3-2/verify_block_criterion.py
 uv run --python 3.12 --with python-flint==0.9.0 --with sympy==1.14.0 q-3-2/verify_uniform_closure.py --diagnostics
+uv run --python 3.12 --with python-flint==0.9.0 --with sympy==1.14.0 q-3-2/verify_endpoints.py --json audit/endpoint-verification.json
+uv run --python 3.12 --with sympy==1.14.0 q-3-2/verify_quartic_gram.py
 ```
 
 The default q=4/3 command supplies the complete finite part of its theorem.

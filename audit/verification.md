@@ -136,8 +136,9 @@ The [conditional closure note](../q-3-2/uniform-closure.md) gives the exact
 fourth-order relation for all eight actual residual spaces, together with a
 proved sufficient interlacing lemma. It explicitly restricts the actual
 parameter to $m=3k-4$, $k\ge2$, and cancels the known common quadratic in
-the two $\nu=3$ families. Its auxiliary support, mixed-residue, and endpoint
-hypotheses are still unproved uniformly. The note also disproves the
+the two $\nu=3$ families. Its auxiliary support and mixed-residue
+hypotheses remain unproved uniformly; the endpoint hypotheses were
+subsequently proved as recorded below. The note also disproves the
 stronger assertion that every intermediate Krawtchouk continuant preserves
 real-rootedness: the first one fails on an explicit positive-rooted input
 for every $m\ge25$. This does not disprove the completed operator or RH.
@@ -184,3 +185,51 @@ Separate read-only mathematical reviews checked the conditional lemma,
 source/trace normalization, symbolic duality, total-positivity argument,
 Mellin phase and convergence strip, and trace Jacobian. The Mellin PDF was
 rebuilt and checked. Both all-degree $q=3/2$ RH assertions remain open.
+
+## Follow-up: endpoint conditions proved in unbounded degree
+
+The [endpoint theorem](../q-3-2/endpoint-signs.md) proves condition (6) of
+the conditional closure criterion in every actual degree and all eight
+classes. It establishes $0<\mu<2$, the strict bound
+$\mathcal H/\mathcal A(-\sqrt6)<-5/2$, and positivity of
+$\mathcal H/\mathcal A(\rho_-)$ after common-factor cancellation.
+The canceled denominator is proved nonzero at both endpoints.
+
+The proof is independent of the remaining auxiliary-support and residue
+conditions. Positive coefficient ratios bound the actual scalar; an
+explicit real integral pairing and concentration estimate handle the left
+endpoint for every $M\ge150$; a reversed radial integral and a signed-tail
+bound handle the other endpoint, including the first nonzero coefficient
+when $\nu=3$.
+
+The [endpoint verifier](../q-3-2/verify_endpoints.py) checks every fixed
+algebraic inequality and all 392 actual cases below the analytic threshold,
+$2\le k\le50$. It uses rational arithmetic and exact signs in
+$\mathbb Q(\sqrt3)$ and $\mathbb Q(\sqrt6)$; no floating point or numerical
+root finding enters this proof certificate. The two constructions of
+$\mu$ agree in all 392 cases. Sixteen parameter cases independently check
+both integral normalizations, for 32 exact comparisons. The
+[recorded JSON](endpoint-verification.json) includes the positive-coefficient
+certificates, all finite records, and the verifier's SHA-256 hash.
+
+Separate internal reviews rederived the scalar formula, checked the
+reciprocal pairing and its signs, audited both uniform tail estimates,
+and checked the reversed face integral and its $\nu=3$ cancellation.
+An independent full execution passed all finite and algebraic checks.
+One monotonicity wording error was corrected: the rational upper bounds
+first decrease with $\nu$; after setting $\nu=0$, they decrease with $k$.
+The estimates and numerical thresholds were unaffected.
+
+The [quartic-operator note](../q-3-2/quartic-gram.md) also proves an exact
+all-degree anticommutator and positive Fischer identity, including the
+quartic ladders in both $G$ parity sectors. Its
+[symbolic verifier](../q-3-2/verify_quartic_gram.py) checks the identities
+with symbolic degree parameters, the adjoint weight ratios, the source
+Jacobi coefficients, and the dual trace factors. The
+[recorded output](quartic-gram-verification.txt) includes its hash.
+An independent review checked the coordinate normalization, both parity
+sectors, the positive Jacobi weight ratios, and the Bezoutian sign
+convention; its symbolic verification also passed.
+Source-space positivity has not been identified with the required trace
+Bezoutian. Conditions (4) and (5), and therefore both full RH assertions,
+remain open.

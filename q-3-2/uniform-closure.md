@@ -5,6 +5,9 @@ actual octic residual pencils, and proves a sufficient interlacing criterion
 that would settle their RH assertions. The auxiliary root-support and mixed
 residue-sign conditions in that criterion are **not proved**. They must not
 be presented as consequences of the transvectant identity or finite checks.
+The two endpoint conditions are now proved in every actual degree by the
+[uniform endpoint theorem](endpoint-signs.md). Thus only the auxiliary
+root-support and mixed residue-sign hypotheses remain open in this criterion.
 
 Use the forms and normalization from the repository:
 
@@ -217,9 +220,11 @@ $$
 
 For $\nu=3$, cancel $k$ first in every occurrence of the two auxiliary
 polynomials; restore the already known real roots of $k$ afterward.
-Conditions (4)--(6) are a **sufficient criterion**, not a theorem about
-these auxiliary families. The mixed sign law (5) is the main outstanding
-claim in this route.
+Conditions (4)--(6) are a **sufficient criterion**. The
+[endpoint theorem](endpoint-signs.md) proves (6) for every actual parameter,
+including nonvanishing of the canceled denominator at both evaluation
+points. Conditions (4) and (5) remain unproved. In particular, the mixed
+sign law (5) is still an outstanding claim in this route.
 
 For the two original assertions, these conditions are needed only for
 $m=3k-4$, $k\ge 2$, in the eight choices of $\nu,\epsilon$.
@@ -546,11 +551,17 @@ contains all 29 cases. Arb evaluation
 with refined root enclosures verifies each sign; the known common
 quadratic is canceled in the $\nu=3$ cases.
 
-These are diagnostics, not an all-degree proof. The outstanding work is
-to establish the auxiliary support, the mixed residue law, and the two
-endpoint signs in (4)--(6) uniformly. A successful Green identity or
-positive mixed-orthogonality representation for (12) could supply those
-conditions. No such positivity representation is proved here.
+These are diagnostics, not an all-degree zero-location proof. A separate
+[endpoint proof](endpoint-signs.md) now establishes (6) uniformly, with
+$0<\mu<2$, $\mathcal H/\mathcal A(-\sqrt6)<-5/2$, and
+$\mathcal H/\mathcal A(\rho_-)>0$. It combines explicit estimates for
+$M\ge150$ with the exact finite certificate for $2\le k\le50$.
+
+The outstanding work is to establish the auxiliary support (4) and mixed
+residue law (5). The [quartic-operator note](quartic-gram.md) factors the
+fourth transvectant into two adjoint second-order operators and proves a
+positive Fischer Gram identity. It does not identify that form with the
+trace Bezoutian needed for (5); that positivity implication remains open.
 
 
 ## 8. An exact obstruction to a universal stage-by-stage proof
@@ -626,5 +637,6 @@ uv run --python 3.12 --with python-flint==0.9.0 --with sympy==1.14.0 \
 The exact checks include the all-degree source and symbolic duality
 certificates, as well as the stated obstruction. The Arb
 checks certify the hypotheses of the conditional lemma only in the listed
-finite cases. Neither kind of computation establishes (4)--(6) in unbounded
-degree. Both $q=3/2$ RH assertions remain open.
+finite cases. The separate [endpoint theorem](endpoint-signs.md) proves
+(6) in unbounded degree; the two zero-location conditions (4)--(5) remain
+unproved. Both $q=3/2$ RH assertions remain open.

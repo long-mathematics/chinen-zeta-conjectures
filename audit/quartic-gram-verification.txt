@@ -1,0 +1,6 @@
+Publication verification: December 5, 2026
+Python 3.12.16; SymPy 1.14.0
+
+PASS: source forms, all-L anticommutator, Fischer adjoints, both parity ladders, Jacobi metric, dual trace factors
+
+Verifier SHA-256: 9a287e8099bad7570afbb4e5f45cd666b0c69a7c1dde09cd4e280691b87e1faa

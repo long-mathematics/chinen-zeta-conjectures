@@ -206,9 +206,32 @@ $$
 
 and two explicit endpoint inequalities would imply RH for $P_*$.
 Here $\rho_\pm=(3\pm\sqrt3)/2$; the known common quadratic is first
-canceled when $\nu=3$. The implication is proved, but those hypotheses
-have not been proved uniformly. Twenty-nine finite cases satisfy all of
-them, with the largest auxiliary degree 170.
+canceled when $\nu=3$. The implication is proved. The
+[uniform endpoint theorem](endpoint-signs.md) now proves the endpoint
+hypotheses in every actual degree, while auxiliary support and the strict
+residue law remain unproved uniformly. Twenty-nine finite cases satisfy
+all of them, with the largest auxiliary degree 170.
+
+The endpoint theorem establishes the stronger inequalities
+
+$$
+0<\mu<2,\qquad
+\frac{\mathcal H}{\mathcal A}(-\sqrt6)<-\frac52,\qquad
+\frac{\mathcal H}{\mathcal A}(\rho_-)>0,
+$$
+
+and proves nonvanishing of the canceled auxiliary denominator at both
+points. Real integral comparisons apply for every $M=3k-1\ge150$;
+the [exact certificate](../audit/endpoint-verification.json) completes all
+392 cases with $2\le k\le50$. Neither the estimates nor their finite
+completion assumes the two remaining zero-location hypotheses.
+
+The [quartic-operator note](quartic-gram.md) gives a further exact
+factorization of the fourth transvectant and a positive Fischer Gram
+identity in all degrees. It covers the odd and even $G$ sectors and
+gives positive diagonal metrics on the associated source Jacobi blocks.
+An identification with the trace Bezoutian would be needed to deduce the
+mixed residue law; that identification is not proved.
 
 A universal induction through the intermediate Krawtchouk continuants
 cannot justify the missing step: the first intermediate operator has an
