@@ -1,0 +1,289 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,geometry,hyperref}
+\geometry{margin=1in}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\coef}[2]{[#1^{#2}]}
+\setlength{\emergencystretch}{2em}
+\title{The three Chinen--Imamura conjectures:\\coefficient inversion and the quadratic-power family}
+\author{Christopher D. Long}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove the statements of Conjectures 6.1, 6.2, and 6.3 of Chinen and Imamura.
+For each integer $m\ge2$, the polynomial $(x^2+(q-1)y^2)^m$ satisfies the
+zeta Riemann hypothesis for every real $q\ne1$ in a sufficiently small
+$m$-dependent neighborhood of $1$, with simple zeros. At $q=2$ it satisfies
+the hypothesis exactly for $m=2,3,4,5$. For every $m\ge6$ its zeta polynomial
+has exactly two positive real zeros, both simple and off the critical circle.
+The coefficient formula follows by an elementary inversion of Duursma's
+defining identity and holds without the invariance assumption.
+\end{abstract}
+
+\section{Definition and precise scope}
+For
+\[
+ W(x,y)=x^n+\sum_{w=d}^n A_wx^{n-w}y^w,\qquad A_d\ne0,\quad d\ge2,
+\]
+and a real parameter $q>0$, $q\ne1$, the zeta polynomial $P(T)$, of degree
+at most $n-d$, is characterized by
+\begin{equation}
+ [T^{n-d}]\frac{P(T)(xT+y(1-T))^n}{(1-T)(1-qT)}
+ =\frac{W(x,y)-x^n}{q-1}. \label{def}
+\end{equation}
+If $W$ is invariant under the MacWilliams transform with parameter $q$,
+then
+\begin{equation}
+ P(T)=q^gT^{2g}P(1/(qT)),\qquad g=n/2+1-d. \label{fe}
+\end{equation}
+The Riemann hypothesis (RH) means that every zero of $P$ has modulus
+$q^{-1/2}$. The family studied here is
+\[
+ W_{m,q}(x,y)=(x^2+(q-1)y^2)^m,\qquad m\ge2.
+\]
+It is invariant, and $n=2m$, $d=2$, $g=m-1$. The conjectures occur in
+\cite[pp.~73--74]{ci}. Conjecture 6.2 is also a direct consequence of the
+normalized-weight-enumerator identity of Duursma; see its restatement in
+\cite[Proposition 2.2]{ky}. We give a self-contained inversion rather than
+claiming a new general transform.
+
+\section{The coefficient formula}
+\begin{theorem}\label{coefficients}
+Writing $P(T)=\sum a_kT^k$, for every $0\le k\le n-d$ one has
+\begin{equation}
+ a_k=\frac1{q-1}\sum_{i=0}^k
+ \frac{A_{d+i}}{\binom n{d+i}}
+ \left\{\binom{d+k-1}{k-i}
+       -q\binom{d+k-2}{k-i-1}\right\}. \label{inverse}
+\end{equation}
+A binomial coefficient with lower index $-1$ is zero.
+No invariance assumption is needed.
+\end{theorem}
+\begin{proof}
+Put $b_i=A_{d+i}/((q-1)\binom n{d+i})$ and
+$P(T)/(1-qT)=\sum c_jT^j$. Comparing the coefficient of
+$x^{n-d-i}y^{d+i}$ in \eqref{def} gives
+\[
+ b_i=\sum_{j=0}^i(-1)^{i-j}\binom{d+i-1}{i-j}c_j.
+\]
+If $B(u)=\sum b_iu^i$ and $C(T)=\sum c_jT^j$, this is, to the required
+finite order,
+\[
+ B(u)=(1+u)^{-d}C\left(\frac{u}{1+u}\right).
+\]
+Inverting the substitution gives
+\[
+ C(T)=(1-T)^{-d}B\left(\frac{T}{1-T}\right),\qquad
+ c_j=\sum_{i=0}^j\binom{d+j-1}{j-i}b_i.
+\]
+Now use $a_k=c_k-qc_{k-1}$.
+\end{proof}
+For $i<k$, the bracket in \eqref{inverse} equals
+\[
+ \frac{(d+i)_{k-i-1}}{(k-i)!}
+ \bigl(d+k-1-(k-i)q\bigr),
+\]
+where $(a)_r$ is the rising factorial. This is precisely the formula in
+Conjecture 6.2, with a larger index range and weaker hypotheses.
+
+\section{An open interval of parameters around one}
+\begin{theorem}\label{nearone}
+For every integer $m\ge2$ there is a number $\delta_m\in(0,1)$ such that
+for every real $q$ with $0<|q-1|<\delta_m$, the zeta polynomial of
+$W_{m,q}$ has $2m-2$ simple zeros, all on $|T|=q^{-1/2}$.
+\end{theorem}
+\begin{proof}
+For this family the normalized coefficients are
+\[
+ b_{2r}=\frac{\binom m{r+1}}{\binom{2m}{2r+2}}(q-1)^r,
+ \qquad b_{2r+1}=0.
+\]
+Thus every zeta coefficient in \eqref{inverse} extends polynomially to
+$q=1$. Only $b_0=1/(2m-1)$ survives at that point, and
+\begin{equation}
+ P_{m,1}(T)=\frac{1+T+\cdots+T^{2m-2}}{2m-1}. \label{limit}
+\end{equation}
+This denotes continuation of the coefficients; the original definition
+does not allow $q=1$.
+
+Let $g=m-1$ and $R_{m,q}(z)=P_{m,q}(z/\sqrt q)$. Equation \eqref{fe}
+implies that $R_{m,q}$ is a real reciprocal polynomial of degree $2g$.
+Its leading coefficient and constant coefficient are both $1/(2m-1)$.
+There is consequently a unique real degree-$g$ polynomial $F_{m,q}$ with
+\[
+ R_{m,q}(z)=z^gF_{m,q}(z+z^{-1}),
+\]
+and its coefficients depend continuously on $q>0$, including $q=1$.
+By \eqref{limit}, the roots of $F_{m,1}$ are
+\[
+ 2\cos\frac{2\pi j}{2m-1},\qquad 1\le j\le m-1.
+\]
+They are distinct and strictly inside $(-2,2)$. Choose disjoint closed
+intervals around them, with all endpoints in $(-2,2)$ and opposite signs
+of $F_{m,1}$ at the two endpoints of each interval. The signs persist
+for $q$ in a sufficiently small interval around $1$.
+The intermediate value theorem then supplies $g$ distinct real roots
+of $F_{m,q}$ in $(-2,2)$, exhausting its degree. Each equation
+$z+z^{-1}=X$, $-2<X<2$, has two distinct unit-circle solutions, proving
+the theorem.
+\end{proof}
+The interval may depend on $m$; no uniform-in-$m$ interval is asserted.
+Theorem \ref{nearone} strengthens the existential quantifier in
+Conjecture 6.1.
+
+\section{The exact classification at \(q=2\)}
+Write $P_m(T)=P_{m,2}(T)=\sum_{j=0}^{2m-2}a_jT^j$.
+\begin{theorem}\label{classification}
+For integers $m\ge2$, $W_{m,2}$ satisfies RH if and only if
+$m\in\{2,3,4,5\}$. If $m\ge6$, $P_m$ has exactly two positive real
+zeros, both simple, one in $(0,1/\sqrt2)$ and one in $(1/\sqrt2,1)$.
+No assertion about the other zeros is needed for the classification.
+\end{theorem}
+
+\subsection{A strict coefficient-sign lemma}
+\begin{lemma}\label{negative}
+For $m\ge4$,
+\[
+ a_0=\frac1{2m-1}>0,\quad a_{2m-2}=2^{m-1}a_0>0,\quad
+ a_1=a_{2m-3}=0,\quad
+ a_j<0\quad(2\le j\le2m-4).
+\]
+\end{lemma}
+\begin{proof}
+Let $\mathcal L=\partial_x\partial_y(\partial_x^2-\partial_y^2)$.
+Direct differentiation gives
+\[
+ \mathcal L W_{m,2}
+ =16m(m-1)(m-2)(m-3)\,
+ xy(x^2-y^2)(x^2+y^2)^{m-4}.
+\]
+The symbol satisfies
+$L(T,1-T)=-T(1-T)(1-2T)$ and annihilates $x^{2m}$.
+Apply $\mathcal L$ to \eqref{def} and substitute $(x,y)=(1+w,w)$.
+Comparing powers of $w$ yields, for $0\le j\le2m-4$,
+\begin{align}
+ \binom{2m-4}{j}a_{j+1}
+ &=-\kappa_m[w^j]\,
+ w(1+w)(1+2w)(1+2w+2w^2)^{m-4}, \label{diffcoeff}\\
+ \kappa_m&=\frac{4(m-2)(m-3)}{(2m-1)(2m-3)}>0. \nonumber
+\end{align}
+The polynomial on the right has positive coefficients in every degree
+from $1$ to $2m-5$, and zero coefficients in degrees $0$ and $2m-4$.
+This proves all the asserted interior signs. The constant coefficient
+comes from \eqref{inverse}, and the leading one follows from \eqref{fe}.
+\end{proof}
+
+\subsection{A uniform negative value at the critical point}
+Normalize
+\[
+ Q_m(z)=P_m(z/\sqrt2)/a_0=\sum_{j=0}^{2m-2}c_jz^j.
+\]
+Its coefficients are reciprocal, $c_0=c_{2m-2}=1$, and Lemma
+\ref{negative} controls all the interior signs.
+Formula \eqref{inverse} gives
+\begin{align*}
+ c_2&=\frac12\left(-1+\frac3{2m-3}\right),\\
+ c_3&=\frac1{\sqrt2}\left(-1+\frac3{2m-3}\right),\\
+ c_4&=\frac14\left(-3+\frac6{2m-3}
+                 +\frac{15}{(2m-3)(2m-5)}\right).
+\end{align*}
+For $m\ge6$ these are at most $-1/3$, $-\sqrt2/3$, and $-11/21$,
+respectively. Their three reciprocal pairs occupy six distinct indices
+even when $m=6$. All omitted interior terms are nonpositive, so
+\begin{equation}
+ Q_m(1)\le2+2(c_2+c_3+c_4)
+ \le\frac27-\frac{2\sqrt2}{3}<0. \label{center}
+\end{equation}
+Since $P_m(0)>0$, there is a zero in $(0,1/\sqrt2)$, and reciprocity
+gives its partner above $1/\sqrt2$.
+
+For completeness, $P_m(1)=1$. To see this directly, evaluate \eqref{def}
+at $x=y=1$ and use \eqref{fe}:
+\[
+ \frac{2^{2m-1}P_m(1/2)-P_m(1)}{2-1}
+ =2^m-1,\qquad P_m(1/2)=2^{-(m-1)}P_m(1).
+\]
+Thus the outer zero lies below $1$. The coefficient sequence in
+Lemma \ref{negative} has exactly two sign changes. Descartes' rule
+therefore shows that these are the only positive real zeros and that
+both have multiplicity one.
+
+\subsection{The four affirmative cases}
+For $m=2,3$ the exact polynomials are
+\[
+ P_2(T)=\frac{1+2T^2}{3},\qquad
+ P_3(T)=\frac{1+4T^4}{5}.
+\]
+Their roots are on the required circle. For $m=4,5$ put $X=z+z^{-1}$.
+Direct substitution in \eqref{inverse} gives
+\[
+ \frac{Q_4(z)}{z^3}=\frac{5X^3-16X-\sqrt2}{5},\qquad
+ \frac{Q_5(z)}{z^4}=\frac{7X^4-30X^2-2\sqrt2X+15}{7}.
+\]
+The first numerator has signs $-,+,-,+$ at $-2,-1,0,2$.
+The second has signs $+,-,+,-,+$ at $-2,-1,0,1,2$; its endpoint
+values are $7\pm4\sqrt2>0$. The indicated sign changes exhaust
+their degrees and put every root strictly in $(-2,2)$.
+They therefore give only simple unit-circle roots of $Q_4,Q_5$.
+Together with \eqref{center}, this proves Theorem \ref{classification}.
+
+\section{An independent moment proof of the sign lemma}
+There is a useful second derivation of Lemma \ref{negative}.
+Let $X$ have density proportional to $(1+x^2)^{-m}$ on $\RR$, and put
+$M_j=\EE(1+X)^j$. The beta integral gives
+\[
+ \EE X^{2r}=
+ \frac{(2r-1)!!(2m-2r-3)!!}{(2m-3)!!},
+\]
+and the coefficient formula gives
+\[
+ \frac{a_j}{a_0}=(j+1)M_j-2jM_{j-1}.
+\]
+All moments through degree $2m-2$ exist. Integrating the derivative of
+$(1+x^2)^{1-m}(1+x)^{j-1}$ over $\RR$ gives
+\[
+ (2m-j-1)M_j
+ =2(m-j)M_{j-1}+2(j-1)M_{j-2}\qquad(2\le j\le m-1).
+\]
+The boundary terms vanish. Since
+$M_j=\sum_r\binom j{2r}\EE X^{2r}>0$, one has
+$M_{j-1}\ge M_{j-2}$, strictly for $j\ge3$. Consequently
+\[
+ \frac{M_j}{M_{j-1}}
+ \le\frac{2(m-1)}{2m-j-1}
+ \le\frac{2j}{j+1}.
+\]
+The second inequality is equivalent to
+$(j-1)(m-j-1)\ge0$; for $j=2$, $m\ge4$ it is strict.
+For $j\ge3$ the first inequality is strict. This proves $a_j<0$
+for $2\le j\le m-1$, and reciprocity gives the remaining signs.
+
+\section*{Verification and provenance}
+The argument is uniform in $m$; finite checks are not the basis of
+either all-degree conclusion. A companion exact-arithmetic program
+independently reconstructs zeta polynomials from the defining
+coefficient equations, checks the coefficient identity and the
+functional equation in symbolic $q$, and checks the four initial
+polynomials and the displayed coefficient formulas.
+The proof was developed with AI assistance under Christopher D. Long's
+direction and awaits independent external review.
+
+\begin{thebibliography}{9}
+\bibitem{ci} K. Chinen and Y. Imamura,
+\emph{On the Riemann hypothesis for self-dual weight enumerators of
+genera three and four}, SUT J. Math. 57 (2021), 55--75.
+\href{https://doi.org/10.55937/sut/1622825731}{doi:10.55937/sut/1622825731}.
+\bibitem{duursma} I. Duursma, \emph{From weight enumerators to zeta functions},
+Discrete Appl. Math. 111 (2001), 55--73.
+\href{https://doi.org/10.1016/S0166-218X(00)00344-9}{doi:10.1016/S0166-218X(00)00344-9}.
+\bibitem{ky} N. Kaneko and M. Yamagishi,
+\emph{On the Riemann hypothesis for a certain family of formal weight enumerators},
+Kyushu J. Math. 76 (2022), 441--450.
+\href{https://doi.org/10.2206/kyushujm.76.441}{doi:10.2206/kyushujm.76.441}.
+\end{thebibliography}
+\end{document}

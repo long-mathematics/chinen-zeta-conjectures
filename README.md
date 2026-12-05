@@ -1,45 +1,196 @@
-# Chinen’s zeta conjectures for weight enumerators
+# Chinen's zeta conjectures for weight enumerators
 
-This repository tracks four problems about Duursma zeta polynomials. For a weight enumerator with parameter $q$, the Riemann hypothesis (RH) means that every zero of its zeta polynomial $P(T)$ lies on the circle $|T|=1/\sqrt q$. The two research notes here concern $q=3/2$.
+This repository studies four groups of questions about Duursma zeta polynomials.
+For an enumerator with parameter $q$, the Riemann hypothesis (RH) means that every
+zero of its zeta polynomial $P(T)$ lies on $|T|=1/\sqrt q$.
 
-## 1. Extremal invariants and anti-invariants at $q=3/2$
+**Status, December 5, 2026:** the manuscripts below give complete proofs for the
+signed classical Types I, II, and IV; every extremal invariant at $q=4/3$; and
+Chinen–Imamura Conjectures 6.1–6.3. **The all-degree $q=3/2$ RH assertions remain
+open for both MacWilliams signs.** The $q=3/2$ first-weight bounds were already
+proved in the original notes.
 
-Chinen’s **Conjecture 5** gives upper bounds for the first nonzero weight $d$. The **unnumbered conjecture immediately following it** asks whether all extremal enumerators of both MacWilliams signs satisfy RH. [Chinen, §3, p. 181](https://www.math.okayama-u.ac.jp/mjou/mjou63/_11_Chinen.pdf#page=7)
+Start with the **[combined research report](audit/chinen-conjectures-audit.pdf)**
+for all three new proofs and the precise remaining problem. The
+[verification and scope record](audit/verification.md) distinguishes analytic
+proofs, the essential finite certificate, and finite evidence for the open case.
+The new manuscripts were developed with AI assistance under Christopher D.
+Long's direction and received separate internal mathematical cross-checks;
+they await independent external review.
 
-The first note proves both weight bounds are sharp in every admissible positive degree. In degree $n$, with MacWilliams sign $(-1)^\epsilon$ for $\epsilon\in\{0,1\}$, there is a unique normalized extremal enumerator and its first weight is $3(1+\lfloor(n-12\epsilon)/24\rfloor)$. The accompanying certificate places all **721,592 zeros** from 400 invariant and 399 anti-invariant extremal polynomials through degree 2400 on the circle of radius $\sqrt{2/3}$. It also certifies that each zero is simple. [Weight bounds and finite certificate (PDF)](q-3-2/chinen.pdf) · [LaTeX](q-3-2/chinen.tex) · [Verifier](q-3-2/verify_chinen.py)
+## Status of the conjectures
 
-The second note proves that, for invariants of degree $24k$ with $k\ge2$, at least $12k-4$ of the $18k-4$ zeta zeros lie on the circle, counted with multiplicity. **Open:** prove the circle property for every zero in unbounded degree for each sign. In the $24k$ invariant class, it suffices to show that the four zeros of $E(T)=(3T^2-6T+4)(3T^2-3T+1)$ are the only off-circle zeros of the transform $E(T)P_k(T)$. [Uniform circle-zero count (PDF)](q-3-2/face-count.pdf) · [LaTeX](q-3-2/face-count.tex) · [Verifier](q-3-2/verify_face.py)
+| Question | Result | Proof and verification |
+|---|---|---|
+| $q=3/2$ first-weight bounds, Chinen Conjecture 5 | Proved, including sharpness and uniqueness. | [Original note](q-3-2/chinen.pdf) |
+| $q=3/2$ invariant and anti-invariant RH | **Both remain open in unbounded degree.** | [Remaining problem](q-3-2/open-problem.md) · [Uniform partial count](q-3-2/face-count.pdf) |
+| Signed Type II RH, Chinen Problem 3.3 | Proved in every admissible degree. | [PDF](signed-classical/signed-classical.pdf) · [LaTeX](signed-classical/signed-classical.tex) · [Verifier](signed-classical/verify.py) |
+| Signed Types I and IV RH, Chinen Conjecture 3.7 | Both proved in every admissible degree. | [Same signed-classical proof](signed-classical/signed-classical.pdf) |
+| $q=4/3$ extremal invariant RH, Chinen Conjecture 4.5 | Proved in every positive even degree. | [PDF](q-4-3/chinen.pdf) · [LaTeX](q-4-3/chinen.tex) · [Verifier](q-4-3/verify.py) |
+| Chinen–Imamura Conjecture 6.1 | For each $m$, every $q\ne1$ in a sufficiently small neighborhood of $1$ works, with simple zeros. | [PDF](chinen-imamura/chinen-imamura.pdf) · [LaTeX](chinen-imamura/chinen-imamura.tex) · [Verifier](chinen-imamura/verify.py) |
+| Chinen–Imamura Conjecture 6.3 | At $q=2$, RH holds exactly for $m=2,3,4,5$. | [Same parameter-family proof](chinen-imamura/chinen-imamura.pdf) |
+| Chinen–Imamura Conjecture 6.2 | Explicit coefficient formula, valid for every coefficient without invariance. | [Same parameter-family proof](chinen-imamura/chinen-imamura.pdf); consequence of the established Duursma transform. |
 
-## 2. Sign-changing analogues of Duursma’s conjecture
+## 1. Extremal invariants and anti-invariants at q=3/2
 
-Here the MacWilliams transform sends $W$ to $-W$. Chinen’s original question concerns extremal binary doubly even (Type II) formal weight enumerators. The signed functional equation forces zeros at $T=\pm1/\sqrt2$. **Open:** prove that every remaining zero lies on that circle in every admissible degree. Chinen also conjectures all-degree RH for the sign-changing Type I and Type IV families, with radii $1/\sqrt2$ and $1/2$, respectively. The related Duursma manuscript treats the invariant families of classical Types I–IV. [Chinen, Problem 3.3](https://doi.org/10.3792/pjaa.81.168) · [Chinen, Conjecture 3.7](https://arxiv.org/pdf/1709.03396) · [Duursma research repository](https://github.com/long-mathematics/duursma-extremal-enumerators)
+Chinen's **Conjecture 5** bounds the first nonzero weight $d$. The **unnumbered
+conjecture immediately following it** asks whether all extremal enumerators of
+both MacWilliams signs satisfy RH.
+[Chinen, §3, p. 181](https://www.math.okayama-u.ac.jp/mjou/mjou63/_11_Chinen.pdf#page=7)
 
-## 3. Extremal invariants at $q=4/3$
+The first note proves both weight bounds are sharp in every admissible positive
+degree. In degree $n$, with MacWilliams sign $(-1)^\epsilon$ for
+$\epsilon\in\{0,1\}$, there is a unique normalized extremal enumerator and its
+first weight is $3(1+\lfloor(n-12\epsilon)/24\rfloor)$.
+The accompanying certificate places all **721,592 zeros** from 400 invariant
+and 399 anti-invariant extremal polynomials through degree 2400 on the circle
+of radius $\sqrt{2/3}$ and certifies that each zero is simple.
+[PDF](q-3-2/chinen.pdf) · [LaTeX](q-3-2/chinen.tex) · [Verifier](q-3-2/verify_chinen.py)
 
-Chinen’s Conjecture 4.5 predicts RH for every extremal invariant in $R_{4/3}$. His Theorem 4.6 proves that for $k\ge1$,
+The second note proves that, for invariants of degree $24k$ with $k\ge2$, at
+least $12k-4$ of the $18k-4$ zeta zeros lie on the circle, counted with
+multiplicity. In this class, it suffices to show that the four zeros of
 
 $$
-P_{12k-2}(T)=(4T^2-6T+3)P_{12k}(T).
+E(T)=(3T^2-6T+4)(3T^2-3T+1)
 $$
 
-The two additional zeros $(3\pm i\sqrt3)/4$ have modulus $\sqrt3/2$, so RH in either degree implies RH in the other. **Open:** prove RH for all admissible degrees. The reduction couples the classes $0$ and $10$ modulo 12. The classes $2,4,6,8$ also require an all-degree argument. [Chinen, Conjecture 4.5 and Theorem 4.6](https://arxiv.org/pdf/1709.03396#page=19)
+are the only off-circle zeros of $E(T)P_k(T)$, uniformly in $k$. The other
+degree classes and the negative sign also require all-degree arguments.
+[PDF](q-3-2/face-count.pdf) · [LaTeX](q-3-2/face-count.tex) · [Verifier](q-3-2/verify_face.py)
+
+**Open:** prove the circle property for every zero in unbounded degree for each
+sign. See the [precise remaining problem and method obstructions](q-3-2/open-problem.md).
+The new results below do not close this case.
+
+## 2. Sign-changing analogues of Duursma's conjecture
+
+Here the MacWilliams transform sends $W$ to $-W$. The signed-classical manuscript
+proves RH for every extremal member in all three families:
+
+| Type | Admissible degree | First weight | Critical radius |
+|---|---|---|---|
+| I | $n=8k+4+2\nu$, $0\le\nu\le3$ | $2k+2$ | $1/\sqrt2$ |
+| II | $n=24k+12+8\nu$, $0\le\nu\le2$ | $4k+4$ | $1/\sqrt2$ |
+| IV | $n=6k+3+2\nu$, $0\le\nu\le2$ | $2k+2$ | $1/2$ |
+
+Here $k\ge0$. Coefficient transforms and a Cayley substitution reduce the proof
+to real-zero preservation by Euler operators. Explicit residual polynomials
+and inequalities place every shift within the required decay bound. The ten
+initial cases are evaluated exactly. Both critical endpoints are forced in
+the signed binary cases; in odd-degree Type IV, only $+1/2$ is forced.
+
+This resolves [Chinen's Problem 3.3](https://doi.org/10.3792/pjaa.81.168) and
+[Conjecture 3.7](https://arxiv.org/pdf/1709.03396).
+The related [Duursma manuscript](https://github.com/long-mathematics/duursma-extremal-enumerators)
+treats the invariant classical families. The preservation lemmas used here
+are proved in the signed manuscript itself.
+
+## 3. Extremal invariants at q=4/3
+
+Chinen's **Conjecture 4.5** predicts RH for every extremal invariant in
+
+$$
+R_{4/3}=\mathbb C\left[x^2+y^2/3,
+\{xy(x^2-y^2)(x^2-y^2/9)\}^2\right].
+$$
+
+The new proof covers every positive even degree $n=12k+2r$, $0\le r\le5$.
+A sixth-order differential transform and an Euler zero count leave at most
+one off-circle reciprocal pair of zeta zeros. Two endpoint inequalities
+exclude that pair for all $k\ge130$, hence every even degree $n\ge1560$.
+
+The essential finite certificate covers all **779** initial polynomials through
+degree **1558**, certifying **404,822 simple critical-circle zeros**. It uses exact
+rational constructions and rigorous Arb interval signs. The infinite-tail proof
+establishes the circle property without asserting simplicity.
+
+Chinen's Theorem 4.6 already gives
+
+$$
+P_{12k-2}(T)=(4T^2-6T+3)P_{12k}(T),\qquad k\ge1.
+$$
+
+The new proof treats all six residue classes, including those not coupled by
+this relation. [Original conjecture and reduction](https://arxiv.org/pdf/1709.03396#page=19)
 
 ## 4. The Chinen–Imamura parameter family
 
-For $W_{m,q}(x,y)=(x^2+(q-1)y^2)^m$, the authors pose two questions with different quantifiers.
+For $W_{m,q}(x,y)=(x^2+(q-1)y^2)^m$, the new manuscript proves:
 
-- **Conjecture 6.1, open.** For every integer $m\ge2$, find a real $q>0$, $q\ne1$, near 1 for which $W_{m,q}$ satisfies RH. The choice of $q$ may depend on $m$.
-- **Conjecture 6.3, open in the exclusion direction.** At $q=2$, the cases $m=2,3,4,5$ satisfy RH. It remains to prove that for every $m\ge6$ there is a zero off the circle $|T|=1/\sqrt2$.
+- **Conjecture 6.1, strengthened:** for each integer $m\ge2$, there is
+  $\delta_m\in(0,1)$ such that every real $q$ with $0<|q-1|<\delta_m$ satisfies
+  RH with simple zeros. The neighborhood may depend on $m$; $q=1$ is used only
+  for coefficient continuation.
+- **Conjecture 6.3:** at $q=2$, RH holds exactly for $m=2,3,4,5$. For every
+  $m\ge6$, there are exactly two positive real zeros, both simple and off the
+  critical circle. No classification of the other zeros is asserted.
+- **Conjecture 6.2, additionally:** an explicit binomial inverse gives every
+  zeta coefficient without requiring invariance. This also follows from
+  Duursma's standard normalized-weight identity, recorded in
+  [Kaneko–Yamagishi, Proposition 2.2](https://doi.org/10.2206/kyushujm.76.441).
+  It is not claimed as a new general transform.
 
-The paper gives low-genus criteria and works out the case $m=5$, $q=2$ in Example 5.1. [Chinen–Imamura, §§5–6](https://doi.org/10.55937/sut/1622825731)
+The near-one argument uses simple roots of the reciprocal trace polynomial.
+The exclusion at $q=2$ follows from a coefficient-sign identity and a uniform
+negative value at the positive critical point. Two independent proofs of the
+sign identity are included.
+[Original conjectures, §§5–6](https://doi.org/10.55937/sut/1622825731)
 
-## Reproduce the $q=3/2$ checks
+## Reproduce the verification
 
-Run from the repository root with [uv](https://docs.astral.sh/uv/). Both commands use Python 3.13.
+Run from the repository root with [uv](https://docs.astral.sh/uv/). The new
+verification programs were checked with Python 3.12.16 and the pinned packages
+below. Do not use optimized Python: assertions are essential, and the new
+programs refuse `-O` or `PYTHONOPTIMIZE`.
+
+```sh
+uv run --python 3.12 --with sympy==1.14.0 signed-classical/verify.py
+uv run --python 3.12 --with python-flint==0.9.0 q-4-3/verify.py
+uv run --python 3.12 --with sympy==1.14.0 chinen-imamura/verify.py
+```
+
+The default q=4/3 command supplies the complete finite part of its theorem.
+Expected final output:
+
+```text
+PASS: 779 polynomials; 404822 simple critical-circle zeros; maximum degree 1558.
+The finite remainder required by the all-degree proof is covered.
+```
+
+A shorter development run, such as `q-4-3/verify.py --maximum-k 5`, does not
+replace the full certificate. The signed-classical and parameter-family
+programs check algebra in their analytic proofs. See the
+[verification record](audit/verification.md) for the exact checks and their roles.
+
+The original q=3/2 commands remain:
 
 ```sh
 uv run --python 3.13 --with python-flint==0.9.0 q-3-2/verify_chinen.py 2400
 uv run --python 3.13 --with python-flint==0.9.0 --with sympy==1.14.0 q-3-2/verify_face.py
 ```
 
-The first command constructs the zeta polynomials over the rationals and counts zeros using rigorous interval signs. Expected totals are **360,200** zeros for sign $+1$ and **361,392** for sign $-1$. The second checks two algebraic coordinate identities, the full degree-48 transform, and a Rouché certificate for the auxiliary polynomial in degree 240.
+Expected totals for the first are **360,200** zeros for sign $+1$ and **361,392**
+for sign $-1$. The second checks two coordinate identities, the full degree-48
+transform, and a Rouché certificate for the auxiliary polynomial in degree 240.
+The December 5 audit independently reran the first command only through degree
+240, obtaining **7,352** certified zeros; it did not rerun the whole reported
+range through degree 2400.
+
+## Build the PDFs
+
+The three new standalone LaTeX files are the canonical proof sources. With
+[Tectonic](https://tectonic-typesetting.github.io/) installed:
+
+```sh
+tectonic --outdir signed-classical signed-classical/signed-classical.tex
+tectonic --outdir q-4-3 q-4-3/chinen.tex
+tectonic --outdir chinen-imamura chinen-imamura/chinen-imamura.tex
+python scripts/build_report.py
+tectonic --outdir audit build/chinen-conjectures-audit.tex
+```
+
+The combined source is generated in the ignored `build/` directory from those
+three manuscripts, with separate labels and a shared bibliography. Its PDF is
+published in `audit/`. The original q=3/2 PDFs and their LaTeX sources remain in
+`q-3-2/`.

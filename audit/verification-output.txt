@@ -1,0 +1,93 @@
+Publication verification run — December 5, 2026
+
+Python 3.12.16; SymPy 1.14.0; python-flint 0.9.0, as applicable.
+The commands below reproduce runs performed in the configured Python environment.
+All three processes exited with status 0.
+
+signed-classical
+================
+uv run --python 3.12 --with sympy==1.14.0 signed-classical/verify.py
+Verifier SHA-256: ba9437ac07d74013e2369763cade6c05be0543cdccdaec75fbbeb6f08c7059bd
+
+I 4 P= 1 - 2*T**2 H= 1
+I 6 P= -(2*T**2 - 1)*(2*T**2 + 1) H= X
+I 8 P= -(2*T**2 - 1)*(4*T**4 + 2*T**2 + 1) H= X**2 - 2
+I 10 P= -(2*T**2 - 1)*(2*T**2 + 1)*(2*T**2 - 2*T + 1)*(2*T**2 + 2*T + 1) H= X*(X - 2)*(X + 2)
+II 12 P= -(2*T**2 - 1)*(2*T**2 + 1)*(2*T**2 + 2*T + 1) H= X*(X + 2)
+II 20 P= -(2*T**2 - 1)*(2*T**2 + 1)*(16*T**8 + 1)*(2*T**2 + 2*T + 1) H= X*(X + 2)*(X**4 - 8*X**2 + 8)
+II 28 P= -(2*T**2 - 1)*(2*T**2 + 1)*(2*T**2 + 2*T + 1)*(4*T**4 - 2*T**2 + 1)*(4*T**4 + 2*T**2 + 1)*(4*T**4 - 4*T**3 + 2*T**2 - 2*T + 1)*(4*T**4 + 4*T**3 + 2*T**2 + 2*T + 1) H= X*(X + 2)*(X**2 - 6)*(X**2 - 2)*(X**2 - 2*X - 2)*(X**2 + 2*X - 2)
+IV 3 P= 1 - 2*T H= 1
+IV 5 P= -(2*T - 1)*(4*T**2 + 1) H= X
+IV 7 P= -(2*T - 1)*(4*T**2 - 2*T + 1)*(4*T**2 + 2*T + 1) H= (X - 2)*(X + 2)
+checked transform I 12 6
+checked transform I 14 8
+checked transform I 16 10
+checked transform I 18 12
+checked transform I 20 10
+checked transform I 22 12
+checked transform I 24 14
+checked transform I 26 16
+checked transform I 28 14
+checked transform I 30 16
+checked transform I 32 18
+checked transform I 34 20
+checked transform II 36 24
+checked transform II 44 32
+checked transform II 52 40
+checked transform II 60 40
+checked transform II 68 48
+checked transform II 76 56
+checked transform II 84 56
+checked transform II 92 64
+checked transform II 100 72
+checked transform IV 9 4
+checked transform IV 11 6
+checked transform IV 13 8
+checked transform IV 15 6
+checked transform IV 17 8
+checked transform IV 19 10
+checked transform IV 21 8
+checked transform IV 23 10
+checked transform IV 25 12
+checked full contour/Euler identity I 12
+checked full contour/Euler identity II 36
+checked full contour/Euler identity II 44
+checked full contour/Euler identity II 52
+checked full contour/Euler identity IV 9
+checked full contour/Euler identity IV 11
+checked full contour/Euler identity IV 13
+
+q-4-3
+=====
+uv run --python 3.12 --with python-flint==0.9.0 q-4-3/verify.py
+Verifier SHA-256: d7378d35c53bd414a2b3e38fc06622e7c7379485c9743c990954804168140c7c
+
+18 exact differential, lambda, and zeta-transform checks passed.
+Uniform lambda bounds and every tail inequality passed over Q.
+Certified through k=25: 155 polynomials, 16070 zeros.
+Certified through k=50: 305 polynomials, 62120 zeros.
+Certified through k=75: 455 polynomials, 138170 zeros.
+Certified through k=100: 605 polynomials, 244220 zeros.
+Certified through k=125: 755 polynomials, 380270 zeros.
+PASS: 779 polynomials; 404822 simple critical-circle zeros; maximum degree 1558.
+The finite remainder required by the all-degree proof is covered.
+
+chinen-imamura
+==============
+uv run --python 3.12 --with sympy==1.14.0 chinen-imamura/verify.py
+Verifier SHA-256: 0ee5de8c97a600adf80c3cb4bd70c8068e3f526c1fbdf28cddf779deb7ac17b0
+
+General coefficient inversion: 39 noninvariant exact cases.
+Symbolic q: functional equation, degree, P(1)=1, and q=1 limit, m=2,...,9.
+Differential coefficient identity versus defining triangular solve: m=4,...,20.
+Initial RH cases: exact P2/P3 and trace-polynomial sign certificates F4/F5.
+Uniform coefficient bounds: exact rational factorizations and negative center margin.
+All exact checks passed.
+
+Additional publication checks
+=============================
+All three optimization guards reject python -O.
+All local Markdown links resolve.
+All four new PDFs compile and have no unresolved citations/references or text overflow.
+Representative pages of the regenerated combined PDF were visually inspected.
+The six original q-3/2 files are byte-for-byte unchanged.

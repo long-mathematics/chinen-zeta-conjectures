@@ -1,0 +1,73 @@
+# Verification and scope
+
+Research audit: December 5, 2026. Original repository state:
+[`a126cee841412c57d2333cad3a82f4998909dc9a`](https://github.com/long-mathematics/chinen-zeta-conjectures/tree/a126cee841412c57d2333cad3a82f4998909dc9a).
+
+## Mathematical status
+
+The new manuscripts supply complete arguments for the signed classical Types I,
+II, and IV, every extremal invariant at q=4/3, and Chinen–Imamura Conjectures
+6.1–6.3. They were developed with AI assistance under Christopher D. Long's
+direction and received separate internal mathematical cross-checks. They await
+independent external review. These are mathematical manuscripts with executable
+algebra and interval certificates, not formal proof-assistant verifications.
+
+The all-degree q=3/2 RH assertions remain open for both signs. The existing
+first-weight proofs and the existing finite certificate are separate results.
+
+Chinen–Imamura Conjecture 6.2 follows from an explicit inversion of Duursma's
+defining transform, and also from the standard normalized-weight identity
+recorded in Kaneko–Yamagishi, Proposition 2.2. The manuscript does not claim a
+new general transform.
+
+## Checks performed
+
+The [complete publication-run output](verification-output.txt) records the
+successful results and the SHA-256 hashes of the three packaged verifiers.
+
+| Program | Completed checks | Role in the proof |
+|---|---|---|
+| [`signed-classical/verify.py`](../signed-classical/verify.py) | Ten initial cases; thirty full coefficient transforms; seven complete contour/Euler identities over exact algebraic fields. | Checks algebra in the displayed analytic all-degree proof. |
+| [`chinen-imamura/verify.py`](../chinen-imamura/verify.py) | General inverse in 39 non-invariant examples; symbolic-parameter identities for m=2,...,9; differential identity for m=4,...,20; the four affirmative q=2 cases; uniform negative-center bound. | Checks identities in the two analytic all-degree arguments. |
+| [`q-4-3/verify.py`](../q-4-3/verify.py) | Eighteen exact differential, parameter, and zeta-transform checks; every rational tail inequality; all 779 initial polynomials, with 404,822 simple critical-circle zeros. | The validated finite range is an essential part of the all-degree proof. |
+| Existing [`q-3-2/verify_chinen.py`](../q-3-2/verify_chinen.py) | Rerun through degree 240: 7,352 certified zeros. | A checked initial part of the repository's existing finite evidence. |
+
+The original q=3/2 manuscript reports 721,592 zeros through degree 2400. That
+full range was not independently rerun during this audit. It is finite evidence
+and is not used as an all-degree proof.
+
+The new programs were run with Python 3.12.16, SymPy 1.14.0, and python-flint
+0.9.0 as applicable. All three refuse optimized Python because their assertions
+are required for verification. Run the pinned commands in the main
+[README](../README.md#reproduce-the-verification).
+
+## The essential q=4/3 certificate
+
+The analytic argument applies to n=12k+2r with k>=130 and 0<=r<=5, hence every
+even degree n>=1560. The default verifier covers k=0,...,129 in all six residue
+classes, omitting degree zero. This is exactly every positive even degree
+through 1558: 779 enumerators and 404,822 zeta zeros. The largest zeta-polynomial
+degree is 1040.
+
+The program constructs the enumerators and zeta polynomials over the rationals,
+checks the complete reciprocal functional equation, and independently solves
+the defining triangular system in the small degrees. Rigorous Arb interval
+signs of the associated real trigonometric polynomial certify half the degree
+in distinct upper-semicircle zeros. Conjugation exhausts the degree and proves
+simplicity in the finite range. The infinite-tail proof does not assert
+simplicity.
+
+## Publication preparation
+
+Each of the three manuscripts received a separate final read-only publication
+review. No blocking mathematical issue was found. The preparation added an
+explicit initial real-domain qualification to the signed-family beta integral,
+assertion guards to the verifiers, consistent repository paths, pinned run
+commands, and regenerated PDFs.
+
+The original six q=3/2 source, PDF, and verifier files are retained unchanged.
+The combined report is generated from the three canonical LaTeX sources by
+[`scripts/build_report.py`](../scripts/build_report.py); its generated LaTeX is
+written to the ignored `build/` directory. This avoids maintaining a second
+editable copy of the proofs. The published PDFs are checked for unresolved
+references and text overflow.
