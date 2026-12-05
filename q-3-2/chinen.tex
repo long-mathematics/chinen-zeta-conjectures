@@ -1,0 +1,161 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black]{hyperref}
+\hypersetup{pdftitle={The extremal bounds at q=3/2 and the circle problem}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\co}[2]{[#1^{#2}]}
+\newcommand{\cc}{\mathbb C}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{2em}
+\title{The extremal bounds at $q=3/2$ and the circle problem}
+\author{Research note}
+\date{December 4, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove both parts of Chinen's Conjecture 5 for all four admissible degree classes modulo 24. The first surviving weight coefficient is positive for invariants and negative for anti-invariants. For the separate Riemann hypothesis, we derive a Duursma transform with four prescribed off-circle zeros and identify an obstruction to a second transform in all four classes. A finite certificate places all 721,592 zeta zeros on the critical circle through degree 2400. An all-degree circle theorem remains open in this analysis.
+\end{abstract}
+
+\section{A sharp bound in each eigenspace}
+Let $W(x,y)=x^n+\sum_{j\ge d} A_j x^{n-j}y^j$ with $A_d\ne0$ and $3\mid j$ whenever $A_j\ne0$ for $j>0$. We use the invariant rings specified in Section 3 of
+\href{https://doi.org/10.18926/mjou/60873}{Chinen, Math. J. Okayama Univ. 63 (2021), 175--182}.
+The two signs refer to the eigenvalue under $M(x,y)=((x+y/2)/\sqrt{3/2},(x-y)/\sqrt{3/2})$.
+\begin{theorem}
+At every positive degree in the indicated eigenspace, the largest possible first weight is
+\[
+  d_{\max}=3\left(1+\left\lfloor\frac{n-12\epsilon}{24}\right\rfloor\right),
+  \qquad W^M=(-1)^\epsilon W,\qquad \epsilon\in\{0,1\}.
+\]
+Exactly one normalized polynomial attains it, and $(-1)^\epsilon A_{d_{\max}}>0$.
+\end{theorem}
+
+Set $u=y^3$ at $x=1$. Homogeneity recovers the full forms from this specialization. Write
+\[
+ \begin{split}
+ G&=1+5u/2-u^2/8,\qquad B=1-11u-11u^3/8-u^4/64,\\
+ C&=(1-u)(1+u/8),\qquad D=uC^3 .
+ \end{split}
+\]
+Here $G,B$ are Chinen's generators $\eta_6,\eta_{12}$, of signs $+,-$.
+Direct multiplication gives $G^4-B^2=32D$ and $G^4-\eta_{24}(1,y)=10D$.
+Thus the positive ring is $\cc[G,D]$ with homogeneous degrees $6,24$, and the negative eigenspace is $B\cc[G,D]$.
+
+Write $n=24k+6\nu+12\epsilon$, where $0\le\nu\le3$, $k\ge0$, and put $a=4k+\nu$. In degree $n$ the forms are precisely
+\[
+ W(1,y)=B(u)^\epsilon G(u)^a H(s),\qquad
+ s=D/G^4=u+O(u^2),\qquad \deg H\le k.
+\]
+Let $u=u(s)$ be the formal inverse. Matching weights $0,3,\dots,3k$ to $1,0,\dots,0$ uniquely specifies $H$ as the degree-$k$ Taylor truncation of $F(s)=B(u(s))^{-\epsilon}G(u(s))^{-a}$. Thus the next weight coefficient is $A_{3k+3}=-\co{s}{k+1}F(s)$. Its strict sign proves the theorem.
+
+\newpage
+\section{The first surviving coefficient}
+For positive sign, Lagrange inversion with $u=sG(u)^4/C(u)^3$ gives
+\begin{equation}
+ A_{3k+3}=\frac{a}{k+1}\co{u}{k}
+ \frac{G'(u)G(u)^{3-\nu}}{C(u)^{3k+3}}.\label{plus}
+\end{equation}
+Here $a>0$ because $n>0$. The needed positivity follows from
+\[
+  C=1-7u/8-u^2/8,\qquad
+  G=C+27u/8,\qquad G'=31/14+2C/7+u^2/28 .
+\]
+For $r\ge1$, $C^{-r}$ has strictly positive coefficients at every order. Expanding $G^{3-\nu}$ in powers of $27u/8$ leaves only nonnegative terms after using the displayed formula for $G'$. Indeed the smallest denominator exponent before multiplication by $G'$ is $3k+\nu\ge1$. The constant choice in the numerator expansion already gives a strictly positive contribution to \eqref{plus}.
+
+For negative sign the residue form of coefficient extraction avoids differentiating $1/B$. The identity
+\[
+ G D'-4D G'=BC^2
+ \quad\text{gives}\quad
+ ds=BC^2G^{-5}\,du .
+\]
+The factor $B$ cancels the denominator of $F$. Consequently
+\begin{align}
+ -A_{3k+3}
+ &=\operatorname*{Res}_{u=0}\frac{1}{B G^a}
+       \left(\frac{G^4}{D}\right)^{k+2}\frac{BC^2}{G^5}\,du\notag\\
+ &=\co{u}{k+1}\frac{G^{3-\nu}}{C^{3k+4}}>0.\label{minus}
+\end{align}
+For the inequality, expand $G=C+27u/8$ again. The term without $27u/8$ contributes a strictly positive coefficient of $C^{-(3k+1+\nu)}$. Every other term contributes a nonnegative coefficient. This completes the proof for both signs, including $k=0$.
+
+For orientation, the two maximal weights at a fixed degree are as follows. An entry is used only when the corresponding normalized form of positive degree exists.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Degree & Invariant & Anti-invariant\\
+\midrule
+$24j$    & $3j+3$ & $3j$\\
+$24j+6$  & $3j+3$ & $3j$\\
+$24j+12$ & $3j+3$ & $3j+3$\\
+$24j+18$ & $3j+3$ & $3j+3$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Chinen's Riemann hypothesis asks that all zeros of the extremal form's zeta polynomial $P$ have modulus $\sqrt{2/3}$. The weight coefficient sign supplies $P(0)\ne0$. The following two calculations address zero location.
+
+\newpage
+\section{An octic differential transform for every class}
+Put $q=3/2$ and let $J(x,y)=(x,\omega y)$, $\omega^3=1$, $\omega\ne1$. Use the homogeneous orbit form and dual differential symbol
+\[
+ A=xy(x^3-y^3)(x^3+y^3/8),\qquad L=XY(X^3-8Y^3)(X^3+Y^3).
+\]
+Substitution shows that $A$ is invariant under $M$ and has character $\omega$ under $J$. The symbol $L$ obeys the same identities under the transposed matrices. For the extremal $W$ take $k\ge2$ and $m=d-7=3k-4$. The chain rule gives $H=L(\partial_x,\partial_y)W$ sign $(-1)^\epsilon$ under $M$ and character $\omega^{-1}$ under $J$. Since $L$ annihilates $x^n$ and its largest $Y$-degree is seven, $y^m\mid H$. The coefficient of $y^m$ is nonzero by the term $-8XY^7$ acting on the weight-$d$ monomial.
+
+The orbit of the line $y=0$ consists of the eight factors of $A$. In fact substitution by $M$ and $J$ first gives $x-\omega^j y$, then $x+\omega^j y/2$, then $x$, up to scalars. Hence $A^m\mid H$. As $m\equiv-1\pmod3$, the quotient has trivial $J$-character and its $M$-sign is $(-1)^\epsilon$. Its degree is $24+6\nu+12\epsilon$. Reinstating homogeneous generators, we have proved
+\[
+ H=A^m B^\epsilon G^\nu (a_0G^4+a_1D),\qquad a_0\ne0.
+\]
+Here and below each specialized generator denotes its homogeneous lift when both variables are shown. The residual polynomial has just two scalar parameters at every degree.
+
+Define $E(T)=(3T^2-6T+4)(3T^2-3T+1)$ and $N=n-8-2m$. For $F(w)=w^{-m}H(1+w,w)$,
+\begin{equation}
+ E(T)P(T)\ \propto\ \sum_{j=0}^{N}\frac{\co{w}{j}F(w)}{\binom{n-8}{m+j}}T^j.\label{octic}
+\end{equation}
+Indeed Duursma's definition is
+\[
+ [T^{n-d}]\frac{P(T)(xT+y(1-T))^n}{(1-T)(1-qT)}
+       =\frac{W(x,y)-x^n}{q-1}.
+\]
+Apply $L(\partial)$, use $L(T,1-T)=-2T(1-T)(1-qT)E(T)$ and set $(x,y)=(1+w,w)$. Equating powers gives \eqref{octic}. The factor $(x-y)^m$ in $H$ bounds $\deg F$ by $N$, and the extreme coefficients are nonzero by covariance at the two endpoints. The same coefficient identity, or the signed functional equation, gives $\deg P=n+2-2d$.
+
+The orbit factor in the input is
+\[
+ \frac{A(1+w,w)}w=(1+w)(1+3w/2)(1+3w+3w^2)(1+3w/2+3w^2/4).
+\]
+All six roots are off the critical circle. Thus $F$ already has at least $6m$ off-circle zeros, counted with multiplicity. The classical argument that inserts unit-circle linear factors cannot give a uniform bound of four from this factorization.
+
+The two quadratics in $E$ have roots of moduli $2/\sqrt3$ and $1/\sqrt3$. It follows that RH is equivalent to the right side of \eqref{octic} having exactly four off-circle zeros, counted with multiplicity. The forced quartet persists for every scalar relative differential symbol annihilating $x^n$ of order at most $n$. Such a symbol is divisible by $Y$ and hence by its full orbit under $M^{\mathsf T},J^{\mathsf T}$. The eight orbit factors are $Y$, $X-2\omega^jY$, $X+\omega^jY$, and $X$. Their product is proportional to $L$.
+
+\newpage
+\section{A second transform and the zero certificates}
+The order-two operator with symbol $Y(X/2-Y)$ gives $-(1-T)(1-qT)$ at $(T,1-T)$. It removes the four prescribed zeros from the transform. As above, if $m_2=d-2$, $N_2=n+2-2d$, the normalized input in the unit-circle coordinate $z=\sqrt q\,T$ has coefficients
+\[
+ f_j=\frac{\binom{n-2}{m_2+j}}{\binom{n-2}{m_2}}
+      \frac{[T^j]P(T)}{q^{j/2}P(0)} ,\qquad 0\le j\le N_2 .
+\]
+The circle-preservation lemma in the Duursma argument would suffice if all zeros of this input were on the unit circle. In fact that hypothesis eventually fails in every class.
+
+\begin{proposition}
+Fix $\epsilon,\nu$ and let $k\to\infty$. If $f(z)=\sum f_jz^j$ had all its roots on the unit circle, the variance of the real parts of its inverse roots would tend to $-1/54$. Hence for all sufficiently large $k$ the input has off-circle zeros.
+\end{proposition}
+\begin{proof}
+The two missing weights $d+1,d+2$ in Duursma's definition give
+$P(T)/P(0)=(1-qT)(1-T)^{-d}+O(T^3)$. Put $b=n-d$. Then
+\[
+ f_1=\frac{(d-q)b}{(d-1)\sqrt q},\qquad
+ 2 f_2=\frac{(d+1-2q)b(b-1)}{(d-1)q}.
+\]
+For inverse roots on the unit circle, Newton's identities give their mean real part $-f_1/N_2$ and mean squared real part $\tfrac12(1+(f_1^2-2f_2)/N_2)$. Here $b/d\to7$ and $N_2/d\to6$. In the second expression use
+\[
+ q(f_1^2-2f_2)=b^2\frac{(q-1)^2}{(d-1)^2}
+                     +b\frac{d+1-2q}{d-1}.
+\]
+The two means tend to $-7\sqrt6/18$ and $8/9$, respectively. Subtracting the squared first mean from the second gives $-1/54$, contrary to nonnegative variance.
+\end{proof}
+
+\paragraph{Finite verification.}
+The accompanying \texttt{verify\_chinen.py} reconstructs $W$ in the triangular basis, computes the entire $P$ over $\mathbb Q$ from the weight coefficients, and tests the signed functional equation. It also independently inverts the defining equations through degree 120 and checks the full octic identity for $2\le k\le5$ in all eight families. For anti-invariants it divides out $1-qT^2$ exactly. For the remaining reciprocal polynomial of degree $2g$, a certified interval-arithmetic Fourier transform counts $g$ sign changes of its phase-corrected values on the upper semicircle. This exhausts the degree by conjugation and proves simplicity, including the two stripped roots.
+
+Through degree 2400 the count is 360,200 zeros in 400 invariants and 361,392 zeros in 399 anti-invariants. Proving that \eqref{octic} has at most its four prescribed off-circle zeros for unbounded $k$ would establish the zeta assertion in the corresponding class.
+\end{document}

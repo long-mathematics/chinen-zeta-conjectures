@@ -1,0 +1,113 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black]{hyperref}
+\hypersetup{pdftitle={A uniform circle-zero count for Chinen's invariants in degree 24k}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\DD}{\mathcal D}
+\setlength{\emergencystretch}{2em}
+\title{A uniform circle-zero count for Chinen's invariants in degree $24k$}
+\author{Research note}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+
+\begin{theorem}
+Let $P_k$ be the zeta polynomial of the normalized extremal invariant of degree $24k$ at $q=3/2$. For $k\ge2$, at least $12k-4$ of its $18k-4$ zeros lie on $|T|=\sqrt{2/3}$, counted with multiplicity.
+\end{theorem}
+For the octic transform $E(T)P_k(T)$ the theorem bounds the number of off-circle zeros by $6k+4$. Four are prescribed by $E$. Proving there are only four is the Riemann hypothesis for this degree class as posed in \href{https://doi.org/10.18926/mjou/60873}{Chinen, Section 3}. The finite verification accompanying the preceding note covers $1\le k\le100$.
+
+\section{Coordinates centered on a face of the cube}
+Put $m=3k-4$, $L=24k-8=8m+24$, $N=L-2m=18k$, and $K=L+1-m$. Use the forms
+\[
+ A=xy(x^3-y^3)(x^3+y^3/8),\qquad G=x^6+5x^3y^3/2-y^6/8.
+\]
+The octic identity from the preceding note gives, up to a nonzero scalar,
+\begin{align*}
+ H&=A^m(G^4+\gamma_k A^3),\qquad F(w)=w^{-m}H(1+w,w),\\
+ R(z)&=\sum_{j=0}^{N}\frac{[w^j]F(w)}{\binom L{m+j}}(z/\sqrt q)^j
+       \ \propto\ E(z/\sqrt q)P_k(z/\sqrt q).
+\end{align*}
+Here $\gamma_k$ is real and $E(T)=(3T^2-6T+4)(3T^2-3T+1)$. The bound below is independent of $\gamma_k$. The factorization of $H$ follows by applying the octic differential symbol $XY(X^3-8Y^3)(X^3+Y^3)$ to the enumerator. Covariance gives the factor $A^m$, and the residual invariant of degree 24 lies in the span of $G^4,A^3$. Its coefficient at $G^4$ is nonzero by the first surviving weight.
+
+Let $\alpha=e^{5\pi i/12}$, $\beta=e^{-\pi i/12}$, $\eta=e^{\pi i/4}$, $h=(2-\sqrt3)^2$, and $\lambda=h^2$. Put $u=(1+\alpha v)/(1+\beta v)$ and $c=-1/(4\sqrt q(\alpha-\beta)(1-\lambda))$. At $(x,y)=(1+v/\sqrt q,v/\sqrt q)$ direct multiplication gives
+\begin{align*}
+ A(x,y)&=c(1+\beta v)^8(1-u^4)(1-\lambda u^4),\\
+ G(x,y)&=(1+\beta v)^6 u(1+h u^4)/(1+h).
+\end{align*}
+Consequently $H(x,y)=c^m(1+\beta v)^L(1-u^4)^m V(u^4)$, where
+\[
+ V(t)=(1-\lambda t)^m\left[
+  \frac{t(1+ht)^4}{(1+h)^4}
+   +\gamma_k c^3 (1-t)^3(1-\lambda t)^3\right].
+\]
+Since $c^3=-1/(192\sqrt3(1-\lambda)^3)$, $V$ is real. Its degree is at most $b=m+6$. The face coordinate groups the roots from the two squares of cube vertices into the factors $1-u^4$ and $1-\lambda u^4$.
+
+\newpage
+\section{Reduction to Euler differentiation}
+The beta integral for $1/\binom L{m+j}$, followed by $v=zt/(1-t)$, gives for real $z>0$
+\[
+ R(z)\propto z^K\int_0^\infty
+     \frac{H(1+v/\sqrt q,v/\sqrt q)}{(v+z)^{L+2}}\,dv .
+\]
+Set $x=\eta(1-\beta z)/(1-\alpha z)$. Since $\alpha/\beta=i$, this maps $|z|=1$ onto $\mathbb{RP}^1$. Substitution of $u$ gives
+\[
+ R(z)\propto \frac{z^K}{(1-\alpha z)^{L+2}}S(x),\qquad
+ S(x)=\int_1^i \frac{(1-u^4)^m V(u^4)}{(1-\bar\eta xu)^{L+2}}\,du .
+\]
+Indeed $(v+z)/(1+\beta v)=((1-\beta z)u-(1-\alpha z))/(\alpha-\beta)$.
+The numerator of the differential in $u$ has degree at most $L$. Its pole has zero residue, so the integral has a rational primitive and the identity continues rationally. With $D(x)=(x-\eta)(x-\bar\eta)$ this yields
+\[
+ D(x)^K S(x)\propto (\eta\beta-\alpha x)^N
+ R\!\left(\frac{\eta-x}{\eta\beta-\alpha x}\right).
+\]
+At $x=\eta,\bar\eta$ the right side is nonzero since $R$ has nonzero constant and leading coefficients. All off-circle zeros are thus counted by the finite nonreal zeros of $S$. The point at infinity in the $x$-coordinate corresponds to a circle point.
+
+For $|x|<1$ choose the two radial segments from $1$ through $0$ to $i$. The coefficient of $x^j$ in $S$ is proportional, with a single constant independent of $j$, to
+\[
+ \sin((j+1)\pi/4)\binom{L+1+j}{j}
+    \int_0^1 r^j(1-r^4)^m V(r^4)\,dr .
+\]
+Writing $y=(j+1)/4$, the integral is $m!M(y)/(4(y)_{m+b+1})$, where $(y)_r$ is the rising factorial and
+\[
+ M(y)=\sum_{\ell=0}^b ([t^\ell]V(t))(y)_\ell(y+m+1+\ell)_{b-\ell}.
+\]
+Its degree is at most $b$. The denominator removes the factors $j+1+4r$ for $0\le r\le m+b$ from the rising product in the binomial coefficient. The last removed index is $1+4(m+b)=L+1$. Define
+\[
+ J=\{1,\ldots,L+1\}\setminus\{1+4r:0\le r\le m+b\},
+ \qquad \DD=x\,d/dx .
+\]
+The generating function of $\sin((j+1)\pi/4)/\sin(\pi/4)$ is $1/D(x)$. Coefficient comparison gives
+\begin{equation}
+ S(x)\propto
+ \prod_{a\in J}(\DD+a)\,
+ M\!\left((\DD+1)/4\right)\frac{1}{D(x)}.\label{eq:euler}
+\end{equation}
+The order displayed puts the unrestricted polynomial $M$ first. Each differentiation increases the pole order at both roots of $D$ by one, with nonzero leading term. In particular, the function after applying a nonzero polynomial in $\DD$ to $1/D$ is nonzero.
+
+\newpage
+\section{Counting the remaining nonreal zeros}
+\begin{lemma}
+Suppose $f=p/D^s$ is real and in lowest terms, and $d=2s-\deg p>0$. For $0<a\le d$ the numerator of $(\DD+a)f$ has at most as many finite nonreal zeros as $p$, with multiplicities.
+\end{lemma}
+\begin{proof}
+For $a<d$, the function $|x|^a f(x)$ vanishes at both ends of each open half-line. On a half-line containing $r$ zeros with multiplicity, Rolle's theorem in the intervening gaps and differentiation at repeated zeros give at least $r+1$ zeros of $(\DD+a)f$. At the origin any zero keeps its order. The new numerator $(xp'+ap)D-sxpD'$ has degree $\deg p+2$ and gains at least two real zeros. At $a=d$, continuity from below bounds the number of finite nonreal zeros by the same number, even if the numerator drops in degree.
+\end{proof}
+Let $s=\deg M\le b$. The numerator of $M((\DD+1)/4)(1/D)$ over $D^{s+1}$ has degree at most $2s$. It therefore starts with at most $2b$ nonreal zeros. We verify the decay condition before every remaining factor in \eqref{eq:euler}.
+
+At infinity the coefficient of $x^{-j}$ in $1/D$ is $\sin((j-1)\pi/4)/\sin(\pi/4)$ for $j\ge1$. In particular it vanishes for all removed indices $j\equiv1\pmod4$. The operator $M((\DD+1)/4)$ acts diagonally on this Laurent series and preserves those zeros. Apply the factors indexed by $J$ in increasing order. Before applying $\DD+a$, every coefficient with $1\le j<a$ is zero. Either $j$ was removed, or $\DD+j$ has killed it. The current decay order is at least $a$, as the lemma requires. Thus $S$ has at most $2b=2m+12=6k+4$ finite nonreal zeros. The polynomial $R$ has degree $18k$, and all four zeros contributed by $E$ are off the circle. At least $18k-(6k+4)=12k-4$ zeros of $P_k$ are on it. This proves the theorem.
+
+\paragraph{The outstanding estimate.}
+A sufficient strengthening would bound the final nonreal count in \eqref{eq:euler} by four. Factoring the residual polynomial into real admissible Euler shifts does not hold in general. For example, at $k=10$, $M$ has a zero in each of the disks of radius $0.02$ centered at
+\[
+ -34.80+0.37i,\qquad -33.35+1.43i,\qquad
+ -31.54+2.66i,\qquad -32.15+23.76i
+\]
+and in their conjugate disks. These concern $M$, whereas the zeta polynomial at this same degree satisfies RH. For the certificate, the companion program \texttt{verify\_face.py} obtains $\gamma_k$ from the first two weights of the octic derivative and evaluates $M$ with ball arithmetic. About each center $c_0$, writing $M(c_0+t)=\sum g_jt^j$ and $r=0.02$, it verifies
+\[
+ 4\Bigl(|g_0|+\sum_{j\ge2}|g_j|r^j\Bigr)<|g_1|r .
+\]
+Rouch\'e's theorem gives one zero in each disk. A proof for every $k$ would need additional control of the zeros after the residual and integer operators act together, or another uniform argument.
+\end{document}
