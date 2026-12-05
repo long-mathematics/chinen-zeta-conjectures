@@ -1,0 +1,12 @@
+Research follow-up: December 5, 2026
+Python 3.12.16; python-flint 0.9.0; exact rational arithmetic.
+
+Command: python q-3-2/verify_block_criterion.py
+PASS: the forced trace factor and 12 endpoint/multiplicity/negative examples.
+PASS: 6 positive residual examples, with 2b nonreal output zeros.
+PASS: 9 real-rooted atoms, 6 adjacent-pair bounds, and 19 triangular identities.
+PASS: 23 extremal matrices through k=2; largest size 32.
+These finite checks do not establish either all-degree q=3/2 RH assertion.
+
+Optimized-Python refusal: PASS
+SHA-256 q-3-2/verify_block_criterion.py: 0317d30efe6ce91a558f4e6fc53f5eaced9df60fc035131db0b74daf6eccd45d

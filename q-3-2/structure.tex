@@ -19,8 +19,12 @@ We prove two additional statements in unbounded degree: a fixed quartic
 critical-circle factor for both signs in residue class $\nu=3$, and strict
 positivity in tetrahedral coordinates for all eight extremal families.
 We also identify exactly the parameter at which a saddle map for the octic
-transform becomes monotone on the unit circle. These are structural results;
-neither of the two full Riemann hypotheses is proved or disproved here.
+transform becomes monotone on the unit circle. A follow-up develops a
+decomposition into real-rooted Euler blocks, proves real and simple zeros
+for the quartic local model, and gives an exact matrix criterion with a
+fixed rank-one correction for the two remaining hypotheses. It also proves
+that an unrestricted extension to positive residual multipliers is false.
+Neither of the two full Riemann hypotheses is proved or disproved here.
 \end{abstract}
 
 \section{Notation and scope}
@@ -329,6 +333,350 @@ finite-$m$ zero count by itself. In particular, the equality case has
 degenerate stationary points, so an ordinary nondegenerate saddle estimate
 cannot be assumed there.
 
+\section{Growing residual blocks}
+Degree growth alone does not obstruct the Euler lemma in
+\href{face-count.pdf}{the face-count note}. If $f=p/\Delta^s$ is real and in
+lowest terms, $d=2s-\deg p>0$, and $0<a\le d$, the numerator of
+$(\vartheta+a)f$, where $\vartheta=X\,d/dX$, has no more finite nonreal
+zeros than $p$. The lemma can be iterated arbitrarily many times, provided
+its decay hypothesis holds at each step. The issue is the admissibility of
+the actual combined operator.
+
+For the base face integral, put
+\[
+\mathcal J_m=\{1,\ldots,8m+1\}\setminus
+\{1+4r:0\le r\le2m\},\qquad
+J_m(\vartheta)=\prod_{a\in\mathcal J_m}(\vartheta+a),
+\]
+and define
+\[
+M_\ell(y)=(y)_\ell(y+m+1+\ell)_{m-\ell},\qquad
+S_\ell=J_m(\vartheta)M_\ell((\vartheta+1)/4)\frac1\Delta,
+\quad 0\le\ell\le m.
+\]
+Here $(y)_j$ is the rising factorial. The base residual is
+$\sum_{\ell=0}^m\binom m\ell(-\lambda)^\ell M_\ell$.
+
+\begin{proposition}\label{prop:atoms}
+Every $S_\ell$ has denominator exactly $\Delta^{7m+1}$ and an all-real
+numerator of degree $6m$, with multiplicities allowed. Every positive
+linear combination of two adjacent $S_\ell,S_{\ell+1}$ has an all-real
+numerator. The same holds for $S_\ell-tS_{\ell+1}$ when
+\[
+0\le t\le\frac{4m-4\ell-3}{8m+1-4\ell},\qquad 0\le\ell<m.
+\]
+\end{proposition}
+\begin{proof}
+Apart from the common positive factor $4^{-m}$, the Euler indices for
+$S_\ell$ are $\mathcal J_m$ together with
+\[
+\{1+4r:0\le r<\ell\}\ \cup\
+\{1+4r:m+1+\ell\le r\le2m\}.
+\]
+There are $7m$ indices. The Laurent coefficients of $1/\Delta$ at infinity
+vanish at every index congruent to one modulo four. Applying the selected
+indices in increasing order therefore satisfies the decay hypothesis at
+every step: a smaller index was either killed by an earlier factor or
+already had zero coefficient. The starting numerator is $1$.
+Every factor raises both pole orders by one. The first surviving Laurent
+coefficient is at index $8m+2$, giving numerator degree $6m$.
+
+Adjacent products arise from a common real rational function $h_\ell$, with denominator
+$\Delta^{7m}$, all-real numerator of degree $6m-2$, and decay $d=8m+2$.
+Their remaining factors are
+\[
+S_\ell=\tfrac14(\vartheta+b)h_\ell,\quad
+S_{\ell+1}=\tfrac14(\vartheta+a)h_\ell,
+\quad a=1+4\ell,\quad b=4m+5+4\ell.
+\]
+A positive combination has effective shift between $a$ and $b$, both in
+$(0,d)$. For the displayed difference the effective shift is
+$(b-ta)/(1-t)$; the stated bound is exactly the condition that this lies
+in $(0,d]$. Apply the same Euler lemma.
+\end{proof}
+
+The full alternating sum is not covered by this pairwise conclusion.
+Its intermediate binomial sums nevertheless have an exact factorization:
+\begin{align*}
+\sum_{j=0}^r\binom rj(-\lambda)^jM_{\ell+j}(y)
+&=(y)_\ell(y+m+1+\ell+r)_{m-\ell-r}F_{r,m}(y+\ell),\\
+F_{r,m}(Y)&=\sum_{j=0}^r\binom rj(-\lambda)^j
+ (Y)_j(Y+m+1+j)_{r-j},\qquad \ell+r\le m.
+\end{align*}
+Factoring the common rising factorials proves the first identity. Summing
+the second in exponential generating form gives
+\[
+\sum_{r\ge0}F_{r,m}(Y)\frac{t^r}{r!}
+=(1-t)^{-m-1}\bigl(1-(1-\lambda)t\bigr)^{-Y}.
+\]
+These identities specify a possible induction on whole blocks. No
+preservation theorem for their full alternating sum is asserted here.
+
+\subsection{Why a general positive-multiplier extension is false}
+The restriction to the particular residual is essential, as the following
+counterexample to a broader preservation statement shows.
+
+\begin{proposition}\label{prop:obstruction}
+For every positive even integer $b$, there is $\delta>0$ such that
+$M(y)=1+\delta y^b$ is positive on the real axis, but the reduced numerator
+of
+\[
+M((\vartheta+1)/4)\frac1{1+X^2}
+\]
+has exactly $2b$ zeros, all nonreal. The coefficients of $M$ are nonnegative.
+\end{proposition}
+\begin{proof}
+Write $D_0=1+X^2$ and
+\[
+\bigl((\vartheta+1)/4\bigr)^b\frac1{D_0}
+=\frac{p_b}{D_0^{b+1}},\qquad p_0=1.
+\]
+The recurrence is
+\[
+p_{j+1}=\tfrac14\{(Xp_j'+p_j)D_0-(j+1)XD_0'p_j\}.
+\]
+It gives $\deg p_b=2b$, leading coefficient $(-1/4)^b$, and
+$p_b(i)=p_b(-i)=b!/2^b\ne0$. Put
+$L_b=\sum_j|[X^j]p_b|$ and $\delta=(1+L_b)^{-1}$.
+For real $X$ and $0\le j\le2b$,
+$|X|^j\le(1+X^2)^b$. Hence
+\[
+D_0^b+\delta p_b\ge(1-\delta L_b)D_0^b>0.
+\]
+This is the output numerator. It has degree $2b$, and its values at
+$\pm i$ are nonzero, so no cancellation occurs. It has no real zero.
+\end{proof}
+
+This obstruction also survives any fixed product of admissible real Euler
+factors placed before or after $M$. Indeed, let its output from $1/\Delta$
+be $f_0=p_0/\Delta^s$ in lowest terms. Applying $1+\delta((\vartheta+1)/4)^b$
+gives numerator
+\[
+p_0\Delta^b+\delta p_b.
+\]
+Each differentiation raises the pole order, so $p_b$ is nonzero at the two
+poles. As $\delta\to0^+$, Rouch\'e's theorem gives $b$ zeros near each
+nonreal pole, with no cancellation for $\delta\ne0$. The choice of
+$\delta$ may depend on the block and on $b$. This is a counterexample to an
+unrestricted block lemma, not to either zeta RH assertion.
+
+\section{A real and simple quartic local model}
+We now give a rigorous limiting statement at a degenerate face point.
+It treats a fixed scaled neighborhood; it does not count all finite-degree
+zeros. Define
+\[
+S_{m,\lambda}(X)=\int_1^i
+\frac{(1-u^4)^m(1-\lambda u^4)^m}
+{(1-\bar\eta Xu)^{8m+2}}\,du,
+\qquad 0\le\lambda\le1,
+\]
+initially for $|X|<1$, with the radial contour $1\to0\to i$.
+Set
+\[
+f(t)=\sum_{j\ge0}\frac{t^j}{j!\,\Gamma(3/4-j/4)}.
+\]
+This is the Wright function $\phi(-1/4,3/4;t)$, also denoted
+$M_{1/4}(-t)$; the normalization agrees with
+\href{https://ems.press/content/serial-article-files/35126}{Luchko (2000)}.
+The following proof does not assume a general all-real-zero theorem for
+Wright functions.
+
+\begin{theorem}\label{thm:local}
+The function $f$ and each of its derivatives have only simple real zeros.
+For every fixed $\lambda\in[0,1]$, with $c=1+\lambda$,
+\[
+\frac{2m^{1/4}}{\pi i\eta}
+S_{m,\lambda}\!\left(\frac{t}{8m^{3/4}}\right)
+\longrightarrow c^{-1/4}f(c^{-1/4}t)
+\]
+locally uniformly on $\mathbb C$. If the limit has no zero on $|t|=R$,
+then, for all sufficiently large $m$, every zero of the scaled transform
+in $|t|<R$ is real and simple, and their number equals the number of zeros
+of the limit in that disk.
+\end{theorem}
+
+\subsection{An exactly real-rooted approximating family}
+At $\lambda=0$ there is an exact Euler identity
+\begin{equation}\label{eq:local-euler}
+S_{m,0}(X)=(i-1)\frac{4^m m!}{(8m+1)!}
+\prod_{a\in\mathcal A_m}(\vartheta+a)\frac1\Delta,
+\quad
+\mathcal A_m=\{1,\ldots,8m+1\}\setminus\{1,5,\ldots,4m+1\}.
+\end{equation}
+To check the normalization, its integral has coefficient
+\[
+2i\eta\sin\frac{(j+1)\pi}{4}
+\binom{8m+1+j}{j}\int_0^1r^j(1-r^4)^m\,dr,
+\]
+and the last integral is
+$4^m m!/\prod_{r=0}^m(j+1+4r)$.
+Cancel these factors against $\prod_{a=1}^{8m+1}(j+a)$ and use
+\[
+\frac1\Delta=\sum_{j\ge0}
+\frac{\sin((j+1)\pi/4)}{\sin(\pi/4)}X^j,
+\qquad 2i\eta\sin(\pi/4)=i-1.
+\]
+Equation~\eqref{eq:local-euler} is also the atom $S_0$ of
+Proposition~\ref{prop:atoms}, up to a nonzero constant. Its reduced numerator
+is therefore all-real of degree $6m$, and its denominator is
+$\Delta^{7m+1}$.
+
+\subsection{Convergence and the limiting zero theorem}
+Put $u=m^{-1/4}v$ and $X=t/(8m^{3/4})$. On either radial segment,
+$v=r$ or $v=ir$ with $0\le r\le m^{1/4}$. For $|t|\le R$ and all
+sufficiently large $m$ the scaled integrand is bounded in absolute value by
+\[
+e^{-(1+\lambda)r^4+3Rr}.
+\]
+Indeed $(1-r^4/m)^m(1-\lambda r^4/m)^m\le e^{-(1+\lambda)r^4}$,
+and $-\log|1-z|\le2|z|$ for $|z|\le1/2$ bounds the denominator.
+This integrable majorant is uniform on compact $t$-sets. The limit of the
+integral at $\lambda=0$ is
+\begin{align*}
+I(t)&=\int_{\infty}^{i\infty}e^{-v^4+\bar\eta tv}\,dv\\
+&=\sum_{j\ge0}\frac{\bar\eta^j(i^{j+1}-1)}{4j!}
+\Gamma((j+1)/4)t^j
+=\frac{\pi i\eta}{2}f(t).
+\end{align*}
+The last identity uses the gamma reflection formula; coefficients with
+$j\equiv3\pmod4$ vanish on both sides. The same calculation for fixed
+$\lambda$ gives $c^{-1/4}I(c^{-1/4}t)$, proving the stated convergence.
+
+For $\lambda=0$, all zeros of the approximants are real, and their poles
+$8m^{3/4}\eta,8m^{3/4}\bar\eta$ escape every compact set. Since
+$f(0)=1/\Gamma(3/4)>0$, Hurwitz's theorem excludes nonreal zeros of $f$.
+The coefficient identity
+\[
+\frac1{\Gamma(3/4-j/4)}
+=\frac{\Gamma((j+1)/4)}\pi\sin\frac{(j+1)\pi}{4}
+\]
+and Stirling's formula show that $f$ has order $4/3$. Its real Hadamard
+product consequently has genus at most one and a real linear exponential
+factor. Thus $f$ is in the Laguerre--P\'olya class, as are all derivatives,
+and all their zeros are real.
+
+To prove simplicity, termwise differentiation gives
+\begin{equation}\label{eq:local-ode}
+f'''(t)=-\tfrac14t f(t).
+\end{equation}
+For a nonconstant Laguerre--P\'olya function $g$, a multiple zero of $g'$
+must be inherited from a zero of $g$ of multiplicity one larger. Off the
+zeros of $g$, this follows from
+\[
+(g'/g)'=-2a-\sum_\rho\frac{m_\rho}{(t-\rho)^2}<0;
+\]
+the zero-free exponential cases are immediate. At a zero, differentiation
+reduces its multiplicity by one. If $f$ had a zero of multiplicity $r\ge2$
+at $t_0$, then $t_0\ne0$ and \eqref{eq:local-ode} would give the same
+multiplicity for $f'''$. Three applications of the preceding fact would
+force multiplicity $r+3$ for $f$, a contradiction. Applying the fact again
+shows simplicity for every derivative.
+
+Finally, division of $S_{m,\lambda}$ by $i\eta$ leaves real Taylor
+coefficients. For a disk whose boundary avoids the limiting zeros, surround
+each of its finitely many limiting zeros by a small conjugation-invariant
+disk. Uniform convergence and Rouch\'e's theorem give exactly one zero in
+each small disk and none in the remaining compact region. Conjugation
+forces each unique zero to be real; it is simple because its multiplicity
+is one. This proves the final assertion of Theorem~\ref{thm:local}.
+
+\subsection{Fixed residue factors and the limit's scope}
+For fixed nonnegative integer $\nu$ and fixed integer $\ell$, the same proof
+gives
+\begin{align*}
+&\frac{2m^{(\nu+1)/4}}{\pi i\eta^{\nu+1}}
+\int_1^i\frac{u^\nu(1-u^4)^m(1-\lambda u^4)^m}
+{(1-\bar\eta t u/(8m^{3/4}))^{8m+2+\ell}}\,du\\
+&\hspace{35mm}\longrightarrow
+c^{-(\nu+1)/4}f^{(\nu)}(c^{-1/4}t).
+\end{align*}
+The majorant gains only a factor $r^\nu$, and the fixed exponent shift does
+not change the limit. The same eventual real and simple zero conclusion
+holds in each fixed disk. Multiplication by a varying bounded-degree
+residual polynomial requires, at least, bounded coefficients and a
+nonzero limiting constant term; these hypotheses must be checked before
+applying the limit to any actual extremal family. Eventual reality also
+requires the finite transforms to preserve conjugation after division by
+the fixed phase; a real polynomial in $u^4$ preserves this symmetry,
+whereas an arbitrary polynomial in $u$ need not.
+
+The theorem gives no effective threshold in $m$, no growing window
+$R=R(m)$, and no control outside the local region. Moreover, every fixed
+$\lambda\in[0,1]$ has the same limiting function up to real scaling, so
+this local limit alone does not account for the sharp parameter in
+Proposition~\ref{prop:phase}.
+
+\section{An exact criterion with a fixed rank-one correction}
+There is also an algebraic formulation of the full remaining problem that
+keeps the correction independent of degree. Remove the signed endpoints
+and normalize:
+\[
+\widehat P(T)=\frac{P(T)}{P(0)(1-qT^2)^\epsilon}
+=T^gH(qT+1/T),\qquad q=3/2.
+\]
+The functional equation makes $H\in\mathbb Q[X]$ monic of degree $g$.
+RH is equivalent to every root of $H$ lying in $[-\sqrt6,\sqrt6]$.
+The octic factor becomes
+\[
+E(T)=4T^2 e(qT+1/T),\qquad
+e(X)=X^2-\tfrac92X+\tfrac{21}4,
+\]
+whose roots are $9/4\pm i\sqrt3/4$.
+
+Put $F=eH$, $N=g+2$, and let $s_j$ denote the power sums of the roots of
+$F$, counted with multiplicity, with $s_0=N$. They are rational and can be
+computed by Newton's identities. Let $v_j$ be the coefficient of $X$ in
+$X^j\bmod e$; explicitly,
+\[
+v_0=0,\quad v_1=1,\quad
+v_{j+2}=\tfrac92v_{j+1}-\tfrac{21}4v_j.
+\]
+Define the real symmetric $N$-by-$N$ matrix
+\begin{equation}\label{eq:matrix}
+\mathsf C_{ij}=6s_{i+j}-s_{i+j+2}+\tfrac{27}{16}v_i v_j,
+\qquad 0\le i,j<N.
+\end{equation}
+
+\begin{theorem}\label{thm:matrix}
+The matrix $\mathsf C$ is positive semidefinite if and only if every root
+of $H$ lies in $[-\sqrt6,\sqrt6]$. This equivalence allows repeated roots,
+endpoint roots, and a possible common factor of $H$ and $e$.
+\end{theorem}
+\begin{proof}
+For a real polynomial $p$ of degree less than $N$, write
+$p\bmod e=u+vX$. Direct calculation at the two roots of $e$ gives
+\[
+\sum_{e(\zeta)=0}(6-\zeta^2)p(\zeta)^2
+=\tfrac94(u+3v)^2-\tfrac{27}{16}v^2.
+\]
+Thus the quadratic form of \eqref{eq:matrix} is exactly
+\begin{equation}\label{eq:matrix-form}
+\mathsf C[p]=\sum_{H(\rho)=0}(6-\rho^2)p(\rho)^2
++\tfrac94(u+3v)^2,
+\end{equation}
+with multiplicities in the sum. If the roots of $H$ lie in the interval,
+every summand is nonnegative.
+
+Conversely, real polynomial interpolation of values at the distinct roots
+of $eH$ uses degree less than $N$. If $H$ has a real root outside the
+interval, choose $p=1$ there and zero at every other distinct root,
+including those of $e$. Then \eqref{eq:matrix-form} is negative.
+For a nonreal conjugate pair of $H$ not belonging to $e$, set $p=0$ at all
+other roots and choose conjugate values at the pair so that
+$\operatorname{Re}((6-\rho^2)p(\rho)^2)<0$. This again gives a negative
+value. If $e$ divides $H$ with multiplicity $h\ge1$, prescribe
+$p\bmod e=X-3$ and make $p$ vanish at every other distinct root.
+Then $u+3v=0$ and the value is $-27h/16<0$.
+These cases exhaust every failure of the interval condition.
+\end{proof}
+
+This is an explicit application of a weighted Hermite trace form, not a
+new general root-location principle. It absorbs the known extraneous
+quartic by one fixed rank-one correction while the matrix size grows.
+A positive Gram representation of \eqref{eq:matrix} for the actual extremals
+would prove both RH assertions. No such representation, or uniform
+positivity proof, is supplied here.
+
 \section{What remains to prove}
 Theorem~\ref{thm:quartic} locates four fixed zeros in two infinite residue
 families. Theorem~\ref{thm:positive} describes all eight extremals in a positive
@@ -352,9 +700,12 @@ Theorem~\ref{thm:positive} must also use extremality.
 The uniform target from the first note remains sufficient in all eight
 families: show that $E(T)P(T)$ has only its four prescribed off-circle zeros.
 For the invariant degree-$24k$ family, the available bound instead grows
-with $k$. The real-Euler-factor argument from the other rings therefore
-does not supply the required conclusion. A uniform positive-measure,
-stability, or zero-count theorem for the full transform is still missing.
+with $k$. Proposition~\ref{prop:atoms} handles growing individual blocks,
+but not their required alternating sum. Theorem~\ref{thm:local} handles
+fixed windows at the quartic scaling, but not a window growing with $m$.
+Theorem~\ref{thm:matrix} is an exact whole-degree target whose positivity
+remains unproved. A uniform stability, positive-form, or zero-count argument
+for the actual combined transform is still needed.
 
 \paragraph{Verification and provenance.}
 The file \texttt{verify\_structure.py} checks the displayed polynomial
@@ -362,7 +713,12 @@ identities, the four initial quartic divisibilities by independent rational
 coefficient inversion, all eight tetrahedral expansions for $k\le12$, and
 the rational derivative identities in Proposition~\ref{prop:phase}.
 These finite checks support the algebra in the proofs; they do not verify
-either full RH assertion. This note was developed with AI assistance under
+either full RH assertion. The follow-up \texttt{verify\_block\_criterion.py}
+checks the exact Hermite identity, endpoint and multiplicity cases, six
+positive-residual counterexamples, nine real-rooted atoms and six adjacent
+pair bounds, nineteen triangular identities, and all twenty-three extremal
+matrices through $k=2$. The local limiting theorem is proved analytically,
+not inferred from finite computations. This note was developed with AI assistance under
 Christopher D. Long's direction and received separate internal mathematical
 cross-checks. It awaits independent external review.
 \end{document}

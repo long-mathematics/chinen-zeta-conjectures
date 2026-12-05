@@ -73,6 +73,16 @@ the exact monotonicity boundary of a saddle map for the octic transform.
 These structural theorems do not locate all the remaining zeta zeros.
 [PDF](q-3-2/structure.pdf) · [LaTeX](q-3-2/structure.tex) · [Exact verifier](q-3-2/verify_structure.py)
 
+The same note now treats growing residual blocks. It proves that each atom
+in an exact decomposition has only real zeros, establishes real and simple
+zeros for the quartic local limiting function and eventual reality in every
+fixed scaled window, and gives an equivalent positive-semidefinite matrix
+criterion with a fixed rank-one correction. The alternating sum, growing
+windows, and all-degree matrix positivity remain uncontrolled. A separate
+counterexample shows that positivity of an arbitrary residual multiplier is
+insufficient; it is not a counterexample to either zeta RH assertion.
+[Block checks](q-3-2/verify_block_criterion.py)
+
 **Open:** prove the circle property for every zero in unbounded degree for each
 sign. See the [precise remaining problem and method obstructions](q-3-2/open-problem.md).
 The new results below do not close this case.
@@ -163,6 +173,7 @@ uv run --python 3.12 --with sympy==1.14.0 signed-classical/verify.py
 uv run --python 3.12 --with python-flint==0.9.0 q-4-3/verify.py
 uv run --python 3.12 --with sympy==1.14.0 chinen-imamura/verify.py
 uv run --python 3.12 --with python-flint==0.9.0 --with sympy==1.14.0 q-3-2/verify_structure.py
+uv run --python 3.12 --with python-flint==0.9.0 q-3-2/verify_block_criterion.py
 ```
 
 The default q=4/3 command supplies the complete finite part of its theorem.

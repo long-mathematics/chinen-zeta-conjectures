@@ -67,15 +67,90 @@ a quadratic residual multiplier to leave at most one off-circle reciprocal
 pair; two endpoint inequalities exclude that pair.
 
 The available q=3/2 face-coordinate multiplier has degree growing with the
-parameter and can have nonreal roots. Such roots obstruct the same
-factor-by-factor real-shift proof, but are not counterexamples to RH for the
-zeta polynomial. The existing note also proves that a proposed second-order
+parameter and can have nonreal roots. **Growth alone is not the obstruction:**
+the Euler preservation lemma can be iterated arbitrarily many times when
+its real-shift and decay hypotheses hold. The nonreal residual roots prevent
+that direct factorization, but are not counterexamples to RH for the zeta
+polynomial. The existing note also proves that a proposed second-order
 transform cannot have the required all-circle input in all degrees: the
 corresponding variance would tend to $-1/54$.
 
 The remaining need is therefore a uniform zero-count argument that controls
 the combined operators or otherwise proves the four-exception bound. The
 current work proves neither the all-degree assertion nor its negation.
+
+## What the whole-block approach now proves
+
+The expanded [structural note](structure.pdf) gives an exact decomposition of
+the base residual into $m+1$ terms, each with an all-real output numerator of
+degree $6m$. Adjacent terms admit explicit intervals of real-root-preserving
+linear combinations. The required alternating binomial sum is not covered
+by those pairwise intervals.
+
+A general extension based only on positivity of the residual is false.
+For every positive even $b$, the note constructs $M(y)=1+\delta y^b>0$ on
+the real axis such that
+
+$$
+M\!\left(\frac{X\,d/dX+1}{4}\right)\frac1{1+X^2}
+$$
+
+has exactly $2b$ nonreal numerator zeros. A Rouché argument retains these
+growing clusters after any fixed admissible integer Euler block. This
+counterexample concerns a broad preservation claim, not the actual extremal
+residual or either RH assertion.
+
+There is also a rigorous local result at the quartic degeneracy. The function
+
+$$
+f(t)=\sum_{j\ge0}\frac{t^j}{j!\,\Gamma(3/4-j/4)}
+$$
+
+and all its derivatives have only simple real zeros. A locally uniform limit
+then proves eventual real and simple zeros of the base face transforms in
+every fixed bounded window of the variable $t=8m^{3/4}X$. The proof uses the
+exactly real-rooted deformation at $\lambda=0$, the Euler lemma, and Hurwitz's
+theorem. It gives no effective threshold, growing-window estimate, or global
+zero count. Applying the analogous local limits to the actual extremal
+residuals requires checking their coefficient hypotheses separately.
+
+## An equivalent matrix target for both signs
+
+Remove the forced signed endpoints and write
+
+$$
+\frac{P(T)}{P(0)(1-\frac32T^2)^\epsilon}
+=T^gH\!\left(\frac32T+\frac1T\right),
+\qquad
+e(X)=X^2-\frac92X+\frac{21}4.
+$$
+
+Here $H$ is monic. The extraneous quartic satisfies
+$E(T)=4T^2e(\frac32T+1/T)$. Let $N=g+2$, let $s_j$ be the root power sums
+of $eH$ (with multiplicity), and define
+
+$$
+v_0=0,\qquad v_1=1,\qquad
+v_{j+2}=\frac92v_{j+1}-\frac{21}4v_j.
+$$
+
+The note proves the exact equivalence
+
+$$
+\boxed{\quad
+\text{RH for }P
+\quad\Longleftrightarrow\quad
+\left[6s_{i+j}-s_{i+j+2}+\frac{27}{16}v_i v_j\right]_{0\le i,j<N}
+\succeq0.
+\quad}
+$$
+
+This weighted Hermite criterion accounts for the four forced off-circle
+zeros by a fixed rank-one correction, while allowing the matrix dimension
+to grow. It includes repeated roots and endpoints. The criterion is proved;
+positivity for every actual extremal matrix is not. The new
+[`verify_block_criterion.py`](verify_block_criterion.py) checks the formulas,
+counterexamples, and all 23 extremal matrices through $k=2$ exactly.
 
 ## A sharp geometric feature of the transform
 

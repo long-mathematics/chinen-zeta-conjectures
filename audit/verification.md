@@ -94,3 +94,34 @@ through k=12, and the rational saddle-map identities. It refuses optimized
 Python. The [recorded output](structure-verification-output.txt) includes its
 SHA-256 hash. The finite expansions check the algebra; the all-degree
 positivity conclusion comes from the displayed analytic proof.
+
+## Follow-up: growing blocks and the quartic local model
+
+The structural note now includes four further statements with explicit scope:
+real-rooted atoms in an exact decomposition of the base residual; a
+counterexample to an unrestricted positive-residual preservation claim; a
+real and simple zero theorem for the quartic limiting function, with eventual
+reality in each fixed scaled window; and an equivalent weighted Hermite
+matrix criterion for both signs, with one fixed rank-one correction.
+The first, second, and local statements do not prove all-degree zeta RH.
+The last is an exact reformulation whose uniform positivity remains unproved.
+
+The new [`verify_block_criterion.py`](../q-3-2/verify_block_criterion.py)
+uses rational arithmetic and exact Sturm counts. Its default run checks
+the forced trace factor; twelve positive, negative, endpoint, multiplicity,
+and common-factor examples; six explicit positive-residual counterexamples;
+nine real-rooted atoms; six adjacent-pair bounds; nineteen triangular
+identities; and all twenty-three extremal matrices through $k=2$, with
+largest matrix size 32. It independently reconstructs each zeta polynomial
+from its trace polynomial and checks the corrected quadratic-form identity.
+The [recorded output](block-verification-output.txt) includes the verifier's
+SHA-256 hash. The program refuses optimized Python.
+
+The local theorem is analytic: an exact Euler identity at parameter zero
+provides real-rooted rational approximants, a dominated-convergence argument
+gives the quartic Wright limit, and Hadamard factorization and a differential
+equation establish reality and simplicity. It provides no numerical degree
+threshold and no growing-window bound. Separate internal reviews checked
+the block formulas, local proof, matrix criterion, and their stated limits.
+The updated PDF was rebuilt and reviewed; both all-degree RH assertions
+remain open.
