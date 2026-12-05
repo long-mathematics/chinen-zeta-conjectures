@@ -1,0 +1,413 @@
+{
+  "scope": "Exact identity certificates and finite RH diagnostics; the uniform sign law remains unproved.",
+  "exact_first_continuant_obstruction": true,
+  "symbolic_duality_monomials": 9,
+  "exact_source_identities": 48,
+  "exact_shadow_identities": 16,
+  "independent_zeta_normalizations": 16,
+  "rank_certificates": [
+    {
+      "m": 8,
+      "nu": 0,
+      "epsilon": 0,
+      "order": 3,
+      "prime": 1000000007,
+      "columns": 22,
+      "rank": 22,
+      "augmented_rank": 23
+    },
+    {
+      "m": 8,
+      "nu": 0,
+      "epsilon": 0,
+      "order": 4,
+      "prime": 1000000007,
+      "columns": 30,
+      "rank": 30,
+      "augmented_rank": 30
+    },
+    {
+      "m": 14,
+      "nu": 0,
+      "epsilon": 0,
+      "order": 3,
+      "prime": 1000000007,
+      "columns": 22,
+      "rank": 22,
+      "augmented_rank": 23
+    },
+    {
+      "m": 14,
+      "nu": 0,
+      "epsilon": 0,
+      "order": 4,
+      "prime": 1000000007,
+      "columns": 30,
+      "rank": 30,
+      "augmented_rank": 30
+    },
+    {
+      "m": 14,
+      "nu": 1,
+      "epsilon": 0,
+      "order": 3,
+      "prime": 1000000007,
+      "columns": 22,
+      "rank": 22,
+      "augmented_rank": 23
+    },
+    {
+      "m": 14,
+      "nu": 1,
+      "epsilon": 0,
+      "order": 4,
+      "prime": 1000000007,
+      "columns": 30,
+      "rank": 30,
+      "augmented_rank": 30
+    },
+    {
+      "m": 14,
+      "nu": 0,
+      "epsilon": 1,
+      "order": 3,
+      "prime": 1000000007,
+      "columns": 22,
+      "rank": 22,
+      "augmented_rank": 23
+    },
+    {
+      "m": 14,
+      "nu": 0,
+      "epsilon": 1,
+      "order": 4,
+      "prime": 1000000007,
+      "columns": 30,
+      "rank": 30,
+      "augmented_rank": 30
+    }
+  ],
+  "finite_arb_diagnostics": [
+    {
+      "m": 2,
+      "nu": 0,
+      "epsilon": 0,
+      "degree": 15,
+      "bits": 2000,
+      "real_sign_intervals": 15,
+      "strict_residue_signs": 15,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 2,
+      "nu": 1,
+      "epsilon": 0,
+      "degree": 18,
+      "bits": 2000,
+      "real_sign_intervals": 18,
+      "strict_residue_signs": 18,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 2,
+      "nu": 2,
+      "epsilon": 0,
+      "degree": 21,
+      "bits": 2000,
+      "real_sign_intervals": 21,
+      "strict_residue_signs": 21,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 2,
+      "nu": 3,
+      "epsilon": 0,
+      "degree": 22,
+      "bits": 2000,
+      "real_sign_intervals": 22,
+      "strict_residue_signs": 22,
+      "endpoint_signs": true,
+      "common_factor_degree": 2
+    },
+    {
+      "m": 2,
+      "nu": 0,
+      "epsilon": 1,
+      "degree": 20,
+      "bits": 2000,
+      "real_sign_intervals": 20,
+      "strict_residue_signs": 20,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 2,
+      "nu": 1,
+      "epsilon": 1,
+      "degree": 23,
+      "bits": 2000,
+      "real_sign_intervals": 23,
+      "strict_residue_signs": 23,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 2,
+      "nu": 2,
+      "epsilon": 1,
+      "degree": 26,
+      "bits": 2000,
+      "real_sign_intervals": 26,
+      "strict_residue_signs": 26,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 2,
+      "nu": 3,
+      "epsilon": 1,
+      "degree": 27,
+      "bits": 2000,
+      "real_sign_intervals": 27,
+      "strict_residue_signs": 27,
+      "endpoint_signs": true,
+      "common_factor_degree": 2
+    },
+    {
+      "m": 5,
+      "nu": 0,
+      "epsilon": 0,
+      "degree": 24,
+      "bits": 2000,
+      "real_sign_intervals": 24,
+      "strict_residue_signs": 24,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 5,
+      "nu": 1,
+      "epsilon": 0,
+      "degree": 27,
+      "bits": 2000,
+      "real_sign_intervals": 27,
+      "strict_residue_signs": 27,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 5,
+      "nu": 2,
+      "epsilon": 0,
+      "degree": 30,
+      "bits": 2000,
+      "real_sign_intervals": 30,
+      "strict_residue_signs": 30,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 5,
+      "nu": 3,
+      "epsilon": 0,
+      "degree": 31,
+      "bits": 2000,
+      "real_sign_intervals": 31,
+      "strict_residue_signs": 31,
+      "endpoint_signs": true,
+      "common_factor_degree": 2
+    },
+    {
+      "m": 5,
+      "nu": 0,
+      "epsilon": 1,
+      "degree": 29,
+      "bits": 2000,
+      "real_sign_intervals": 29,
+      "strict_residue_signs": 29,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 5,
+      "nu": 1,
+      "epsilon": 1,
+      "degree": 32,
+      "bits": 2000,
+      "real_sign_intervals": 32,
+      "strict_residue_signs": 32,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 5,
+      "nu": 2,
+      "epsilon": 1,
+      "degree": 35,
+      "bits": 2000,
+      "real_sign_intervals": 35,
+      "strict_residue_signs": 35,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 5,
+      "nu": 3,
+      "epsilon": 1,
+      "degree": 36,
+      "bits": 2000,
+      "real_sign_intervals": 36,
+      "strict_residue_signs": 36,
+      "endpoint_signs": true,
+      "common_factor_degree": 2
+    },
+    {
+      "m": 8,
+      "nu": 0,
+      "epsilon": 0,
+      "degree": 33,
+      "bits": 2000,
+      "real_sign_intervals": 33,
+      "strict_residue_signs": 33,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 8,
+      "nu": 1,
+      "epsilon": 0,
+      "degree": 36,
+      "bits": 2000,
+      "real_sign_intervals": 36,
+      "strict_residue_signs": 36,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 8,
+      "nu": 2,
+      "epsilon": 0,
+      "degree": 39,
+      "bits": 2000,
+      "real_sign_intervals": 39,
+      "strict_residue_signs": 39,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 8,
+      "nu": 3,
+      "epsilon": 0,
+      "degree": 40,
+      "bits": 2000,
+      "real_sign_intervals": 40,
+      "strict_residue_signs": 40,
+      "endpoint_signs": true,
+      "common_factor_degree": 2
+    },
+    {
+      "m": 8,
+      "nu": 0,
+      "epsilon": 1,
+      "degree": 38,
+      "bits": 2000,
+      "real_sign_intervals": 38,
+      "strict_residue_signs": 38,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 8,
+      "nu": 1,
+      "epsilon": 1,
+      "degree": 41,
+      "bits": 2000,
+      "real_sign_intervals": 41,
+      "strict_residue_signs": 41,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 8,
+      "nu": 2,
+      "epsilon": 1,
+      "degree": 44,
+      "bits": 2000,
+      "real_sign_intervals": 44,
+      "strict_residue_signs": 44,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 8,
+      "nu": 3,
+      "epsilon": 1,
+      "degree": 45,
+      "bits": 2000,
+      "real_sign_intervals": 45,
+      "strict_residue_signs": 45,
+      "endpoint_signs": true,
+      "common_factor_degree": 2
+    },
+    {
+      "m": 20,
+      "nu": 0,
+      "epsilon": 0,
+      "degree": 69,
+      "bits": 2000,
+      "real_sign_intervals": 69,
+      "strict_residue_signs": 69,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 20,
+      "nu": 3,
+      "epsilon": 0,
+      "degree": 76,
+      "bits": 2000,
+      "real_sign_intervals": 76,
+      "strict_residue_signs": 76,
+      "endpoint_signs": true,
+      "common_factor_degree": 2
+    },
+    {
+      "m": 20,
+      "nu": 3,
+      "epsilon": 1,
+      "degree": 81,
+      "bits": 2000,
+      "real_sign_intervals": 81,
+      "strict_residue_signs": 81,
+      "endpoint_signs": true,
+      "common_factor_degree": 2
+    },
+    {
+      "m": 50,
+      "nu": 0,
+      "epsilon": 0,
+      "degree": 159,
+      "bits": 2308,
+      "real_sign_intervals": 159,
+      "strict_residue_signs": 159,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    },
+    {
+      "m": 50,
+      "nu": 2,
+      "epsilon": 1,
+      "degree": 170,
+      "bits": 2440,
+      "real_sign_intervals": 170,
+      "strict_residue_signs": 170,
+      "endpoint_signs": true,
+      "common_factor_degree": 0
+    }
+  ],
+  "verifier_sha256": "263876556def57400d2b2813c2e18aca4075e54d0763bcc18b6ce12188cde251",
+  "python_version": "3.12.16"
+}

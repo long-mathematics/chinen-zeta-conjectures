@@ -128,3 +128,59 @@ window-growth rate. Separate internal reviews checked
 the block formulas, local proof, matrix criterion, and their stated limits.
 The updated PDF was rebuilt and reviewed; both all-degree RH assertions
 remain open.
+
+
+## Follow-up: actual extremal pencil and Mellin localization
+
+The [conditional closure note](../q-3-2/uniform-closure.md) gives the exact
+fourth-order relation for all eight actual residual spaces, together with a
+proved sufficient interlacing lemma. It explicitly restricts the actual
+parameter to $m=3k-4$, $k\ge2$, and cancels the known common quadratic in
+the two $\nu=3$ families. Its auxiliary support, mixed-residue, and endpoint
+hypotheses are still unproved uniformly. The note also disproves the
+stronger assertion that every intermediate Krawtchouk continuant preserves
+real-rootedness: the first one fails on an explicit positive-rooted input
+for every $m\ge25$. This does not disprove the completed operator or RH.
+
+The [new verifier](../q-3-2/verify_uniform_closure.py) uses exact rational
+arithmetic, symbolic identities, finite-field rank certificates, and optional
+Arb diagnostics. Its recorded run checks:
+
+- 48 source transvectant identities: six values $M=3,4,5,6,7,8$ in each of
+  the eight classes. After division by the input form, the difference is a
+  polynomial in $M$ of degree at most five over a rational function field.
+  These six identities therefore certify the source relation for all
+  $M\ge3$, by polynomial interpolation.
+- Nine symbolic monomial certificates of the inverse-binomial duality,
+  with both degree indices left symbolic. The actual sheared supports
+  keep every shifted exponent inside the coefficient range; an unrestricted
+  boundary identity is not assumed.
+- 16 fourth-order shadow identities and 16 actual normalizations against
+  independently constructed defining-equation zeta polynomials. The latter
+  also recover the pencil coefficient independently by reduction modulo $e$.
+- Four exact rank obstructions to an order-three polynomial-coefficient
+  relation, each paired with its order-four check.
+- The symbolic cubic counterexample to the first-continuant preservation
+  claim, including its exact threshold $m=25$.
+- 29 finite Arb checks of the proposed support, residue, and endpoint
+  conditions. Disjoint ordered real sign-change intervals exhaust each
+  auxiliary degree; interval arithmetic certifies all residue signs. The
+  largest auxiliary degree is 170.
+
+The [machine-readable report](uniform-closure-verification.json) records
+these results. The program refuses optimized Python. The finite diagnostics
+are evidence for the missing hypotheses, not an all-degree RH proof.
+
+The [Mellin localization source](../q-3-2/mellin-localization.tex) and
+[PDF](../q-3-2/mellin-localization.pdf) prove at least $4m$ positive sign
+changes and at most $r$ distinct negative zeros for a residual of degree
+$r\le m$. The proofs use exact Mellin identities, a Chebyshev argument, and
+strict total positivity of three explicit logistic kernels. The note also
+derives positive trace weights and a real-face Markov integral. It does
+not identify the resulting system with a complete positive orthogonality
+system or claim a complete root count.
+
+Separate read-only mathematical reviews checked the conditional lemma,
+source/trace normalization, symbolic duality, total-positivity argument,
+Mellin phase and convergence strip, and trace Jacobian. The Mellin PDF was
+rebuilt and checked. Both all-degree $q=3/2$ RH assertions remain open.

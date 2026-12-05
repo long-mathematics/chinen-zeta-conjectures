@@ -181,3 +181,51 @@ points, rather than assuming that monotone saddle geometry implies RH.
 The exact supporting checks for the new structural results are in
 [`verify_structure.py`](verify_structure.py). Both full RH assertions remain
 open after these additions.
+
+
+## Exact interlacing reduction and a failed universal induction
+
+The [conditional closure note](uniform-closure.md) isolates the actual
+pencil uniformly in the eight degree/sign families. For $m=3k-4$, $k\ge2$,
+its trace is
+
+$$
+ \mathcal H(Y)+\mu\mathcal A(Y)=e(Y)P_*(Y),
+ \qquad e(Y)=Y^2-\frac92Y+\frac{21}4.
+$$
+
+It proves an exact fourth-transvectant relation between the two auxiliary
+polynomials. The note also proves that auxiliary roots in
+$(-\sqrt6,\rho_+)$, the strict sign law
+
+$$
+ (2\alpha^2-6\alpha+3)
+ \frac{\mathcal H(\alpha)}{\mathcal A'(\alpha)}<0
+ \quad\text{at every root }\alpha\text{ of }\mathcal A,
+$$
+
+and two explicit endpoint inequalities would imply RH for $P_*$.
+Here $\rho_\pm=(3\pm\sqrt3)/2$; the known common quadratic is first
+canceled when $\nu=3$. The implication is proved, but those hypotheses
+have not been proved uniformly. Twenty-nine finite cases satisfy all of
+them, with the largest auxiliary degree 170.
+
+A universal induction through the intermediate Krawtchouk continuants
+cannot justify the missing step: the first intermediate operator has an
+explicit positive-rooted input whose output has a nonreal pair for every
+$m\ge25$. This counterexample does not apply to the completed operator or
+to either zeta RH assertion.
+
+The [Mellin localization note](mellin-localization.pdf) gives further exact
+information: every nonzero residual of degree $r\le m$ produces at least
+$4m$ positive sign changes and at most $r$ distinct negative zeros. For
+the base trace, it constructs $4m$ explicit positive orthogonality weights.
+A reduction to a sufficient Chebyshev or multiple-orthogonality system
+remains unproved. The count is not a complete zero count.
+
+The [unified verifier](verify_uniform_closure.py) distinguishes its exact
+algebraic certificates from its finite Arb diagnostics. The
+[recorded results](../audit/uniform-closure-verification.json) include the
+48 rational source checks that, with the degree bound in the note, certify
+the source identity for every $M\ge3$. They do not prove the uniform
+zero-location inequalities. Both RH assertions remain unresolved.

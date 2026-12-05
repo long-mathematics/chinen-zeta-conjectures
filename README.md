@@ -85,6 +85,21 @@ counterexample shows that positivity of an arbitrary residual multiplier is
 insufficient; it is not a counterexample to either zeta RH assertion.
 [Block checks](q-3-2/verify_block_criterion.py)
 
+A further [conditional closure criterion](q-3-2/uniform-closure.md) treats the
+actual extremal pencil in all eight degree/sign families. It gives an exact
+fourth-order relation, a complete interlacing implication, and an explicit
+first-step obstruction to a universal continuant induction for every
+$m\ge25$. The needed auxiliary root-support, residue-sign, and endpoint
+conditions are still unproved in unbounded degree.
+[Exact identities and finite diagnostics](q-3-2/verify_uniform_closure.py)
+
+The [Mellin localization note](q-3-2/mellin-localization.pdf) proves at least
+$4m$ positive sign changes for the octic face transform with any nonzero
+residual of degree $r\le m$, and at most $r$ distinct negative zeros. It
+also gives explicit positive weights orthogonal to the base trace polynomial.
+These results do not exhaust its zeros or prove the missing interlacing law.
+[LaTeX](q-3-2/mellin-localization.tex)
+
 **Open:** prove the circle property for every zero in unbounded degree for each
 sign. See the [precise remaining problem and method obstructions](q-3-2/open-problem.md).
 The new results below do not close this case.
@@ -176,6 +191,7 @@ uv run --python 3.12 --with python-flint==0.9.0 q-4-3/verify.py
 uv run --python 3.12 --with sympy==1.14.0 chinen-imamura/verify.py
 uv run --python 3.12 --with python-flint==0.9.0 --with sympy==1.14.0 q-3-2/verify_structure.py
 uv run --python 3.12 --with python-flint==0.9.0 q-3-2/verify_block_criterion.py
+uv run --python 3.12 --with python-flint==0.9.0 --with sympy==1.14.0 q-3-2/verify_uniform_closure.py --diagnostics
 ```
 
 The default q=4/3 command supplies the complete finite part of its theorem.
@@ -215,6 +231,7 @@ tectonic --outdir signed-classical signed-classical/signed-classical.tex
 tectonic --outdir q-4-3 q-4-3/chinen.tex
 tectonic --outdir chinen-imamura chinen-imamura/chinen-imamura.tex
 tectonic --outdir q-3-2 q-3-2/structure.tex
+tectonic --outdir q-3-2 q-3-2/mellin-localization.tex
 python scripts/build_report.py
 tectonic --outdir audit build/chinen-conjectures-audit.tex
 ```

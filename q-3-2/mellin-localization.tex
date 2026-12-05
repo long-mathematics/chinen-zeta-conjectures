@@ -1,0 +1,391 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathrsfs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black]{hyperref}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\E}{\mathcal E}
+\newcommand{\Mell}{\mathcal M}
+\title{Mellin orthogonality for the octic face transform}
+\author{Research checkpoint}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+
+The results below are exact finite-degree statements.  They do not prove
+the remaining all-degree Riemann hypotheses at $q=3/2$.  In particular,
+the positive moment identities are not being identified with a complete
+multiple-orthogonality system without a proof of that additional property.
+
+\section{A uniform positive-half-line count}
+
+Fix an integer $m\geq 0$ and put
+\[
+ D(x)=x^2-\sqrt2x+1,\qquad \E=x\frac{d}{dx},\qquad
+ J_m(z)=\prod_{\substack{1\leq a\leq8m+1\\a\not\equiv1\pmod4}}(z+a).
+\]
+Thus $\deg J_m=6m$.  Let $M\in\mathbb R[y]$ be nonzero, with
+$r=\deg M\leq m$, and define the real rational function
+\begin{equation}
+ S_M(x)=J_m(\E)M\bigl((\E+1)/4\bigr)\frac1{D(x)}.
+ \label{eq:S}
+\end{equation}
+
+\begin{proposition}\label{prop:mellin}
+The integral $\int_0^\infty x^{\rho-1}S_M(x)\,dx$ converges absolutely and
+defines a holomorphic function in the strip
+\[
+                   0<\Re\rho<8m+2.
+\]
+On this strip its value is the analytic continuation of
+\begin{equation}
+ J_m(-\rho)M\bigl((1-\rho)/4\bigr)
+ \frac{\pi\sin\bigl(3\pi(1-\rho)/4\bigr)}
+ {\sin(\pi/4)\sin(\pi\rho)}.
+ \label{eq:positive-mellin}
+\end{equation}
+Every apparent pole of the displayed expression in this strip is
+removable.  Consequently, for $m\geq1$, $S_M$ has at least $4m$ distinct
+sign changes on $(0,\infty)$.
+\end{proposition}
+
+\begin{proof}
+The function in \eqref{eq:S} is bounded at the origin.  At infinity,
+\[
+ \frac1{D(x)}=
+ \sum_{j\geq1}\frac{\sin((j-1)\pi/4)}{\sin(\pi/4)}x^{-j}.
+\]
+The coefficients for $j\equiv1\pmod4$ vanish.  For every other
+$1\leq j\leq8m+1$, the factor $\E+j$ in $J_m(\E)$ kills $x^{-j}$.
+All the operators commute and are diagonal on this Laurent series.
+Therefore $S_M(x)=O(x^{-8m-2})$ as $x\to+\infty$.  These bounds also
+justify differentiation under the Mellin integral on compact substrips.
+
+Initially, in $0<\Re\rho<2$, integration by parts gives
+$\Mell[\E f](\rho)=-\rho\Mell[f](\rho)$ for all intermediate functions.
+The elementary beta-integral identity is
+\[
+ \int_0^\infty\frac{x^{\rho-1}}{x^2-2x\cos\theta+1}\,dx
+ =\frac{\pi\sin((\pi-\theta)(1-\rho))}
+ {\sin\theta\sin(\pi\rho)},\qquad 0<\Re\rho<2,
+\]
+with its removable value at $\rho=1$.  Taking $\theta=\pi/4$ proves
+\eqref{eq:positive-mellin} initially.  Analytic continuation proves it on
+the larger strip.  One can also see the cancellation at integer $\rho$
+directly: either $\rho\not\equiv1\pmod4$ and $J_m(-\rho)=0$, or
+$\rho\equiv1\pmod4$ and the sine in the numerator vanishes.
+
+For
+\[
+ \rho_j=1+\frac{4j}{3},\qquad
+ 1\leq j\leq6m,\quad 3\nmid j,
+\]
+the numerator sine vanishes, while $\rho_j$ is not an integer.  These are
+$4m$ distinct points strictly inside the convergence strip.  Thus
+\begin{equation}
+ \int_0^\infty S_M(x)x^{4j/3}\,dx=0
+ \quad(1\leq j\leq6m,\ 3\nmid j).
+ \label{eq:orthogonality}
+\end{equation}
+
+Distinct real powers form a complete Chebyshev system on $(0,\infty)$:
+any nonzero combination of $k+1$ such powers has at most $k$ positive
+zeros counted with multiplicity.  To prove this, divide by the smallest
+power, differentiate, and apply Rolle's theorem inductively.  If $S_M$
+had $k<4m$ sign changes, choose a nonzero combination of the first $k+1$
+powers in \eqref{eq:orthogonality} vanishing at those $k$ points.  The
+Chebyshev property says that these are all its zeros and are simple.
+After changing its overall sign, its product with $S_M$ is nonnegative
+and positive on an open interval.  Its integral is positive, whereas
+\eqref{eq:orthogonality} makes it zero.  This contradiction proves the
+claim.
+
+Finally $S_M$ is not identically zero.  A nonzero polynomial of degree
+$6m+r$ in $\E$, applied to $1/D$, has a nonzero pole of order $6m+r+1$
+at each of the two nonzero simple roots of $D$: its highest derivative
+term has that pole order and lower derivative terms cannot cancel it.
+\end{proof}
+
+\begin{corollary}\label{cor:J}
+The numerator of $J_m(\E)(1/D)$, in lowest terms, has degree $4m$ and
+all its zeros are positive and simple.
+\end{corollary}
+\begin{proof}
+Its denominator is $D^{6m+1}$ and its decay at infinity is at least
+$8m+2$, so its numerator has degree at most $4m$.  Proposition
+\ref{prop:mellin} supplies $4m$ distinct positive sign changes.
+\end{proof}
+
+\subsection{The phase of the period normalization}
+
+Let $\eta=e^{\pi i/4}$, and, for the base residual, put
+\[
+ M_{m,\lambda}(y)=\sum_{\ell=0}^m(-\lambda)^\ell\binom m\ell
+       (y)_\ell(y+m+1+\ell)_{m-\ell}.
+\]
+The path-independent rational period
+\[
+ \mathscr S_{m,\lambda}(x)
+  =\int_1^i\frac{(1-u^4)^m(1-\lambda u^4)^m}
+                   {(1-\bar\eta xu)^{8m+2}}\,du
+\]
+has the exact normalization
+\begin{equation}
+ \mathscr S_{m,\lambda}(x)
+ =(i-1)\frac{4^{2m}m!}{(8m+1)!}\,S_{M_{m,\lambda}}(x).
+ \label{eq:phase}
+\end{equation}
+Indeed, integrating first from $1$ to $0$ and then from $0$ to $i$, the
+coefficient of $x^j$ in the period is
+\[
+ 2i\eta\sin((j+1)\pi/4)\binom{8m+1+j}{j}
+ \frac{m!M_{m,\lambda}((j+1)/4)}{4((j+1)/4)_{2m+1}}.
+\]
+Canceling the factors $j+1+4a$ gives \eqref{eq:phase}.  The differential
+has numerator degree $8m$ and a possible pole of order $8m+2$, with zero
+residue; hence its primitive is rational and the identity continues away
+from the initial power-series disk.  The only phase in \eqref{eq:phase}
+is the fixed factor $i-1$.
+
+\section{The negative half-line and the gamma kernel}
+
+Writing $y=(1-\rho)/4$ and $v=y+m$, one similarly obtains
+\begin{align}
+ \int_0^\infty x^{\rho-1}S_M(-x)\,dx
+ &=J_m(-\rho)M(y)
+   \frac{\pi\sin(\pi(1-\rho)/4)}
+        {\sin(\pi/4)\sin(\pi\rho)}\notag\\
+ &=\frac{4^{6m}}{8\pi^2\sin(\pi/4)}
+ M(v-m)\prod_{a\in\{1/4,1/2,3/4\}}
+       \Gamma(m+a+v)\Gamma(m+a-v).
+ \label{eq:negative-mellin}
+\end{align}
+The same convergence strip applies; in the $v$ variable it is
+$|\Re v|<m+1/4$.  For the gamma identity, use
+\[
+ J_m(-\rho)=4^{6m}\prod_{a\in\{1/4,1/2,3/4\}}(y+a)_{2m}
+\]
+and the reflection formula, noting that $\{1-a\}=\{a\}$ for this
+three-element set.  The positive and negative Mellin transforms differ
+by the particularly simple factor
+\begin{equation}
+       1+2\cos(2\pi v).
+ \label{eq:three-factor}
+\end{equation}
+
+This describes the actual negative-half-line obstruction precisely.
+Set
+\[
+ \ell_\alpha(z)=(2\cosh(z/2))^{-2\alpha},\qquad
+ K_m=\ell_{m+1/4}*\ell_{m+1/2}*\ell_{m+3/4},
+\]
+where the stars denote convolution on $\mathbb R$.  Since
+\[
+ \int_{\mathbb R}e^{-vz}\ell_\alpha(z)\,dz
+     =\frac{\Gamma(\alpha+v)\Gamma(\alpha-v)}{\Gamma(2\alpha)},
+\]
+equation \eqref{eq:negative-mellin} is equivalent, up to a positive
+constant independent of $z$, to
+\begin{equation}
+ \frac14e^{(4m+1)z/4}S_M(-e^{z/4})
+   =c_m\,M\left(\frac d{dz}-m\right)K_m(z),\qquad c_m>0.
+ \label{eq:gamma-kernel}
+\end{equation}
+
+\begin{proposition}\label{prop:negative-upper}
+The function $S_M$ has at most $r=\deg M$ distinct zeros on
+$(-\infty,0)$.
+\end{proposition}
+\begin{proof}
+For every $\alpha>0$, the translation kernel
+$\ell_\alpha(u-v)$ is strictly totally positive.  In fact it is, up to
+positive row and column factors, the kernel
+$(e^u+e^v)^{-2\alpha}$.  The latter has the integral representation
+\[
+ (a+b)^{-2\alpha}
+ =\frac1{\Gamma(2\alpha)}\int_0^\infty
+       e^{-at}e^{-bt}t^{2\alpha-1}\,dt.
+\]
+The continuous Cauchy--Binet identity gives strict positivity of every
+minor: on ordered positive integration variables, the two exponential
+determinants are nonzero with the same sign.  The same identity shows
+that convolution preserves strict total positivity here.
+
+The first $r+1$ derivatives of a single $\ell_\alpha$ form a complete
+Chebyshev system.  Indeed,
+$\ell_\alpha^{(j)}(z)/\ell_\alpha(z)$ is a polynomial of degree $j$ in
+$\tanh(z/2)$, with leading coefficient
+$(-1)^j\prod_{h=0}^{j-1}(\alpha+h/2)$.  Hence their determinant at
+ordered distinct nodes has a fixed nonzero sign.  Convolving these
+functions with the other two strictly totally positive kernels
+preserves their Chebyshev property, again by continuous Cauchy--Binet.
+All integrals are absolutely convergent, since
+$|\ell_\alpha^{(j)}|\le C_j\ell_\alpha$.
+Thus $K_m,K_m',\ldots,K_m^{(r)}$ form a Chebyshev system.  A nonzero
+linear combination has at most $r$ distinct real zeros.  Equation
+\eqref{eq:gamma-kernel} gives the assertion.
+\end{proof}
+
+This is an upper bound, not the missing lower bound.  Neither this
+proposition nor positivity of $K_m$ proves that the actual Krawtchouk
+residual produces $m$ negative zeros.  Nor would that fact alone account
+for all $6m$ zeros of the base numerator.
+
+\section{Exact positive weights for the trace polynomial}
+
+Here specialize to
+\[
+ \lambda=(2-\sqrt3)^4,\qquad q=\frac32,
+\]
+and to the base invariant $A(x,y)^m$, where
+$A=xy(x^3-y^3)(x^3+y^3/8)$.  Define
+\[
+ A_0(w)=(1+w)(1+3w/2)(1+3w+3w^2)(1+3w/2+3w^2/4)
+\]
+and normalize
+\[
+ P_m(T)=\binom{8m}{m}
+   \sum_{j=0}^{6m}\frac{[w^j]A_0(w)^m}{\binom{8m}{m+j}}T^j.
+\]
+Its functional symmetry gives the unique real monic trace polynomial
+$H_m$ of degree $3m$ such that
+\[
+               P_m(T)=T^{3m}H_m(qT+1/T).
+\]
+The face substitution gives, with a nonzero real constant $c$,
+\begin{equation}
+ S_{M_{m,\lambda}}(x)=c\,
+       \frac{H_m(X(x))}{D(x)^{4m+1}},\qquad
+ X(x)=\frac{\rho_-x^2-3\sqrt2x+\rho_+}{D(x)},
+ \quad \rho_\pm=\frac{3\pm\sqrt3}{2}.
+ \label{eq:trace-pullback}
+\end{equation}
+For clarity, this follows from the Cayley coordinate
+\[
+ z=\frac{\eta-x}{\eta\beta_0-\alpha_0x},\qquad
+ \alpha_0=e^{5\pi i/12},\quad\beta_0=e^{-\pi i/12},
+\]
+for which $X=\sqrt q(z+z^{-1})$.  The polynomial factor relating the
+period to $P_m$ is $D^{3m}$, while the period denominator is
+$D^{7m+1}$, giving \eqref{eq:trace-pullback}.
+
+\begin{proposition}\label{prop:pushforward}
+Put $I=(-\sqrt6,\rho_+)$.  For $X\in I$ let
+\[
+ \Delta(X)=\sqrt{6-X^2},\qquad
+ x_\pm(X)=\frac{X-3\pm\Delta(X)}{\sqrt2(X-\rho_-)}.
+\]
+At $X=\rho_-$ use the limiting finite positive branch.  For each
+\[
+ s=4r+4/3\quad\hbox{or}\quad4r+8/3,
+                    \qquad 0\leq r\leq2m-1,
+\]
+define the positive integrable weight
+\begin{equation}
+ w_{m,s}(X)=\frac1{\sqrt2\Delta(X)}
+       \sum_{\substack{\sigma\in\{+,-\}\\x_\sigma(X)>0}}
+       \frac{x_\sigma(X)^s}{D(x_\sigma(X))^{4m}}.
+ \label{eq:weights}
+\end{equation}
+Then
+\begin{equation}
+                 \int_I H_m(X)w_{m,s}(X)\,dX=0.
+ \label{eq:trace-orthogonality}
+\end{equation}
+There are two positive inverse branches for $X<\rho_-$ and exactly one
+for $X>\rho_-$.  No unproved zero-location assertion for $H_m$ is used.
+\end{proposition}
+\begin{proof}
+Solving \eqref{eq:trace-pullback} for $x$ gives
+\[
+ (X-\rho_-)x^2+\sqrt2(3-X)x+X-\rho_+=0,
+\]
+whose discriminant is $2(6-X^2)$.  Direct sign inspection gives the
+stated branch counts and the interior $I$ of the image of $(0,\infty)$, with the lower
+endpoint attained at the positive critical point.  Implicit
+differentiation yields
+\[
+                  \left|\frac{dx}{dX}\right|
+                   =\frac{D(x)}{\sqrt2\Delta(X)}.
+\]
+Substituting \eqref{eq:trace-pullback} into
+\eqref{eq:orthogonality}, and changing variables on the two monotone
+pieces, gives \eqref{eq:weights}--\eqref{eq:trace-orthogonality}.
+Absolute convergence follows either from Proposition \ref{prop:mellin}
+or directly from the displayed weights.  At $\rho_-$ the diverging
+branch contributes a term of order $(\rho_--X)^{8m-s}$, whose exponent
+is positive for every listed $s$.
+\end{proof}
+
+The $4m$ weights in Proposition \ref{prop:pushforward} cannot themselves
+form a $4m$-dimensional Chebyshev system on $I$: a nonzero polynomial of
+degree $3m$ is orthogonal to all of them.  A sufficient remaining step
+would be an explicit reduction to $3m$ functions in their span forming
+a Chebyshev system, or to a positive multiple-orthogonality system whose
+normality and zero theorem apply.  Such a reduction has not been proved.
+
+Their Cauchy transforms have the exact real-integral form
+\[
+ W_{m,s}(z)=\int_I\frac{w_{m,s}(X)}{z-X}\,dX
+ =\int_0^\infty
+ \frac{x^s\,dx}{D(x)^{4m}
+ ((z-\rho_-)x^2+\sqrt2(3-z)x+z-\rho_+)}.
+\]
+This supplies explicit positive Markov functions, but the single
+orthogonality condition for each such function must not be replaced by
+a longer sequence of polynomial moment conditions without proof.
+
+\section{A real-face period}
+
+There is a second exact form of the base period that may help identify
+the missing orthogonality.  Put
+\[
+ b=\sqrt{2-\sqrt3},\qquad
+ \zeta=\frac{1-bz}{b-z}.
+\]
+This real M\"obius transformation maps $|z|=1$ to $|\zeta|=1$.  Choosing the
+opposite real zeros $y/x=1\pm\sqrt3$ of $G$ as the face axis, and
+rescaling its coordinate, gives a period proportional to
+\begin{equation}
+ \mathscr R_m(\zeta)=\int_b^{1/b}
+          \frac{(t^8-14t^4+1)^m}{(1-\zeta t)^{8m+2}}\,dt.
+ \label{eq:real-period}
+\end{equation}
+The integral is initially taken where there is no pole on the real
+path, and then continued rationally.  The weight has the fixed sign
+$(-1)^m$ on $(b,1/b)$, and
+\[
+ t^8-14t^4+1
+   =(t^2-\sqrt6t+1)(t^2+\sqrt6t+1)(t^4+4t^2+1).
+\]
+In the coordinate $v=1/\zeta$, the corresponding Cauchy derivative is
+\begin{equation}
+ \int_b^{1/b}\frac{(t^8-14t^4+1)^m}{(v-t)^{8m+2}}\,dt
+ =-\frac1{(8m+1)!}\frac{d^{8m+1}}{dv^{8m+1}}
+ \left[(v^8-14v^4+1)^m
+        \log\frac{v-b}{v-1/b}\right].
+ \label{eq:log-derivative}
+\end{equation}
+To check the sign, the $(8m+1)$st derivative of $(v-t)^{-1}$ is
+$-(8m+1)!(v-t)^{-8m-2}$.  Polynomial division in the undifferentiated
+Cauchy transform leaves a polynomial of degree at most $8m-1$, which
+is killed by these derivatives.
+
+The new trace coordinate is
+\[
+        Y=\zeta+\zeta^{-1}=\sqrt6\frac{X-2}{X-3}.
+\]
+It sends $(-\sqrt6,\rho_+)$ to $(-\sqrt2,2)$ and sends $\rho_-$ to
+$\sqrt2$.  Also, with $u=t-t^{-1}$, the real support in
+\eqref{eq:real-period} becomes $[-\sqrt2,\sqrt2]$ and
+\[
+ t^{-4}(t^8-14t^4+1)=(u^2-2)(u^2+6).
+\]
+These are exact changes of variables.  The positive weight in
+\eqref{eq:real-period} and the logarithmic derivative in
+\eqref{eq:log-derivative} do not alone identify its denominator-cleared
+numerator with a Pad\'e denominator or an orthogonal polynomial.
+
+\end{document}
