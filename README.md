@@ -10,17 +10,27 @@ Chinen–Imamura Conjectures 6.1–6.3. **The all-degree $q=3/2$ RH assertions r
 open for both MacWilliams signs.** The $q=3/2$ first-weight bounds were already
 proved in the original notes.
 
-Start with the **[combined research report](audit/chinen-conjectures-audit.pdf)**
-for all three new proofs and the precise remaining problem. The
+Start with the **[unified submission paper](paper/main.pdf)**,
+*Riemann hypotheses for formal weight enumerators: conjectures of Chinen and
+Chinen–Imamura*. The **[standalone LaTeX](paper/main.tex)** and
+**[Hexagon source ZIP](paper/hexagon-source.zip)** contain the complete paper
+and bibliography. See the **[final audit](paper/final-audit.md)**,
+[reference checks](paper/reference-audit.md), and
+[submission package guide](paper/README.md).
+
+The earlier **[combined research report](audit/chinen-conjectures-audit.pdf)**
+preserves the three component proofs and the precise remaining problem. The
 [verification and scope record](audit/verification.md) distinguishes analytic
 proofs, the essential finite certificate, and finite evidence for the open case.
 The new manuscripts were developed with AI assistance under Christopher D.
 Long's direction and received separate internal mathematical cross-checks;
 they await independent external review.
 
-The [pre-submission review](audit/submission-readiness.md) records the completed
-proof checks, the small corrections made during that review, and the remaining
-work of preparing one unified manuscript.
+The [pre-submission review](audit/submission-readiness.md) records the proof
+checks and corrections made before consolidation. The unified paper now
+includes the checked citations, shared preliminaries, complete proofs, and
+reproducibility appendices. The package is prepared for Hexagon; no deposit has
+been made.
 
 ## Status of the conjectures
 
@@ -255,10 +265,13 @@ range through degree 2400.
 
 ## Build the PDFs
 
-The standalone LaTeX files are the canonical proof sources. With
+The component LaTeX files and the editorial templates in `paper/` are the
+canonical sources for the unified submission paper. With
 [Tectonic](https://tectonic-typesetting.github.io/) installed:
 
 ```sh
+python scripts/build_submission.py
+tectonic --outdir paper paper/main.tex
 tectonic --outdir signed-classical signed-classical/signed-classical.tex
 tectonic --outdir q-4-3 q-4-3/chinen.tex
 tectonic --outdir chinen-imamura chinen-imamura/chinen-imamura.tex
@@ -268,7 +281,9 @@ python scripts/build_report.py
 tectonic --outdir audit build/chinen-conjectures-audit.tex
 ```
 
-The combined source is generated in the ignored `build/` directory from the
+The unified source `paper/main.tex` is complete and compiles independently
+of the repository. The TeX-only upload archive contains that file alone.
+The older combined research-report source is generated in the ignored `build/` directory from the
 manuscripts for the three resolved groups, with separate labels and a shared
 bibliography. Its PDF is
 published in `audit/`. The original q=3/2 PDFs and their LaTeX sources remain in

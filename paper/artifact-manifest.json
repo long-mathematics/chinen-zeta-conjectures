@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "release_date": "2026-12-05",
+  "title": "Riemann hypotheses for formal weight enumerators: conjectures of Chinen and Chinen\u2013Imamura",
+  "contributor": "Christopher D. Long",
+  "frozen_verification_revision": "02093e01bb1bbfb68b1f0000acf1f21cfe081136",
+  "pdf_pages": 23,
+  "compiler": "Tectonic 0.17.0",
+  "source_archive_members": [
+    "main.tex"
+  ],
+  "source_archive_timestamp": "2026-12-05T00:00:00",
+  "math_body_sha256": "5658609fd40ab7e51abff9dda63f997f42eae510d35646080aba68580cce8719",
+  "isolated_compile_passed": true,
+  "isolated_pdf_text_and_bookmarks_match": true,
+  "compiler_warnings": 0,
+  "full_q43_range_repeated_during_final_assembly": false,
+  "hexagon_submission_performed": false,
+  "files": [
+    {
+      "path": "paper/main.tex",
+      "role": "standalone_manuscript",
+      "bytes": 61422,
+      "sha256": "3ed7cf7c2e9bfc5aea5743f9abc141a40d24c2f92fddf7eb7db6a67aacaa0150"
+    },
+    {
+      "path": "paper/main.pdf",
+      "role": "compiled_manuscript",
+      "bytes": 184039,
+      "sha256": "a0c0282bb0d793d7c9830591ef653deae278abff373f4a7b894ece39a414f2aa"
+    },
+    {
+      "path": "paper/hexagon-source.zip",
+      "role": "tex_only_upload",
+      "bytes": 22874,
+      "sha256": "1ed5d6a240a89491c688bb59e8ee14e44fa4daabc0e1e7a524bb31b9bfade64b"
+    },
+    {
+      "path": "paper/submission-metadata.md",
+      "role": "submission_metadata",
+      "bytes": 2324,
+      "sha256": "ea08cac5afad784f1b9152f3f7c6b14a1f6a1b45cc7e9042602f0d66ef9e61d8"
+    },
+    {
+      "path": "paper/final-audit.md",
+      "role": "final_audit",
+      "bytes": 11943,
+      "sha256": "dc72576e81b9f317e755fbdfdba2c56751c11b97f3deb093429584d6dfa30b67"
+    },
+    {
+      "path": "paper/reference-audit.md",
+      "role": "reference_audit",
+      "bytes": 21551,
+      "sha256": "6e1f3e21985849ed211e941a2d4991bb4b7da159c5c5499de76e516c578c66f3"
+    },
+    {
+      "path": "paper/reproducibility.md",
+      "role": "verification_guide",
+      "bytes": 8276,
+      "sha256": "e92babd1b10cd32e86142f00ae1b7d98b9fba54472268664e2e60ed6a8b1f56a"
+    },
+    {
+      "path": "paper/verification-manifest.json",
+      "role": "frozen_verification_manifest",
+      "bytes": 6820,
+      "sha256": "941b65f9a9c65a6bd31a46cb90fcb65869cf6c3086a42828ac5aa7049ce52ee5"
+    },
+    {
+      "path": "paper/build-audit.txt",
+      "role": "package_check_record",
+      "bytes": 2097,
+      "sha256": "0e52fe64afd7578f5e4e63e4c9085ed27e66cb4f3c951beca2eeec2fbec67350"
+    },
+    {
+      "path": "paper/README.md",
+      "role": "package_guide",
+      "bytes": 4115,
+      "sha256": "4e2524f66e7d0cc5d3d44cc9ef526c451feebddb8f532f1a965de30d6ec3892a"
+    },
+    {
+      "path": "paper/frontmatter.tex",
+      "role": "assembly_template",
+      "bytes": 10092,
+      "sha256": "5bdc5574616fe77a6c63f121a875bc68384f3641ee1890838fd50d8e7675e6e5"
+    },
+    {
+      "path": "paper/common-tools.tex",
+      "role": "assembly_template",
+      "bytes": 1992,
+      "sha256": "a06b7902c633a8a0255d993beacb6cf3f3b068bf5166e3f1952ad57ddfa8292e"
+    },
+    {
+      "path": "paper/backmatter.tex",
+      "role": "assembly_template",
+      "bytes": 4864,
+      "sha256": "360ab792f41dc071567d9ade1be3ebd065f6b6e6d1b91ce40246051a4a2b0bf3"
+    },
+    {
+      "path": "paper/references.tex",
+      "role": "bibliography_template",
+      "bytes": 2968,
+      "sha256": "3d9cd6e5b305b25225e6e40f57e4601aa547c800311363d238acad46c336f73a"
+    },
+    {
+      "path": "scripts/build_submission.py",
+      "role": "assembly_program",
+      "bytes": 14157,
+      "sha256": "6442a4deb62fa13f1944745646ab3e47858c444fd227844aa537bf56c269beac"
+    }
+  ]
+}

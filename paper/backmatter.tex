@@ -1,0 +1,96 @@
+\section{The remaining \texorpdfstring{\(q=3/2\)}{q=3/2} assertions}\label{sec:remaining}
+Chinen's divisible-by-three family at $q=3/2$ leads to separate RH assertions
+for extremal invariants and anti-invariants
+\cite[Section~3, p.~181]{chinen32}. The RH assertions are the unnumbered
+conjecture following his Conjecture~5; Conjecture~5 itself concerns
+first-weight bounds. Both all-degree circle assertions remain open here.
+
+The bounded residual calculations used in the signed classical cases,
+and the fixed exceptional-zero count used at $q=4/3$, do not directly
+extend to the growing residual factors in that family.
+The separate research notes in \cite{software} describe the current
+root-support and residue-sign conditions. None of those unresolved
+conditions is an assumption in Theorems~\ref{thm:signed}--\ref{thm:parameter}.
+
+\section*{Acknowledgment of AI assistance}
+AI tools, including OpenAI ChatGPT, were used in developing the arguments, preparing the manuscript,
+and auditing the algebra, computations, and references, under the direction
+of Christopher D. Long.
+
+\appendix
+\section{Verification and reproducibility}\label{app:reproducibility}
+The fixed repository revision \cite{software} contains the three verification
+programs and their archived successful output. The recorded environment is
+Python~3.12.16, SymPy~1.14.0 \cite{sympy}, and python-flint~0.9.0
+\cite{pythonflint}, as applicable. The latter provides exact rational
+arithmetic and the Arb midpoint-radius interval arithmetic used in the
+essential finite certificate \cite{arb}.
+
+The programs have different mathematical roles. The signed and
+Chinen--Imamura programs check algebra in the analytic proofs; the
+$q=4/3$ program supplies the finite part of Theorem~\ref{thm:q43}.
+All three reject optimized Python mode because their assertions are
+required. They have no random inputs.
+
+After checking out revision
+\texttt{02093e01bb1bbfb68b1f0000acf1f21cfe081136},
+run the following commands from the repository root:
+\begin{small}
+\begin{verbatim}
+uv run --python 3.12.16 --with sympy==1.14.0 \
+  python signed-classical/verify.py
+uv run --python 3.12.16 --with python-flint==0.9.0 \
+  python q-4-3/verify.py
+uv run --python 3.12.16 --with sympy==1.14.0 \
+  python chinen-imamura/verify.py
+\end{verbatim}
+\end{small}
+The default $q=4/3$ command covers the complete required range through
+$k=129$. A run with a smaller maximum is only a development check.
+
+\paragraph{Signed classical cases.}
+The program constructs the extremal anti-invariants by triangular
+elimination and solves \eqref{eq:zeta} independently. It asserts all ten
+initial trace polynomials in Section~\ref{sec:signed}, their complete
+reciprocal reconstruction, squarefreeness, and exact Sturm counts
+in $(-11/4,11/4)$. This rational interval is strictly inside both
+required critical trace intervals. It also checks thirty coefficient
+transforms and seven complete contour/Euler identities over exact
+algebraic fields. The all-degree conclusion is proved in
+Section~\ref{sec:signed}, not inferred from these finite checks.
+
+\paragraph{The $q=4/3$ certificate.}
+Section~\ref{q43:sec:finite} gives the exact constructions and validated
+sign-count argument. The complete run returns:
+\begin{small}
+\begin{verbatim}
+PASS: 779 polynomials; 404822 simple critical-circle zeros;
+      maximum degree 1558.
+The finite remainder required by the all-degree proof is covered.
+\end{verbatim}
+\end{small}
+The first line is wrapped here for display. The code checks its counts.
+The finite cases are exactly
+$0\le k\le129$, $0\le r\le5$, excluding $(0,0)$, whereas the analytic
+argument covers $k\ge130$. The two ranges meet without a gap.
+
+\paragraph{The quadratic-power family.}
+The program checks the coefficient inversion in 39 non-invariant exact
+examples, the functional equation and coefficient continuation in symbolic
+$q$ for $m=2,\ldots,9$, the differential coefficient identity for
+$m=4,\ldots,20$, the four affirmative $q=2$ cases, and exact rational
+factorizations proving the uniform negative-center bounds.
+It ends with \texttt{All exact checks passed.}
+
+\paragraph{Archived records.}
+The fixed revision includes
+\href{https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/audit/verification-output.txt}
+{the complete original verification transcript}
+and
+\href{https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/audit/submission-readiness-output.txt}
+{the strengthened signed-verifier transcript}.
+The recorded SHA-256 hashes identify the exact programs used.
+The $q=4/3$ and parameter-family program hashes agree with the original
+successful runs; the signed program's hash agrees with its strengthened
+complete run. The full unchanged $q=4/3$ range was not repeated during
+the final manuscript assembly.

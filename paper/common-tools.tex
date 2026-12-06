@@ -1,0 +1,51 @@
+\subsection{Reciprocal traces}
+If a real reciprocal polynomial $Q$ has degree $2g$ and nonzero constant
+term, there is a unique real polynomial $F$ of degree $g$ such that
+\[
+ Q(z)=z^gF(z+z^{-1}).
+\]
+Indeed, $z^{-g}Q(z)$ is a linear combination of $1$ and
+$z^j+z^{-j}$, and the latter expressions are polynomials in
+$X=z+z^{-1}$ by the recurrence
+$D_{j+1}(X)=XD_j(X)-D_{j-1}(X)$.
+The roots of $Q$ lie on the unit circle if and only if all roots of $F$
+lie in $[-2,2]$. Simple roots of $F$ in $(-2,2)$ give simple roots of
+$Q$, since each equation $z^2-Xz+1=0$ has two distinct unit-circle roots.
+For signed polynomials, removing $1-z^2$ in even degree, or $1-z$ in
+odd degree, leaves a reciprocal polynomial of even degree.
+
+\subsection{The beta representation}\label{sec:beta}
+For integers $m,N\ge0$ and a polynomial $F$ of degree at most $N$, define
+\begin{equation}
+ \D_{m,N}F(z)=\sum_{j=0}^N(m+j)!(m+N-j)![z^j]F(z)\,z^j,
+ \qquad
+ \Bin_{m,N}F=\frac{\D_{m,N}F}{(2m+N)!}.
+ \label{eq:transforms}
+\end{equation}
+Thus $\Bin_{m,N}$ divides the $j$th coefficient by
+$\binom{2m+N}{m+j}$. We retain both normalizations: the signed-family
+calculation uses $\D$, whereas the $q=4/3$ calculation uses $\Bin$.
+Their scalar ratio is positive.
+
+\begin{lemma}[Beta representation]\label{lem:beta}
+Put $L=2m+N$. The finite-interval identity below holds for every
+$z\in\CC$; for real $z>0$ the improper-integral identity holds as well:
+\begin{align}
+ \frac{\D_{m,N}F(z)}{(L+1)!}
+ =\frac{\Bin_{m,N}F(z)}{L+1}
+ &=\int_0^1[t(1-t)]^m(1-t)^N
+       F\!\left(\frac{zt}{1-t}\right)\,dt \nonumber\\
+ &=z^{m+N+1}\int_0^\infty\frac{v^mF(v)}{(v+z)^{L+2}}\,dv.
+ \label{eq:beta}
+\end{align}
+\end{lemma}
+\begin{proof}
+Integrate each monomial using
+$\int_0^1t^{m+j}(1-t)^{m+N-j}\,dt
+=(m+j)!(m+N-j)!/(L+1)!$.
+The second equality follows from $v=zt/(1-t)$.
+\end{proof}
+
+\section{Two zero-counting lemmas}\label{sec:tools}
+All zero counts in this section include multiplicity. Write
+$\E=x\,d/dx$ and $\TT=\{z\in\CC:|z|=1\}$.

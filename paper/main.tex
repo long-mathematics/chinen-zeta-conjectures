@@ -1,0 +1,1335 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,array,xurl}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black,citecolor=blue]{hyperref}
+\hypersetup{
+ pdftitle={Riemann hypotheses for formal weight enumerators: conjectures of Chinen and Chinen--Imamura},
+ pdfauthor={Christopher D. Long}
+}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathcal E}
+\newcommand{\Eul}{\mathcal E}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Bin}{\mathcal B}
+\newcommand{\TT}{\mathbb T}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\U}{\mathbb U}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\asym}{\mathrel{\propto}}
+\newcommand{\fall}[2]{(#1)_{\underline{#2}}}
+\newcommand{\coef}[2]{[#1^{#2}]}
+\setlength{\emergencystretch}{2em}
+\title{Riemann hypotheses for formal weight enumerators:\\
+conjectures of Chinen and Chinen--Imamura}
+\author{Christopher D. Long}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove several conjectures concerning Duursma zeta polynomials of formal
+weight enumerators. Every extremal MacWilliams anti-invariant of classical
+Type I, II, or IV satisfies the Riemann hypothesis, as does every extremal
+invariant in Chinen's ring at $q=4/3$. The extremal-family proofs use invariant
+differential operators, coefficient transforms, and zero-counting inequalities
+for Euler operators. For $q=4/3$, an analytic argument in every even degree
+at least $1560$ is completed by a rigorous finite certificate for the
+$779$ initial polynomials, comprising $404\,822$ zeta zeros.
+For the quadratic-power family $(x^2+(q-1)y^2)^m$, each fixed integer $m\ge2$
+has a punctured neighborhood of $q=1$ throughout which all zeta zeros are
+simple and lie on the critical circle. At $q=2$, the Riemann hypothesis
+holds exactly for $m=2,3,4,5$; for every $m\ge6$, there are exactly two
+positive simple real zeros off the circle. We also give a self-contained
+coefficient inversion, with its attribution to the established Duursma
+transform. These results resolve the corresponding conjectures of Chinen
+and Chinen--Imamura.
+\end{abstract}
+\noindent\textbf{Keywords.}
+Formal weight enumerators; zeta polynomials; real-rootedness;
+Riemann hypothesis; validated computation.
+
+\section{Introduction}
+Duursma associated a zeta polynomial to the weight enumerator of a linear
+code \cite{duursma}. The construction also applies to homogeneous polynomials
+with real coefficients, even when those coefficients are not nonnegative
+integers and the parameter $q$ is not a prime power. MacWilliams invariance
+or anti-invariance gives a reciprocal or anti-reciprocal functional equation.
+The corresponding Riemann hypothesis asks whether every zero lies on
+$|T|=q^{-1/2}$ \cite{chinen05,chinen17,ci,ky}.
+
+This paper resolves three groups of questions about that circle property:
+the signed classical extremal families, a nonclassical extremal family at
+$q=4/3$, and the quadratic-power family of Chinen and Imamura. Here
+\emph{extremal} means that the first nonzero weight is as large as possible
+inside the specified homogeneous invariant ring or anti-invariant module.
+All enumerators are normalized to have coefficient one at $x^n$.
+Precise definitions and admissible degrees appear below.
+
+\subsection{Main results}
+\begin{maintheorem}[Signed classical families]\label{thm:signed}
+Every extremal member of the signed classical families of Types I, II,
+and IV satisfies the Riemann hypothesis. The parameters are $q=2,2,4$,
+respectively, and the conclusion holds in every admissible degree.
+\end{maintheorem}
+The families and their degree parametrizations are given in
+Section~\ref{sec:signed}. This answers Chinen's Problem~3.3
+\cite[p.~170]{chinen05} and Conjecture~3.7
+\cite[p.~11]{chinen17}.
+
+Put
+\[
+ G=x^2+y^2/3,\qquad
+ A=xy(x^2-y^2)(x^2-y^2/9),\qquad
+ R_{4/3}=\CC[G,A^2].
+\]
+\begin{maintheorem}[The $q=4/3$ family]\label{thm:q43}
+In every positive even degree, the zeta polynomial of the normalized
+extremal invariant in $R_{4/3}$ has all its zeros on $|T|=\sqrt3/2$.
+For degrees $2\le n\le1558$, all these zeros are simple.
+\end{maintheorem}
+This proves Chinen's Conjecture~4.5 \cite[p.~19]{chinen17}.
+The proof of the all-degree circle statement is computer-assisted:
+Section~\ref{q43:sec:tail} treats every even degree $n\ge1560$ analytically,
+and Section~\ref{q43:sec:finite} supplies the exact finite completion.
+Simplicity in the infinite tail is not asserted.
+
+For an integer $m\ge2$ and $q>0$, $q\ne1$, write
+\[
+ W_{m,q}(x,y)=(x^2+(q-1)y^2)^m.
+\]
+\begin{maintheorem}[The quadratic-power family]\label{thm:parameter}
+\leavevmode
+\begin{enumerate}
+\renewcommand{\labelenumi}{(\roman{enumi})}
+\item For every fixed integer $m\ge2$, there is $\delta_m\in(0,1)$ such that
+every real $q$ with $0<|q-1|<\delta_m$ gives $2m-2$ simple zeta zeros,
+all on $|T|=q^{-1/2}$.
+\item At $q=2$, the Riemann hypothesis holds exactly for
+$m\in\{2,3,4,5\}$. For every $m\ge6$, there are exactly two positive
+real zeta zeros, both simple, one in $(0,1/\sqrt2)$ and one in
+$(1/\sqrt2,1)$.
+\end{enumerate}
+\end{maintheorem}
+Part (i) strengthens Chinen--Imamura Conjecture~6.1, and part (ii)
+proves their Conjecture~6.3 \cite[pp.~73--74]{ci}.
+The neighborhood in part (i) may depend on $m$.
+The coefficient inversion in Proposition~\ref{prop:coefficients} also
+establishes the formula in their Conjecture~6.2 for every coefficient,
+without an invariance assumption. Its content follows from Duursma's
+normalized-weight identity, recorded in \cite[Proposition~2.2, p.~444]{ky};
+we include its elementary derivation rather than claim a new transform.
+
+\begin{center}
+\small
+\begin{tabular}{lll}
+\toprule
+Original question & Result here & Proof location\\
+\midrule
+Chinen Problem 3.3 & Type II case of Theorem~\ref{thm:signed}
+ & Section~\ref{sec:signed}\\
+Chinen Conjecture 3.7 & Types I and IV of Theorem~\ref{thm:signed}
+ & Section~\ref{sec:signed}\\
+Chinen Conjecture 4.5 & Theorem~\ref{thm:q43}
+ & Section~\ref{sec:q43}\\
+Chinen--Imamura Conjecture 6.1 & Theorem~\ref{thm:parameter}(i)
+ & Section~\ref{sec:parameter}\\
+Chinen--Imamura Conjecture 6.2 & Proposition~\ref{prop:coefficients}
+ & Section~\ref{sec:preliminaries}\\
+Chinen--Imamura Conjecture 6.3 & Theorem~\ref{thm:parameter}(ii)
+ & Section~\ref{sec:parameter}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Conjecture numbers from \cite{chinen17} refer to the 2017 arXiv version.
+
+\subsection{Methods and relation to earlier work}
+The invariant-differential-operator step follows the framework developed
+by Duursma and Okuda and extended to formal weight enumerators by Chinen
+\cite[Section~2]{chinen17}.
+The two extremal-family proofs have a common structure. A covariant
+differential operator reduces an extremal enumerator to a power of a
+fixed polynomial times a residual factor. An inverse-binomial coefficient
+transform, represented by a beta integral, then admits a Cayley
+substitution. The resulting rational function is obtained by Euler
+differentiation, for which Lemma~\ref{lem:euler} controls the number of
+nonreal numerator zeros.
+
+For the signed classical families, explicit residual shifts stay in the
+range where Euler differentiation preserves real-rootedness.
+For $q=4/3$, a quadratic residual operator first leaves at most two
+possible off-circle zeta zeros. Two endpoint inequalities exclude the
+last possible real reciprocal pair in all sufficiently large degrees.
+The parameter-family proof instead uses the stability of simple real
+trace roots near $q=1$ and a strict coefficient-sign identity at $q=2$.
+
+The Euler and circle-insertion arguments develop the preservation
+framework used for the invariant classical families in \cite{long}.
+All preservation statements required here are proved in
+Section~\ref{sec:tools}; the present proofs do not assume the RH conclusion
+of that earlier paper. The new applications concern anti-invariant
+modules, the nonclassical ring $R_{4/3}$, and the parameter family.
+The two $q=3/2$ assertions are discussed briefly in
+Section~\ref{sec:remaining}; they remain open.
+
+\section{Zeta polynomials and coefficient transforms}\label{sec:preliminaries}
+\subsection{Definitions and functional equations}
+Let $q>0$, $q\ne1$, and let
+\[
+ W(x,y)=x^n+\sum_{w=d}^n A_wx^{n-w}y^w,\qquad
+ A_w\in\RR,\quad A_d\ne0,\quad d\ge2.
+\]
+Its zeta polynomial, of degree at most $n-d$, is uniquely specified by
+\begin{equation}
+ [T^{n-d}]\frac{P(T)(xT+y(1-T))^n}{(1-T)(1-qT)}
+ =\frac{W(x,y)-x^n}{q-1}.
+ \label{eq:zeta}
+\end{equation}
+Uniqueness also follows from the triangular system used below.
+For a matrix $\gamma$ acting on column vectors, write
+$W^\gamma(x,y)=W(\gamma(x,y)^{\mathsf T})$, and put
+\[
+ \sigma_q=q^{-1/2}
+ \begin{pmatrix}1&q-1\\1&-1\end{pmatrix}.
+\]
+For the MacWilliams eigenpolynomials considered here,
+$W^{\sigma_q}=\epsilon W$ with $\epsilon\in\{1,-1\}$, the zeta degree is
+$M=n+2-2d$, and the functional equation is
+\begin{equation}
+ P(T)=\epsilon(\sqrt q\,T)^M P(1/(qT)),\qquad
+ P(0)=\frac{A_d}{(q-1)\binom nd}.
+ \label{eq:functional}
+\end{equation}
+The signed functional equation in this real-parameter setting is recorded
+in \cite[equation~(2.1), p.~445]{ky}, following
+Duursma \cite{duursma}. We use the integer $M$ rather than impose an even
+zeta degree: signed Type IV has odd degree.
+
+The Riemann hypothesis is the assertion that every zero of $P$ lies on
+$|T|=q^{-1/2}$. With $z=\sqrt q\,T$ and $Q(z)=P(z/\sqrt q)$,
+\eqref{eq:functional} becomes $Q(z)=\epsilon z^M Q(1/z)$.
+For $\epsilon=-1$, $z=1$ is forced; $z=-1$ is also forced when $M$ is
+even, but is not forced when $M$ is odd.
+
+\subsection{Coefficient inversion}
+
+\begin{proposition}\label{prop:coefficients}
+Writing $P(T)=\sum a_kT^k$, for every $0\le k\le n-d$ one has
+\begin{equation}
+ a_k=\frac1{q-1}\sum_{i=0}^k
+ \frac{A_{d+i}}{\binom n{d+i}}
+ \left\{\binom{d+k-1}{k-i}
+       -q\binom{d+k-2}{k-i-1}\right\}. \label{eq:inverse}
+\end{equation}
+A binomial coefficient with lower index $-1$ is zero.
+No invariance assumption is needed.
+\end{proposition}
+\begin{proof}
+Put $b_i=A_{d+i}/((q-1)\binom n{d+i})$ and
+$P(T)/(1-qT)=\sum c_jT^j$. Comparing the coefficient of
+$x^{n-d-i}y^{d+i}$ in \eqref{eq:zeta} gives
+\[
+ b_i=\sum_{j=0}^i(-1)^{i-j}\binom{d+i-1}{i-j}c_j.
+\]
+If $B(u)=\sum b_iu^i$ and $C(T)=\sum c_jT^j$, this is, to the required
+finite order,
+\[
+ B(u)=(1+u)^{-d}C\left(\frac{u}{1+u}\right).
+\]
+Inverting the substitution gives
+\[
+ C(T)=(1-T)^{-d}B\left(\frac{T}{1-T}\right),\qquad
+ c_j=\sum_{i=0}^j\binom{d+j-1}{j-i}b_i.
+\]
+Now use $a_k=c_k-qc_{k-1}$.
+\end{proof}
+For $i<k$, the bracket in \eqref{eq:inverse} equals
+\[
+ \frac{(d+i)_{k-i-1}}{(k-i)!}
+ \bigl(d+k-1-(k-i)q\bigr),
+\]
+where $(a)_r$ is the rising factorial. This is precisely the formula in
+Chinen--Imamura Conjecture~6.2 \cite[p.~73]{ci}, with a larger index range and weaker hypotheses.
+
+
+\subsection{Reciprocal traces}
+If a real reciprocal polynomial $Q$ has degree $2g$ and nonzero constant
+term, there is a unique real polynomial $F$ of degree $g$ such that
+\[
+ Q(z)=z^gF(z+z^{-1}).
+\]
+Indeed, $z^{-g}Q(z)$ is a linear combination of $1$ and
+$z^j+z^{-j}$, and the latter expressions are polynomials in
+$X=z+z^{-1}$ by the recurrence
+$D_{j+1}(X)=XD_j(X)-D_{j-1}(X)$.
+The roots of $Q$ lie on the unit circle if and only if all roots of $F$
+lie in $[-2,2]$. Simple roots of $F$ in $(-2,2)$ give simple roots of
+$Q$, since each equation $z^2-Xz+1=0$ has two distinct unit-circle roots.
+For signed polynomials, removing $1-z^2$ in even degree, or $1-z$ in
+odd degree, leaves a reciprocal polynomial of even degree.
+
+\subsection{The beta representation}\label{sec:beta}
+For integers $m,N\ge0$ and a polynomial $F$ of degree at most $N$, define
+\begin{equation}
+ \D_{m,N}F(z)=\sum_{j=0}^N(m+j)!(m+N-j)![z^j]F(z)\,z^j,
+ \qquad
+ \Bin_{m,N}F=\frac{\D_{m,N}F}{(2m+N)!}.
+ \label{eq:transforms}
+\end{equation}
+Thus $\Bin_{m,N}$ divides the $j$th coefficient by
+$\binom{2m+N}{m+j}$. We retain both normalizations: the signed-family
+calculation uses $\D$, whereas the $q=4/3$ calculation uses $\Bin$.
+Their scalar ratio is positive.
+
+\begin{lemma}[Beta representation]\label{lem:beta}
+Put $L=2m+N$. The finite-interval identity below holds for every
+$z\in\CC$; for real $z>0$ the improper-integral identity holds as well:
+\begin{align}
+ \frac{\D_{m,N}F(z)}{(L+1)!}
+ =\frac{\Bin_{m,N}F(z)}{L+1}
+ &=\int_0^1[t(1-t)]^m(1-t)^N
+       F\!\left(\frac{zt}{1-t}\right)\,dt \nonumber\\
+ &=z^{m+N+1}\int_0^\infty\frac{v^mF(v)}{(v+z)^{L+2}}\,dv.
+ \label{eq:beta}
+\end{align}
+\end{lemma}
+\begin{proof}
+Integrate each monomial using
+$\int_0^1t^{m+j}(1-t)^{m+N-j}\,dt
+=(m+j)!(m+N-j)!/(L+1)!$.
+The second equality follows from $v=zt/(1-t)$.
+\end{proof}
+
+\section{Two zero-counting lemmas}\label{sec:tools}
+All zero counts in this section include multiplicity. Write
+$\E=x\,d/dx$ and $\TT=\{z\in\CC:|z|=1\}$.
+
+\begin{lemma}\label{lem:euler}
+Let $D$ be a positive quadratic on $\R$, let $s$ be a positive integer, and let $f=p/D^s$ be a nonzero real rational function in lowest terms. Suppose its order of decay at infinity is $d=2s-\deg p>0$. For $0<a\le d$, the numerator of $(x\,d/dx+a)f$ has no more finite nonreal zeros than $p$.
+\end{lemma}
+\begin{proof}
+First suppose $a<d$. On each open half-line, $|x|^af(x)$ tends to zero at both endpoints, and its derivative is $|x|^a(xf'+af)/x$. If $p$ has $r_+$ positive zeros and $r_-$ negative zeros, with multiplicities, Rolle's theorem and differentiation at repeated zeros give at least $r_++1$ positive zeros and $r_-+1$ negative zeros of $xf'+af$. A zero of multiplicity $r_0$ at the origin retains that multiplicity, since its leading term is multiplied by $a+r_0$. The numerator before cancellation is
+\[
+ (xp'+ap)D-sxpD',
+\]
+whose degree is $\deg p+2$ when $a<d$. At either root $\xi$ of $D$, this numerator equals $-s\xi p(\xi)D'(\xi)\ne0$: positivity of the quadratic makes $\xi$ nonreal, nonzero, and simple, and the lowest-terms assumption gives $p(\xi)\ne0$. Thus neither pole cancels and the numerator is nonzero, also when $a=d$. The nonreal count does not increase for $a<d$. The case $a=d$ follows by taking $a$ up to $d$: every finite nonreal zero of the limiting numerator persists nearby, with its multiplicity, in the approximating polynomials.
+\end{proof}
+
+
+\begin{corollary}[Real-rooted numerator]\label{cor:real-preservation}
+Under the hypotheses of Lemma~\ref{lem:euler}, if $p$ has only real
+zeros, the numerator of $(\E+a)(p/D^s)$ also has only real zeros.
+Neither pole cancels.
+\end{corollary}
+\begin{proof}
+Its number of nonreal zeros is at most zero.
+\end{proof}
+
+A polynomial $F$ of degree $N$ is \emph{self-inversive} if
+$F(z)=\omega z^N\overline{F(1/\bar z)}$ for some $|\omega|=1$.
+The symmetric real coefficient weights in $\D_{m,N}$ preserve this
+property. We allow complex coefficients here because inserting
+individual unit-circle linear factors can leave the real coefficient
+class at intermediate steps.
+
+\begin{lemma}\label{lem:insert}
+Let $m,N\ge0$ be integers and let $F$ be self-inversive of degree $N$ with nonzero constant term. If $\D_{m,N}F$ has $r$ zeros on $\TT$, counted with multiplicity, then $\D_{m,N+1}[(1+cz)F]$ has at least $r+1$ zeros on $\TT$ for every $|c|=1$.
+\end{lemma}
+\begin{proof}
+Writing $R=\D_{m,N}F$ and $E=z\,d/dz$, coefficient comparison gives
+\[
+ \D_{m,N+1}[(1+cz)F]=(m+N+1-E)R+cz(m+1+E)R.
+\]
+Write $z=e^{2ix}$, $c=e^{-2i\alpha}$, and $R(e^{2ix})=\kappa e^{iNx}h(x)$, with $h$ real. After removing a constant phase, the displayed expression becomes
+$L\cos(x-\alpha)h(x)+\sin(x-\alpha)h'(x)$, where $L=2m+N+2$. This is the derivative of $\sin^L(x-\alpha)h(x)$ divided by $\sin^{L-1}(x-\alpha)$. On $(\alpha,\alpha+\pi)$ the differentiated function vanishes at both endpoints. Rolle's theorem, including the inherited multiplicities, counts one additional zero. A zero of multiplicity $v$ at the common circle endpoint retains that multiplicity, since its leading coefficient is multiplied by $L+v$.
+\end{proof}
+
+
+\section{Signed classical extremal families}\label{sec:signed}
+\subsection{The families and their extremal degrees}
+We consider the normalized MacWilliams anti-invariants $W^{\sigma_q}=-W$. The signed families are the anti-invariant modules generated by
+\[
+ C_4=x^4-6x^2y^2+y^4,\quad
+ C_{12}=x^{12}-33x^8y^4-33x^4y^8+y^{12},\quad
+ C_3=x^3-9xy^2
+\]
+inside the rings generated, respectively, by $(x^2+y^2,C_4)$, $(x^8+14x^4y^4+y^8,C_{12})$, and $(x^2+3y^2,C_3)$. The parameters $q$ are $2,2,4$ and the weight divisibilities are $2,4,2$. Chinen's extremal bounds and uniqueness statements give the following parametrization \cite{chinen05,chinen17}:
+\[
+\begin{array}{c|c|c|c}
+\text{Type}& n &d&\text{range}\\\hline
+\mathrm I&8k+4+2\nu&2k+2&k\ge0,\ 0\le\nu\le3\\
+\mathrm {II}&24k+12+8\nu&4k+4&k\ge0,\ 0\le\nu\le2\\
+\mathrm {IV}&6k+3+2\nu&2k+2&k\ge0,\ 0\le\nu\le2.
+\end{array}
+\]
+
+The normalized extremal coefficients are real, since the generators and
+the unique triangular elimination are real. In the two binary types,
+both endpoints $T=\pm1/\sqrt2$ are forced by \eqref{eq:functional}.
+In odd-degree Type IV, the forced endpoint is $T=1/2$.
+We now prove Theorem~\ref{thm:signed}.
+\subsection{Coefficient transforms}
+The symbol $\asym$ below means equality up to one nonzero scalar independent of the polynomial variable. Write $z=\sqrt qT$ and
+\[
+ U(z)=1+3z/\sqrt2+z^2,\qquad V(z)=1+\sqrt2z+z^2.
+\]
+Also put $X=1+z/\sqrt2$, $Y=z/\sqrt2$ and
+\[
+ B(z)=X^8+14X^4Y^4+Y^8,\qquad C(z)=X^{12}-33X^8Y^4-33X^4Y^8+Y^{12}.
+\]
+For $k\ge1$ define the following inputs and parameters:
+\[
+\begin{array}{c|c|c}
+\text{Type}&m&N\\\hline
+\mathrm I&2k-1&2m+4+2\nu\\
+\mathrm {II}&4k-1&4m+12+8\nu\\
+\mathrm {IV}&2k-1&m+3+2\nu.
+\end{array}
+\]
+\begin{align*}
+ F_{\mathrm I}(z)&=U(z)^mV(z)^\nu(1-z^2)(1+2\sqrt2z+z^2),\\
+ F_{\mathrm {II}}(z)&=U(z)^mV(z)^mB(z)^\nu C(z),\\
+ F_{\mathrm {IV}}(z)&=(1+z)^m(1+z+z^2)^\nu(1-z)(1+5z/2+z^2).
+\end{align*}
+The coefficient transforms are
+\begin{align}
+ P(z/\sqrt2)&\asym\D_{m,N}F_{\mathrm I}(z),\label{signed:typei}\\
+ (1-\sqrt2z+z^2)P(z/\sqrt2)&\asym\D_{m,N}F_{\mathrm {II}}(z),\label{signed:typeii}\\
+ (1+z)P(z/2)&\asym\D_{m,N}F_{\mathrm {IV}}(z).\label{signed:typeiv}
+\end{align}
+The first and third are also contained, in homogeneous coordinates, in \cite[Theorem 3.9]{chinen17}. We derive all three from \eqref{eq:zeta} to fix normalization conventions.
+
+Take the following differential symbols and covariants:
+\[
+\begin{array}{c|c|c|c|c}
+ &L(X,Y)&A(x,y)&s=\deg L&e\\\hline
+\mathrm I&XY(X^2-Y^2)&xy(x^2-y^2)&4&1\\
+\mathrm {II}&XY(X^4-Y^4)&xy(x^4-y^4)&6&1\\
+\mathrm {IV}&Y(9X^2-Y^2)&y(x^2-y^2)&3&0.
+\end{array}
+\]
+In each case $m=d+e-s$, and $H=L(\partial_x,\partial_y)W$ is divisible by $y^m$. To make covariance explicit, let $b_{\rm wt}=2,4,2$ be the respective weight divisibilities, put $\zeta=e^{2\pi i/b_{\rm wt}}$ and $\tau=\operatorname{diag}(1,\zeta)$, and write $\xi=(X,Y)^{\mathsf T}$, $v=(x,y)^{\mathsf T}$. Direct substitution gives
+\[
+ L(\sigma_q^{\mathsf T}\xi)=L(\xi),\qquad A(\sigma_qv)=A(v),\qquad
+ L(\tau^{-\mathsf T}\xi)=\zeta^{-1}L(\xi),\qquad A(\tau v)=\zeta A(v).
+\]
+Since $\sigma_q^2=I$, $W^{\sigma_q}=-W$, and $W^\tau=W$, the chain rule gives $H^{\sigma_q}=-H$ and $H^\tau=\zeta^{-1}H$. The orbit of $y=0$ under these transformations contains every line defined by a factor of $A$, including $x=0$ in the binary cases. Hence $A^m\mid H$.
+
+Here $m\equiv-1\pmod{b_{\rm wt}}$, so $H/A^m$ has MacWilliams sign minus and is $\tau$-invariant. Its degree is $4+2\nu$, $12+8\nu$, or $3+2\nu$. The corresponding anti-invariant module is $C_h\mathbb C[\phi,C_h^2]$, where
+\[
+ \phi=x^2+y^2,\quad x^8+14x^4y^4+y^8,\quad x^2+3y^2
+\]
+respectively. The residual degree is $\deg C_h+\nu\deg\phi$, with $\nu\deg\phi<2\deg C_h$: the three maximum comparisons are $6<8$, $16<24$, and $4<6$. Thus no additional factor $C_h^2$ can occur, and this residual space is spanned by $C_h\phi^\nu$. The coefficient arising from $A_dx^{n-d}y^d$ at the lowest $y$-weight is nonzero. Consequently
+\[
+ L(\partial_x,\partial_y)W\asym A^mC_h\phi^\nu.
+\]
+Direct substitution gives
+$L(T,1-T)=-T^e(1-T)(1-qT)E(T)$, with $E(T)=1$, $1-2T+2T^2$, or $1+2T$. Applying the differential operator to \eqref{eq:zeta}, then setting $(x,y)=(1+w,w)$, gives
+\[
+ \sum_j\binom{n-s}{m+j}[T^j](E(T)P(T))w^j
+ \asym [A(1+w,w)/w]^m C_h(1+w,w)\phi(1+w,w)^\nu.
+\]
+Here $n-s=2m+N$, so division by the binomial coefficient gives the factorial transform. This proves \eqref{signed:typei}--\eqref{signed:typeiv}.
+
+Since $V$ has both zeros on $\TT$, Lemma~\ref{lem:insert} reduces Type I to $\nu=0$. It applies to the signed self-inversive inputs without modification.
+
+\subsection{The contour calculation}
+For the rest of the proof let $F$ be the input of \eqref{signed:typei} with $\nu=0$, \eqref{signed:typeii}, or \eqref{signed:typeiv}, and put $R=\D_{m,N}F$, $L=2m+N$. Set
+\[
+ r=4\ \text{in the binary cases},\qquad r=3\ \text{in Type IV},\qquad
+ \theta=\pi/r,\quad\eta=e^{i\theta},\quad L_\pm(v)=1+\eta^{\pm1}v.
+\]
+For real $z>0$, apply the beta representation \eqref{eq:beta} with $R=\D_{m,N}F$.
+With $u=L_+(v)/L_-(v)$, direct expansion gives
+$v^mF(v)\asym L_-(v)^L H(u)$, where
+\[
+ H(u)=u^b(1-u^r)^m h(u^r)
+\]
+and the data are
+\[
+\begin{array}{c|c|c|c}
+ \text{case}&b&h(t)&\ell=\deg h\\\hline
+ \mathrm I,\ \nu=0&0&1+t&1\\
+ \mathrm {II}&m&(1+14t+t^2)^\nu(1-33t-33t^2+t^3)&3+2\nu\\
+ \mathrm {IV}&\nu&1+t&1.
+\end{array}
+\]
+For example,
+\[
+ L_+^4-L_-^4=4i\sqrt2\,vU(v),\qquad L_+L_-=V(v),
+\]
+and under $x=(L_++L_-)/2$, $y=(L_+-L_-)/(2i)$,
+\[
+ C_{12}(x,y)=-\frac{L_+^{12}-33L_+^8L_-^4-33L_+^4L_-^8+L_-^{12}}{64}.
+\]
+In Type IV one uses $x=(L_++L_-)/2$, $y=(L_+-L_-)/(2i\sqrt3)$, together with
+$L_+^3-L_-^3=3i\sqrt3\,v(1+v)$ and $L_+^3+L_-^3=2(1-v)(1+5v/2+v^2)$.
+
+Put
+\[
+ x=\frac{\eta-z}{1-\eta z},\qquad
+ S(x)=\int_1^{\eta^2}\frac{H(u)}{(1-\bar\eta xu)^{L+2}}\,du,
+ \qquad D(x)=1-2\cos\theta\,x+x^2.
+\]
+The Cayley map takes $\TT$ bijectively to $\RR\cup\{\infty\}$. Since $\deg H\le L$, the integrand has zero residue at its only possible finite pole and possesses a rational primitive for $x\ne0$. Thus the contour can be deformed with its endpoints fixed, and the substitution in \eqref{eq:beta} extends rationally. Writing $K=m+N+1$, it gives
+\begin{equation}
+ D(x)^KS(x)\asym(1-\eta x)^N
+ R\!\left(\frac{\eta-x}{1-\eta x}\right).\label{signed:cayley}
+\end{equation}
+At the two roots of $D$, the right hand side is nonzero, by the nonzero constant and leading coefficients of $R$. Every other finite nonreal point is an ordinary point of this identity. Therefore real-rootedness of the numerator of $S$ puts every zero of $R$ on $\TT$, including any zero corresponding to $x=\infty$.
+
+For $|x|<1$, deform the contour along $1\to0\to\eta^2$. Its Taylor coefficient at $x^j$, up to a fixed scalar, is
+\[
+ \sin((b+j+1)\theta)\binom{L+1+j}{j}
+ \int_0^1t^{b+j}(1-t^r)^mh(t^r)\,dt.
+\]
+Write $h(t)=\sum_{l=0}^{\ell}b_lt^l$ and $y=(j+b+1)/r$. With rising factorials $(y)_l$, define
+\begin{equation}
+ M(y)=\sum_{l=0}^{\ell}b_l(y)_l(y+m+1+l)_{\ell-l}.\label{signed:M}
+\end{equation}
+The integral is $m!M(y)/(r(y)_{m+\ell+1})$. Every denominator factor cancels a factor of the binomial numerator. Indeed all the integers $b+1+rt$, $0\le t\le m+\ell$, lie in $\{1,\ldots,L+1\}$. Set
+\[
+ J=\{1,\ldots,L+1\}\setminus\{b+1+rt:0\le t\le m+\ell\},\qquad
+ s_b(x)=\frac{\sin((b+1)\theta)-x\sin(b\theta)}{\sin\theta\,D(x)}.
+\]
+The coefficient identity becomes
+\begin{equation}
+ S(x)\asym M((\E+b+1)/r)\prod_{h\in J}(\E+h)\,s_b(x).
+ \label{signed:operators}
+\end{equation}
+The seed numerator has at most one real zero, and its Laurent coefficients are exactly
+\[
+ [x^{-j}]s_b(x)=\frac{\sin((j-b-1)\theta)}{\sin\theta},\qquad j\ge1.
+\]
+Every removed index therefore has coefficient zero. Apply the integer factors in increasing order. Before applying $\E+h$, every Laurent coefficient with exponent $j<h$ has vanished: either $j\in J$ and its factor has already been applied, or $j$ was removed and its initial coefficient was zero. The current decay is at least $h$, so Lemma~\ref{lem:euler} applies at every step. Neither pole cancels.
+
+After these integer factors, the exact decay $d_*$ is the first integer $j>L+1$ not congruent to $b+1$ modulo $r$. It is
+\begin{equation}
+\begin{array}{c|c}
+\mathrm I&4m+6\\
+\mathrm {II}&6m+15+8\nu\\
+\mathrm {IV},\ \nu=0,1&3m+5+2\nu\\
+\mathrm {IV},\ \nu=2&3m+10.
+\end{array}\label{signed:decay}
+\end{equation}
+
+\subsection{The residual multipliers}
+\subsubsection{Types I and IV}
+For $h(t)=1+t$, \eqref{signed:M} is $M(y)=2y+m+1$. The remaining Euler shift is $a=2m+3$ in Type I and $a=\nu+1+3(m+1)/2$ in Type IV. Each is strictly between zero and the corresponding $d_*$ in \eqref{signed:decay}, for every odd $m\ge1$. Lemma~\ref{lem:euler} completes these cases. The Type I seed is $1/D$; the Type IV seeds are $1/D$, $(1-x)/D$, and $-x/D$. Lemma~\ref{lem:insert} supplies all Type I residues.
+
+\subsubsection{Type II}
+Here $m=4k-1\ge3$. Put $c_\nu=3m+7+4\nu$ and $t=a-c_\nu$. Exact expansion of \eqref{signed:M} gives
+\begin{equation}
+ 2M((m+1-a)/4)=tQ_\nu(t^2),\label{signed:Qidentity}
+\end{equation}
+where
+\begin{align*}
+ Q_0(X)&=2X-9m^2-51m-74,\\
+ Q_1(X)&=2X^2-(15m^2+125m+270)X\\
+ &\hspace{1em}+27m^4+450m^3+2745m^2+7250m+6976,\\
+ Q_2(X)&=2X^3-(21m^2+231m+658)X^2\\
+ &\hspace{1em}+(72m^4+1560m^3+12600m^2+44760m+58736)X\\
+ &\hspace{1em}-(81m^6+2565m^5+33327m^4+226815m^3\\
+ &\hspace{5em}+849768m^2+1653204m+1294320).
+\end{align*}
+The discriminants of $Q_1$ and $Q_2$ are respectively
+\[
+ 9m^4+150m^3+1765m^2+9500m+17092
+\]
+and
+\begin{align*}
+24(m+6)(&162m^{10}+7263m^9+175329m^8+3375900m^7\\
+ &+52910928m^6+605623767m^5+4739824857m^4\\
+ &+24501928854m^3+79968329044m^2+149430137400m\\
+ &+121992087584).
+\end{align*}
+Both are positive. Thus each $Q_\nu$ has distinct real roots. The displayed alternating coefficients show that $Q_\nu$ has no nonpositive root. The exact translated polynomials are
+\begin{align*}
+ Q_0(X+c_0^2)&=2X+9m^2+33m+24,\\
+ Q_1(X+c_1^2)&=2X^2+(21m^2+139m+214)X\\
+ &\hspace{1em}+54m^4+711m^3+3318m^2+6249m+3588,\\
+ Q_2(X+c_2^2)&=2X^3+(33m^2+309m+692)X^2\\
+ &\hspace{1em}+(180m^4+3342m^3+22626m^2+65370m+66386)X\\
+ &\hspace{1em}+324m^6+8964m^5+100755m^4+582915m^3\\
+ &\hspace{1em}+1797681m^2+2698161m+1391280.
+\end{align*}
+Their coefficients are positive, excluding roots at least $c_\nu^2$. Hence every root $X$ of $Q_\nu$ satisfies $0<X<c_\nu^2$. By \eqref{signed:Qidentity}, all residual Euler shifts are real and satisfy
+\[
+ 0<a<2c_\nu=6m+14+8\nu<d_*=6m+15+8\nu.
+\]
+The seed is $x/D$ up to a sign since $m+1=4k$. Apply the residual factors in any order. Each preserves real-rootedness by Lemma~\ref{lem:euler} and preserves the exact decay $d_*$ because its shift is strictly smaller than $d_*$. Equation~\eqref{signed:cayley} now proves the desired circle property for all Type II degrees with $k\ge1$.
+
+\subsection{The initial degrees}
+Normalize $P(0)=1$. Remove the factor $1-qT^2$ in Types I and II, or $1-2T$ in Type IV, obtaining $S(T)$. Write $S(T)=T^hH(qT+1/T)$ where $2h=\deg S$. Direct substitution in \eqref{eq:zeta} gives
+\begin{center}
+\begin{tabular}{crl}\toprule
+Type&$n$&$H(X)$\\\midrule
+I&4&$1$\\
+I&6&$X$\\
+I&8&$X^2-2$\\
+I&10&$X(X-2)(X+2)$\\
+II&12&$X(X+2)$\\
+II&20&$X(X+2)(X^4-8X^2+8)$\\
+II&28&$X(X+2)(X^2-6)(X^2-2)(X^2-2X-2)(X^2+2X-2)$\\
+IV&3&$1$\\
+IV&5&$X$\\
+IV&7&$(X-2)(X+2)$\\\bottomrule
+\end{tabular}
+\end{center}
+Every root of these polynomials is strictly in $(-2\sqrt q,2\sqrt q)$. The quartic at Type II degree twenty has $X^2=4\pm2\sqrt2$. At degree twenty-eight the largest possible absolute value is $1+\sqrt3<2\sqrt2$. Each root $X$ gives two zeros of $qT^2-XT+1$ of modulus $q^{-1/2}$. The removed factors have zeros on the same circle. These ten cases complete Theorem~\ref{thm:signed}.
+
+
+\section{Extremal invariants at \texorpdfstring{\(q=4/3\)}{q=4/3}}\label{sec:q43}
+\subsection{The invariant ring}
+
+Put $q=4/3$ and
+\[
+ G=x^2+y^2/3,\qquad
+ A=xy(x^2-y^2)(x^2-y^2/9).
+\]
+Chinen's invariant ring can be written
+\[
+ R_{4/3}=\C[G,A^2].
+\]
+Indeed, for $\varphi_6=x^6-5x^4y^2+5x^2y^4/3-y^6/27$ one has $G^6-\varphi_6^2=12A^2$. In degree
+\[
+ n=12k+2r,\qquad k\ge0,\quad 0\le r\le5,\quad (k,r)\ne(0,0),
+\]
+there is a unique normalized extremal invariant
+\[
+ W(x,y)=x^n+\sum_{i=d}^n A_i x^{n-i}y^i,
+ \qquad d=2k+2,\quad A_d>0.
+\]
+These extremal conventions agree with \cite[Section~4]{chinen17}. Existence, uniqueness, and this value of $d$ also follow from the coefficient calculation in Section~\ref{q43:sec:lambda}.
+The functional equation \eqref{eq:functional} has positive sign and
+$M=2g=n+2-2d$; its constant coefficient is positive.
+The proof first leaves at most two possible off-circle zeros and then
+excludes the last reciprocal pair by endpoint signs for $k\ge130$.
+Section~\ref{q43:sec:finite} treats every smaller positive even degree.
+
+\subsection{A differential coefficient transform}
+Assume for now that $k\ge2$, and set
+\[
+ m=2k-3=d-5,\quad L=n-6=6m+2r+12,\quad
+ N=L-2m=4m+2r+12.
+\]
+In particular, $m$ is a positive odd integer. Use the differential symbol
+\[
+ p(X,Y)=XY(X^2-Y^2)(X^2-9Y^2),\qquad
+ H=p(\partial_x,\partial_y)W.
+\]
+Put $J=\operatorname{diag}(1,-1)$, $\xi=(X,Y)^{\mathsf T}$, and $v=(x,y)^{\mathsf T}$. Direct substitution gives
+\[
+ p(\sigma_q^{\mathsf T}\xi)=p(\xi),\quad p(J\xi)=-p(\xi),\quad
+ A(\sigma_qv)=A(v),\quad A(Jv)=-A(v).
+\]
+The term $x^n$ is annihilated, and $y^m\mid H$. Covariance transfers this divisibility to the six distinct lines
+\[
+ x=0,\ y=0,\ x-y=0,\ x+y=0,\ 3x-y=0,\ 3x+y=0.
+\]
+Since $m$ is odd, $H/A^m$ is invariant under $\sigma_q,J$. Its degree is $12+2r$, so
+\begin{equation}
+ H=A^mG^r(aG^6+bA^2),\qquad
+ a=9(n-d)\fall d5 A_d>0.\label{q43:eq:H}
+\end{equation}
+Here $\fall d5=d(d-1)\cdots(d-4)$. Define
+\[
+ \lambda=-\frac{b}{48a},\qquad z=\sqrt q\,T,
+\]
+and introduce
+\begin{align*}
+ U_1(z)&=1+\frac7{2\sqrt3}z+z^2,&
+ U_2(z)&=1+\frac4{\sqrt3}z+z^2,&
+ V(z)&=1+\sqrt3z+z^2,\\
+ E(z)&=1-\frac4{\sqrt3}z+z^2.
+\end{align*}
+Put
+\begin{equation}
+ F(z)=(U_1(z)U_2(z))^m V(z)^r
+       \bigl[V(z)^6-36\lambda z^2(U_1(z)U_2(z))^2\bigr].\label{q43:eq:F}
+\end{equation}
+
+\begin{lemma}\label{q43:lem:transform}
+The polynomial
+\[
+ R(z)=\sum_{j=0}^N\frac{[z^j]F(z)}{\binom L{m+j}}z^j
+\]
+is a positive scalar multiple of $E(z)P(z/\sqrt q)$.
+\end{lemma}
+\begin{proof}
+The required two direct identities are
+\begin{align*}
+ A(1+w,w)/w&=(1+w)(1+2w)(1+2w/3)(1+4w/3),\\
+ p(T,1-T)&=3T(1-T)(1-qT)(2T-1)(2T-3).
+\end{align*}
+Apply $p(\partial_x,\partial_y)$ to \eqref{eq:zeta}, and then put $(x,y)=(1+w,w)$. Differentiation lowers the binomial degree to $L=n-6$; cancellation of $(1-T)(1-qT)$ leaves the displayed quadratic times $P$. The coefficient of $w^{m+j}$ in \eqref{q43:eq:H} is therefore a common nonzero multiple of $\binom L{m+j}$ times its $j$th coefficient. Divide by this binomial coefficient and substitute $w=z/\sqrt q$. Formula \eqref{q43:eq:F} follows, because $G(1+z/\sqrt q,z/\sqrt q)=V(z)$ and $A^2$ supplies the factor $3z^2/4$. Both $R(0)$ and $P(0)$ are positive and $E(0)=1$, so the common scalar is positive.
+\end{proof}
+
+The two zeros $1/\sqrt3,\sqrt3$ of $E$ are positive, reciprocal, and off the unit circle.
+
+\subsection{At most two off-circle zeta zeros}\label{q43:sec:count}
+We apply Lemma~\ref{lem:euler}, counting zeros with multiplicity.
+
+\begin{proposition}\label{q43:prop:two}
+For $k\ge2$, at most two zeros of $P$ lie off $|T|=\sqrt3/2$.
+\end{proposition}
+\begin{proof}
+The polynomial $R$ is $\Bin_{m,N}F$. Apply the beta representation \eqref{eq:beta} for real $z>0$.
+Let $\eta=e^{\pi i/6}$, $L_\pm(v)=1+\eta^{\pm1}v$, and $u=L_+(v)/L_-(v)$. Direct expansion gives
+\[
+ G(1+v/\sqrt q,v/\sqrt q)=L_+L_-,\qquad
+ A(1+v/\sqrt q,v/\sqrt q)=\frac{L_+^6-L_-^6}{4\sqrt3 i}.
+\]
+Consequently the homogeneous numerator in \eqref{eq:beta} is proportional to
+\[
+ L_-^L u^r(1-u^6)^m\{u^6+\lambda(1-u^6)^2\}.
+\]
+The endpoints become $1,e^{\pi i/3}$. The coordinate
+\[
+ x=\frac{\eta-z}{1-\eta z}
+\]
+maps the unit circle bijectively onto $\R\cup\{\infty\}$. Put
+\[
+ D(x)=1-\sqrt3x+x^2,\qquad \Eul=x\frac d{dx},
+\]
+and
+\[
+ S(x)=\int_1^{e^{\pi i/3}}
+ \frac{u^r(1-u^6)^m\{u^6+\lambda(1-u^6)^2\}}
+ {(1-\bar\eta xu)^{L+2}}\,du.
+\]
+The numerator has degree at most $L$, so the differential has zero residue at its only possible finite pole and has a rational primitive. It follows that the contour can be changed while avoiding the pole, and that the resulting identity continues rationally in $x$.
+
+For $|x|<1$, take the two radial segments through $0$. Up to a nonzero constant independent of $j$, the coefficient of $x^j$ in $S$ is
+\[
+ \sin((j+r+1)\pi/6)\binom{L+1+j}{j}
+ \int_0^1 t^{j+r}(1-t^6)^m\{t^6+\lambda(1-t^6)^2\}\,dt.
+\]
+With $y=(j+r+1)/6$, the integral is $m!M(y)/(6(y)_{m+3})$, where rising factorials are used and
+\begin{align*}
+ M(y)&=\lambda(y+m+1)(y+m+2)
+ +(1-2\lambda)y(y+m+2)+\lambda y(y+1)\\
+ &=y(y+m+2)+\lambda(m+1)(m+2).
+\end{align*}
+The denominator cancels distinct factors in the binomial numerator. Hence
+\begin{equation}
+ S(x)\ \propto\
+ \prod_{h\in J}(\Eul+h)\,
+ M\left(\frac{\Eul+r+1}{6}\right)s_r(x),\label{q43:eq:euler}
+\end{equation}
+where
+\begin{align*}
+ J&=\{1,\ldots,L+1\}\setminus\{r+1+6j:0\le j\le m+2\},\\
+ s_r(x)&=\frac{\sin((r+1)\pi/6)-x\sin(r\pi/6)}{D(x)}.
+\end{align*}
+The last omitted index $6m+r+13$ does not exceed $L+1=6m+2r+13$.
+
+Apply the quadratic polynomial in $\Eul$ first. Its numerator over $D^3$ has degree at most five, so it has at most four nonreal zeros. Its Laurent expansion at infinity has no nonnegative powers. The coefficient of $x^{-j}$ in $s_r$ is
+\[
+ \sin((j-r-1)\pi/6).
+\]
+In particular, every omitted positive index already has coefficient zero. A polynomial in $\Eul$ preserves these zero coefficients. Apply the remaining factors in \eqref{q43:eq:euler} in increasing order. Before $\Eul+h$ is applied, every Laurent coefficient $x^{-j}$ with $j<h$ is zero: either its index was omitted, or the earlier factor $\Eul+j$ killed it. Thus the current decay order is at least $h$, and Lemma~\ref{lem:euler} applies. The poles at the two nonzero roots of $D$ persist and their orders increase at each step, so none of the rational functions is zero. We conclude that $S$ has at most four finite nonreal zeros.
+
+The change of variables in \eqref{eq:beta} gives the projective identity
+\begin{equation}
+ D(x)^{L+1-m}S(x)\ \propto\
+ (1-\eta x)^N R\left(\frac{\eta-x}{1-\eta x}\right).\label{q43:eq:projective}
+\end{equation}
+At $x=\eta,\bar\eta$ the right-hand side is nonzero, by the constant and leading coefficients of $R$. Infinity in $x$ corresponds to a point of the unit circle. Thus $R$ has at most four off-circle zeros. Lemma~\ref{q43:lem:transform} removes the two prescribed off-circle zeros of $E$, leaving at most two for $P$.
+\end{proof}
+
+A real reciprocal polynomial can have a nonreal zero off the unit circle only in a quartet. Therefore the remaining possibility in Proposition~\ref{q43:prop:two} is one real reciprocal pair. Since the leading coefficient of $P$ is positive, the two inequalities
+\begin{equation}
+ P(1/\sqrt q)>0,\qquad P(-1/\sqrt q)>0\label{q43:eq:signgoal}
+\end{equation}
+exclude both a positive and a negative real pair: such a pair contributes a negative factor at its corresponding endpoint, while each nonreal conjugate pair on the circle contributes a positive factor. Strict endpoint signs also exclude endpoint zeros. Since $E(1)<0<E(-1)$, it suffices to prove
+\[
+ R(1)<0<R(-1).
+\]
+
+\subsection{A uniform estimate for the residual coefficient}\label{q43:sec:lambda}
+The following explicit estimate is deliberately coarse.
+\begin{lemma}\label{q43:lem:lambda}
+For $k\ge20$ and $0\le r\le5$, the coefficient in \eqref{q43:eq:F} satisfies
+\[
+ \frac12<\lambda<\frac65.
+\]
+\end{lemma}
+\begin{proof}
+In this proof let $t=y^2$ after setting $x=1$, so $G(t)=1+t/3$ and $A(1,y)^2=t(1-t)^2(1-t/9)^2$. Define
+\[
+ C(t)=(1+t/3)^{5-r}(1-t)^{-2k-2}(1-t/9)^{-2k-2},\quad
+ F_0(t)=\frac{(1+t/3)^6}{(1-t)^2(1-t/9)^2},
+\]
+and
+\[
+ Q=\frac{[t^{k+1}]C(t)F_0(t)}{[t^k]C(t)}.
+\]
+The triangular construction and the following formulas for $c_{k+1},c_{k+2}$ hold for all integers $k\ge0$ and $0\le r\le5$, with $(k,r)\ne(0,0)$; the estimates later in this proof require $k\ge20$. The construction is equivalently truncation at order $k$ of $G(t(z))^{-6k-r}$, where
+\[
+ z=\frac{t(1-t)^2(1-t/9)^2}{G(t)^6}.
+\]
+Lagrange inversion gives its next two coefficients
+\[
+ c_{k+1}=-\frac{6k+r}{3(k+1)}[t^k]C(t),\qquad
+ c_{k+2}=-\frac{6k+r}{3(k+2)}[t^{k+1}]C(t)F_0(t).
+\]
+Thus $A_d=-c_{k+1}>0$, proving the asserted first weight and uniqueness in every admissible degree, and
+\begin{equation}
+ \frac{A_{d+2}}{A_d}
+ =\frac{k+1}{k+2}Q+\frac{r-6}{3}-\frac{20(k+1)}9.\label{q43:eq:nextweight}
+\end{equation}
+The coefficient at $y^{m+2}$ in $H(1,y)$, divided by $a$, is
+\[
+ -\frac{10}9\frac{(n-d-1)(n-d-2)}{(d-3)(d-4)}
+ +\frac{n-d-2}{n-d}\frac{(d+2)(d+1)}{(d-3)(d-4)}\frac{A_{d+2}}{A_d}.
+\]
+The coefficient of $t$ in $((1-t)(1-t/9))^mG(t)^{r+6}$ is $-10m/9+(r+6)/3$. Comparing with \eqref{q43:eq:H} and using \eqref{q43:eq:nextweight} gives
+\begin{equation}
+ \lambda=\mathcal U-\mathcal V Q,\qquad
+ \mathcal U=\frac{\mathcal N}{432\mathfrak d},\quad
+ \mathcal V=\frac{(k+1)(2k+3)(5k+r-2)}{48\mathfrak d},\label{q43:eq:lambdaUV}
+\end{equation}
+where
+\begin{align*}
+ \mathfrak d&=(k-1)(2k-1)(5k+r-1),\\
+ \mathcal N&=4320k^3+1728k^2r-1728k^2+270kr^2-702kr+1422k\\
+ &\hspace{16mm}+20r^3-105r^2+439r-564.
+\end{align*}
+
+We claim $0<Q<20$ for $k\ge20$. Put $a_0=2k+2$ and $c_j=[t^j]C(t)$. Since $C(t)=(1-t)^{-a_0}$ times a series with nonnegative coefficients,
+\[
+ \frac{c_{n-1}}{c_n}\le\frac n{a_0+n-1}.
+\]
+Indeed, if $b_j=[t^j](1-t)^{-a_0}$, then $b_{\ell-1}/b_\ell=\ell/(a_0+\ell-1)$ is increasing in $\ell$. The bound therefore holds term by term in the nonnegative convolution defining $c_n$. Consequently
+\[
+ \frac{c_{k+1-j}}{c_{k+1}}\le\rho^j,\qquad
+ \rho=\frac{k+1}{3k+2}\le\frac7{20},
+\]
+with coefficients of negative index taken as zero.
+
+For an upper bound on the forward ratio, let
+\[
+ h_n=[t^n](1-t)^{-a_0}(1-t/9)^{-a_0}.
+\]
+These are complete homogeneous symmetric polynomials in $a_0$ variables equal to $1$ and $a_0$ variables equal to $1/9$. Writing $h_n=\sum_{|\alpha|=n}x^\alpha$ gives
+\[
+ (n+1)h_{n+1}=\sum_{|\alpha|=n}x^\alpha
+       \sum_i(\alpha_i+1)x_i
+ \le(n+10a_0/9)h_n.
+\]
+Convolving with the nonnegative coefficients of $(1+t/3)^{5-r}$, of degree at most five, yields
+\[
+ \frac{c_{k+1}}{c_k}\le\frac{29k-25}{9(k-4)}<4.
+\]
+Therefore
+\[
+ Q\le\frac{c_{k+1}}{c_k}F_0(\rho)
+ <4F_0(7/20)<20,
+ \quad F_0(7/20)=\frac{90458382169}{18208803600}<5.
+\]
+All series used here have nonnegative coefficients.
+
+It remains to check $\mathcal U-20\mathcal V>1/2$ and $\mathcal U<6/5$. Write $x=k-20$ and $\mathcal A=(k+1)(2k+3)(5k+r-2)$. The coefficients in descending powers $x^3,x^2,x,1$ of the two required positive numerators are as follows.
+\begin{center}\small
+\begin{tabular}{c|rrrr|rrrr}
+\toprule
+&\multicolumn{4}{c|}{$\mathcal N-180\mathcal A-216\mathfrak d$}
+&\multicolumn{4}{c}{$2592\mathfrak d-5\mathcal N$}\\
+$r$&$x^3$&$x^2$&$x$&$1$&$x^3$&$x^2$&$x$&$1$\\\midrule
+0&360&19764&357354&2122212&4320&223776&3780666&20663148\\
+1&360&20700&394110&2482530&4320&220320&3636810&19169250\\
+2&360&21636&431406&2853558&4320&216864&3490254&17621802\\
+3&360&22572&469242&3235416&4320&213408&3340998&16020204\\
+4&360&23508&507618&3628224&4320&209952&3189042&14363856\\
+5&360&24444&546534&4032102&4320&206496&3034386&12652158\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every entry is positive. Since $\mathfrak d,\mathcal V>0$, \eqref{q43:eq:lambdaUV} gives the claimed bounds.
+\end{proof}
+
+\subsection{Endpoint signs in the infinite tail}\label{q43:sec:tail}
+Put $u=t(1-t)$, so $0\le u\le1/4$, and define
+\begin{align*}
+ b_\pm(u)&=u\left(1-\left(2\mp\frac7{2\sqrt3}\right)u\right)
+                 \left(1-\left(2\mp\frac4{\sqrt3}\right)u\right),\\
+ v_\pm(u)&=1-(2\mp\sqrt3)u.
+\end{align*}
+Homogenizing each quadratic in \eqref{q43:eq:F} in the first beta integral of \eqref{eq:beta} gives the exact formula
+\begin{equation}
+ \frac{R(\pm1)}{L+1}
+ =\int_0^1 b_\pm(u)^m v_\pm(u)^r
+       \{v_\pm(u)^6-36\lambda b_\pm(u)^2\}\,dt.\label{q43:eq:endpoint}
+\end{equation}
+Assume throughout this section that $k\ge130$, hence $m\ge257$. Lemma~\ref{q43:lem:lambda} applies.
+
+\subsubsection{The positive endpoint}
+Set $B_1=7/(2\sqrt3)-2$ and $B_2=4/\sqrt3-2$. The elementary bounds
+\[
+ \frac1{50}<B_1<\frac{21}{1000},\qquad
+ \frac3{10}<B_2<\frac{31}{100}
+\]
+give the following estimates, all by substitution in increasing positive factors:
+\begin{align*}
+ u\ge23/100&\ \Longrightarrow\ 18b_+(u)^2>1,\\
+ u\le23/100&\ \Longrightarrow\ b_+(u)<1/4,\\
+ u\ge6/25&\ \Longrightarrow\ b_+(u)>129/500,
+ \qquad 18b_+(u)^2-1>1/10.
+\end{align*}
+Since $\lambda>1/2$ and $v_+\le1$, the bracket in \eqref{q43:eq:endpoint} is negative for $u\ge23/100$, and is less than $-1/10$ on $u\ge6/25$. Also $v_+^r>(9/10)^5>1/2$. The last interval has total $t$-length $1/5$. Bounding the possible positive contribution by its full interval length, we obtain
+\begin{equation}
+ \frac{R(1)}{L+1}
+ <(1/4)^m-\frac1{100}(129/500)^m<0,\label{q43:eq:plusbound}
+\end{equation}
+because $(125/129)^{257}<1/100$.
+
+\subsubsection{The negative endpoint}
+Set $A_1=2+7/(2\sqrt3)$, $A_2=2+4/\sqrt3$, and $C_1=2+\sqrt3$. We use
+\[
+ \frac{201}{50}<A_1<\frac{403}{100},\quad
+ \frac{4309}{1000}<A_2<\frac{431}{100},\quad
+ \frac{37}{10}<C_1<\frac{15}{4}.
+\]
+On $0\le u\le1/10$, both factors of $b_-$ are positive, and
+\[
+ b_-(u)\le u(1-4u)^2,\qquad v_-(u)\ge1-15u/4.
+\]
+The cubic
+\[
+ f(u)=(1-15u/4)^3-\frac{20}{3}u(1-4u)^2
+\]
+is positive there. In fact
+\[
+ f(1/10)=\frac{53}{12800},\quad
+ f'(1/10)=-\frac{4601}{1280},\quad
+ f''(1/10)=\frac{18317}{192},
+\]
+and $f''$ is decreasing; thus $f''>0$ and $f'<0$ throughout the interval. Since $(20/3)^2>216/5>36\lambda$, this proves positivity of the bracket in \eqref{q43:eq:endpoint} for $u\le1/10$.
+
+On the smaller interval $3/40\le u\le9/100$ we have
+\begin{align*}
+ b_-(u)&>351/10000,\\
+ v_-(u)^r&\ge(53/80)^5>1/8,\\
+ v_-(u)^6-36\lambda b_-(u)^2
+ &>(53/80)^6-\frac{216}{5\cdot27^2}>1/40.
+\end{align*}
+For the first inequality, the lower cubic $u(1-403u/100)(1-431u/100)$ is concave on this interval, and both endpoint values exceed $351/10000$. For the third, use $b_-(u)\le u(1-4u)^2\le1/27$. The total $t$-length of this interval is $\sqrt{7/10}-4/5>3/100$. Its positive contribution is therefore greater than
+\[
+ \frac3{32000}(351/10000)^m
+ >\frac1{12000}(351/10000)^m.
+\]
+
+For $u\ge1/10$ we claim $|b_-(u)|<341/10000$. Before the first zero $1/A_2$, bound $b_-$ by
+\[
+ g(u)=u(1-201u/50)(1-4309u/1000).
+\]
+Its derivative is a convex quadratic and is negative at both $u=1/10$ and $u=1000/4309$, so it is negative between them. Also
+\[
+ g(1/10)=0.03403218<341/10000.
+\]
+On $u\ge1/A_2$, both factors $1-A_1u,1-A_2u$ have absolute value less than $1/10$, so $|b_-(u)|<1/400<341/10000$. Moreover $0<v_-(u)<63/100$ for $u\ge1/10$, whence
+\[
+ \left|v_-^r(v_-^6-36\lambda b_-^2)\right|
+ <(63/100)^6+\frac{216}{5}(341/10000)^2<1/8.
+\]
+This estimate also covers the short interval where $b_-$ is negative; $m$ is odd. The possible negative contribution is bounded below by $-(341/10000)^m/8$. Consequently
+\begin{equation}
+ \frac{R(-1)}{L+1}
+ >\frac1{12000}(351/10000)^m
+   -\frac18(341/10000)^m>0,\label{q43:eq:minusbound}
+\end{equation}
+because $(341/351)^{257}<1/1500$.
+
+Equations \eqref{q43:eq:plusbound}--\eqref{q43:eq:minusbound}, together with Proposition~\ref{q43:prop:two} and \eqref{q43:eq:signgoal}, prove Theorem~\ref{thm:q43} for $k\ge130$.
+
+\subsection{The exact finite completion}\label{q43:sec:finite}
+The finite certificate is implemented in the fixed source revision \cite{software}, using python-flint~0.9.0 \cite{pythonflint} and Arb ball arithmetic \cite{arb}. Commands and verification records are given in Appendix~\ref{app:reproducibility}.
+It constructs all extremal polynomials for $0\le k\le129$ and $0\le r\le5$, omitting $(k,r)=(0,0)$. All polynomial algebra is performed over $\Q$.
+
+Specifically, with $t=y^2$, put $B=t(1-t)^2(1-t/9)^2$. Start with $G^{6k+r}$, and successively subtract the current $t^j$ coefficient times $G^{6k+r-6j}B^j$ for $1\le j\le k$. Each such basis polynomial begins with $t^j$ of coefficient one, so this is exactly the unique triangular construction of $W$. The program checks all vanished coefficients and $A_d>0$.
+
+The direct construction of $P$ uses the Taylor shift of $W_y(1+s,1)$ and is an equivalent form of Proposition~\ref{prop:coefficients}. If $b_i=[s^{n-d-i}]W_y(1+s,1)$, then \eqref{eq:zeta} gives
+\[
+ P(T)=\frac{1-qT}{n(q-1)}
+       \sum_{i=0}^{n-d}\frac{b_i}{\binom{n-1}{d+i-1}}T^i
+       \pmod {T^{n-d+1}}.
+\]
+The program verifies its degree, constant coefficient, and every coefficient of the functional equation. In degrees at most $60$, a separate triangular solution of \eqref{eq:zeta} checks the entire zeta polynomial independently.
+
+For the zero certificate, let $\deg P=2g$ and normalize by $P(0)$. The function
+\[
+ e^{-ig\theta}P(e^{i\theta}/\sqrt q)
+\]
+is real on $0\le\theta\le\pi$. A validated discrete Fourier transform evaluates it on a uniform grid; the number of grid points is a power of two larger than $12g$, and the precision is $150+2g$ bits. Only values whose real Arb interval lies strictly on one side of zero are assigned a sign. Undecided samples are skipped. The program finds exactly $g$ sign changes between consecutive retained samples, defining disjoint open intervals with strictly signed endpoints. The intermediate value theorem gives $g$ distinct zeros on the open upper semicircle; conjugation gives another $g$ distinct zeros on the open lower semicircle. These exhaust the degree, proving the circle property and simplicity. The constant polynomial in degree two is checked directly.
+
+The completed default run returns
+\begin{center}
+\begin{tabular}{lr}\toprule
+Extremal polynomials certified&$779$\\
+Simple critical-circle zeros certified&$404\,822$\\
+Largest weight-enumerator degree&$1558$\\
+Largest zeta-polynomial degree&$1040$\\\bottomrule
+\end{tabular}
+\end{center}
+These totals can be checked independently: the $k=0$ cases contribute five polynomials and twenty zeros; for each $1\le k\le129$, the six residues contribute $48k+18$ zeros.
+
+The same program checks the full differential factorization and coefficient transform in eighteen cases ($k=2,3,5$, all six residues), compares both formulas for $\lambda$, checks positivity of every coefficient in the table in Lemma~\ref{q43:lem:lambda}, and verifies every rational inequality used in the tail estimates. The analytic tail starts at $n=1560$, so this finite certificate completes the proof of Theorem~\ref{thm:q43}.
+
+
+
+\section{The quadratic-power family}\label{sec:parameter}
+Throughout this section $m$ is an integer with $m\ge2$ and
+$W_{m,q}=(x^2+(q-1)y^2)^m$, with $q>0$, $q\ne1$.
+This polynomial is MacWilliams invariant, with
+$n=2m$, $d=2$, and zeta degree $2m-2$.
+We write its zeta polynomial as $P_{m,q}$.
+
+\subsection{A punctured interval around one}
+
+\begin{proof}[Proof of Theorem~\ref{thm:parameter}(i)]
+For this family the normalized coefficients are
+\[
+ b_{2r}=\frac{\binom m{r+1}}{\binom{2m}{2r+2}}(q-1)^r,
+ \qquad b_{2r+1}=0.
+\]
+Thus every zeta coefficient in \eqref{eq:inverse} extends polynomially to
+$q=1$. Only $b_0=1/(2m-1)$ survives at that point, and
+\begin{equation}
+ P_{m,1}(T)=\frac{1+T+\cdots+T^{2m-2}}{2m-1}. \label{parameter:limit}
+\end{equation}
+This denotes continuation of the coefficients; the original definition
+does not allow $q=1$.
+
+Let $g=m-1$ and $R_{m,q}(z)=P_{m,q}(z/\sqrt q)$. Equation \eqref{eq:functional}
+implies that $R_{m,q}$ is a real reciprocal polynomial of degree $2g$.
+Its leading coefficient and constant coefficient are both $1/(2m-1)$.
+There is consequently a unique real degree-$g$ polynomial $F_{m,q}$ with
+\[
+ R_{m,q}(z)=z^gF_{m,q}(z+z^{-1}),
+\]
+and its coefficients depend continuously on $q>0$, including $q=1$.
+By \eqref{parameter:limit}, the roots of $F_{m,1}$ are
+\[
+ 2\cos\frac{2\pi j}{2m-1},\qquad 1\le j\le m-1.
+\]
+They are distinct and strictly inside $(-2,2)$. Choose disjoint closed
+intervals around them, with all endpoints in $(-2,2)$ and opposite signs
+of $F_{m,1}$ at the two endpoints of each interval. The signs persist
+for $q$ in a sufficiently small interval around $1$.
+The intermediate value theorem then supplies $g$ distinct real roots
+of $F_{m,q}$ in $(-2,2)$, exhausting its degree. Each equation
+$z+z^{-1}=X$, $-2<X<2$, has two distinct unit-circle solutions, proving
+the theorem.
+\end{proof}
+The interval may depend on $m$; no uniform-in-$m$ interval is asserted.
+Theorem \ref{thm:parameter}(i) strengthens the existential quantifier in
+Conjecture 6.1.
+
+
+\subsection{The coefficient signs at \texorpdfstring{\(q=2\)}{q=2}}
+For the remainder of this section, put
+$P_m(T)=P_{m,2}(T)=\sum_{j=0}^{2m-2}a_jT^j$.
+
+
+
+\begin{lemma}\label{parameter:negative}
+For $m\ge4$,
+\[
+ a_0=\frac1{2m-1}>0,\quad a_{2m-2}=2^{m-1}a_0>0,\quad
+ a_1=a_{2m-3}=0,\quad
+ a_j<0\quad(2\le j\le2m-4).
+\]
+\end{lemma}
+\begin{proof}
+Let $\mathcal L=\partial_x\partial_y(\partial_x^2-\partial_y^2)$.
+Direct differentiation gives
+\[
+ \mathcal L W_{m,2}
+ =16m(m-1)(m-2)(m-3)\,
+ xy(x^2-y^2)(x^2+y^2)^{m-4}.
+\]
+The symbol satisfies
+$L(T,1-T)=-T(1-T)(1-2T)$ and annihilates $x^{2m}$.
+Apply $\mathcal L$ to \eqref{eq:zeta} and substitute $(x,y)=(1+w,w)$.
+Comparing powers of $w$ yields, for $0\le j\le2m-4$,
+\begin{align}
+ \binom{2m-4}{j}a_{j+1}
+ &=-\kappa_m[w^j]\,
+ w(1+w)(1+2w)(1+2w+2w^2)^{m-4}, \label{parameter:diffcoeff}\\
+ \kappa_m&=\frac{4(m-2)(m-3)}{(2m-1)(2m-3)}>0. \nonumber
+\end{align}
+The polynomial on the right has positive coefficients in every degree
+from $1$ to $2m-5$, and zero coefficients in degrees $0$ and $2m-4$.
+This proves all the asserted interior signs. The constant coefficient
+comes from \eqref{eq:inverse}, and the leading one follows from \eqref{eq:functional}.
+\end{proof}
+
+\subsection{A uniform negative value at the critical point}
+Normalize
+\[
+ Q_m(z)=P_m(z/\sqrt2)/a_0=\sum_{j=0}^{2m-2}c_jz^j.
+\]
+Its coefficients are reciprocal, $c_0=c_{2m-2}=1$, and Lemma
+\ref{parameter:negative} controls all the interior signs.
+Formula \eqref{eq:inverse} gives
+\begin{align*}
+ c_2&=\frac12\left(-1+\frac3{2m-3}\right),\\
+ c_3&=\frac1{\sqrt2}\left(-1+\frac3{2m-3}\right),\\
+ c_4&=\frac14\left(-3+\frac6{2m-3}
+                 +\frac{15}{(2m-3)(2m-5)}\right).
+\end{align*}
+For $m\ge6$ these are at most $-1/3$, $-\sqrt2/3$, and $-11/21$,
+respectively. Their three reciprocal pairs occupy six distinct indices
+even when $m=6$. All omitted interior terms are nonpositive, so
+\begin{equation}
+ Q_m(1)\le2+2(c_2+c_3+c_4)
+ \le\frac27-\frac{2\sqrt2}{3}<0. \label{parameter:center}
+\end{equation}
+Since $P_m(0)>0$, there is a zero in $(0,1/\sqrt2)$, and reciprocity
+gives its partner above $1/\sqrt2$.
+The coefficient sequence in Lemma \ref{parameter:negative} has exactly two sign
+changes. Descartes' rule therefore shows that these are the only positive
+real zeros and that both have multiplicity one.
+
+For completeness, $P_m(1)=1$. To see this directly, evaluate \eqref{eq:zeta}
+at $x=y=1$ and use \eqref{eq:functional}:
+\[
+ \frac{2^{2m-1}P_m(1/2)-P_m(1)}{2-1}
+ =2^m-1,\qquad P_m(1/2)=2^{-(m-1)}P_m(1).
+\]
+Since $P_m(1/\sqrt2)<0<P_m(1)$, the unique outer zero lies below $1$.
+
+\subsection{The four affirmative cases}
+For $m=2,3$ the exact polynomials are
+\[
+ P_2(T)=\frac{1+2T^2}{3},\qquad
+ P_3(T)=\frac{1+4T^4}{5}.
+\]
+Their roots are on the required circle. For $m=4,5$ put $X=z+z^{-1}$.
+Direct substitution in \eqref{eq:inverse} gives
+\[
+ \frac{Q_4(z)}{z^3}=\frac{5X^3-16X-\sqrt2}{5},\qquad
+ \frac{Q_5(z)}{z^4}=\frac{7X^4-30X^2-2\sqrt2X+15}{7}.
+\]
+The first numerator has signs $-,+,-,+$ at $-2,-1,0,2$.
+The second has signs $+,-,+,-,+$ at $-2,-1,0,1,2$; its endpoint
+values are $7\pm4\sqrt2>0$. The indicated sign changes exhaust
+their degrees and put every root strictly in $(-2,2)$.
+They therefore give only simple unit-circle roots of $Q_4,Q_5$.
+Together with \eqref{parameter:center}, this proves Theorem \ref{thm:parameter}(ii).
+
+
+\section{The remaining \texorpdfstring{\(q=3/2\)}{q=3/2} assertions}\label{sec:remaining}
+Chinen's divisible-by-three family at $q=3/2$ leads to separate RH assertions
+for extremal invariants and anti-invariants
+\cite[Section~3, p.~181]{chinen32}. The RH assertions are the unnumbered
+conjecture following his Conjecture~5; Conjecture~5 itself concerns
+first-weight bounds. Both all-degree circle assertions remain open here.
+
+The bounded residual calculations used in the signed classical cases,
+and the fixed exceptional-zero count used at $q=4/3$, do not directly
+extend to the growing residual factors in that family.
+The separate research notes in \cite{software} describe the current
+root-support and residue-sign conditions. None of those unresolved
+conditions is an assumption in Theorems~\ref{thm:signed}--\ref{thm:parameter}.
+
+\section*{Acknowledgment of AI assistance}
+AI tools, including OpenAI ChatGPT, were used in developing the arguments, preparing the manuscript,
+and auditing the algebra, computations, and references, under the direction
+of Christopher D. Long.
+
+\appendix
+\section{Verification and reproducibility}\label{app:reproducibility}
+The fixed repository revision \cite{software} contains the three verification
+programs and their archived successful output. The recorded environment is
+Python~3.12.16, SymPy~1.14.0 \cite{sympy}, and python-flint~0.9.0
+\cite{pythonflint}, as applicable. The latter provides exact rational
+arithmetic and the Arb midpoint-radius interval arithmetic used in the
+essential finite certificate \cite{arb}.
+
+The programs have different mathematical roles. The signed and
+Chinen--Imamura programs check algebra in the analytic proofs; the
+$q=4/3$ program supplies the finite part of Theorem~\ref{thm:q43}.
+All three reject optimized Python mode because their assertions are
+required. They have no random inputs.
+
+After checking out revision
+\texttt{02093e01bb1bbfb68b1f0000acf1f21cfe081136},
+run the following commands from the repository root:
+\begin{small}
+\begin{verbatim}
+uv run --python 3.12.16 --with sympy==1.14.0 \
+  python signed-classical/verify.py
+uv run --python 3.12.16 --with python-flint==0.9.0 \
+  python q-4-3/verify.py
+uv run --python 3.12.16 --with sympy==1.14.0 \
+  python chinen-imamura/verify.py
+\end{verbatim}
+\end{small}
+The default $q=4/3$ command covers the complete required range through
+$k=129$. A run with a smaller maximum is only a development check.
+
+\paragraph{Signed classical cases.}
+The program constructs the extremal anti-invariants by triangular
+elimination and solves \eqref{eq:zeta} independently. It asserts all ten
+initial trace polynomials in Section~\ref{sec:signed}, their complete
+reciprocal reconstruction, squarefreeness, and exact Sturm counts
+in $(-11/4,11/4)$. This rational interval is strictly inside both
+required critical trace intervals. It also checks thirty coefficient
+transforms and seven complete contour/Euler identities over exact
+algebraic fields. The all-degree conclusion is proved in
+Section~\ref{sec:signed}, not inferred from these finite checks.
+
+\paragraph{The $q=4/3$ certificate.}
+Section~\ref{q43:sec:finite} gives the exact constructions and validated
+sign-count argument. The complete run returns:
+\begin{small}
+\begin{verbatim}
+PASS: 779 polynomials; 404822 simple critical-circle zeros;
+      maximum degree 1558.
+The finite remainder required by the all-degree proof is covered.
+\end{verbatim}
+\end{small}
+The first line is wrapped here for display. The code checks its counts.
+The finite cases are exactly
+$0\le k\le129$, $0\le r\le5$, excluding $(0,0)$, whereas the analytic
+argument covers $k\ge130$. The two ranges meet without a gap.
+
+\paragraph{The quadratic-power family.}
+The program checks the coefficient inversion in 39 non-invariant exact
+examples, the functional equation and coefficient continuation in symbolic
+$q$ for $m=2,\ldots,9$, the differential coefficient identity for
+$m=4,\ldots,20$, the four affirmative $q=2$ cases, and exact rational
+factorizations proving the uniform negative-center bounds.
+It ends with \texttt{All exact checks passed.}
+
+\paragraph{Archived records.}
+The fixed revision includes
+\href{https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/audit/verification-output.txt}
+{the complete original verification transcript}
+and
+\href{https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/audit/submission-readiness-output.txt}
+{the strengthened signed-verifier transcript}.
+The recorded SHA-256 hashes identify the exact programs used.
+The $q=4/3$ and parameter-family program hashes agree with the original
+successful runs; the signed program's hash agrees with its strengthened
+complete run. The full unchanged $q=4/3$ range was not repeated during
+the final manuscript assembly.
+
+\section{An alternative moment proof}\label{app:moment}
+
+Assume $m\ge4$ and retain the coefficients $a_j$ of $P_{m,2}$ from Section~\ref{sec:parameter}. We give a second derivation of Lemma~\ref{parameter:negative}.
+Let $X$ have density proportional to $(1+x^2)^{-m}$ on $\RR$, and put
+$M_j=\EE(1+X)^j$ for $0\le j\le2m-2$. The beta integral gives
+\[
+ \EE X^{2r}=
+ \frac{(2r-1)!!(2m-2r-3)!!}{(2m-3)!!}
+ \qquad(0\le r\le m-1),
+\]
+where $(-1)!!=1$. For $1\le j\le2m-2$, the coefficient formula gives
+\[
+ \frac{a_j}{a_0}=(j+1)M_j-2jM_{j-1}.
+\]
+All moments through degree $2m-2$ exist. Integrating the derivative of
+$(1+x^2)^{1-m}(1+x)^{j-1}$ over $\RR$ gives
+\[
+ (2m-j-1)M_j
+ =2(m-j)M_{j-1}+2(j-1)M_{j-2}\qquad(2\le j\le m-1).
+\]
+The boundary terms vanish. Since
+$M_j=\sum_r\binom j{2r}\EE X^{2r}>0$, one has
+$M_{j-1}\ge M_{j-2}$, strictly for $j\ge3$. Consequently
+\[
+ \frac{M_j}{M_{j-1}}
+ \le\frac{2(m-1)}{2m-j-1}
+ \le\frac{2j}{j+1}.
+\]
+The second inequality is equivalent to
+$(j-1)(m-j-1)\ge0$; for $j=2$, $m\ge4$ it is strict.
+For $j\ge3$ the first inequality is strict. This proves $a_j<0$
+for $2\le j\le m-1$, and reciprocity gives the remaining signs.
+
+
+\begin{thebibliography}{99}
+\bibitem{chinen05}
+K. Chinen,
+\emph{Zeta functions for formal weight enumerators and the extremal property},
+Proc. Japan Acad. Ser. A Math. Sci. \textbf{81} (2005), no.~10, 168--173.
+\href{https://doi.org/10.3792/pjaa.81.168}{doi:10.3792/pjaa.81.168}.
+
+\bibitem{chinen17}
+K. Chinen,
+\emph{On some families of divisible formal weight enumerators and their zeta functions},
+\href{https://arxiv.org/abs/1709.03396v1}{arXiv:1709.03396v1} (2017).
+Published as \emph{On Some Families of Certain Divisible Polynomials and Their
+Zeta Functions}, Tokyo J. Math. \textbf{43} (2020), no.~1, 1--23.
+Conjecture and theorem numbers cited here refer to the arXiv version.
+
+\bibitem{chinen32}
+K. Chinen,
+\emph{On some families of invariant polynomials divisible by three and their zeta functions},
+Math. J. Okayama Univ. \textbf{63} (2021), 175--182.
+\href{https://www.math.okayama-u.ac.jp/mjou/mjou63/_11_Chinen.pdf}{Publisher PDF}.
+
+\bibitem{ci}
+K. Chinen and Y. Imamura,
+\emph{On the Riemann hypothesis for self-dual weight enumerators of genera three and four},
+SUT J. Math. \textbf{57} (2021), no.~1, 55--75.
+\href{https://www.rs.tus.ac.jp/sutjmath/_userdata/57-1/04-chinen-imamura.pdf}{Publisher PDF}.
+
+\bibitem{duursma}
+I. Duursma,
+\emph{From weight enumerators to zeta functions},
+Discrete Appl. Math. \textbf{111} (2001), nos.~1--2, 55--73.
+\href{https://doi.org/10.1016/S0166-218X(00)00344-9}{doi:10.1016/S0166-218X(00)00344-9}.
+
+\bibitem{arb}
+F. Johansson,
+\emph{Arb: Efficient arbitrary-precision midpoint-radius interval arithmetic},
+IEEE Trans. Comput. \textbf{66} (2017), no.~8, 1281--1292.
+\href{https://doi.org/10.1109/TC.2017.2690633}{doi:10.1109/TC.2017.2690633}.
+
+\bibitem{ky}
+N. Kaneko and M. Yamagishi,
+\emph{On the Riemann hypothesis for a certain family of formal weight enumerators},
+Kyushu J. Math. \textbf{76} (2022), no.~2, 441--450.
+\href{https://doi.org/10.2206/kyushujm.76.441}{doi:10.2206/kyushujm.76.441}.
+
+\bibitem{long}
+C. D. Long (contributor),
+\emph{Duursma's Riemann hypothesis for extremal weight enumerators in the four classical Gleason rings},
+\href{https://hexagonmath.org/2612.00495v1}{Hexagon preprint 2612.00495v1} (2026).
+
+\bibitem{software}
+C. D. Long,
+\emph{Chinen's zeta conjectures for weight enumerators: verification programs and certificates},
+GitHub repository, revision
+\texttt{02093e01bb1bbfb68b1f0000acf1f21cfe081136} (2026).
+\href{https://github.com/long-mathematics/chinen-zeta-conjectures/tree/02093e01bb1bbfb68b1f0000acf1f21cfe081136}
+{Immutable source and verification records}.
+
+\bibitem{sympy}
+A. Meurer et al.,
+\emph{SymPy: symbolic computing in Python},
+PeerJ Comput. Sci. \textbf{3} (2017), e103.
+\href{https://doi.org/10.7717/peerj-cs.103}{doi:10.7717/peerj-cs.103}.
+
+\bibitem{pythonflint}
+The python-flint developers,
+\emph{python-flint}, version 0.9.0 (2026).
+\href{https://pypi.org/project/python-flint/0.9.0/}{Versioned official package record}.
+\end{thebibliography}
+\end{document}

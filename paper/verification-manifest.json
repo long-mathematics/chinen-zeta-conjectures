@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-05",
+  "repository": "https://github.com/long-mathematics/chinen-zeta-conjectures",
+  "frozen_code_revision": "02093e01bb1bbfb68b1f0000acf1f21cfe081136",
+  "recorded_environment": {
+    "python": "3.12.16",
+    "sympy": "1.14.0",
+    "python_flint": "0.9.0"
+  },
+  "assertions_required": true,
+  "random_inputs": false,
+  "files": [
+    {
+      "path": "signed-classical/verify.py",
+      "role": "signed_classical_verifier",
+      "sha256": "6f22f50d26e5a6a6bb9bd09dd1866a8945b5224770f6311acb2b120114e6c377",
+      "bytes": 6422,
+      "url": "https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/signed-classical/verify.py"
+    },
+    {
+      "path": "q-4-3/verify.py",
+      "role": "q43_verifier",
+      "sha256": "d7378d35c53bd414a2b3e38fc06622e7c7379485c9743c990954804168140c7c",
+      "bytes": 9675,
+      "url": "https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/q-4-3/verify.py"
+    },
+    {
+      "path": "chinen-imamura/verify.py",
+      "role": "chinen_imamura_verifier",
+      "sha256": "0ee5de8c97a600adf80c3cb4bd70c8068e3f526c1fbdf28cddf779deb7ac17b0",
+      "bytes": 6916,
+      "url": "https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/chinen-imamura/verify.py"
+    },
+    {
+      "path": "signed-classical/signed-classical.tex",
+      "role": "audited_proof_source",
+      "sha256": "8e69e42fcf636e01fd12886310bebe4dbd10a33caa5ee067600f5313f3e4e76a",
+      "bytes": 17854,
+      "url": "https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/signed-classical/signed-classical.tex"
+    },
+    {
+      "path": "q-4-3/chinen.tex",
+      "role": "audited_proof_source",
+      "sha256": "bfea3b857f5b1805b11958713584eabf4bac049437b8c10e96ab8d23ccf31bb4",
+      "bytes": 22361,
+      "url": "https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/q-4-3/chinen.tex"
+    },
+    {
+      "path": "chinen-imamura/chinen-imamura.tex",
+      "role": "audited_proof_source",
+      "sha256": "de39b5158e3157c08b8dfb4dc1742b3f7ae62a795899cacbca7772a250374819",
+      "bytes": 11227,
+      "url": "https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/chinen-imamura/chinen-imamura.tex"
+    },
+    {
+      "path": "audit/verification-output.txt",
+      "role": "original_complete_run_record",
+      "sha256": "e7cf522712f9a9be921f2f0ec1cb5cae06423ba77ec5c346314ccf4881f14a4c",
+      "bytes": 3929,
+      "url": "https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/audit/verification-output.txt"
+    },
+    {
+      "path": "audit/submission-readiness-output.txt",
+      "role": "followup_complete_run_record",
+      "sha256": "438d24dbbdf83b8d2e303e6bf0042222e81799e234e68377d3640b1d79e2675d",
+      "bytes": 5353,
+      "url": "https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/audit/submission-readiness-output.txt"
+    }
+  ],
+  "components": [
+    {
+      "id": "signed_classical",
+      "program": "signed-classical/verify.py",
+      "command": "uv run --python 3.12.16 --with sympy==1.14.0 python signed-classical/verify.py",
+      "proof_role": "Exact algebra checks in an analytic all-degree proof",
+      "record": "audit/submission-readiness-output.txt",
+      "recorded_exit_code": 0,
+      "expected_checks": {
+        "initial_trace_table_entries": 10,
+        "reciprocal_reconstructions": 10,
+        "exact_root_interval_counts": 10,
+        "coefficient_transforms": 30,
+        "full_contour_euler_identities": 7
+      },
+      "initial_trace_root_interval": {
+        "lower": "-11/4",
+        "upper": "11/4",
+        "open": true,
+        "method": "Exact rational Sturm counts and squarefreeness"
+      }
+    },
+    {
+      "id": "q43",
+      "program": "q-4-3/verify.py",
+      "command": "uv run --python 3.12.16 --with python-flint==0.9.0 python q-4-3/verify.py",
+      "proof_role": "Essential finite certificate together with analytic infinite tail",
+      "record": "audit/verification-output.txt",
+      "recorded_exit_code": 0,
+      "finite_range": {
+        "k_min": 0,
+        "k_max": 129,
+        "residue_min": 0,
+        "residue_max": 5,
+        "excluded_pairs": [
+          [
+            0,
+            0
+          ]
+        ],
+        "enumerator_degree_formula": "12*k+2*r",
+        "enumerator_degree_min": 2,
+        "enumerator_degree_max": 1558,
+        "polynomials": 779,
+        "zeta_zeros": 404822,
+        "maximum_zeta_degree": 1040
+      },
+      "analytic_tail": {
+        "k_min": 130,
+        "enumerator_degree_min": 1560,
+        "all_six_residues": true
+      },
+      "certificate": {
+        "arithmetic": "Exact rational construction and Arb ball signs",
+        "precision_bits": "150+2*g",
+        "mesh_size": "1 << (12*g).bit_length()",
+        "required_upper_semicircle_sign_changes": "g",
+        "undecided_signs": "skipped",
+        "simplicity": "certified only in the finite range"
+      },
+      "full_finite_run_repeated_in_followup": false,
+      "unchanged_hash_matches_complete_record": true
+    },
+    {
+      "id": "chinen_imamura",
+      "program": "chinen-imamura/verify.py",
+      "command": "uv run --python 3.12.16 --with sympy==1.14.0 python chinen-imamura/verify.py",
+      "proof_role": "Exact algebra checks in analytic all-degree arguments",
+      "record": "audit/verification-output.txt",
+      "followup_record": "audit/submission-readiness-output.txt",
+      "recorded_exit_code": 0,
+      "expected_checks": {
+        "noninvariant_inversion_examples": 39,
+        "symbolic_q_m_min": 2,
+        "symbolic_q_m_max": 9,
+        "differential_coefficient_identity_m_min": 4,
+        "differential_coefficient_identity_m_max": 20,
+        "affirmative_q2_m_values": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "uniform_negative_center_bound": true
+      }
+    }
+  ],
+  "scope_constraints": {
+    "q43_all_degree_simplicity_claimed": false,
+    "near_one_neighborhood_depends_on_m": true,
+    "q1_excluded_from_original_definition": true,
+    "q2_classification_domain": "integer m>=2",
+    "other_zeros_for_m_ge_6_classified": false,
+    "uses_q32_unproved_hypotheses": false
+  },
+  "submission_archive": {
+    "executable_code_in_tex_archive": false,
+    "code_access": "Immutable repository links",
+    "source_files": [
+      "main.tex"
+    ],
+    "bibliography": "Embedded in main.tex",
+    "external_document_inputs": false,
+    "compiled_pdf": "Provided separately",
+    "build_command": "tectonic main.tex"
+  }
+}

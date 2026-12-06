@@ -1,0 +1,226 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,array,xurl}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black,citecolor=blue]{hyperref}
+\hypersetup{
+ pdftitle={Riemann hypotheses for formal weight enumerators: conjectures of Chinen and Chinen--Imamura},
+ pdfauthor={Christopher D. Long}
+}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathcal E}
+\newcommand{\Eul}{\mathcal E}
+\newcommand{\D}{\mathcal D}
+\newcommand{\Bin}{\mathcal B}
+\newcommand{\TT}{\mathbb T}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\U}{\mathbb U}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\asym}{\mathrel{\propto}}
+\newcommand{\fall}[2]{(#1)_{\underline{#2}}}
+\newcommand{\coef}[2]{[#1^{#2}]}
+\setlength{\emergencystretch}{2em}
+\title{Riemann hypotheses for formal weight enumerators:\\
+conjectures of Chinen and Chinen--Imamura}
+\author{Christopher D. Long}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove several conjectures concerning Duursma zeta polynomials of formal
+weight enumerators. Every extremal MacWilliams anti-invariant of classical
+Type I, II, or IV satisfies the Riemann hypothesis, as does every extremal
+invariant in Chinen's ring at $q=4/3$. The extremal-family proofs use invariant
+differential operators, coefficient transforms, and zero-counting inequalities
+for Euler operators. For $q=4/3$, an analytic argument in every even degree
+at least $1560$ is completed by a rigorous finite certificate for the
+$779$ initial polynomials, comprising $404\,822$ zeta zeros.
+For the quadratic-power family $(x^2+(q-1)y^2)^m$, each fixed integer $m\ge2$
+has a punctured neighborhood of $q=1$ throughout which all zeta zeros are
+simple and lie on the critical circle. At $q=2$, the Riemann hypothesis
+holds exactly for $m=2,3,4,5$; for every $m\ge6$, there are exactly two
+positive simple real zeros off the circle. We also give a self-contained
+coefficient inversion, with its attribution to the established Duursma
+transform. These results resolve the corresponding conjectures of Chinen
+and Chinen--Imamura.
+\end{abstract}
+\noindent\textbf{Keywords.}
+Formal weight enumerators; zeta polynomials; real-rootedness;
+Riemann hypothesis; validated computation.
+
+\section{Introduction}
+Duursma associated a zeta polynomial to the weight enumerator of a linear
+code \cite{duursma}. The construction also applies to homogeneous polynomials
+with real coefficients, even when those coefficients are not nonnegative
+integers and the parameter $q$ is not a prime power. MacWilliams invariance
+or anti-invariance gives a reciprocal or anti-reciprocal functional equation.
+The corresponding Riemann hypothesis asks whether every zero lies on
+$|T|=q^{-1/2}$ \cite{chinen05,chinen17,ci,ky}.
+
+This paper resolves three groups of questions about that circle property:
+the signed classical extremal families, a nonclassical extremal family at
+$q=4/3$, and the quadratic-power family of Chinen and Imamura. Here
+\emph{extremal} means that the first nonzero weight is as large as possible
+inside the specified homogeneous invariant ring or anti-invariant module.
+All enumerators are normalized to have coefficient one at $x^n$.
+Precise definitions and admissible degrees appear below.
+
+\subsection{Main results}
+\begin{maintheorem}[Signed classical families]\label{thm:signed}
+Every extremal member of the signed classical families of Types I, II,
+and IV satisfies the Riemann hypothesis. The parameters are $q=2,2,4$,
+respectively, and the conclusion holds in every admissible degree.
+\end{maintheorem}
+The families and their degree parametrizations are given in
+Section~\ref{sec:signed}. This answers Chinen's Problem~3.3
+\cite[p.~170]{chinen05} and Conjecture~3.7
+\cite[p.~11]{chinen17}.
+
+Put
+\[
+ G=x^2+y^2/3,\qquad
+ A=xy(x^2-y^2)(x^2-y^2/9),\qquad
+ R_{4/3}=\CC[G,A^2].
+\]
+\begin{maintheorem}[The $q=4/3$ family]\label{thm:q43}
+In every positive even degree, the zeta polynomial of the normalized
+extremal invariant in $R_{4/3}$ has all its zeros on $|T|=\sqrt3/2$.
+For degrees $2\le n\le1558$, all these zeros are simple.
+\end{maintheorem}
+This proves Chinen's Conjecture~4.5 \cite[p.~19]{chinen17}.
+The proof of the all-degree circle statement is computer-assisted:
+Section~\ref{q43:sec:tail} treats every even degree $n\ge1560$ analytically,
+and Section~\ref{q43:sec:finite} supplies the exact finite completion.
+Simplicity in the infinite tail is not asserted.
+
+For an integer $m\ge2$ and $q>0$, $q\ne1$, write
+\[
+ W_{m,q}(x,y)=(x^2+(q-1)y^2)^m.
+\]
+\begin{maintheorem}[The quadratic-power family]\label{thm:parameter}
+\leavevmode
+\begin{enumerate}
+\renewcommand{\labelenumi}{(\roman{enumi})}
+\item For every fixed integer $m\ge2$, there is $\delta_m\in(0,1)$ such that
+every real $q$ with $0<|q-1|<\delta_m$ gives $2m-2$ simple zeta zeros,
+all on $|T|=q^{-1/2}$.
+\item At $q=2$, the Riemann hypothesis holds exactly for
+$m\in\{2,3,4,5\}$. For every $m\ge6$, there are exactly two positive
+real zeta zeros, both simple, one in $(0,1/\sqrt2)$ and one in
+$(1/\sqrt2,1)$.
+\end{enumerate}
+\end{maintheorem}
+Part (i) strengthens Chinen--Imamura Conjecture~6.1, and part (ii)
+proves their Conjecture~6.3 \cite[pp.~73--74]{ci}.
+The neighborhood in part (i) may depend on $m$.
+The coefficient inversion in Proposition~\ref{prop:coefficients} also
+establishes the formula in their Conjecture~6.2 for every coefficient,
+without an invariance assumption. Its content follows from Duursma's
+normalized-weight identity, recorded in \cite[Proposition~2.2, p.~444]{ky};
+we include its elementary derivation rather than claim a new transform.
+
+\begin{center}
+\small
+\begin{tabular}{lll}
+\toprule
+Original question & Result here & Proof location\\
+\midrule
+Chinen Problem 3.3 & Type II case of Theorem~\ref{thm:signed}
+ & Section~\ref{sec:signed}\\
+Chinen Conjecture 3.7 & Types I and IV of Theorem~\ref{thm:signed}
+ & Section~\ref{sec:signed}\\
+Chinen Conjecture 4.5 & Theorem~\ref{thm:q43}
+ & Section~\ref{sec:q43}\\
+Chinen--Imamura Conjecture 6.1 & Theorem~\ref{thm:parameter}(i)
+ & Section~\ref{sec:parameter}\\
+Chinen--Imamura Conjecture 6.2 & Proposition~\ref{prop:coefficients}
+ & Section~\ref{sec:preliminaries}\\
+Chinen--Imamura Conjecture 6.3 & Theorem~\ref{thm:parameter}(ii)
+ & Section~\ref{sec:parameter}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Conjecture numbers from \cite{chinen17} refer to the 2017 arXiv version.
+
+\subsection{Methods and relation to earlier work}
+The invariant-differential-operator step follows the framework developed
+by Duursma and Okuda and extended to formal weight enumerators by Chinen
+\cite[Section~2]{chinen17}.
+The two extremal-family proofs have a common structure. A covariant
+differential operator reduces an extremal enumerator to a power of a
+fixed polynomial times a residual factor. An inverse-binomial coefficient
+transform, represented by a beta integral, then admits a Cayley
+substitution. The resulting rational function is obtained by Euler
+differentiation, for which Lemma~\ref{lem:euler} controls the number of
+nonreal numerator zeros.
+
+For the signed classical families, explicit residual shifts stay in the
+range where Euler differentiation preserves real-rootedness.
+For $q=4/3$, a quadratic residual operator first leaves at most two
+possible off-circle zeta zeros. Two endpoint inequalities exclude the
+last possible real reciprocal pair in all sufficiently large degrees.
+The parameter-family proof instead uses the stability of simple real
+trace roots near $q=1$ and a strict coefficient-sign identity at $q=2$.
+
+The Euler and circle-insertion arguments develop the preservation
+framework used for the invariant classical families in \cite{long}.
+All preservation statements required here are proved in
+Section~\ref{sec:tools}; the present proofs do not assume the RH conclusion
+of that earlier paper. The new applications concern anti-invariant
+modules, the nonclassical ring $R_{4/3}$, and the parameter family.
+The two $q=3/2$ assertions are discussed briefly in
+Section~\ref{sec:remaining}; they remain open.
+
+\section{Zeta polynomials and coefficient transforms}\label{sec:preliminaries}
+\subsection{Definitions and functional equations}
+Let $q>0$, $q\ne1$, and let
+\[
+ W(x,y)=x^n+\sum_{w=d}^n A_wx^{n-w}y^w,\qquad
+ A_w\in\RR,\quad A_d\ne0,\quad d\ge2.
+\]
+Its zeta polynomial, of degree at most $n-d$, is uniquely specified by
+\begin{equation}
+ [T^{n-d}]\frac{P(T)(xT+y(1-T))^n}{(1-T)(1-qT)}
+ =\frac{W(x,y)-x^n}{q-1}.
+ \label{eq:zeta}
+\end{equation}
+Uniqueness also follows from the triangular system used below.
+For a matrix $\gamma$ acting on column vectors, write
+$W^\gamma(x,y)=W(\gamma(x,y)^{\mathsf T})$, and put
+\[
+ \sigma_q=q^{-1/2}
+ \begin{pmatrix}1&q-1\\1&-1\end{pmatrix}.
+\]
+For the MacWilliams eigenpolynomials considered here,
+$W^{\sigma_q}=\epsilon W$ with $\epsilon\in\{1,-1\}$, the zeta degree is
+$M=n+2-2d$, and the functional equation is
+\begin{equation}
+ P(T)=\epsilon(\sqrt q\,T)^M P(1/(qT)),\qquad
+ P(0)=\frac{A_d}{(q-1)\binom nd}.
+ \label{eq:functional}
+\end{equation}
+The signed functional equation in this real-parameter setting is recorded
+in \cite[equation~(2.1), p.~445]{ky}, following
+Duursma \cite{duursma}. We use the integer $M$ rather than impose an even
+zeta degree: signed Type IV has odd degree.
+
+The Riemann hypothesis is the assertion that every zero of $P$ lies on
+$|T|=q^{-1/2}$. With $z=\sqrt q\,T$ and $Q(z)=P(z/\sqrt q)$,
+\eqref{eq:functional} becomes $Q(z)=\epsilon z^M Q(1/z)$.
+For $\epsilon=-1$, $z=1$ is forced; $z=-1$ is also forced when $M$ is
+even, but is not forced when $M$ is odd.
+
+\subsection{Coefficient inversion}

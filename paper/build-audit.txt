@@ -1,0 +1,37 @@
+Final unified-paper assembly and package audit
+Review date: 2026-12-05 (America/New_York)
+Frozen verification revision: 02093e01bb1bbfb68b1f0000acf1f21cfe081136
+Assembly Python: 3.12.16
+Compiler: Tectonic 0.17.0
+
+python scripts/build_submission.py: PASS
+Unique labels: 51; resolved cross-reference commands: 105
+Citation commands: 25; distinct bibliography items: 11; all cited
+Missing or duplicate labels, undefined citation keys: 0
+External document, image, or bibliography-file dependencies: 0
+Mathematical body unchanged from complete integration audit (trailing whitespace ignored): PASS
+Mathematical-body SHA-256 (before bibliography): 5658609fd40ab7e51abff9dda63f997f42eae510d35646080aba68580cce8719
+Frozen verifier/proof/run-record hashes and byte counts: 8/8 PASS
+
+tectonic --keep-logs --outdir paper paper/main.tex: 61422 bytes; SHA-256 3ed7cf7c2e9bfc5aea5743f9abc141a40d24c2f92fddf7eb7db6a67aacaa0150
+Repository PDF pages: 23
+Repository build warnings, overflow/underflow warnings, unresolved references: 0
+Source ZIP member list: main.tex
+Source ZIP bytes match final standalone source: PASS
+Fresh isolated extraction: build/submission-release-isolated
+Isolated command: tectonic --keep-logs main.tex
+Isolated compile: PASS; PDF pages: 23
+Isolated build warnings, overflow/underflow warnings, unresolved references: 0
+Isolated PDF extracted text: identical on all 23 pages
+Isolated PDF bookmark tree: identical
+Visual inspection: all 23 pages; larger-scale checks of dense pages
+Final bibliography pages 22 and 23 inspected after link refinement: PASS
+Final whitespace cleanup preserves every rendered page pixel-for-pixel: PASS
+
+No full q=4/3 finite-range rerun during final assembly.
+See reproducibility.md for archived runs and the verification audit boundary.
+
+Artifact identities:
+main.tex: 61422 bytes; SHA-256 3ed7cf7c2e9bfc5aea5743f9abc141a40d24c2f92fddf7eb7db6a67aacaa0150
+main.pdf: 184039 bytes; SHA-256 a0c0282bb0d793d7c9830591ef653deae278abff373f4a7b894ece39a414f2aa
+hexagon-source.zip: 22874 bytes; SHA-256 1ed5d6a240a89491c688bb59e8ee14e44fa4daabc0e1e7a524bb31b9bfade64b
