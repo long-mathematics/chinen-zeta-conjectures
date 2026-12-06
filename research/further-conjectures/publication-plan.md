@@ -1,8 +1,8 @@
 # Proposed followup papers
 
-Updated December 6, 2026 after integration of C17--C19 and the second-pass
-closures of C13, C14, and C24. This is a publication plan, not a record
-of submissions.
+Updated December 6, 2026 after integration of C17--C19, the second-pass
+closures of C13, C14, and C24, and the third-pass completion of C28 and
+the full upper side of C39. This is a publication plan, not a record of submissions.
 
 The completed followup results naturally form **five additional papers**
 beyond the existing Hexagon manuscript 2612.00543. The previous four-paper
@@ -12,9 +12,9 @@ recommendation was made before the nonexistence proof was available.
 |---|---|---|
 | The Riemann hypothesis for binary and ternary Hamming symmetrizations | C10--C11; [proof](hamming-rh.md) | Both complete families, simplicity, and completion of Chinen's Hamming construction when combined with his published cases. |
 | Critical-circle zeros for Chinen's kernel powers and their products | C05--C09; [proof](kernel-powers.md) | Three kernel assertions, both unrestricted products, and a Mellin root-spacing theorem. |
-| Zeta polynomials of quadratic powers: exact RH ranges and parameter concentration | C36--C38 and the precise theorem associated with C39; [cutoffs](quadratic-power-thresholds.md), [below-one proof](quadratic-power-small-q.md), [intervals](quadratic-power-intervals.md) | Uniform concentration at one, exact fixed-parameter classifications, exact fifth- and sixth-power intervals, and two corrected numerical observations. |
+| Zeta polynomials of quadratic powers: exact RH ranges and parameter concentration | C36--C38 and the precise theorems associated with C39; [upper-side classification](quadratic-power-upper-classification.md), [cutoffs](quadratic-power-thresholds.md), [below-one proof](quadratic-power-small-q.md), [intervals](quadratic-power-intervals.md) | Complete classification for every `q>1`, exact Catalan endpoints and their sharp shrinking rate, uniform concentration at one, fixed-parameter classifications, exact fifth- and sixth-power intervals, and two corrected numerical observations. |
 | Sharp parameter obstructions and four RH existence questions | C13 and C17--C19; [sharp obstruction](golden-invariant-nonexistence.md), [three negative-sector proofs](nonexistence/README.md) | The sharp universal obstruction `q>4+2sqrt(3)`, the quadratic-only classification in the golden invariant ring, and complete nonexistence in the three large-conjugate negative modules. |
-| Extremality and RH in dihedral invariant modules | C12, C16, C22--C24; [bounds](dihedral-bounds.md), [negative q=4/3 RH](negative-q43-rh.md), [determinant](determinant-chebyshev.md) | Sharp extremality, uniqueness and coefficient signs, followed by all-degree RH in the negative `q=4/3` module. The determinant identity may be supporting material after the priority comparison. |
+| Extremality and RH in dihedral invariant modules | C12, C16, C22--C24, C28; [bounds](dihedral-bounds.md), [negative q=4/3 RH](negative-q43-rh.md), [small-golden RH](small-golden-rh-completion.md), [determinant](determinant-chebyshev.md) | Sharp extremality, uniqueness and coefficient signs, followed by all-degree RH in the negative `q=4/3` and `q=6-2sqrt(5)` modules. The determinant identity may be supporting material after the priority comparison. |
 
 ## Why the nonexistence theorem is a separate paper
 
@@ -57,24 +57,26 @@ dependency on the unresolved determinant-priority comparison.
   The determinant can be a supporting alternative proof if it is already known.
 - C20 remains partial: the large-conjugate nonexistence side is now complete,
   while the corresponding small-conjugate all-degree RH statements remain open.
-- The negative `q=4/3` RH theorem is now complete and should be a main
-  result of the dihedral paper, with its new derivative identity and
-  certified finite completion made explicit. The positive-sign theorem
+- The negative `q=4/3` and `q=6-2sqrt(5)` RH theorems are now complete
+  and should be main results of the dihedral paper, with their derivative
+  identities, uniform endpoint estimates, and essential exact finite
+  completions made explicit. The positive-sign `q=4/3` theorem
   in the submitted manuscript is prior related work, not a new claim here.
 - C14 is answered by a full-scope application of the classical
   Hermite–Sylvester criterion. It is suitable as an effective-criteria
   section or appendix, not as a separate paper or a new classification
   theorem.
-- Both excluded extremal `q=3/2` RH assertions remain open.
+- Both extremal `q=3/2` RH assertions remain open after renewed attempts.
+  The new all-eight-family partial count is not a full RH result.
 
-The bounded-exception theorems for signed Type III and the four remaining small
+The bounded-exception theorems for signed Type III and the three remaining small
 negative-sign families could support a later **sixth** paper, centered on
 uniform exceptional-zero bounds. Signed Type III now has at most one
 possible nonreal quartet in every degree class. These full RH assertions
 remain open.
 
-The inventory now contains 30 solved and 9 partially solved assertion
+The inventory now contains 31 solved and 8 partially solved assertion
 groups, with no wholly unsolved group. These are bookkeeping groups, not
-a count of 30 new conjectures, and the partial groups still contain open
+a count of 31 new conjectures, and the partial groups still contain open
 mathematical assertions. The proof notes record internal audit rather than
 external review. No new manuscript has been submitted under this plan.

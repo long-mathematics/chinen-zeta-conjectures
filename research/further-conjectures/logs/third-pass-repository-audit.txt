@@ -1,0 +1,16 @@
+Third-pass repository audit — 2026-12-06 (America/New_York)
+Baseline commit: 0cb127ab4b288d84d80b7b5bde03dc65eeedcab9
+PASS: all 18 original verifier/log checksums, all 22 second-pass checksums, and all 10 nonexistence-package checksums agree.
+PASS: the inventory contains exactly C01-C39: 31 solved, 8 partially solved, 0 wholly unsolved.
+PASS: the partial IDs are C04, C20, C25, C26, C27, C31, C32, C39.
+PASS: all 265 local Markdown file links in edited and new notes resolve; mathematical expressions and code are excluded.
+PASS: all changes are confined to the seven current index/status documents and the fifteen new third-pass proof, verifier, certificate, and audit files.
+PASS: all 20 recorded proof/verifier dependencies match the baseline commit.
+PASS: the submitted manuscript, PDF, source archive, and previous proof/certificate packages are unchanged.
+PASS: all four new complete default verifiers were run successfully in the root session; the existing C28 positive-endpoint verifier was rerun successfully as well.
+PASS: C28 includes all 2490 finite endpoint signs, 100 low-case zeta zeros, 75 residual-bound coefficients, 1800 Bernstein coefficients, and the uniform k>=500 proof.
+PASS: C39 includes 9 symbolic comparisons, 4 beta integrals, 66 Sturm configuration audits, 4 fixed-parameter cutoffs, and the exact asymptotic-constant enclosure.
+PASS: q=3/2 includes 768 coefficient comparisons, 8 complete polynomial identities, and the exact source-block dimension obstruction.
+PASS: the remaining-case review includes the exact signed Type III source obstruction and 9420 circle zeros in 12 selected higher-degree cases.
+Mathematical status: C28 complete; C39 complete only for q>1; C31 and C32 remain unresolved with an all-eight-family partial count.
+Review status: independent internal AI-assisted audits; no external review or publication-priority claim.

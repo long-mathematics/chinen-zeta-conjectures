@@ -1,9 +1,10 @@
 # Further conjectures of Chinen: literature audit and research results
 
 Research date: December 5, 2026 (America/New_York).
-Updated December 6, 2026 to integrate the complete C17--C19 nonexistence proof
-and a second pass closing C13, C14, and C24, with stronger partial results
-for signed Type III.
+Updated December 6, 2026 to integrate the complete C17--C19 nonexistence proof,
+the second-pass closures of C13, C14, and C24, and the third-pass completion
+of C28. The third pass also classifies the full `q>1` side of the quadratic
+family and strengthens the partial results at `q=3/2`.
 
 The [source-by-source inventory](literature-status.md) lists the conjectures,
 problems, and explicit numerical predictions found in Chinen's formal-weight-
@@ -12,10 +13,12 @@ work. It separates the checked prior literature from the proofs developed
 in this research pass. It also identifies inaccessible sources and questions
 attributed to Duursma or Yamagishi rather than to Chinen.
 
-The two divisible-by-three extremal RH assertions at `q=3/2` were excluded
-from new proof attempts. Their existing partial status is retained in the
-inventory. The quadratic-power family at the same numerical parameter is
-a different question, explicitly distinguished below.
+The two divisible-by-three extremal RH assertions at `q=3/2` were resumed
+in the third pass. A new theorem gives a uniform partial circle count in
+all eight degree/sign families; both RH assertions remain open. The
+quadratic-power family at the same numerical parameter is a different
+question, explicitly distinguished below. The [third-pass review](third-pass-review.md)
+records every current partial entry and the new proof-route obstructions.
 
 These notes contain complete proofs where a result is marked solved and
 precise residual gaps where it is not. The complete proofs received
@@ -47,6 +50,8 @@ available in full.
 | Quadratic-power cutoff at `q=1/2` | **The published inclusion of `m=2` is false.** The complete correct range is `m=3,4,5`; every `m>=6` fails RH. | [Below-one proof](quadratic-power-small-q.md), [verifier](verify_quadratic_power_small_q.py) |
 | Quadratic-power cutoff at `q=4/5` | RH holds exactly for `2<=m<=29`; every `m>=30` fails. | [Same proof](quadratic-power-small-q.md) |
 | Asymptotic shrinkage of the quadratic-power RH parameters | Uniform concentration at one: for each `delta>0`, all sufficiently large degrees can satisfy RH only when `abs(q-1)<delta`. | [Concentration theorem](quadratic-power-thresholds.md), Section 5 |
+| Negative-sign RH at `q=6-2sqrt(5)`, C28 | Every normalized extremal in every admissible degree satisfies RH. A uniform endpoint certificate and exact finite completion exclude the last possible reciprocal pair. | [Complete proof](small-golden-rh-completion.md), [verifier](verify_small_golden_rh_completion.py), [exact data](small-golden-rh-certificates.json) |
+| Quadratic powers for every `q>1`, the upper side of C39 | RH holds exactly for `1<q<=beta_m`; above `beta_m` exactly two simple positive real zeros lie off the circle. The exact Catalan endpoints satisfy `m(beta_m-1)->3.416130626392787959...`. | [Classification and asymptotic](quadratic-power-upper-classification.md), [verifier](verify_quadratic_power_upper_classification.py) |
 
 The 2006 kernel assertions use the reduced zeta polynomial
 `Z_W=(q-1)P_(W,q)/((1-T)(1-qT))`, not the usual unreduced `P`. The
@@ -76,21 +81,26 @@ not contradict its numbered conjectures, which are separate statements.
 
 ## Partial results and the remaining open questions
 
+The inventory contains **31 solved and 8 partially solved groups**. C28 is
+the one additional complete resolution in the third pass. The proof notes
+and logs from earlier passes retain their historical statements; the
+current statuses are given here and in [the inventory](literature-status.md).
+
 - [Signed Type III](signed-type-iii.md): the new
   [real-zero completion](signed-type-iii-real-support.md) proves in every
   degree class that the only possible exceptions are a single nonreal
   reciprocal-conjugate quartet. The two forced real roots are simple.
   The quartet has not been eliminated in unbounded degree.
-- [Four remaining small-parameter negative-sign RH families](small-parameter-rh-attempts.md):
-  uniform exceptional-zero bounds of 2, 4, 6, and 8 for dihedral orders
-  5, 8, 10, and 12. Order 6 is now completely settled by the
-  [negative q=4/3 proof](negative-q43-rh.md). The new
-  [order-five endpoint proof](small-golden-endpoint.md) excludes the
-  positive real pair in every degree, leaving only a possible negative
-  real pair and an explicit positive-measure moment comparison. For the
-  three larger orders, an [exact obstruction to an attempted shortcut](higher-small-parameter-obstruction.md)
+- [Three remaining small-parameter negative-sign RH families](small-parameter-rh-attempts.md):
+  uniform exceptional-zero bounds of 4, 6, and 8 for dihedral orders
+  8, 10, and 12. Orders 6 and 5 are now completely settled by the
+  [negative q=4/3 proof](negative-q43-rh.md) and the
+  [small-golden completion](small-golden-rh-completion.md), respectively.
+  For the three larger orders, an [exact obstruction to an attempted shortcut](higher-small-parameter-obstruction.md)
   identifies where a sharper Euler argument is needed. All 630 cases
-  through `k=20` are certified, without an all-degree conclusion.
+  through `k=20` are certified. The third pass adds 12 selected cases at
+  `k=32,64`, certifying 9,420 further circle zeros; it does not claim a
+  consecutive finite range through `k=64` or an all-degree proof.
 - The conjugate-parameter comparison C20 remains partial. The
   [December 6 proof](nonexistence/chinen_c17_c19.md) gives complete
   nonexistence on the large-conjugate negative side, while the corresponding
@@ -100,9 +110,17 @@ not contradict its numbered conjectures, which are separate statements.
   arbitrary `m` remains open here. The fixed-parameter cutoffs in Chinen–Imamura's
   numerical table are now all resolved, with two corrections. Uniform
   concentration at one is proved, while literal nesting is false. The new
-  [Catalan endpoint theorem](quadratic-power-upper-envelope.md) gives exact,
-  strictly decreasing necessary upper bounds above one; their sufficiency
-  for RH is not claimed.
+  [upper-side classification](quadratic-power-upper-classification.md)
+  proves that RH holds exactly for `1<q<=beta_m`, with explicit strictly
+  decreasing Catalan endpoints and sharp rate
+  `m(beta_m-1)->3.416130626392787959...`. The below-one classification
+  and full-width monotonicity remain open.
+- [Both divisible-by-three RH assertions at q=3/2](../../q-3-2/open-problem.md):
+  the new [all-family theorem](../../q-3-2/all-family-circle-count.md)
+  proves at least `12k-4+4nu+6epsilon` circle zeros at degree
+  `24k+6nu+12epsilon`, for `k>=2`. The remaining bound
+  `6k+2nu+6epsilon` grows with the degree. Auxiliary root support and
+  mixed residue signs are still unproved uniformly.
 - [General coefficient criteria](general-rh-criterion.md) close C14 as
   stated and give a finite test for the stronger positive-Weil-system
   condition. Structural classifications of invariant families and codes
@@ -126,6 +144,10 @@ The seven second-pass proof and partial-result packages have a separate
 negative `q=4/3`, small-parameter, and quadratic endpoint verifiers require
 assertions; the general-criterion
 verifier uses explicit checks that remain active under `python -O`.
+The third-pass proof notes, exact certificates, verifier sources, and logs
+are recorded in [their own manifest](logs/third-pass-manifest.json). The
+new verifiers use SymPy 1.14.0 and, where indicated, python-flint 0.9.0;
+their assertions must remain enabled.
 
 The [publication plan](publication-plan.md) recommends five additional papers,
 including a standalone paper for the complete nonexistence theorem.

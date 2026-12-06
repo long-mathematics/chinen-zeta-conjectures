@@ -1,0 +1,14 @@
+PASS: signed Type III degree 18: direct order-two input has exactly four off-circle zeros; the actual zeta polynomial satisfies RH.
+PASS: ell=8, k=32, r=0, degree=520: all 390 zeta zeros certified on the critical circle.
+PASS: ell=8, k=32, r=7, degree=534: all 404 zeta zeros certified on the critical circle.
+PASS: ell=10, k=32, r=0, degree=650: all 520 zeta zeros certified on the critical circle.
+PASS: ell=10, k=32, r=9, degree=668: all 538 zeta zeros certified on the critical circle.
+PASS: ell=12, k=32, r=0, degree=780: all 650 zeta zeros certified on the critical circle.
+PASS: ell=12, k=32, r=11, degree=802: all 672 zeta zeros certified on the critical circle.
+PASS: ell=8, k=64, r=0, degree=1032: all 774 zeta zeros certified on the critical circle.
+PASS: ell=8, k=64, r=7, degree=1046: all 788 zeta zeros certified on the critical circle.
+PASS: ell=10, k=64, r=0, degree=1290: all 1032 zeta zeros certified on the critical circle.
+PASS: ell=10, k=64, r=9, degree=1308: all 1050 zeta zeros certified on the critical circle.
+PASS: ell=12, k=64, r=0, degree=1548: all 1290 zeta zeros certified on the critical circle.
+PASS: ell=12, k=64, r=11, degree=1570: all 1312 zeta zeros certified on the critical circle.
+PASS: 12 selected higher-degree extremals, 9420 circle zeros; C25-C27 remain open in unbounded degree.

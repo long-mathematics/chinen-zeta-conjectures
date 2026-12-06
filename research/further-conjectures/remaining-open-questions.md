@@ -2,13 +2,14 @@
 
 This record complements the [literature inventory](literature-status.md).
 It distinguishes proved reductions, finite certificates, exploratory
-computations, and missing universal statements. The two extremal `q=3/2`
-RH assertions are outside the new attempts.
+computations, and missing universal statements. The third pass includes
+both extremal `q=3/2` RH assertions.
 
 Updated December 6, 2026: after integrating C17--C19, the second pass
 closes C13 and C24, and closes C14 in its stated equivalent-condition
-sense. Signed Type III has a stronger partial result. The remaining
-unresolved assertions are identified below.
+sense. The third pass completes C28, classifies the entire `q>1` side of
+C39, and proves a partial circle count in every `q=3/2` degree/sign class.
+The remaining unresolved entries are C04, C20, C25--C27, C31, C32, and C39.
 
 ## 1. Signed Type III
 
@@ -29,7 +30,13 @@ identity for the residual suggests an interlacing argument; such an
 argument has not been proved. Exact finite checks are evidence, not a
 resolution of that obstruction.
 
-## 2. Four remaining small-parameter negative-sign RH families
+The [third-pass review](third-pass-review.md#2-c04-an-exact-obstruction-to-the-order-two-shortcut)
+also checks the order-two construction that succeeds for quadratic powers.
+At signed Type III degree 18 its source polynomial already has four
+off-circle zeros, although the actual zeta polynomial satisfies RH. Thus
+that source does not supply a two-exception improvement for C04.
+
+## 2. Three remaining small-parameter negative-sign RH families
 
 The [small-parameter note](small-parameter-rh-attempts.md) proves a uniform
 reduction for `q=sec^2(pi/ell)` in the negative module `F C[G,A^2]`.
@@ -55,12 +62,13 @@ every `k>=160`. Exact rational signs cover all 948 cases with
 This closes every degree and residue class. The positive-sign theorem
 in the submitted paper is distinct.
 
-The new [order-five endpoint argument](small-golden-endpoint.md) proves
-the positive derivative sign in every degree of C28, including an exact
-finite completion. A failure of RH could therefore only be one negative
-real reciprocal pair. The remaining negative-endpoint sign is reduced
-to an explicit ratio of moments of a strictly positive measure; the
-needed uniform comparison is unproved.
+The [order-five completion](small-golden-rh-completion.md) now proves
+the remaining negative-endpoint sign in every degree of C28. A positive
+beta-moment bound controls the residual coefficient, and an exact
+integration-by-parts certificate proves the endpoint inequality for every
+`k>=500`. All 2,490 cases `2<=k<500` are checked exactly, and the ten
+`k=0,1` polynomials have exact Sturm certificates. Together with the
+previous positive endpoint, this proves RH in every admissible degree.
 
 For the three larger orders C25--C27, multiple real pairs or nonreal
 quartets may remain, so endpoint signs alone would not suffice. An
@@ -70,7 +78,10 @@ bound: degrees 8, 12, and 16 with no real roots occur in the three respective
 families. Any improvement in those cases must come during the later Euler
 operations. This is a limitation of that proof route, not a counterexample
 to RH. All 630 extremals with `0<=k<=20` have certified RH, but the
-unbounded-degree step remains open.
+unbounded-degree step remains open. The third pass certifies 12 further
+selected extremals at `k=32,64`, with 9,420 circle zeros, but leaves the
+same universal obstruction. These are selected cases, not a consecutive
+extension through `k=64`.
 
 ## 3. Closed on December 6: the three large-conjugate existence questions
 
@@ -157,20 +168,22 @@ sufficiently large `m` can satisfy RH only at parameters with
 generating function and a logarithmic-derivative obstruction to
 real-rootedness. The upper side uses endpoint negativity and compactness.
 
-What remains here is an explicit description of the admissible parameter
-set for each arbitrary `m`. The exact intervals for `m=5,6`, and the
-previously known low-degree intervals, do not prove that every such set
-is an interval or give all its algebraic endpoints. Monotonicity of the
-widths of those sets is not proved. Universal nested inclusion is false
-because `q=1/2` fails at `m=2` and succeeds at `m=3`.
-
-The second pass adds [exact strictly decreasing endpoint bounds](quadratic-power-upper-envelope.md):
+The [third-pass classification](quadratic-power-upper-classification.md)
+completes the entire `q>1` side for arbitrary `m>=2`:
 if `t_m` is the unique root in `(1/4,1/2)` of
-`2t sum_(j=0)^(m-1) Catalan_j t^j=1`, then the necessary endpoint condition
-above one holds exactly for `1<q<=beta_m`, where
+`2t sum_(j=0)^(m-1) Catalan_j t^j=1`, then RH holds exactly for
+`1<q<=beta_m`, where
 `beta_m=(1/(2t_m)-1)^(-2)`. These algebraic bounds strictly decrease to
-one. Their sufficiency for RH remains unproved, so they do not supply the
-missing complete parameter-set classification.
+one, and `m(beta_m-1)->4A`, where `A` is the unique positive solution of
+`sum_(j>=1) A^j/(j!(2j-1))=1`. The constant is
+`4A=3.416130626392787959...`. Beyond `beta_m`, exactly two zeros leave
+the critical circle, as a simple positive real reciprocal pair.
+
+What remains is an explicit description below one for every arbitrary
+`m`, and monotonicity of the complete widths. The exact intervals for
+`m=5,6`, and previously known low-degree cases, do not provide that
+classification. Universal nested inclusion is false because `q=1/2`
+fails at `m=2` and succeeds at `m=3`.
 
 The source's qualitative phrase that the range becomes smaller can
 therefore be given a proved asymptotic meaning, while stronger finite-
@@ -196,9 +209,28 @@ structural questions remain open, but are not additional conditions in
 C14. No unrelated claimed proof of the classical Riemann
 hypothesis is used as a premise anywhere in this research.
 
+## 7. Both divisible-by-three RH assertions at q=3/2
+
+C31 and C32 remain open. The new
+[all-family circle-count theorem](../../q-3-2/all-family-circle-count.md)
+applies to every degree/sign class
+`n=24k+6nu+12epsilon`, `k>=2`, `0<=nu<=3`, `epsilon=0,1`.
+At least `12k-4+4nu+6epsilon` zeta zeros lie on the critical circle;
+at most `6k+2nu+6epsilon` may lie off it, counted with multiplicity.
+Thus the asymptotic lower proportion is two thirds in all eight families.
+
+The proof uses shifted sine seeds, the correct shifted deleted Laurent
+indices, and the admissible Euler operations. It does not assume the
+auxiliary root-support or mixed residue-sign hypotheses. Those hypotheses
+have not been proved in unbounded degree. An exact dimension obstruction
+also shows that one specific small positive Jacobi block cannot directly
+realize the full auxiliary rational quotient. The detailed
+[remaining problem](../../q-3-2/open-problem.md) and new theorem distinguish
+this limitation from a counterexample to RH.
+
 ## Primary sources
 
-- K. Chinen, *Divisible formal weight enumerators and extremal polynomials
+- K. Chinen, *Construction of divisible formal weight enumerators and extremal polynomials
   not satisfying the Riemann hypothesis*, preprint version
   [arXiv:1709.03380v2](https://arxiv.org/pdf/1709.03380v2), Problem 6.2.
 - K. Chinen, *Extremal invariant polynomials not satisfying the Riemann

@@ -1,7 +1,8 @@
 # Chinen's zeta and formal-weight-enumerator questions: literature inventory
 
 Baseline research date: December 5, 2026 (America/New_York).
-Updated December 6, 2026 — C17–C19 integration and a second pass closing C13, C14, and C24.
+Updated December 6, 2026 — C17–C19 integration, second-pass closures of C13,
+C14, and C24, and a third pass completing C28 and strengthening C31, C32, and C39.
 
 ## Scope and meaning of the status labels
 
@@ -31,8 +32,8 @@ novelty claim for some of the new results.
 
 Numbering from the 2017/2018 arXiv papers refers to the stated preprint versions,
 not to an unverified numbering in their final journal versions. The two
-divisible-by-three extremal RH assertions at `q=3/2` are inventoried but are
-excluded from the present proof attempts.
+divisible-by-three extremal RH assertions at `q=3/2` were excluded from the
+first two further-conjecture passes and resumed in the third pass.
 
 ### December 6 integration and provenance
 
@@ -56,8 +57,14 @@ its stated equivalent-condition sense by classical Hermite machinery. C14 is
 not counted as a new structural classification. Signed Type III now has at
 most one possible nonreal quartet in every degree class; it remains open.
 
-The current tally of the 39 grouped entries is **30 SOLVED, 9 PARTIALLY SOLVED,
-and 0 UNSOLVED**. The 9 partial entries still contain unresolved assertions;
+The third pass closes C28 by a uniform endpoint certificate and exact finite
+completion. It classifies the entire `q>1` side of C39, including a sharp
+asymptotic endpoint, and extends the partial circle count for C31 and C32
+to all eight degree/sign families. Those three grouped questions remain
+partial. See the [third-pass review](third-pass-review.md).
+
+The current tally of the 39 grouped entries is **31 SOLVED, 8 PARTIALLY SOLVED,
+and 0 UNSOLVED**. The 8 partial entries still contain unresolved assertions;
 the tally does not mean that all 39 groups have been completely resolved.
 
 ## 1. Inventory of original assertions
@@ -139,7 +146,7 @@ Chinen's notation denote determinants, not absolute values.
 | C25 | All extremal anti-invariants at `q=4-2 sqrt(2)` satisfy RH. [C18], same observation. | **PARTIALLY SOLVED**: primitive generator is covered by [KY22]; no all-degree proof located. | **PARTIALLY SOLVED**: at most four off-circle zeros for every `k>=3`. The [second pass](higher-small-parameter-obstruction.md) certifies every residue through `k=20` and shows that the initial residual bound is attained; the later Euler zero-loss step remains unproved. |
 | C26 | All extremal anti-invariants at `q=2-2/sqrt(5)` satisfy RH. Same observation. | **PARTIALLY SOLVED**, for the same reason. | **PARTIALLY SOLVED**: at most six off-circle zeros for every `k>=4`. The [second pass](higher-small-parameter-obstruction.md) certifies every residue through `k=20` and gives an exact obstruction to a proposed sharper initial residual bound; full RH remains unproved. |
 | C27 | All extremal anti-invariants at `q=8-4 sqrt(3)` satisfy RH. Same observation. | **PARTIALLY SOLVED**, for the same reason. | **PARTIALLY SOLVED**: at most eight off-circle zeros for every `k>=5`. The [second pass](higher-small-parameter-obstruction.md) certifies every residue through `k=20` and gives an exact obstruction to a proposed sharper initial residual bound; full RH remains unproved. |
-| C28 | All extremal anti-invariants at `q=6-2 sqrt(5)` satisfy RH. Same observation. | **PARTIALLY SOLVED**: the primitive degree-five generator is covered by [KY22]. | **PARTIALLY SOLVED, strengthened December 6**: [the endpoint proof](small-golden-endpoint.md) excludes every positive real off-circle zero and proves simplicity of the forced positive root in all degrees. The ten cases `k=0,1` satisfy RH. In every other degree, only one negative real reciprocal pair can remain; the uniform positive-measure moment comparison is unproved. |
+| C28 | All extremal anti-invariants at `q=6-2 sqrt(5)` satisfy RH. Same observation. | **PARTIALLY SOLVED**: the primitive degree-five generator is covered by [KY22]. | **SOLVED by the third-pass all-degree proof**: [the completed endpoint argument](small-golden-rh-completion.md) excludes the last negative real reciprocal pair. A positive beta-moment bound and exact integration-by-parts certificate cover every `k>=500`; 2,490 exact endpoint signs cover `2<=k<500`, and exact Sturm counts cover the ten `k=0,1` cases. Every residue is included. |
 
 The new bounds in C24–C28 are proved in
 [small-parameter-rh-attempts.md](small-parameter-rh-attempts.md), where
@@ -149,6 +156,10 @@ and the precise missing conditions. The second pass supplies separate finite
 certificates for every initial degree below those thresholds, completes C24,
 and narrows C28 to the negative real pair. Its algebraic reductions and the explicit `q=4/3` residual formula
 are checked by [verify_small_parameter_reduction.py](verify_small_parameter_reduction.py).
+The third pass closes the last C28 pair in every degree. For C25--C27 it
+adds 12 selected certificates at `k=32,64`, covering 9,420 circle zeros,
+without claiming a consecutive extension through `k=64`. The
+[review](third-pass-review.md) gives the exact indices and the remaining gaps.
 
 The sign qualification in C24–C28 is verified from the actual scanned pages of
 [C18]. Section 5 begins by defining its formal weight enumerators through
@@ -164,8 +175,8 @@ The later proof [L26c] supplies the complete negative answers to C17–C19.
 |---|---|---|---|
 | C29 | Invariant first-weight bound `d<=3 floor(n/24)+3`. [C21a], Conjecture 5(i). | **SOLVED** in the existing repository's `q-3-2/chinen.tex`, with sharpness and uniqueness. | **SOLVED**; no new work attempted. |
 | C30 | Anti-invariant bound `d<=3 floor((n-12)/24)+3`. [C21a], Conjecture 5(ii). | **SOLVED** in the same existing note. | **SOLVED**; no new work attempted. |
-| C31 | All extremal invariants satisfy RH. [C21a], unnumbered assertion immediately after Conjecture 5. | **PARTIALLY SOLVED** in the repository: verified finite degrees and all-degree partial root-count results, with full RH still open. | **PARTIALLY SOLVED**; deliberately excluded from this turn's proof attempts. |
-| C32 | All extremal anti-invariants satisfy RH. Same assertion, second sign. | **PARTIALLY SOLVED**, with full RH still open. | **PARTIALLY SOLVED**; deliberately excluded from proof attempts. |
+| C31 | All extremal invariants satisfy RH. [C21a], unnumbered assertion immediately after Conjecture 5. | **PARTIALLY SOLVED** in the repository: verified finite degrees and all-degree partial root-count results, with full RH still open. | **PARTIALLY SOLVED, strengthened in the third pass**: the [all-family theorem](../../q-3-2/all-family-circle-count.md) gives at least `12k-4+4nu` circle zeros in every invariant residue class `n=24k+6nu`, for `k>=2`. Auxiliary support and mixed residues remain unproved uniformly. |
+| C32 | All extremal anti-invariants satisfy RH. Same assertion, second sign. | **PARTIALLY SOLVED**, with full RH still open. | **PARTIALLY SOLVED, strengthened in the third pass**: the [same theorem](../../q-3-2/all-family-circle-count.md) gives at least `12k+2+4nu` circle zeros in every negative-sign class `n=24k+6nu+12`, for `k>=2`. The growing exceptional bound does not establish RH. |
 
 ### 1.6 Chinen–Imamura quadratic powers and coefficient formulas
 
@@ -179,7 +190,7 @@ Let `W_(m,q)=(x^2+(q-1)y^2)^m`, with `m>=2`, `q>0`, `q!=1`.
 | C36 | For `m=5`, RH holds precisely on an interval whose endpoints are approximately `0.4929` and `2.0436`. [C21b], unnumbered observation, p. 72. | **PARTIALLY SOLVED**: the paper gives an equivalent quartic criterion; the complete parameter interval is conjectural numerical evidence. | **SOLVED by new internal exact root-count proof** in `quadratic-power-intervals.md`, including algebraic endpoints and their inclusion. |
 | C37 | For `m=6`, RH holds precisely between a lower endpoint in `(0.515,0.516)` and an upper endpoint approximately `1.8045`. [C21b], unnumbered observation, p. 74. | **PARTIALLY SOLVED**: the suggested quintic criterion depends in that paper on Conjecture 6.2; the interval is numerical. | **SOLVED by new internal exact root-count proof** in `quadratic-power-intervals.md`. |
 | C38 | The five remaining fixed-parameter threshold observations listed below. [C21b], numerical table, p. 73. | **UNSOLVED** as complete assertions for all `m`, apart from the separately solved `q=2` row. | **SOLVED**, with two corrections: the exact ranges are `2<=m<=8` at `q=3/2`, `2<=m<=36` at `q=11/10`, `2<=m<=70` at `q=21/20`, `2<=m<=29` at `q=4/5`, and `3<=m<=5` at `q=1/2`. The last two all-degree exclusions are proved in `quadratic-power-small-q.md`. |
-| C39 | As `m` increases, the RH range in `q` becomes smaller. [C21b], qualitative observation introducing the table, p. 73. | **PARTIALLY SOLVED**: explicit low-degree ranges and the fixed-`m` neighborhood of 1 are known. The paper does not give a precise universal monotonicity theorem. | **PARTIALLY SOLVED / clarified**: uniform asymptotic concentration at `q=1` is now proved: for every `delta>0`, some `M` ensures that `m>=M` and RH imply `abs(q-1)<delta`. Literal nested inclusion is **disproved**, since `q=1/2` fails at `m=2` but holds at `m=3`. The [second-pass Catalan theorem](quadratic-power-upper-envelope.md) gives exact strictly decreasing necessary upper bounds above one. Their sufficiency for RH and monotonicity of complete widths remain unproved. |
+| C39 | As `m` increases, the RH range in `q` becomes smaller. [C21b], qualitative observation introducing the table, p. 73. | **PARTIALLY SOLVED**: explicit low-degree ranges and the fixed-`m` neighborhood of 1 are known. The paper does not give a precise universal monotonicity theorem. | **PARTIALLY SOLVED, with the entire upper side now complete**: for every `m>=2` and `q>1`, [RH holds exactly when `q<=beta_m`](quadratic-power-upper-classification.md), where the explicit Catalan endpoints strictly decrease to one. Beyond the endpoint there are exactly two simple positive real off-circle zeros. The sharp rate is `m(beta_m-1)->3.41613062639...`. Uniform concentration on both sides remains proved, and literal nesting of the full sets is **disproved** by `q=1/2` at `m=2,3`. The full below-one classification and monotonicity of complete widths remain unproved. |
 
 The C38 table is:
 

@@ -5,7 +5,7 @@ the original four groups of questions and a broader source-by-source survey.
 For an enumerator with parameter $q$, the Riemann hypothesis (RH) means that every
 zero of its zeta polynomial $P(T)$ lies on $|T|=1/\sqrt q$.
 
-**Status, December 5, 2026:** the manuscripts below give complete proofs for the
+**Original submission results, December 5, 2026:** the manuscripts below give complete proofs for the
 signed classical Types I, II, and IV; every extremal invariant at $q=4/3$; and
 Chinen–Imamura Conjectures 6.1–6.3. **The all-degree $q=3/2$ RH assertions remain
 open for both MacWilliams signs.** The $q=3/2$ first-weight bounds were already
@@ -78,28 +78,46 @@ also concentrate uniformly at $q=1$ as the degree grows.
 The [cutoff proof](research/further-conjectures/quadratic-power-thresholds.md)
 contains the exact counterexamples and infinite-tail argument.
 
-Signed Type III and four additional negative-sign RH families remain
+The third pass completes **C28: every negative-sign extremal at
+$q=6-2\sqrt5$ satisfies RH in every admissible degree**. The
+[proof and exact certificates](research/further-conjectures/small-golden-rh-completion.md)
+combine a positive beta-moment bound, an integration-by-parts certificate
+valid in unbounded degree, and an exact finite completion. This closes
+the last endpoint inequality left by the earlier order-five reduction.
+
+The same pass gives a [complete quadratic-power classification for every
+$q>1$](research/further-conjectures/quadratic-power-upper-classification.md).
+For each $m\ge2$, RH holds exactly for $1<q\le\beta_m$, where the explicit
+Catalan endpoints strictly decrease to one. For $q>\beta_m$ there are exactly
+two simple positive real off-circle zeros, with every other zero on the
+critical circle. The exact asymptotic is
+$m(\beta_m-1)\to3.416130626392787959\ldots$. The full parameter-set
+classification below one remains open.
+
+Signed Type III and three additional small-parameter negative-sign RH families remain
 partially solved. The [new signed Type III argument](research/further-conjectures/signed-type-iii-real-support.md)
 excludes all additional real zeros in every degree class, leaving at most
-one nonreal reciprocal-conjugate quartet. The four small-parameter families
-retain their degree-independent exceptional-zero bounds; at $q=6-2\sqrt5$
-the [new endpoint argument](research/further-conjectures/small-golden-endpoint.md)
-further excludes the positive pair in every degree, leaving only a possible
-negative real pair. The quadratic-power [Catalan endpoint bounds](research/further-conjectures/quadratic-power-upper-envelope.md)
-give another precise partial result, with RH sufficiency left open.
-The two divisible-by-three extremal RH assertions at $q=3/2$ were excluded
-from this followup. These new research notes received internal independent
+one nonreal reciprocal-conjugate quartet. The order-eight, order-ten, and
+order-twelve families retain exceptional-zero bounds of four, six, and eight.
+The [third-pass review](research/further-conjectures/third-pass-review.md)
+records an exact obstruction to a proposed Type III shortcut and selected
+higher-degree certificates for these three families.
+The third pass resumes both divisible-by-three extremal RH assertions at
+$q=3/2$ and proves an [all-family partial circle count](q-3-2/all-family-circle-count.md),
+while retaining their unresolved status. These new research notes received internal independent
 checks and await external review; literature-priority qualifications are
 recorded explicitly. The submitted paper and source archive remain unchanged.
 The [publication plan](research/further-conjectures/publication-plan.md)
 groups the completed followup results into five proposed papers.
+The inventory now has **31 solved and 8 partially solved groups**, with no
+wholly unsolved group; the eight partial groups still contain open assertions.
 
 ## Status of the original four groups
 
 | Question | Result | Proof and verification |
 |---|---|---|
 | $q=3/2$ first-weight bounds, Chinen Conjecture 5 | Proved, including sharpness and uniqueness. | [Original note](q-3-2/chinen.pdf) |
-| $q=3/2$ invariant and anti-invariant RH | **Both remain open in unbounded degree.** New fixed-factor and positivity theorems hold in all degrees. | [Remaining problem](q-3-2/open-problem.md) · [Structural progress](q-3-2/structure.pdf) · [Uniform partial count](q-3-2/face-count.pdf) |
+| $q=3/2$ invariant and anti-invariant RH | **Both remain open in unbounded degree.** Fixed-factor, positivity, and partial circle-count theorems cover all eight families. | [Remaining problem](q-3-2/open-problem.md) · [Structural progress](q-3-2/structure.pdf) · [All-family partial count](q-3-2/all-family-circle-count.md) |
 | Signed Type II RH, Chinen Problem 3.3 | Proved in every admissible degree. | [PDF](signed-classical/signed-classical.pdf) · [LaTeX](signed-classical/signed-classical.tex) · [Verifier](signed-classical/verify.py) |
 | Signed Types I and IV RH, Chinen Conjecture 3.7 | Both proved in every admissible degree. | [Same signed-classical proof](signed-classical/signed-classical.pdf) |
 | $q=4/3$ extremal invariant RH, Chinen Conjecture 4.5 | Proved in every positive even degree. | [PDF](q-4-3/chinen.pdf) · [LaTeX](q-4-3/chinen.tex) · [Verifier](q-4-3/verify.py) |
@@ -131,9 +149,18 @@ $$
 E(T)=(3T^2-6T+4)(3T^2-3T+1)
 $$
 
-are the only off-circle zeros of $E(T)P_k(T)$, uniformly in $k$. The other
-degree classes and the negative sign also require all-degree arguments.
+are the only off-circle zeros of $E(T)P_k(T)$, uniformly in $k$.
 [PDF](q-3-2/face-count.pdf) · [LaTeX](q-3-2/face-count.tex) · [Verifier](q-3-2/verify_face.py)
+
+The third pass extends the partial count to every degree and sign class.
+At $n=24k+6\nu+12\epsilon$, $k\ge2$, it proves at least
+$12k-4+4\nu+6\epsilon$ circle zeros and at most
+$6k+2\nu+6\epsilon$ off-circle zeros, with multiplicities. The lower
+circle proportion tends to $2/3$ in all eight families. The proof uses
+shifted sine seeds and admissible Euler shifts, without assuming the
+unproved auxiliary support or residue signs.
+[All-family proof](q-3-2/all-family-circle-count.md) ·
+[Exact verifier](q-3-2/verify_all_family_circle_count.py)
 
 The third note proves two further statements in unbounded degree. In both
 signs, every extremal at degree $n=24k+18+12\epsilon$ has the fixed zeta factor
@@ -259,7 +286,7 @@ this relation. [Original conjecture and reduction](https://arxiv.org/pdf/1709.03
 
 ## 4. The Chinen–Imamura parameter family
 
-For $W_{m,q}(x,y)=(x^2+(q-1)y^2)^m$, the new manuscript proves:
+For $W_{m,q}(x,y)=(x^2+(q-1)y^2)^m$, the submitted manuscript proves:
 
 - **Conjecture 6.1, strengthened:** for each integer $m\ge2$, there is
   $\delta_m\in(0,1)$ such that every real $q$ with $0<|q-1|<\delta_m$ satisfies
@@ -267,7 +294,8 @@ For $W_{m,q}(x,y)=(x^2+(q-1)y^2)^m$, the new manuscript proves:
   for coefficient continuation.
 - **Conjecture 6.3:** at $q=2$, RH holds exactly for $m=2,3,4,5$. For every
   $m\ge6$, there are exactly two positive real zeros, both simple and off the
-  critical circle. No classification of the other zeros is asserted.
+  critical circle. The later [upper-side classification](research/further-conjectures/quadratic-power-upper-classification.md)
+  also places every other zero on the critical circle and classifies every $q>1$.
 - **Conjecture 6.2, additionally:** an explicit binomial inverse gives every
   zeta coefficient without requiring invariance. This also follows from
   Duursma's standard normalized-weight identity, recorded in

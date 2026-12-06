@@ -1,0 +1,9 @@
+PASS: exact beta-moment integration-by-parts recurrence.
+PASS: five exact Mobius identities, monotonicity, and 75 positive tail coefficients.
+PASS: 1800 strictly positive Bernstein coefficients on 150 subinterval certificates.
+PASS: central mass, full tail, boundary signs, and k>=500 exponential comparison.
+PASS: 10 independent full-transform versus beta-derivative identities.
+PASS: all 2490 exact negative-endpoint signs for 2<=k<500, every r.
+PASS: all 100 zeta zeros in the 10 k=0,1 cases by exact Sturm counts.
+PASS: C28's remaining negative endpoint is positive in every degree.
+Together with the established +1 endpoint and two-exception theorem, C28 satisfies RH.

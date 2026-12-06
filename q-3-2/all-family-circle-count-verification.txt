@@ -1,0 +1,14 @@
+PASS: exact face identities for A, G, and B, including the cubic phase
+PASS: all four shifted sine seeds and their Laurent zero progressions
+PASS: 768 exact radial/Euler coefficient comparisons across all eight families
+  complete polynomial identity: nu=0, epsilon=0
+  complete polynomial identity: nu=0, epsilon=1
+  complete polynomial identity: nu=1, epsilon=0
+  complete polynomial identity: nu=1, epsilon=1
+  complete polynomial identity: nu=2, epsilon=0
+  complete polynomial identity: nu=2, epsilon=1
+  complete polynomial identity: nu=3, epsilon=0
+  complete polynomial identity: nu=3, epsilon=1
+PASS: eight complete source/trace/Cayley/Euler polynomial identities
+PASS: M=5 reduced trace denominator degree 15 versus source block dimension 3
+PASS: all-family uniform partial circle-count identities; no full RH claim

@@ -1,6 +1,6 @@
 # The remaining q=3/2 Riemann hypotheses
 
-**Status, December 5, 2026: both all-degree RH assertions remain unresolved.**
+**Status, December 6, 2026: both all-degree RH assertions remain unresolved.**
 The new signed-classical, q=4/3, and Chinen–Imamura proofs do not settle either
 MacWilliams sign here.
 
@@ -24,9 +24,13 @@ The repository's certificate through degree 2400 contains 400 invariant and
 December 5 audit reran the initial range through degree 240, certifying 7,352
 zeros. Neither finite range establishes the unbounded-degree statement.
 
-For invariant degree $24k$, $k\ge2$, the [second note](face-count.pdf) proves
-that at least $12k-4$ of the $18k-4$ zeta zeros lie on the critical circle,
-counted with multiplicity.
+The [all-family circle count](all-family-circle-count.md) now extends the
+[original degree-$24k$ result](face-count.pdf) to both signs and every residue.
+For $n=24k+6\nu+12\epsilon$, $k\ge2$, $0\le\nu\le3$, and sign
+$(-1)^\epsilon$, at least $12k-4+4\nu+6\epsilon$ of the
+$18k-4+6\nu+12\epsilon$ zeta zeros lie on the critical circle, counted
+with multiplicity. The remaining upper bound is $6k+2\nu+6\epsilon$
+off-circle zeros; it still grows with the degree and does not prove RH.
 
 The [structural progress note](structure.pdf) adds two theorems in unbounded
 degree:
@@ -55,8 +59,8 @@ $$
 Its four zeros have moduli $2/\sqrt3$ and $1/\sqrt3$, whereas the critical
 radius is $\sqrt{2/3}$. It suffices to prove that these four prescribed zeros
 are the only off-circle zeros of $E(T)P(T)$, uniformly in $k$ and in all eight
-families. The available uniform partial count treats only invariant degree
-$24k$ and permits a number of exceptional zeros growing with $k$.
+families. The new uniform partial count covers all eight families but still
+permits a number of exceptional zeros growing with $k$.
 
 ## Why the other proofs do not close this case
 
