@@ -22,12 +22,16 @@ new general transform.
 
 ## Checks performed
 
-The [complete publication-run output](verification-output.txt) records the
-successful results and the SHA-256 hashes of the three packaged verifiers.
+The [original complete publication-run output](verification-output.txt) records
+the successful results and the SHA-256 hashes of the three verifiers at that
+run. The subsequent [pre-submission review](submission-readiness.md) strengthened
+the signed verifier's initial-case checks; its current hash and complete fresh
+output are in [the follow-up record](submission-readiness-output.txt).
+The other two verifiers are unchanged.
 
 | Program | Completed checks | Role in the proof |
 |---|---|---|
-| [`signed-classical/verify.py`](../signed-classical/verify.py) | Ten initial cases; thirty full coefficient transforms; seven complete contour/Euler identities over exact algebraic fields. | Checks algebra in the displayed analytic all-degree proof. |
+| [`signed-classical/verify.py`](../signed-classical/verify.py) | Ten initial trace identities, reciprocal reconstructions, and exact root-interval checks; thirty full coefficient transforms; seven complete contour/Euler identities over exact algebraic fields. | Checks algebra in the displayed analytic all-degree proof. |
 | [`chinen-imamura/verify.py`](../chinen-imamura/verify.py) | General inverse in 39 non-invariant examples; symbolic-parameter identities for m=2,...,9; differential identity for m=4,...,20; the four affirmative q=2 cases; uniform negative-center bound. | Checks identities in the two analytic all-degree arguments. |
 | [`q-4-3/verify.py`](../q-4-3/verify.py) | Eighteen exact differential, parameter, and zeta-transform checks; every rational tail inequality; all 779 initial polynomials, with 404,822 simple critical-circle zeros. | The validated finite range is an essential part of the all-degree proof. |
 | Existing [`q-3-2/verify_chinen.py`](../q-3-2/verify_chinen.py) | Rerun through degree 240: 7,352 certified zeros. | A checked initial part of the repository's existing finite evidence. |

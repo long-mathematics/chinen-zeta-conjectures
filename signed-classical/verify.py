@@ -3,7 +3,8 @@
 Run from the repository root:
   uv run --python 3.12 --with sympy==1.14.0 signed-classical/verify.py
 
-Checks all ten initial cases, thirty coefficient transforms, and seven complete
+Checks the ten displayed initial traces, their reciprocal reconstruction and
+exact root intervals, thirty coefficient transforms, and seven complete
 contour/Euler identities. The all-degree proof is in signed-classical.tex.
 """
 
@@ -80,11 +81,42 @@ def circle_reduction(kind,n):
  H=S.nth(h)+sum(S.nth(h-j)*Ds[j] for j in range(1,h+1))
  return s.factor(H),s.factor(P.as_expr())
 
+INITIAL_TRACES={
+ ('I',4):s.Integer(1),
+ ('I',6):X,
+ ('I',8):X**2-2,
+ ('I',10):X*(X-2)*(X+2),
+ ('II',12):X*(X+2),
+ ('II',20):X*(X+2)*(X**4-8*X**2+8),
+ ('II',28):X*(X+2)*(X**2-6)*(X**2-2)*(X**2-2*X-2)*(X**2+2*X-2),
+ ('IV',3):s.Integer(1),
+ ('IV',5):X,
+ ('IV',7):(X-2)*(X+2),
+}
+
+def verify_initial(kind,n,expected):
+ H,P=circle_reduction(kind,n)
+ assert s.expand(H-expected)==0,('initial trace table',kind,n,H)
+ q=info[kind][0]
+ forced=1-q*T*T if kind!='IV' else 1-2*T
+ S=s.cancel(P/forced)
+ hp=s.Poly(H,X,domain=s.QQ)
+ h=hp.degree()
+ assert s.Poly(S,T).degree()==2*h,('initial trace degree',kind,n)
+ assert s.cancel(S-T**h*H.subs(X,q*T+1/T))==0,('initial reciprocal reconstruction',kind,n)
+ # A rational interval strictly inside the critical trace interval works for
+ # every displayed polynomial. Sturm counting uses exact rational arithmetic.
+ bound=s.Rational(11,4)
+ assert bound**2<4*q
+ assert hp.eval(-bound)!=0 and hp.eval(bound)!=0
+ assert hp.gcd(hp.diff()).degree()==0,('initial trace simplicity',kind,n)
+ assert hp.count_roots(-bound,bound)==h,('initial trace root interval',kind,n)
+ print('checked initial trace, reciprocal reconstruction, and exact root interval',kind,n,
+       'P=',P,'H=',H,flush=True)
+
 if __name__=='__main__':
- for kind,ns in [('I',[4,6,8,10]),('II',[12,20,28]),('IV',[3,5,7])]:
-  for n in ns:
-   H,P=circle_reduction(kind,n)
-   print(kind,n,'P=',P,'H=',H,flush=True)
+ for (kind,n),expected in INITIAL_TRACES.items():
+  verify_initial(kind,n,expected)
  for kind in info:
   q,b,step,off,period,*_=info[kind]
   for k in range(1,4):

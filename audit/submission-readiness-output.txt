@@ -1,0 +1,93 @@
+Pre-submission verification follow-up - December 5, 2026
+
+Starting repository revision: cd9cfb519728556616af08f4256be305510ad54b
+Python 3.12.16; SymPy 1.14.0; python-flint 0.9.0 where applicable.
+
+Signed classical: complete fresh run, exit status 0
+Command: uv run --python 3.12 --with sympy==1.14.0 signed-classical/verify.py
+Verifier SHA-256: 6f22f50d26e5a6a6bb9bd09dd1866a8945b5224770f6311acb2b120114e6c377
+
+checked initial trace, reciprocal reconstruction, and exact root interval I 4 P= 1 - 2*T**2 H= 1
+checked initial trace, reciprocal reconstruction, and exact root interval I 6 P= -(2*T**2 - 1)*(2*T**2 + 1) H= X
+checked initial trace, reciprocal reconstruction, and exact root interval I 8 P= -(2*T**2 - 1)*(4*T**4 + 2*T**2 + 1) H= X**2 - 2
+checked initial trace, reciprocal reconstruction, and exact root interval I 10 P= -(2*T**2 - 1)*(2*T**2 + 1)*(2*T**2 - 2*T + 1)*(2*T**2 + 2*T + 1) H= X*(X - 2)*(X + 2)
+checked initial trace, reciprocal reconstruction, and exact root interval II 12 P= -(2*T**2 - 1)*(2*T**2 + 1)*(2*T**2 + 2*T + 1) H= X*(X + 2)
+checked initial trace, reciprocal reconstruction, and exact root interval II 20 P= -(2*T**2 - 1)*(2*T**2 + 1)*(16*T**8 + 1)*(2*T**2 + 2*T + 1) H= X*(X + 2)*(X**4 - 8*X**2 + 8)
+checked initial trace, reciprocal reconstruction, and exact root interval II 28 P= -(2*T**2 - 1)*(2*T**2 + 1)*(2*T**2 + 2*T + 1)*(4*T**4 - 2*T**2 + 1)*(4*T**4 + 2*T**2 + 1)*(4*T**4 - 4*T**3 + 2*T**2 - 2*T + 1)*(4*T**4 + 4*T**3 + 2*T**2 + 2*T + 1) H= X*(X + 2)*(X**2 - 6)*(X**2 - 2)*(X**2 - 2*X - 2)*(X**2 + 2*X - 2)
+checked initial trace, reciprocal reconstruction, and exact root interval IV 3 P= 1 - 2*T H= 1
+checked initial trace, reciprocal reconstruction, and exact root interval IV 5 P= -(2*T - 1)*(4*T**2 + 1) H= X
+checked initial trace, reciprocal reconstruction, and exact root interval IV 7 P= -(2*T - 1)*(4*T**2 - 2*T + 1)*(4*T**2 + 2*T + 1) H= (X - 2)*(X + 2)
+checked transform I 12 6
+checked transform I 14 8
+checked transform I 16 10
+checked transform I 18 12
+checked transform I 20 10
+checked transform I 22 12
+checked transform I 24 14
+checked transform I 26 16
+checked transform I 28 14
+checked transform I 30 16
+checked transform I 32 18
+checked transform I 34 20
+checked transform II 36 24
+checked transform II 44 32
+checked transform II 52 40
+checked transform II 60 40
+checked transform II 68 48
+checked transform II 76 56
+checked transform II 84 56
+checked transform II 92 64
+checked transform II 100 72
+checked transform IV 9 4
+checked transform IV 11 6
+checked transform IV 13 8
+checked transform IV 15 6
+checked transform IV 17 8
+checked transform IV 19 10
+checked transform IV 21 8
+checked transform IV 23 10
+checked transform IV 25 12
+checked full contour/Euler identity I 12
+checked full contour/Euler identity II 36
+checked full contour/Euler identity II 44
+checked full contour/Euler identity II 52
+checked full contour/Euler identity IV 9
+checked full contour/Euler identity IV 11
+checked full contour/Euler identity IV 13
+
+Other components
+================
+Chinen--Imamura: unchanged verifier; fresh full run passed during the audit.
+Verifier SHA-256: 0ee5de8c97a600adf80c3cb4bd70c8068e3f526c1fbdf28cddf779deb7ac17b0
+Checks: general inversion; symbolic q; differential coefficient identity;
+four initial RH cases; uniform negative-center bounds.
+
+q=4/3: unchanged verifier; its SHA-256 matches the archived full finite run.
+Verifier SHA-256: d7378d35c53bd414a2b3e38fc06622e7c7379485c9743c990954804168140c7c
+The existing complete run certified 779 polynomials and 404822 simple zeros.
+It was not repeated during this follow-up. The certificate algorithm was
+reviewed, every rational tail inequality was rerun, lambda=U-VQ was checked
+symbolically in k,r,Q, and all 48 printed positivity-table entries were
+matched to their exact polynomial coefficients. These targeted checks passed.
+
+Original complete publication-run transcript: audit/verification-output.txt
+Detailed findings and manuscript-preparation tasks: audit/submission-readiness.md
+
+Source and verifier hashes after the corrections
+===============================================
+8e69e42fcf636e01fd12886310bebe4dbd10a33caa5ee067600f5313f3e4e76a  signed-classical/signed-classical.tex
+6f22f50d26e5a6a6bb9bd09dd1866a8945b5224770f6311acb2b120114e6c377  signed-classical/verify.py
+bfea3b857f5b1805b11958713584eabf4bac049437b8c10e96ab8d23ccf31bb4  q-4-3/chinen.tex
+d7378d35c53bd414a2b3e38fc06622e7c7379485c9743c990954804168140c7c  q-4-3/verify.py
+de39b5158e3157c08b8dfb4dc1742b3f7ae62a795899cacbca7772a250374819  chinen-imamura/chinen-imamura.tex
+0ee5de8c97a600adf80c3cb4bd70c8068e3f526c1fbdf28cddf779deb7ac17b0  chinen-imamura/verify.py
+405bf4c732abaff87cac2c7d20d2faa4c1dbfdc039883c1810e4edf0f0eacef6  scripts/build_report.py
+
+PDF builds and visual inspection
+================================
+All four PDFs compiled. No unresolved citations/references or text overflow.
+Changed proof pages and final bibliographies were visually inspected.
+af7b8b7e244fa29b723014f237ed832016c2f1d93dee2c1904faf721b6bf8ba9  signed-classical/signed-classical.pdf
+8d4fa3827c6bdd08ac0b0a8f63c9f8baaee84986a2c741d3c13b3bacfd5b6be5  q-4-3/chinen.pdf
+400d55ec43f12e653c09229f5734c94a0886b5d6e80f176072791f0b73d00345  chinen-imamura/chinen-imamura.pdf
+f07ab738008a7046126567b44b3804581d929f776d9f836cf1b7f13af8b7860f  audit/chinen-conjectures-audit.pdf

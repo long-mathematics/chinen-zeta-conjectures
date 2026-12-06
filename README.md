@@ -18,6 +18,10 @@ The new manuscripts were developed with AI assistance under Christopher D.
 Long's direction and received separate internal mathematical cross-checks;
 they await independent external review.
 
+The [pre-submission review](audit/submission-readiness.md) records the completed
+proof checks, the small corrections made during that review, and the remaining
+work of preparing one unified manuscript.
+
 ## Status of the conjectures
 
 | Question | Result | Proof and verification |

@@ -14,7 +14,7 @@
 \newcommand{\fall}[2]{(#1)_{\underline{#2}}}
 \setlength{\emergencystretch}{2em}
 \title{A computer-assisted proof of Chinen's extremal zeta conjecture at $q=4/3$}
-\author{Research note}
+\author{Christopher D. Long}
 \date{December 5, 2026}
 \begin{document}
 \maketitle
@@ -123,14 +123,14 @@ The two zeros $1/\sqrt3,\sqrt3$ of $E$ are positive, reciprocal, and off the uni
 We use a real-variable zero-counting observation. The term ``nonreal zeros'' in this section always includes multiplicities.
 
 \begin{lemma}\label{lem:euler}
-Let $D$ be a positive quadratic on $\R$ and let $f=p/D^s$ be a nonzero real rational function in lowest terms. Suppose its order of decay at infinity is $d=2s-\deg p>0$. For $0<a\le d$, the numerator of $(x\,d/dx+a)f$ has no more finite nonreal zeros than $p$.
+Let $D$ be a positive quadratic on $\R$, let $s$ be a positive integer, and let $f=p/D^s$ be a nonzero real rational function in lowest terms. Suppose its order of decay at infinity is $d=2s-\deg p>0$. For $0<a\le d$, the numerator of $(x\,d/dx+a)f$ has no more finite nonreal zeros than $p$.
 \end{lemma}
 \begin{proof}
 First suppose $a<d$. On each open half-line, $|x|^af(x)$ tends to zero at both endpoints, and its derivative is $|x|^a(xf'+af)/x$. If $p$ has $r_+$ positive zeros and $r_-$ negative zeros, with multiplicities, Rolle's theorem and differentiation at repeated zeros give at least $r_++1$ positive zeros and $r_-+1$ negative zeros of $xf'+af$. A zero of multiplicity $r_0$ at the origin retains that multiplicity, since its leading term is multiplied by $a+r_0$. The numerator before cancellation is
 \[
  (xp'+ap)D-sxpD',
 \]
-whose degree is $\deg p+2$ when $a<d$. Thus its nonreal count does not increase. Cancellation can only remove zeros. The case $a=d$ follows by taking $a$ up to $d$: every finite nonreal zero of the limiting numerator persists nearby, with its multiplicity, in the approximating polynomials.
+whose degree is $\deg p+2$ when $a<d$. At either root $\xi$ of $D$, this numerator equals $-s\xi p(\xi)D'(\xi)\ne0$: positivity of the quadratic makes $\xi$ nonreal, nonzero, and simple, and the lowest-terms assumption gives $p(\xi)\ne0$. Thus neither pole cancels and the numerator is nonzero, also when $a=d$. The nonreal count does not increase for $a<d$. The case $a=d$ follows by taking $a$ up to $d$: every finite nonreal zero of the limiting numerator persists nearby, with its multiplicity, in the approximating polynomials.
 \end{proof}
 
 \begin{proposition}\label{prop:two}
@@ -270,7 +270,7 @@ We claim $0<Q<20$ for $k\ge20$. Put $a_0=2k+2$ and $c_j=[t^j]C(t)$. Since $C(t)=
 \[
  \frac{c_{n-1}}{c_n}\le\frac n{a_0+n-1}.
 \]
-Indeed this holds term by term in its convolution, since the ratios of adjacent coefficients of $(1-t)^{-a_0}$ decrease with the index. Consequently
+Indeed, if $b_j=[t^j](1-t)^{-a_0}$, then $b_{\ell-1}/b_\ell=\ell/(a_0+\ell-1)$ is increasing in $\ell$. The bound therefore holds term by term in the nonnegative convolution defining $c_n$. Consequently
 \[
  \frac{c_{k+1-j}}{c_{k+1}}\le\rho^j,\qquad
  \rho=\frac{k+1}{3k+2}\le\frac7{20},

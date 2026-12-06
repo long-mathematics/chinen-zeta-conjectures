@@ -120,11 +120,18 @@ Take the following differential symbols and covariants:
 \mathrm {IV}&Y(9X^2-Y^2)&y(x^2-y^2)&3&0.
 \end{array}
 \]
-In each case $m=d+e-s$. The polynomial $H=L(\partial_x,\partial_y)W$ is divisible by $y^m$. Covariance under the MacWilliams transform and the weight-divisibility rotation transfers this divisibility to every factor of $A$. In the binary cases the same transformations give the factor $x^m$. Thus $A^m\mid H$. The quotient has MacWilliams sign minus and residual degree $4+2\nu$, $12+8\nu$, or $3+2\nu$. The anti-invariant module is $C_h$ times the corresponding invariant ring, so this residual space is one-dimensional: it is spanned by $C_h\phi^\nu$, where
+In each case $m=d+e-s$, and $H=L(\partial_x,\partial_y)W$ is divisible by $y^m$. To make covariance explicit, let $b_{\rm wt}=2,4,2$ be the respective weight divisibilities, put $\zeta=e^{2\pi i/b_{\rm wt}}$ and $\tau=\operatorname{diag}(1,\zeta)$, and write $\xi=(X,Y)^{\mathsf T}$, $v=(x,y)^{\mathsf T}$. Direct substitution gives
+\[
+ L(\sigma_q^{\mathsf T}\xi)=L(\xi),\qquad A(\sigma_qv)=A(v),\qquad
+ L(\tau^{-\mathsf T}\xi)=\zeta^{-1}L(\xi),\qquad A(\tau v)=\zeta A(v).
+\]
+Since $\sigma_q^2=I$, $W^{\sigma_q}=-W$, and $W^\tau=W$, the chain rule gives $H^{\sigma_q}=-H$ and $H^\tau=\zeta^{-1}H$. The orbit of $y=0$ under these transformations contains every line defined by a factor of $A$, including $x=0$ in the binary cases. Hence $A^m\mid H$.
+
+Here $m\equiv-1\pmod{b_{\rm wt}}$, so $H/A^m$ has MacWilliams sign minus and is $\tau$-invariant. Its degree is $4+2\nu$, $12+8\nu$, or $3+2\nu$. The corresponding anti-invariant module is $C_h\mathbb C[\phi,C_h^2]$, where
 \[
  \phi=x^2+y^2,\quad x^8+14x^4y^4+y^8,\quad x^2+3y^2
 \]
-respectively. The coefficient arising from $A_dx^{n-d}y^d$ at the lowest $y$-weight is nonzero. Consequently
+respectively. The residual degree is $\deg C_h+\nu\deg\phi$, with $\nu\deg\phi<2\deg C_h$: the three maximum comparisons are $6<8$, $16<24$, and $4<6$. Thus no additional factor $C_h^2$ can occur, and this residual space is spanned by $C_h\phi^\nu$. The coefficient arising from $A_dx^{n-d}y^d$ at the lowest $y$-weight is nonzero. Consequently
 \[
  L(\partial_x,\partial_y)W\asym A^mC_h\phi^\nu.
 \]
@@ -290,11 +297,11 @@ IV&7&$(X-2)(X+2)$\\\bottomrule
 Every root of these polynomials is strictly in $(-2\sqrt q,2\sqrt q)$. The quartic at Type II degree twenty has $X^2=4\pm2\sqrt2$. At degree twenty-eight the largest possible absolute value is $1+\sqrt3<2\sqrt2$. Each root $X$ gives two zeros of $qT^2-XT+1$ of modulus $q^{-1/2}$. The removed factors have zeros on the same circle. These ten cases complete Theorem~\ref{main}.
 
 \section*{Exact algebra checks and provenance}
-The companion Python verifier constructs the signed extremal enumerators by triangular elimination in their anti-invariant modules and computes their zeta polynomials directly from \eqref{def}. It checks all ten initial polynomials, thirty full coefficient transforms ($k=1,2,3$ in every residue), and seven complete contour/Euler identities over $\mathbb Q(i)$ or $\mathbb Q(\sqrt{-3})$. These are checks on the algebra; the all-degree proof is the argument above. The elementary Euler and unit-circle insertion lemmas are adapted from the invariant-family manuscript \cite{long}, and are proved here in the precise forms needed. This research draft was developed with AI assistance under Christopher D. Long's direction and awaits independent review.
+The companion Python verifier constructs the signed extremal enumerators by triangular elimination in their anti-invariant modules and computes their zeta polynomials directly from \eqref{def}. It asserts all ten displayed initial trace polynomials and their full reciprocal reconstruction, and certifies their root intervals by exact Sturm counts. It also checks thirty full coefficient transforms ($k=1,2,3$ in every residue) and seven complete contour/Euler identities over $\mathbb Q(i)$ or $\mathbb Q(\sqrt{-3})$. These are checks on the algebra; the all-degree proof is the argument above. The elementary Euler and unit-circle insertion lemmas are adapted from the invariant-family manuscript \cite{long}, and are proved here in the precise forms needed. This research draft was developed with AI assistance under Christopher D. Long's direction and awaits independent review.
 
 \begin{thebibliography}{9}
 \bibitem{chinen05} K. Chinen, \emph{Zeta functions for formal weight enumerators and the extremal property}, Proc. Japan Acad. Ser. A Math. Sci. 81 (2005), 168--173. \href{https://doi.org/10.3792/pjaa.81.168}{doi:10.3792/pjaa.81.168}.
 \bibitem{chinen17} K. Chinen, \emph{On some families of divisible formal weight enumerators and their zeta functions}, \href{https://arxiv.org/abs/1709.03396}{arXiv:1709.03396} (2017).
-\bibitem{long} C. D. Long, \emph{Duursma's Riemann hypothesis for extremal weight enumerators in the four classical Gleason rings}, \href{https://hexagonmath.org/abs/2612.00495v1}{Hexagon 2612.00495v1} (2026). Source: \url{https://github.com/long-mathematics/duursma-extremal-enumerators}.
+\bibitem{long} C. D. Long, \emph{Duursma's Riemann hypothesis for extremal weight enumerators in the four classical Gleason rings}, \href{https://hexagonmath.org/2612.00495v1}{Hexagon 2612.00495v1} (2026). Source: \url{https://github.com/long-mathematics/duursma-extremal-enumerators}.
 \end{thebibliography}
 \end{document}

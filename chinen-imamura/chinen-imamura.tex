@@ -37,7 +37,8 @@ at most $n-d$, is characterized by
  =\frac{W(x,y)-x^n}{q-1}. \label{def}
 \end{equation}
 If $W$ is invariant under the MacWilliams transform with parameter $q$,
-then
+then its zeta polynomial satisfies the functional equation
+\cite[p.~59]{duursma}
 \begin{equation}
  P(T)=q^gT^{2g}P(1/(qT)),\qquad g=n/2+1-d. \label{fe}
 \end{equation}
@@ -201,6 +202,9 @@ even when $m=6$. All omitted interior terms are nonpositive, so
 \end{equation}
 Since $P_m(0)>0$, there is a zero in $(0,1/\sqrt2)$, and reciprocity
 gives its partner above $1/\sqrt2$.
+The coefficient sequence in Lemma \ref{negative} has exactly two sign
+changes. Descartes' rule therefore shows that these are the only positive
+real zeros and that both have multiplicity one.
 
 For completeness, $P_m(1)=1$. To see this directly, evaluate \eqref{def}
 at $x=y=1$ and use \eqref{fe}:
@@ -208,10 +212,7 @@ at $x=y=1$ and use \eqref{fe}:
  \frac{2^{2m-1}P_m(1/2)-P_m(1)}{2-1}
  =2^m-1,\qquad P_m(1/2)=2^{-(m-1)}P_m(1).
 \]
-Thus the outer zero lies below $1$. The coefficient sequence in
-Lemma \ref{negative} has exactly two sign changes. Descartes' rule
-therefore shows that these are the only positive real zeros and that
-both have multiplicity one.
+Since $P_m(1/\sqrt2)<0<P_m(1)$, the unique outer zero lies below $1$.
 
 \subsection{The four affirmative cases}
 For $m=2,3$ the exact polynomials are
@@ -235,12 +236,13 @@ Together with \eqref{center}, this proves Theorem \ref{classification}.
 \section{An independent moment proof of the sign lemma}
 There is a useful second derivation of Lemma \ref{negative}.
 Let $X$ have density proportional to $(1+x^2)^{-m}$ on $\RR$, and put
-$M_j=\EE(1+X)^j$. The beta integral gives
+$M_j=\EE(1+X)^j$ for $0\le j\le2m-2$. The beta integral gives
 \[
  \EE X^{2r}=
- \frac{(2r-1)!!(2m-2r-3)!!}{(2m-3)!!},
+ \frac{(2r-1)!!(2m-2r-3)!!}{(2m-3)!!}
+ \qquad(0\le r\le m-1),
 \]
-and the coefficient formula gives
+where $(-1)!!=1$. For $1\le j\le2m-2$, the coefficient formula gives
 \[
  \frac{a_j}{a_0}=(j+1)M_j-2jM_{j-1}.
 \]

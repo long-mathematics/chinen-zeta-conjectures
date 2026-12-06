@@ -220,8 +220,9 @@ Kyushu J. Math. 76 (2022), 441--450.
 \href{https://doi.org/10.2206/kyushujm.76.441}{doi:10.2206/kyushujm.76.441}.
 \bibitem{long} C. D. Long,
 \emph{Duursma's Riemann hypothesis for extremal weight enumerators in
-the four classical Gleason rings}, research manuscript (2026).
-\url{https://github.com/long-mathematics/duursma-extremal-enumerators}.
+the four classical Gleason rings},
+\href{https://hexagonmath.org/2612.00495v1}{Hexagon 2612.00495v1} (2026).
+Source: \url{https://github.com/long-mathematics/duursma-extremal-enumerators}.
 \bibitem{repo} C. D. Long,
 \emph{Chinen's zeta conjectures for weight enumerators}, repository
 at commit \texttt{a126cee}, examined December 5, 2026.
