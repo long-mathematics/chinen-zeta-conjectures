@@ -19,11 +19,11 @@
   },
   "kernels": {
     "pages": 6,
-    "references": 7,
+    "references": 9,
     "sha256": {
-      "main.tex": "83aa522cc14648c5333b42c2990c246e55e394753ae707e3cdd29e735f6a69f0",
-      "hexagon-source.zip": "afc1514978ba89ac1d6b28287a9a6258512d2b50e52e39f5fa629bd6a188da9c",
-      "main.pdf": "bc0962fc4eafdec59305e54c754bc5c22b6b66dcf7b359ddeadb37d1db55542f"
+      "main.tex": "a194756809544fd2cfb06ba1c7455700282c971d36781ed56f70aab240776fdb",
+      "hexagon-source.zip": "7c4ededf0826ef42fe49a0e33d6552242c6843b67d8077387a88502e209b16fc",
+      "main.pdf": "3e1093ac9bc26a4d81b405c643c52757bdda90837deb369394a38b67f9b50561"
     }
   },
   "exclusion": {
@@ -37,11 +37,11 @@
   },
   "dihedral": {
     "pages": 13,
-    "references": 13,
+    "references": 14,
     "sha256": {
-      "main.tex": "942b3697dcab38597213aabb2c46f6c179f014aec4b29448a255f030f2f68589",
-      "hexagon-source.zip": "fe334938c2942feff7710854da9d77a5516ca210de7c9d62e21c3d6e962eb458",
-      "main.pdf": "68ade2e1a19c79b4546e229a4db44f401446ad2f7ba7aa6bcbcedace79a913dc"
+      "main.tex": "6ef9c68d0703cc91c8029b4f447bfad8df2aaaef36adc0327712706c4a18363e",
+      "hexagon-source.zip": "d2db56f887de7be8d7f4e89f4c876eab8f1be7f9f463f77a4ca1ee82dc290434",
+      "main.pdf": "654666fcaa546b5971ffeb76172fd870f98d6aa8d2ace39ee9d201ce69c528e6"
     }
   },
   "quadratic": {

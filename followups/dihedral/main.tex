@@ -41,8 +41,8 @@ $q=6-2\sqrt5$ the leading estimate degenerates,
 and we use a beta-moment bound and an integration-by-parts certificate.
 Rigorous finite calculations complete both proofs. For arbitrary
 harmonic order we determine the sharp first weight, its coefficient
-sign and the unique extremal, and derive a degree-lowering identity
-and a Chebyshev determinant formula.
+sign and the unique extremal. We also derive a degree-lowering identity
+and prove a determinant recurrence attributed to Yamagishi.
 \end{abstract}
 {\small\noindent\textbf{Keywords.} Riemann hypothesis analogue, zeta polynomials, dihedral invariants, formal weight enumerators, real-rootedness, validated computation.\par}
 
@@ -63,7 +63,10 @@ Since $F^2+\ell^2aA^2=G^\ell$, the two modules
 describe the even and odd powers of $F$. If $q=\sec^2\theta$ for
 $\theta=j\pi/\ell\in(0,\pi/2)$, the reflection $\sigma_q$ sends
 $x+i\sqrt a\,y$ to $e^{i\theta}(x-i\sqrt a\,y)$, so its sign on
-$\cM_\epsilon$ is $(-1)^{j\epsilon}$.
+$\cM_\epsilon$ is $(-1)^{j\epsilon}$. When $\gcd(j,\ell)=1$,
+$F$ coincides with $\varphi_{\ell,q}$ in Kaneko and Yamagishi
+\cite[pp.~442--444, Proposition~2.1]{ky}. They derive this expression
+from the Dickson polynomial formulas of Yamagishi \cite{yama}.
 
 A normalized homogeneous polynomial has the form
 $W=x^n+\sum_{w=d}^n A_w x^{n-w}y^w$ with $A_d\ne0$.
@@ -155,8 +158,12 @@ sign, although its first coefficient is negative. The following
 specializations of $\cM_1$ address the weight questions of
 \cite[Problem~4.2]{odd}, \cite[remark after Example~4.3]{tokyo}
 and \cite[Problem~6.2(i)]{div}. Numbering for these three papers
-always refers to the cited preprints. We make no priority claim for
-individual bounds or transports.
+always refers to the cited preprints. At $q=4/3$, Chinen proved the
+invariant bound in all admissible degrees. For the negative sign he
+proved the bound for $n\equiv6\pmod{12}$ \cite[Theorem~4.2]{tokyo},
+a restriction he also records in \cite[\S4, p.~3]{kaken}.
+Theorem~\ref{sharp} covers all six admissible residue classes for
+that sign. We make no priority claim for individual bounds or transports.
 \[
 \begin{array}{cccl}
 \toprule
@@ -193,7 +200,10 @@ $n+4-2d$ is at most $n-d$. The new zeros are $(1\pm i\sqrt a)/q$.
 \end{proof}
 For $\ell=6$, $q=4/3$, $\epsilon=1$, this is the transport from
 $12k+6$ to $12k+4$ with factor $4T^2-6T+3$ suggested in
-\cite[remark after Example~4.7]{tokyo}.
+\cite[remark after Example~4.7]{tokyo}. Theorem~4.6 of that preprint
+gives the invariant case $12k\to12k-2$. Chinen later reported an RH
+equivalence between two extremal pseudo-invariant families at $q=4/3$
+\cite[\S4, p.~3]{kaken}, without giving the degrees or multiplier there.
 
 \section{At most one exceptional pair}\label{reduction}
 Henceforth $\theta=\pi/\ell$, $\ell\in\{5,6\}$, $\epsilon=1$, and
@@ -756,11 +766,13 @@ and the last program completes its negative endpoint.
 
 \appendix
 \section{A harmonic proof of the binomial determinant}\label{det}
-Chinen \cite[Conjecture~6.1]{div} attributes the recurrence below to
-Masakazu Yamagishi, whose subsequent paper \cite{yama} relates the
-existence of formal weight enumerators to Chebyshev polynomials.
-We include a direct derivation for the specific matrix normalization
-in \cite{div}, without claiming priority for the identity.
+Chinen \cite[Conjecture~6.1 and acknowledgment, p.~16]{div}
+credits Masakazu Yamagishi with the conjectured recurrence for $n\ge2$.
+Yamagishi \cite{yama} relates existence to Chebyshev polynomials.
+An existence criterion alone does not specify the multiplicities or
+the constant factor of the determinant. We give a direct derivation
+for the matrix of \cite[Corollary~2.2, (2.5)]{div}, including the
+initial step $n=1$, without claiming priority for the identity.
 Let $T_s$ be the Chebyshev polynomial of the first kind and put
 \[
  D_n(q)=\det_{0\le\nu,i\le n}
@@ -886,5 +898,11 @@ I. Duursma, \emph{A Riemann hypothesis analogue for self-dual codes},
 in \emph{Codes and Association Schemes}, DIMACS Ser. Discrete Math.
 Theoret. Comput. Sci. \textbf{56}, Amer. Math. Soc., 2001, 115--124.
 \href{https://doi.org/10.1090/dimacs/056/09}{doi:10.1090/dimacs/056/09}.
+
+\bibitem{kaken}
+K. Chinen, \emph{Research of arithmetical structures of codes, invariant
+polynomials and cryptography using zeta functions}, JSPS KAKENHI
+project 20K03524, \href{https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-20K03524/20K03524seika.pdf}{final research report}
+(in Japanese), 20 May 2024, \S4, PDF p.~3.
 \end{thebibliography}
 \end{document}

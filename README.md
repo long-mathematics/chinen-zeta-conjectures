@@ -48,8 +48,8 @@ The [source-by-source inventory](research/further-conjectures/literature-status.
 | C19 | Resolved | No negative-sector RH member at $8+4\sqrt3$. | [Existence](followups/exclusion/main.pdf) |
 | C20 | **Partial** | Large conjugates excluded in the negative sectors. The small sides C25–C27 remain open. | [Comparison](research/further-conjectures/remaining-open-questions.md) |
 | C21 | Resolved | Invariant extremal RH at $4/3$. | [First paper](paper/main.pdf) |
-| C22 | Resolved | Sharp anti-invariant first-weight bound at $4/3$. | [Dihedral](followups/dihedral/main.pdf) |
-| C23 | Resolved | Anti-invariant degree transport from $12k+6$ to $12k+4$ for $k\ge1$. | [Dihedral](followups/dihedral/main.pdf) |
+| C22 | Resolved | Sharp anti-invariant first-weight bound at $4/3$ in all six even residue classes. Chinen proved the class $6$ modulo $12$. | [Dihedral](followups/dihedral/main.pdf) |
+| C23 | Resolved | Anti-invariant transport from $12k+6$ to $12k+4$ for $k\ge1$. Chinen reported a related RH equivalence. Priority for the exact formula remains open. | [Dihedral](followups/dihedral/main.pdf) |
 | C24 | Resolved | Anti-invariant extremal RH at $4/3$. | [Dihedral](followups/dihedral/main.pdf) |
 | C25 | **Partial** | At $4-2\sqrt2$, at most four exceptions for $k\ge3$. | [Bounds](research/further-conjectures/small-parameter-rh-attempts.md) |
 | C26 | **Partial** | At $2-2/\sqrt5$, at most six exceptions for $k\ge4$. | [Bounds](research/further-conjectures/small-parameter-rh-attempts.md) |

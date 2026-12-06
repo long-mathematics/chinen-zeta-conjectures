@@ -12,7 +12,7 @@ Christopher D. Long
 
 ## Abstract
 
-We prove Duursma's analogue of the Riemann hypothesis for every extremal MacWilliams anti-invariant in the dihedral families of orders six and five at $q=4/3$ and $q=6-2\sqrt5$, respectively. All zeta zeros lie on $|T|=q^{-1/2}$, as suggested by Chinen's numerical observations. An inverse-binomial transform leaves at most one real reciprocal pair to exclude. Endpoint derivatives rule out this pair. At $q=6-2\sqrt5$ the leading estimate degenerates, and we use a beta-moment bound and an integration-by-parts certificate. Rigorous finite calculations complete both proofs. For arbitrary harmonic order we determine the sharp first weight, its coefficient sign and the unique extremal, and derive a degree-lowering identity and a Chebyshev determinant formula.
+We prove Duursma's analogue of the Riemann hypothesis for every extremal MacWilliams anti-invariant in the dihedral families of orders six and five at $q=4/3$ and $q=6-2\sqrt5$, respectively. All zeta zeros lie on $|T|=q^{-1/2}$, as suggested by Chinen's numerical observations. An inverse-binomial transform leaves at most one real reciprocal pair to exclude. Endpoint derivatives rule out this pair. At $q=6-2\sqrt5$ the leading estimate degenerates, and we use a beta-moment bound and an integration-by-parts certificate. Rigorous finite calculations complete both proofs. For arbitrary harmonic order we determine the sharp first weight, its coefficient sign and the unique extremal. We also derive a degree-lowering identity and prove a determinant recurrence attributed to Yamagishi.
 
 ## Suggested classification
 
