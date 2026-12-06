@@ -29,8 +29,11 @@ they await independent external review.
 The [pre-submission review](audit/submission-readiness.md) records the proof
 checks and corrections made before consolidation. The unified paper now
 includes the checked citations, shared preliminaries, complete proofs, and
-reproducibility appendices. The package is prepared for Hexagon; no deposit has
-been made.
+reproducibility appendices. Hexagon received the paper as **hexagon:2612.00543**
+on December 5, 2026, at 10:17 PM EST (December 6, 03:17 UTC). At receipt, the
+submission was queued for processing; moderator approval and publication had
+not yet been confirmed. See the [submission record](paper/submission-metadata.md)
+for the license, disclosures, and receipt details.
 
 ## Status of the conjectures
 

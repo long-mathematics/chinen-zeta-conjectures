@@ -15,7 +15,7 @@
   "isolated_pdf_text_and_bookmarks_match": true,
   "compiler_warnings": 0,
   "full_q43_range_repeated_during_final_assembly": false,
-  "hexagon_submission_performed": false,
+  "hexagon_submission_performed": true,
   "files": [
     {
       "path": "paper/main.tex",
@@ -38,14 +38,14 @@
     {
       "path": "paper/submission-metadata.md",
       "role": "submission_metadata",
-      "bytes": 2324,
-      "sha256": "ea08cac5afad784f1b9152f3f7c6b14a1f6a1b45cc7e9042602f0d66ef9e61d8"
+      "bytes": 5287,
+      "sha256": "dbc5e2fe9ee3b4f86e63b17c8b60875e25e8597f2c5cd4f30a4ede668d77762b"
     },
     {
       "path": "paper/final-audit.md",
       "role": "final_audit",
-      "bytes": 11943,
-      "sha256": "dc72576e81b9f317e755fbdfdba2c56751c11b97f3deb093429584d6dfa30b67"
+      "bytes": 13353,
+      "sha256": "e91e70e2abe3c5b4a16e59f7e2c405f64aa0c699da556667379ee6c0f296c15c"
     },
     {
       "path": "paper/reference-audit.md",
@@ -74,8 +74,8 @@
     {
       "path": "paper/README.md",
       "role": "package_guide",
-      "bytes": 4115,
-      "sha256": "4e2524f66e7d0cc5d3d44cc9ef526c451feebddb8f532f1a965de30d6ec3892a"
+      "bytes": 5014,
+      "sha256": "2cfd224c60966bf44ab5d2c51d00cd5fbbd617f6ecd9d188ad361a7837007c4e"
     },
     {
       "path": "paper/frontmatter.tex",
@@ -107,5 +107,35 @@
       "bytes": 14157,
       "sha256": "6442a4deb62fa13f1944745646ab3e47858c444fd227844aa537bf56c269beac"
     }
-  ]
+  ],
+  "hexagon_submission": {
+    "identifier": "hexagon:2612.00543",
+    "received_time_utc": "2026-12-06T03:17Z",
+    "received_time_local": "2026-12-05T22:17-05:00",
+    "local_timezone": "America/New_York",
+    "received_time_precision": "minute",
+    "status_at_receipt": "Submitted \u2014 processing",
+    "processing_status_at_receipt": "Queued",
+    "moderator_approval_confirmed_at_receipt": false,
+    "publication_confirmed_at_receipt": false,
+    "license": "CC-BY-4.0",
+    "text_provenance": "Primarily AI-generated",
+    "human_understanding": "None of this contribution has been checked and understood by any human.",
+    "receipt_source_package_sha256": "d9d7b5b7baa383b6c4c0e05cc8fc7131e2899acf865c492efa974fda304f0146",
+    "uploaded_source_zip_sha256": "1ed5d6a240a89491c688bb59e8ee14e44fa4daabc0e1e7a524bb31b9bfade64b",
+    "submitted_artifact_revision": "8bf50547ab9a3c6c04ed61fd04965fbdd7f02a14",
+    "private_preview": {
+      "compilation_succeeded": true,
+      "toolchain": "TeX Live 2025, final revision 78234",
+      "pdf_pages": 23,
+      "pdf_sha256": "865533f5d0087f3a14795ec1de539a19737d8e9a92c916815dfcf9832dfb5c77",
+      "bookmark_tree_matches_local_pdf": true,
+      "normalized_manuscript_content_matches_local_pdf": true,
+      "visual_checks": [
+        "rendered catalog abstract",
+        "first PDF page",
+        "last PDF page"
+      ]
+    }
+  }
 }

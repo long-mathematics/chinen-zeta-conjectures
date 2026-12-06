@@ -221,5 +221,29 @@ are prepared. The package follows
 [Hexagon's published source-upload guidance](https://hexagonmath.org/about):
 verification code is linked at an immutable external revision.
 
-No Hexagon deposit has been made. The contributor's ORCID and distribution
-license are selected in the deposit form.
+### Submission update: December 5, 2026, 10:17 PM EST
+
+Hexagon confirmed receipt of the paper as **hexagon:2612.00543**, with received
+time December 6, 2026, 03:17 UTC (the receipt displays minute precision).
+Its status at receipt was **Submitted — processing**, queued for processing.
+This confirms submission; moderator approval and publication had not yet been
+confirmed.
+
+The contributor explicitly approved the three intellectual-responsibility
+declarations, CC BY 4.0, and Hexagon's submission terms. The submitted human
+understanding declaration is **None of this contribution has been checked and
+understood by any human.** The text is declared **Primarily AI-generated**.
+
+Before submission, Hexagon compiled the source successfully with its TeX Live
+2025 toolchain. The private preview has 23 pages and the same bookmark tree as
+the audited local PDF. Its extracted content matches after normalization of
+font ligatures, whitespace, page numbers, and line-wrap hyphenation. The
+rendered catalog abstract and first and last preview pages were inspected.
+These checks do not constitute human mathematical review, and the unchanged
+full finite-range certificate was not rerun.
+
+The received source-package SHA-256 and original uploaded ZIP SHA-256 are
+recorded separately in [submission-metadata.md](submission-metadata.md) and
+[artifact-manifest.json](artifact-manifest.json). The TeX, local PDF, upload
+archive, proof sources, verification programs, and archived runs are unchanged
+by this submission-status update.

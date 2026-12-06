@@ -73,6 +73,21 @@ for review. Verification code and records are linked from the paper at the
 immutable revision above, in accordance with
 [Hexagon's source-upload guidance](https://hexagonmath.org/about).
 
-The package has been prepared for deposit. It has not been submitted to Hexagon.
-The contributor's ORCID and distribution license are completed in the deposit
-form. AI assistance is acknowledged in the manuscript.
+Hexagon received the paper as **hexagon:2612.00543** on December 5, 2026, at
+10:17 PM EST (December 6, 03:17 UTC). The receipt confirmed a completed
+submission, queued for processing. Moderator approval and publication had not
+yet been confirmed.
+
+The submission uses **CC BY 4.0**, names **Christopher D. Long** as contributor,
+and declares **Primarily AI-generated** text and **None of this contribution
+has been checked and understood by any human.** The contributor explicitly
+approved the intellectual-responsibility declarations, license, and submission
+terms. Full submitted metadata and the distinct receipt and upload hashes are
+recorded in [submission-metadata.md](submission-metadata.md).
+
+Hexagon's private preview compiled successfully to 23 pages. Its bookmark tree
+matched the local PDF, and the extracted manuscript content matched after
+normalizing font ligatures, whitespace, page numbers, and line-wrap hyphenation.
+The rendered catalog abstract and the first and last preview pages were also
+inspected. The original manuscript, local review PDF, and uploaded ZIP retain
+their recorded hashes.
