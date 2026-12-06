@@ -1,0 +1,6 @@
+Harmonic-generator identities checked symbolically in a.
+Defining zeta identity, degree, normalization, and positive functional equation: 41 homogeneous basis elements, n=2,...,25.
+Independent Newton sums: 290 odd-moment identities, including 17 odd-degree final moments k=n-2.
+Differential zeta transport: 6 exact steps, both parities and initial first weights four and six.
+Quadratic exception, degree-four obstruction, sharp threshold, and all-degree induction comparisons checked exactly.
+PASS: every exact check succeeded. The universal theorem is proved in the accompanying note; no finite computation substitutes for it.

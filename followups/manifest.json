@@ -1,0 +1,56 @@
+{
+  "divisible-three": {
+    "pages": 8,
+    "references": 8,
+    "sha256": {
+      "main.tex": "7bb6e5d53195f38369684be8220439c9df0e0b54b2d947a237bb4462b5d3911d",
+      "hexagon-source.zip": "b962bd4b7f979b5e5ca5c696efa868222d957ff2994981e33acf6375c2636614",
+      "main.pdf": "c1e5720f43280e2f1f09023cea9b262db9fe389881bcdfed2c8c028ba30f0a84"
+    }
+  },
+  "hamming": {
+    "pages": 3,
+    "references": 4,
+    "sha256": {
+      "main.tex": "3aba6c31821a34f18fa03372e958b48a109d388843e99ea0aa8ab2e1c16a6406",
+      "hexagon-source.zip": "a1dfc21db3aa9d0c6023966cc7c03e9f67897fc1c6d11d9868455f7c4d7c82ea",
+      "main.pdf": "31e11d8af706866cbd5e7b3a95ddc1adc6259441f5c5f5a7aa45aa6e5be05fcf"
+    }
+  },
+  "kernels": {
+    "pages": 5,
+    "references": 6,
+    "sha256": {
+      "main.tex": "103b49e5fc7f5844fbe9d9eb463f3d931dc043045508298c6a0b193c65ab1e3c",
+      "hexagon-source.zip": "33045c247ae63101dbb163e12c7b334d27bbce5f8b962a6a74a902d8650f4bbf",
+      "main.pdf": "78c8c1642e3b950f06134c313bf271969c859931fd3ff9de8fbcb39aad28c3a7"
+    }
+  },
+  "exclusion": {
+    "pages": 9,
+    "references": 7,
+    "sha256": {
+      "main.tex": "3360f2de0e460859b598d11be37cd7f557dc9e39aedfa178b9e31fd99f174947",
+      "hexagon-source.zip": "b67f56ca03bc67878cfa40edecab321b13abe44b685721a451e44fa94c2de1ce",
+      "main.pdf": "169b21fd24af82f505dd269416cf41f5ceb2fe17c1309665156b717399d9623b"
+    }
+  },
+  "dihedral": {
+    "pages": 13,
+    "references": 12,
+    "sha256": {
+      "main.tex": "abf145cc715f881a2c525fa20b615e78cbe55a282c33b67d4d2675c2fd17f71f",
+      "hexagon-source.zip": "01e866c422927b7c502b305e7080c21a01d6c88fa4f34a8b39272805c707af8f",
+      "main.pdf": "212b8c9e30e3c5b466ccb674d20a5c8e4f9ea350500a474d8ef6e44a5f61bce7"
+    }
+  },
+  "quadratic": {
+    "pages": 11,
+    "references": 9,
+    "sha256": {
+      "main.tex": "d206e7dc58adc4c9869b958103d8898691c8f669516ab641db272743872a2beb",
+      "hexagon-source.zip": "34778441935facb2d92d219f4a3762ed394560a5ded0343f5235df0885309491",
+      "main.pdf": "05c58c81dd3d3eb4fe676346bc46c8346761aae4f5d4afd4fb3cdaa42d05fb9c"
+    }
+  }
+}

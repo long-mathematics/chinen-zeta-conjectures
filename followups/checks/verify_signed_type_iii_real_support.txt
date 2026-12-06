@@ -1,0 +1,5 @@
+PASS: exact paired-kernel substitutions and monotone-ratio identities
+PASS: symbolic beta-integral residual and reflection symmetry
+PASS: every rational positive/negative-region estimate
+PASS: c_plus - c_minus = 357084229/718761099264 > 0
+Scope: all-degree real-zero exclusion; the nonreal quartet remains open.

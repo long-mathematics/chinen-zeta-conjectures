@@ -1,0 +1,346 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Christopher D. Long},pdftitle={Critical-circle zeros for kernel powers and dihedral products}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\D}{\mathcal D}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\prop}{\mathrel{\propto}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\title{Critical-circle zeros for kernel powers and dihedral products}
+\author{Christopher D. Long}
+\date{December 6, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove Chinen's reduced-zeta conjecture for three families of
+kernel powers and prove both of his product observations with unrestricted
+exponents. The binary products belong to a larger family associated
+with harmonic forms of any order and any allowed angle. Its proof uses
+a Mellin polynomial whose zeros are simple, negative and separated by
+more than one. This spacing converts an arbitrary number of product
+factors into real-root-preserving Euler operators.
+\end{abstract}
+
+\section{The polynomial and the assertions}
+Chinen \cite[pp.~236--238]{chinen} adapted the theory of code zeta
+functions \cite{du} to forms with zero coefficient of $x^n$.
+For a homogeneous polynomial $W$ of degree $n$ with exact $y$-order
+$m\ge2$ and a real parameter $q>1$, define $P_{W,q}$ of degree at most
+$n-m$ by
+\[
+ [T^{n-m}]\frac{P_{W,q}(T)}{(1-T)(1-qT)}
+       (xT+y(1-T))^n=\frac{W(x,y)}{q-1}.
+\]
+Our circle statement concerns the \emph{reduced} polynomial
+\[
+ Z_W(T)=(q-1)\frac{P_{W,q}(T)}{(1-T)(1-qT)}.
+\]
+The two removed factors would otherwise give zeros away from the
+critical circle. The definition extends the integer parameter in
+\cite{chinen} to real $q>1$ for the forms used here.
+
+\begin{theorem}\label{main}
+For integers $m\ge2$ and $v,w\ge0$, all zeros of $Z_W$ lie on
+$|T|=q^{-1/2}$ for each of the following choices.
+\begin{align*}
+ q=2:\quad & W=\{xy(x^2-y^2)\}^m(x^2+y^2)^v(x^8+14x^4y^4+y^8)^w,\\
+ q=3:\quad & W=\{y(x^3-y^3)\}^m,\\
+ q>1:\quad & W=\{y(x-y)\}^m(x^2+(q-1)y^2)^v.
+\end{align*}
+\end{theorem}
+
+The binary cases $(v,w)=(0,0),(m,0)$ give the two powers in
+Conjecture 3.3 of \cite{chinen}, since
+$xy(x^4-y^4)=xy(x^2-y^2)(x^2+y^2)$. The ternary case gives its
+third power. The first and last lines are the product observations on
+p.~238 of that paper. Chinen had already proved the constant case
+$v=0$ of the last line and the separate family $\{y(x^2-y^2)\}^m$
+at $q=4$.
+
+For all the forms below, write $W(1+t,t)=t^m f_0(t)$,
+$N=n-2m$, $\deg f_0=N$. Define
+\begin{equation}\label{transform}
+ \mathcal Z_W(T)=\sum_{b=0}^N
+ \frac{[t^b]f_0(t)}{\binom n{m+b}}T^b,\qquad
+ \D_{m,N} f(z)=\sum_{b=0}^N (m+b)!(m+N-b)![z^b]f(z)\,z^b .
+\end{equation}
+In the last expression $[z^b]f(z)$ denotes a scalar coefficient.
+For $m\ge2$ we have $\mathcal Z_W=Z_W$. Indeed, substitution gives
+$[T^{n-m}]\mathcal Z_W(T)(t+T)^n=W(1+t,t)$ term by term.
+Homogeneity recovers the two-variable identity and
+$N+2\le n-m$ gives the degree bound. The same substitution proves
+uniqueness by triangular coefficient comparison. Thus, with
+$s=\sqrt q$ and $f(z)=f_0(z/s)$,
+\begin{equation}\label{scale}
+ n!\mathcal Z_W(z/s)=\D_{m,N}f(z).
+\end{equation}
+We also use \eqref{transform} for $m=0,1$ purely as a coefficient map.
+
+\section{The harmonic product theorem}
+Fix integers $\ell\ge3$, $1\le j<\ell/2$, and put
+$\theta=j\pi/\ell$, $a=\tan^2\theta$, $q=1+a$. Write
+\[
+ X_\pm=x\pm\ii\sqrt a\,y,\qquad
+ G=X_+X_-,\qquad F=\tfrac12(X_+^\ell+X_-^\ell),\qquad
+ A=\frac{X_+^\ell-X_-^\ell}{2\ii\ell\sqrt a}.
+\]
+Then $F^2+\ell^2aA^2=G^\ell$. For $0\le c\le1$ set
+$K_c=(1-c)G^\ell+cF^2$.
+
+\begin{theorem}\label{harmonic}
+For nonnegative integers $m,h,v,w$ and $c_i\in[0,1]$, let
+\[
+ W=A^m F^h G^v\prod_{i=1}^w K_{c_i},\qquad
+ n=\ell(m+h+2w)+2v.
+\]
+Then $\mathcal Z_W$ has degree $n-2m$ and all its zeros have modulus
+$q^{-1/2}$. No coprimality condition on $j,\ell$ is required.
+\end{theorem}
+For $(\ell,j)=(4,1)$ we have $A=xy(x^2-y^2)$,
+$G=x^2+y^2$ and $K_{1/4}=x^8+14x^4y^4+y^8$. Thus the theorem
+contains the full binary product in Theorem~\ref{main}.
+It is important that the hypotheses describe products. Bounds on
+individual summands in a linear combination give no such conclusion
+for the sum.
+
+The coefficient method is motivated by Duursma's work \cite{ultra}.
+We give the circle and Euler arguments from \cite[Sections 2--4]{gleason}
+and \cite[Section 3]{first} in the forms needed here. The main additional
+step is to control the Euler shifts for products of unbounded degree.
+
+\section{Two elementary preservation arguments}
+A polynomial $f$ of degree $N$ is self-inversive if
+$z^N\overline{f(1/\bar z)}$ is a constant of modulus one times $f(z)$.
+\begin{lemma}\label{insert}
+Let $m\ge0$ and $f$ be self-inversive with nonzero constant term.
+If $\D_{m,N} f$ has $r$ unit-circle roots counted with multiplicity,
+then $\D_{m,N+1}((1+cz)f)$ has at least $r+1$ for $|c|=1$.
+\end{lemma}
+\begin{proof}
+Put $R=\D_{m,N}f$ and $E_z=z\,d/dz$. By coefficient comparison the
+new polynomial is
+\[
+ (m+N+1-E_z)R+cz(m+1+E_z)R.
+\]
+The weights are symmetric, so $R(e^{2\ii t})=\kappa e^{\ii Nt}H(t)$
+with $H$ real for a constant phase $\kappa$. Writing
+$c=e^{-2\ii\alpha}$, the displayed expression up to a nonvanishing
+factor becomes
+\[
+ b\cos(t-\alpha)H(t)+\sin(t-\alpha)H'(t)
+ =\frac{(\sin^b(t-\alpha)H(t))'}{\sin^{b-1}(t-\alpha)},
+ \qquad b=2m+N+2 .
+\]
+On $(\alpha,\alpha+\pi)$ the differentiated function vanishes at both
+endpoints before differentiation. Rolle's theorem gives a zero in
+each intervening gap, and each interior zero of multiplicity $u$
+contributes another $u-1$. At the common circle point represented by
+the endpoints an order $u$ of $H$ is preserved, since the leading
+coefficient is multiplied, up to sign, by $b+u$. This gives the count.
+\end{proof}
+
+Starting with $1$ and inserting factors shows that $\D_{m,N}$ preserves
+full circle support. For the ternary and last lines of
+Theorem~\ref{main}, $f$ in \eqref{scale} is respectively
+$(1+\sqrt3 z+z^2)^m$ and $(1+2z/\sqrt q+z^2)^v$, proving both
+claims. For $v=0$ the latter gives $1/\binom{2m}m$ after normalization.
+
+\begin{lemma}\label{Euler}
+Let $D$ be a quadratic positive on $\R$ with nonreal roots.
+Suppose $p/D^b$ is real, in lowest terms, $b\ge1$, and has decay order
+$\delta=2b-\deg p>0$. For $0<t\le\delta$, applying $E+t$,
+$E=x\,d/dx$, cannot increase the number of nonreal numerator roots,
+counting multiplicity. Both poles increase in order by one.
+For $t<\delta$ the decay order stays $\delta$.
+\end{lemma}
+\begin{proof}
+Over $D^{b+1}$ the numerator is $(xp'+tp)D-bxpD'$. Its value
+at a root $\xi$ of $D$ is $-b\xi p(\xi)D'(\xi)\ne0$.
+For $t<\delta$ its degree is $\deg p+2$ with leading coefficient
+$(t-\delta)\operatorname{lc}(D)\operatorname{lc}(p)$.
+On either half-line $|x|^tp/D^b$ tends to zero at both ends and has
+derivative $|x|^t(E+t)(p/D^b)/x$. Each half-line gains at least
+one real root by Rolle's theorem, including retained multiplicities
+and the two outer gaps. At zero the order is unchanged. Hence the
+nonreal count cannot grow. For $t=\delta$ pass to a coefficientwise
+limit from below. Each nonreal root of the nonzero limit is captured
+with its multiplicity in a small disk off the real axis by Rouch\'e's
+theorem, even if the degree drops.
+\end{proof}
+
+\section{Spacing of the Mellin zeros}
+Use rising factorials $(y)_k=y(y+1)\cdots(y+k-1)$ with $(y)_0=1$.
+\begin{lemma}\label{spacing}
+Let $m\ge0$ be integral and
+$B(t)=\sum_{i=0}^d b_it^i=b_0\prod_{i=1}^d(1+\alpha_i t)$,
+where $b_0,\alpha_i>0$. Set
+\[
+ M_B(y)=\sum_{i=0}^d b_i(y)_i(y+m+1+i)_{d-i}.
+\]
+Its $d$ roots are simple, lie in $(-m-d,0)$ and have consecutive
+spacings greater than one.
+\end{lemma}
+\begin{proof}
+Adjoining a factor $1+\alpha t$ gives
+\[
+ Q(y)=(y+m+d+1)M_B(y)+\alpha yM_B(y+1).
+\]
+For $d=0$ this gives the single root $-(m+1)/(1+\alpha)$.
+Suppose the old roots are $r_1<\cdots<r_d$ as claimed and set $L=m+d$.
+The signs of $Q$ at the two ends of each interval are as follows.
+\[
+\begin{array}{c|cc}
+ \text{interval}&\text{left}&\text{right}\\ \hline
+ (-L-1,r_1-1)&(-1)^{d+1}&(-1)^d\\
+ (r_i,r_{i+1}-1),\quad 1\le i<d&(-1)^{d-i+1}&(-1)^{d-i}\\
+ (r_d,0)&-&+
+\end{array}
+\]
+Indeed one summand vanishes at each endpoint and the signs of the
+other follow from the old spacing and positive leading coefficient.
+These $d+1$ intervals exhaust the degree, and successive intervals
+are separated by a gap of length one. The new roots lie strictly inside.
+\end{proof}
+
+\section{Proof of the harmonic product theorem}
+The zeros of $A$ along $y=0$ and $x=y$ are simple by the distinct
+linear factors of $X_+^\ell-X_-^\ell$ and $\ell\theta=j\pi$.
+The other factors are nonzero at $(1,0)$ and $(1,1)$, since there
+$F^2=G^\ell\ne0$. Thus $f_0$ has exact degree $N=n-2m$ and nonzero
+constant term. Absorb factors with $c_i=0$ into $G^v$ and use the
+resulting $w,v$. Write $d=h+2w$, $\eta=e^{\ii\theta}$ and
+\[
+ L_\pm(r)=1+\eta^{\pm1}r,\qquad u=L_+(r)/L_-(r).
+\]
+At $(1+r/s,r/s)$ the two $X_\pm$ equal $L_\pm$. Consequently
+\begin{align*}
+ r^mf(r)&\prop L_-(r)^n H(u),\qquad
+ H(u)=u^v(1-u^\ell)^m B(u^\ell),\\
+ B(t)&=(1+t)^h\prod_{i=1}^w
+ \left(\frac{c_i}{4}+\left(1-\frac{c_i}{2}\right)t+
+ \frac{c_i}{4}t^2\right).
+\end{align*}
+Here and below $\prop$ allows a nonzero scalar independent of the
+variable. The quadratic factors become $1+(4/c_i-2)t+t^2$ on
+normalization. They have negative real roots, possibly repeated.
+Thus Lemma~\ref{spacing} applies.
+
+\subsection{Changing the circle into a line}
+Set $R=\D_{m,N}f$ and $K=n-m+1$. Integrating each monomial by
+the beta formula and putting $t=r/(z+r)$ gives for $z>0$
+\begin{equation}\label{beta}
+ \frac{R(z)}{(n+1)!}=\int_0^1 t^m(1-t)^{m+N}
+ f\left(\frac{zt}{1-t}\right)dt
+ =z^K\int_0^\infty\frac{r^mf(r)}{(r+z)^{n+2}}\,dr.
+\end{equation}
+With $x=(\eta-z)/(1-\eta z)$ put
+\[
+ S(x)=\int_1^{\eta^2}\frac{H(u)}{(1-\bar\eta xu)^{n+2}}\,du,
+ \qquad D(x)=1-2\cos\theta\,x+x^2.
+\]
+In fact $du/dr=(\eta-\bar\eta)/L_-^2$ and
+$(r+z)/L_-=-(1-\eta z)(1-\bar\eta xu)/(\eta-\bar\eta)$.
+Thus \eqref{beta} gives
+$R(z)\prop z^K(1-\eta z)^{-n-2}S(x)$.
+The differential has a rational primitive, since
+$\deg H=v+\ell(m+d)\le n$ precludes a simple-pole term.
+We may therefore deform paths avoiding the pole and continue the
+identity rationally. Inverting the fractional linear substitution yields
+\begin{equation}\label{projective}
+ D(x)^K S(x)\prop(1-\eta x)^N
+ R\left(\frac{\eta-x}{1-\eta x}\right).
+\end{equation}
+The two roots of $D$ correspond to $z=0,\infty$ and give nonzero
+values on the right by the end coefficients of $R$. The real
+projective line maps onto the unit circle. It suffices to show that
+all finite zeros of $S$ are real.
+
+\subsection{Factoring the integral into Euler operators}
+For $|x|<1$ integrate radially from $1$ to $0$ to $\eta^2$.
+Since $\eta^{2\ell}=1$, the coefficient of $x^b$, apart from a
+common nonzero factor, is
+\[
+ \sin((v+b+1)\theta)\binom{n+1+b}{b}
+ \int_0^1 t^{v+b}(1-t^\ell)^m B(t^\ell)\,dt.
+\]
+Indeed the phase difference is
+$\bar\eta^b(\eta^{2(v+b+1)}-1)=2\ii\eta^{v+1}\sin((v+b+1)\theta)$.
+Putting $y=(v+b+1)/\ell$, the integral equals
+\[
+ \frac{m!}{\ell}\sum_{i=0}^d\frac{b_i}{(y+i)_{m+1}}
+ =\frac{m!}{\ell}\frac{M_B(y)}{(y)_{m+d+1}} .
+\]
+The denominator cancels precisely the factors $b+t$ in the binomial
+product indexed by $t\in\mathcal A=\{v+1+\ell i:0\le i\le m+d\}$.
+The last such index is $n+1-v$. Write $J=\{1,\ldots,n+1\}\setminus
+\mathcal A$. Comparing coefficients now gives
+\begin{align}
+ S(x)&\prop M_B\left(\frac{E+v+1}{\ell}\right)
+        \prod_{t\in J}(E+t)\,s_v(x), \label{ops}\\
+ s_v(x)&=\sum_{b\ge0}\sin((v+b+1)\theta)x^b
+ =\frac{\sin((v+1)\theta)-x\sin(v\theta)}{D(x)}.\notag
+\end{align}
+
+The numerator of $s_v$ is real linear or a nonzero constant.
+At infinity $s_v(x)=\sum_{b\ge1}\sin((b-v-1)\theta)x^{-b}$.
+Apply the integer factors in increasing order. Before applying $E+t$,
+all coefficients with $1\le b<t$ have vanished. Either $b\in J$
+and $E+b$ killed the term, or $b\in\mathcal A$ and the sine was zero.
+Thus each shift is at most the current decay order. Lemma~\ref{Euler}
+keeps the numerator real-rooted and both poles present.
+
+After these factors the decay order is at least $n+2$ by the same
+argument. Each zero $\rho$ of $M_B$ gives one further shift
+$v+1-\ell\rho$ strictly between $v+1$ and $n+1-v$ by
+Lemma~\ref{spacing}. These shifts all preserve the decay order and
+real-rootedness. If $d=0$ no such shifts are needed. Thus
+\eqref{ops} has only real finite zeros, proving Theorem~\ref{harmonic}
+by \eqref{projective} and completing Theorem~\ref{main}.
+
+\paragraph{Checks.}
+In \path{research/further-conjectures} of \cite{code},
+\path{verify_kernel_powers.py} with option \texttt{--extended}
+checks the original coefficient identities, Sturm counts, Mellin
+recurrence and shifts. The program \path{verify_dihedral_kernel_products.py}
+tests further embeddings, mixed factors and both degree parities.
+The proofs above do not require a finite cutoff.
+\paragraph{AI assistance.}
+Under the direction of Christopher D. Long, OpenAI ChatGPT and Codex
+assisted in developing the arguments, writing the manuscript and verification
+programs, and checking the mathematics, computations and references.
+
+\begin{thebibliography}{99}
+\bibitem{chinen}
+K. Chinen, \emph{Zeta functions of formal weight enumerators and their
+Riemann hypothesis} (in Japanese, title translated),
+\href{https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1476-30.pdf}{RIMS K\^oky\^uroku \textbf{1476}} (2006), 233--239.
+\bibitem{du}
+I. Duursma, \emph{From weight enumerators to zeta functions},
+Discrete Appl. Math. \textbf{111} (2001), 55--73.
+\href{https://doi.org/10.1016/S0166-218X(00)00344-9}{doi:10.1016/S0166-218X(00)00344-9}.
+\bibitem{ultra}
+I. Duursma, \emph{Extremal weight enumerators and ultraspherical polynomials},
+Discrete Math. \textbf{268} (2003), 103--127.
+\href{https://doi.org/10.1016/S0012-365X(02)00683-0}{doi:10.1016/S0012-365X(02)00683-0}.
+\bibitem{gleason}
+C. D. Long, \emph{Duursma's Riemann hypothesis for extremal weight
+enumerators in the four classical Gleason rings},
+\href{https://hexagonmath.org/2612.00495v1}{Hexagon preprint 2612.00495v1} (2026).
+\bibitem{first}
+C. D. Long, \emph{Riemann hypotheses for formal weight enumerators:
+conjectures of Chinen and Chinen--Imamura},
+\href{https://hexagonmath.org/2612.00543v1}{Hexagon preprint 2612.00543v1} (2026).
+\bibitem{code}
+C. D. Long, \emph{Chinen's zeta conjectures for weight enumerators},
+\href{https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4}{GitHub repository, revision \texttt{e1e09bd}} (2026).
+\end{thebibliography}
+\end{document}

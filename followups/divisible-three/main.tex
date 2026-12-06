@@ -1,0 +1,518 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Christopher D. Long},pdftitle={Extremal weight enumerators divisible by three at parameters 3 and 3/2}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\D}{\mathcal D}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\prop}{\mathrel{\propto}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\title{Extremal weight enumerators divisible by three\\at parameters $3$ and $3/2$}
+\author{Christopher D. Long}
+\date{December 6, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove that every extremal ternary formal weight enumerator of negative
+MacWilliams sign satisfies the Riemann hypothesis. An identity for a
+factorial coefficient transform expresses its trace through a weighted
+derivative with positive residues. At $q=3/2$ we prove both parts of
+Chinen's Conjecture 5, with uniqueness and the sign of the first
+surviving coefficient. In all eight degree and sign classes we give a
+lower bound for the number of critical-circle zeros whose ratio to the
+zeta degree tends to two thirds. Rigorous sign counts establish simplicity
+and circle support through degree 2400 at this parameter. The two
+all-degree circle assertions at $q=3/2$ remain open.
+\end{abstract}
+
+\section{Two questions about divisibility by three}
+Let $\sigma_q(x,y)=(x+(q-1)y,x-y)/\sqrt q$. We consider homogeneous
+forms $W=x^n+\sum_{j=d}^n A_jx^{n-j}y^j$ over $\C$, $A_d\ne0$,
+with $3\mid j$ whenever $A_j\ne0$. We call $d$ the first weight.
+Extremality means that $d$ is maximal in the specified degree and
+MacWilliams eigenspace. Following Duursma \cite{du} and Chinen
+\cite[Definition 2]{three}, the zeta polynomial of degree at most
+$n-d$ is defined by
+\begin{equation}\label{zeta}
+ [T^{n-d}]\frac{P(T)}{(1-T)(1-qT)}
+ (xT+y(1-T))^n=\frac{W(x,y)-x^n}{q-1}.
+\end{equation}
+RH means that all its zeros lie on $|T|=1/\sqrt q$.
+In particular $P(0)=A_d/((q-1)\binom nd)\ne0$.
+
+Chinen reported numerical evidence and asked the ternary question in \cite[Section 4, p.~172]{early}.
+He subsequently treated the first weight and a differential identity
+at $q=3$ and introduced the families at $q=3/2$ in the same paper
+\cite{three}. We state the results together because the same
+differentiation of \eqref{zeta} gives two quite different residual
+polynomials. At $q=3$ the trace of a comparison polynomial suffices.
+At $q=3/2$ a residual factor of growing degree limits the count.
+
+\begin{theorem}\label{tern}
+At $q=3$ put $G_4=x^4+8xy^3$, $C_6=x^6-20x^3y^3-8y^6$.
+Every normalized extremal in $C_6\C[G_4,C_6^2]$ satisfies RH.
+This holds for $n=12k+6+4\nu$, $k\ge0$, $\nu=0,1,2$.
+\end{theorem}
+Together with \cite[Theorem A]{first} this covers the four signed
+classical types. The invariant ternary result in \cite{gleason}
+has a different MacWilliams sign.
+
+\begin{theorem}\label{half}
+At $q=3/2$ let $\epsilon=0,1$ index the sign $(-1)^\epsilon$
+in Chinen's rings \cite[(1.4)--(1.8)]{three}, specified below.
+In positive degree $n=24k+6\nu+12\epsilon$, $k\ge0$, $0\le\nu\le3$,
+there is exactly one normalized extremal. It satisfies
+\[
+ d=3k+3,\qquad (-1)^\epsilon A_d>0.
+\]
+For $k\ge2$, at least $12k-4+4\nu+6\epsilon$ of the
+$18k-4+6\nu+12\epsilon$ zeta zeros lie on the critical circle,
+counting multiplicities.
+\end{theorem}
+The first assertion gives both sharp bounds in \cite[Conjecture 5]{three}.
+The second is partial progress on the distinct question following
+that conjecture.
+
+\section{The ternary differential transform}
+The identity $G_4^3-C_6^2=64\Delta$, $\Delta=y^3(x^3-y^3)^3$,
+gives the triangular basis $C_6G_4^{3(k-j)+\nu}\Delta^j$,
+$0\le j\le k$. At $x=1$ the lowest monomial of each element is
+$y^{3j}$ with coefficient one. Successive cancellation and the
+upper bound of \cite[Theorem 1.1]{three} give a unique rational
+extremal with first weight $d=3k+3$.
+
+Write $f_j=[z^j]f$ and
+$\D_{p,N}f=\sum_{j=0}^N(p+j)!(p+N-j)! f_jz^j$.
+For $a=\sqrt3$ put
+\[
+ U=1+az+z^2,\quad B=(1+z^2)(1+4z/a+z^2),\quad
+ J=(1-z^2)(U^2+z^2).
+\]
+For $k\ge1$ set $m=3k-1$, $N=2m+6+4\nu$. Up to a nonzero scalar
+we have
+\begin{equation}\label{terntrans}
+ (1+z^2)P(z/a)\prop\D_{m,N}(U^mJB^\nu).
+\end{equation}
+Indeed let $L(X,Y)=Y(8X^3-Y^3)$ and $A=y(x^3-y^3)$.
+By \cite[Proposition 4 and its application]{three},
+$A^{d-4}$ divides $L(\partial)W$. The quotient has sign minus,
+weights divisible by three and degree $n-4-4m=6+4\nu$.
+The quotient is therefore proportional to $C_6G_4^\nu$.
+It is nonzero by the $-\partial_y^4$ term at weight $d$.
+Now $L(T,1-T)=-(1-T)(1-3T)(1+3T^2)$, and at $(1+w,w)$
+the three forms $A/w,C_6,G_4$ give $U(aw),J(aw),B(aw)$,
+respectively. Apply $L(\partial)$ to \eqref{zeta} at these arguments.
+The coefficient of $w^{m+j}$ on the differentiated left is proportional
+to $\binom{n-4}{m+j}[T^j]((1+3T^2)P(T))$, with a common scalar.
+Since $n-4=2m+N$, division by the binomial and scaling gives
+\eqref{terntrans}. The signed functional equation
+\cite[p.~445, (2.1)]{ky} gives $\deg P=n+2-2d$, hence
+$\deg((1+3T^2)P)=n+4-2d=N$. As $n-d=m+N$, this accounts
+for every coefficient.
+
+\subsection{Two preservation facts}
+We use the circle count of \cite[Section 2]{gleason}, also
+\cite[Lemma 3.3]{first}. For $f$ of degree $N$ with $z^N\overline{f(1/\bar z)}$ proportional to $f(z)$,
+inserting a factor $1+cz$, $|c|=1$, increases the unit-root count
+of $\D_{p,N}f$ by at least one when the index $N$ is increased
+accordingly. To see this, put $S=\D_{p,N}f$ and $E=z\,d/dz$.
+The transformed product equals
+$(p+N+1-E)S+cz(p+1+E)S$. Since the weights are symmetric,
+$S(e^{2\ii t})=\kappa e^{\ii Nt}h(t)$ for a constant phase $\kappa$
+and real $h$. With $c=e^{-2\ii\alpha}$ and $b=2p+N+2$ the new
+expression, after removal of a nonvanishing factor, is
+\[
+ b\cos(t-\alpha)h(t)+\sin(t-\alpha)h'(t)
+ =\frac{(\sin^b(t-\alpha)h(t))'}{\sin^{b-1}(t-\alpha)} .
+\]
+Rolle's theorem on $(\alpha,\alpha+\pi)$ counts a zero in each gap,
+since the function before differentiation vanishes at both endpoints.
+Interior multiplicities drop by one, while at the common endpoint a
+zero of order $u$ retains its order by the factor $b+u$. This proves
+the count, including multiple roots.
+
+\begin{lemma}\label{weighted}
+For a nonzero real polynomial $H$ with all roots in $[-2,2]$,
+$|a|\le2$ real and $\lambda>0$, the polynomial
+$(x-a)H'(x)+\lambda H(x)$ has the same degree and all roots in $[-2,2]$.
+\end{lemma}
+\begin{proof}
+The leading coefficient is multiplied by $\deg H+\lambda$.
+Away from $a$ and the roots $t$ of $H$, the equation is
+$\sum_t\operatorname{mult}_t(H)/(x-t)+\lambda/(x-a)=0$.
+Combining coincident poles, the left side decreases from positive to
+negative infinity in each gap. Roots distinct from $a$ retain their
+multiplicities less one, and a root at $a$ keeps its full multiplicity.
+This accounts for the degree, also when $H$ is constant.
+\end{proof}
+
+\section{A weighted derivative identity}
+Let $r\ge2$, $\nu=0,1$, and define
+\[
+ M=2r+4\nu,\quad g=M/2,\quad \lambda=r+\nu+\tfrac12,\quad
+ K=4r+6\nu+1,\qquad V=1-az+z^2.
+\]
+With $S=\D_{r,M}(U^rB^\nu)=z^gH(z+z^{-1})$, the real polynomial
+$H$ exists by reciprocity. Put $R=\D_{r-2,M+2}(U^{r-2}JB^\nu)$.
+We claim
+\begin{equation}\label{weight}
+ R=-\frac{2}{r(r-1)K}\{V(E-g)S-\lambda(1-z^2)S\}.
+\end{equation}
+For a coefficient proof take $f=U^r B^\nu$. Dividing the coefficient
+of $z^j$ inside the braces by $(r-2+j)!(r+M-j)!$ gives
+\begin{align*}
+ &(j-K/2)(r+j)(r+j-1)f_j\\
+ &\quad-a(j-1-g)(r+j-1)(r+M-j+1)f_{j-1}\\
+ &\quad+(j-2-g+\lambda)(r+M-j+2)(r+M-j+1)f_{j-2},
+\end{align*}
+with missing coefficients zero. This is the coefficient of $\mathcal L f$ for
+\begin{align*}
+ \mathcal L={}&(E-K/2)(E+r)(E+r-1)-az(E-g)(E+r)(r+M-E)\\
+ &+z^2(E-g+\lambda)(r+M-E)(r+M-1-E).
+\end{align*}
+Direct substitution for $\nu=0,1$ yields
+\[
+ \frac{\mathcal L f}{f}
+ =-\frac{r(r-1)K}{2}(1-z^2)\left(1+\frac{z^2}{U^2}\right).
+\]
+For an explicit check with $r$ indeterminate, replace each $E^j$
+in the expanded operator by $p_j$ where $p_0=1$ and
+$p_{j+1}=zp_j'+z(rU'/U+\nu B'/B)p_j$ for $j=0,1,2$.
+Multiplication by $U^3 B^3$ clears denominators, leaving a polynomial
+identity using $a^2=3$. Restoring the factorials proves \eqref{weight}.
+Since $(E-g)S=(z^2-1)z^{g-1}H'(x)$ for $x=z+z^{-1}$, we obtain
+\begin{equation}\label{trace}
+ R=\frac{2(1-z^2)z^g}{r(r-1)K}
+       \big((x-a)H'(x)+\lambda H(x)\big).
+\end{equation}
+
+\subsection{Support of the comparison polynomial}
+We include the comparison estimate from \cite[Section 5]{gleason}.
+For $\nu=0$ the circle count applies successively to all factors of
+$U^r$. For $\nu=1$ begin with $1+4z/a+z^2$ and insert the other
+factors. At most two roots of $S$ can lie off the circle. Its coefficients
+are positive, and reality and reciprocity would require a quartet for
+any nonreal exception. It suffices to exclude a negative reciprocal pair.
+
+Write $u=t(1-t)$, $A_0=2+\sqrt3$, $D_0=2+4/\sqrt3$. By integrating
+the factorial weights termwise for $\nu=1$,
+\[
+ \frac{S(-1)}{(4r+5)!}
+ =\int_0^1 [u(1-A_0u)]^r(1-2u)(1-D_0u)\,dt .
+\]
+The base is nonnegative. On $[1/8,1/4]\cup[3/4,7/8]$ we have
+$7/64\le u\le3/16$. Concavity and $A_0<15/4$ give
+$u(1-A_0u)>1/20$ there, and $D_0<13/3$ gives
+$(1-2u)(1-D_0u)>15/128$. The negative part requires
+$u>1/D_0>3/13$ and has length less than $1/2$ in $t$.
+There $A_0>11/3$ gives $u(1-A_0u)<6/169<1/20$ by monotonicity,
+and $(1-2u)(D_0u-1)<(7/13)(1/12)$. Consequently
+\[
+ S(-1)/(4r+5)!>(15/512-7/312)20^{-r}>0 .
+\]
+A negative reciprocal pair would give a negative value, as each remaining
+conjugate pair gives a positive factor and the leading coefficient is
+positive. Thus $H$ has all its roots in $[-2,2]$ in both cases.
+
+\begin{proof}[Proof of Theorem~\ref{tern}]
+Take $r=m+2=3k+1$ for $k\ge1$, $\nu=0,1$.
+By Lemma~\ref{weighted} and \eqref{trace}, all roots of $R$ have
+modulus one. Equation~\eqref{terntrans} proves the claim.
+Chinen's transport \cite[Theorem 1.2]{three} gives
+$P_{12k+14}=(1-3T+3T^2)P_{12k+18}$, subscripts indicating degree
+of the form. The quadratic has critical-circle roots, giving $\nu=2$
+for all $k\ge0$. In degrees 6 and 10 the polynomials are proportional to
+$3T^2-1$ and $(3T^2-1)(9T^4+1)$ by \eqref{zeta}, as in
+\cite[p.~172]{early}.
+\end{proof}
+
+For $\nu=0$, the same calculation with arbitrary $a\in[-2,2]$ and
+$U=1+az+z^2$ replaces $z^2/U^2$ in $\mathcal L f/f$ by
+$(4-a^2)z^2/U^2$. Thus for every $m\ge0$ the polynomial
+$\D_{m,2m+6}(U^m(1-z^2)(U^2+(4-a^2)z^2))$ has only unit roots.
+Here one uses $r=m+2$ and Lemma~\ref{weighted}, including the endpoints.
+
+\section{Sharp first weights at the second parameter}
+We now set $q=3/2$ and use fresh generator notation.
+Set $u=y^3$ at $x=1$. Homogeneity recovers the full forms from this specialization. Write
+\[
+ \begin{split}
+ G&=1+5u/2-u^2/8,\qquad B=1-11u-11u^3/8-u^4/64,\\
+ C&=(1-u)(1+u/8),\qquad D=uC^3 .
+ \end{split}
+\]
+Here $G,B$ are Chinen's generators $\eta_6,\eta_{12}$, of signs $+,-$.
+Direct multiplication gives $G^4-B^2=32D$ and $G^4-\eta_{24}(1,y)=10D$.
+Thus the positive ring is $\C[G,D]$ with homogeneous degrees $6,24$, and the negative eigenspace is $B\C[G,D]$.
+
+Write $n=24k+6\nu+12\epsilon$, where $0\le\nu\le3$, $k\ge0$, and put $a=4k+\nu$. In degree $n$ the forms are precisely
+\[
+ W(1,y)=B(u)^\epsilon G(u)^a H(s),\qquad
+ s=D/G^4=u+O(u^2),\qquad \deg H\le k.
+\]
+Let $u=u(s)$ be the formal inverse. Matching weights $0,3,\dots,3k$ to $1,0,\dots,0$ uniquely specifies $H$ as the degree-$k$ Taylor truncation of $F(s)=B(u(s))^{-\epsilon}G(u(s))^{-a}$. Thus the next weight coefficient is $A_{3k+3}=-[s^{k+1}]F(s)$. Its strict sign proves the first assertion of Theorem~\ref{half}.
+
+
+\subsection{The first surviving coefficient}
+For positive sign, Lagrange inversion with $u=sG(u)^4/C(u)^3$ gives
+\begin{equation}
+ A_{3k+3}=\frac{a}{k+1}[u^k]
+ \frac{G'(u)G(u)^{3-\nu}}{C(u)^{3k+3}}.\label{plus}
+\end{equation}
+Here $a>0$ because $n>0$. The needed positivity follows from
+\[
+  C=1-7u/8-u^2/8,\qquad
+  G=C+27u/8,\qquad G'=31/14+2C/7+u^2/28 .
+\]
+For $r\ge1$, $C^{-r}$ has strictly positive coefficients at every order. Expanding $G^{3-\nu}$ in powers of $27u/8$ leaves only nonnegative terms after using the displayed formula for $G'$. Indeed the smallest denominator exponent before multiplication by $G'$ is $3k+\nu\ge1$. The constant choice in the numerator expansion already gives a strictly positive contribution to \eqref{plus}.
+
+For negative sign the residue form of coefficient extraction avoids differentiating $1/B$. The identity
+\[
+ G D'-4D G'=BC^2
+ \quad\text{gives}\quad
+ ds=BC^2G^{-5}\,du .
+\]
+The factor $B$ cancels the denominator of $F$. Consequently
+\begin{align}
+ -A_{3k+3}
+ &=\operatorname*{Res}_{u=0}\frac{1}{B G^a}
+       \left(\frac{G^4}{D}\right)^{k+2}\frac{BC^2}{G^5}\,du\notag\\
+ &=[u^{k+1}]\frac{G^{3-\nu}}{C^{3k+4}}>0.\label{minus}
+\end{align}
+For the inequality, expand $G=C+27u/8$ again. The term without $27u/8$ contributes a strictly positive coefficient of $C^{-(3k+1+\nu)}$. Every other term contributes a nonnegative coefficient. This completes the proof for both signs, including $k=0$.
+
+
+
+\section{An octic transform for both signs}
+For $k\ge2$ put $m=d-7=3k-4$, $L=n-8$, $N=L-2m$ and $K=L+1-m$.
+Define
+\[
+ A=xy(x^3-y^3)(x^3+y^3/8),\qquad
+ \Lambda(X,Y)=XY(X^3-8Y^3)(X^3+Y^3).
+\]
+The homogeneous lift of $D$ is $A^3$.
+Let $\tau(x,y)=(x,\omega y)$ for a primitive cube root of unity
+$\omega$. Direct substitution gives $A^{\sigma_q}=A$, $A^\tau=\omega A$,
+and the same identities for $\Lambda$ under the transposes.
+Thus $\Lambda(\partial)W$ has sign $(-1)^\epsilon$ under $\sigma_q$
+and character $\omega^{-1}$ under $\tau$. Its $y$-order is precisely
+$m$ by the term $-8\partial_x\partial_y^7$ at weight $d$.
+The orbit of $y$ up to scalars contains all eight linear factors of $A$.
+Indeed successive substitutions give $x-\omega^j y$, $x+\omega^j y/2$
+and $x$ for $0\le j<3$. Hence $A^m$ divides the derivative.
+The quotient is fixed by $\tau$ since $m\equiv-1\bmod3$.
+It has degree $24+6\nu+12\epsilon$ and sign $(-1)^\epsilon$.
+Using the invariant rings of \cite[Section 3]{three} and the first
+coefficient, we obtain, for some real $\gamma$,
+\[
+ \Lambda(\partial)W\prop \mathcal W=A^mG^\nu B^\epsilon(G^4+\gamma A^3).
+\]
+Put $F(w)=w^{-m}\mathcal W(1+w,w)$, $s=\sqrt q$. We have
+\begin{align}
+ R(z)&=\sum_{j=0}^N \frac{[w^j]F(w)}{\binom L{m+j}}(z/s)^j
+ \prop E_0(z/s)P(z/s),\label{oct}\\
+ E_0(T)&=(3T^2-6T+4)(3T^2-3T+1).\notag
+\end{align}
+Indeed $\Lambda(T,1-T)=-2T(1-T)(1-qT)E_0(T)$. Differentiate
+\eqref{zeta} and compare powers of $w$ at $(1+w,w)$ as before.
+The extra $T$ leaves extraction at $n-d-1=L-m$.
+The factor $(x-y)^m$ gives the degree bound $N$ for $F$,
+and both endpoint coefficients are nonzero by the exact multiplicity
+along $y=0$ and $x=y$. The degree bound $n-d$ for $P$ by itself
+does not control all high coefficients of $E_0P$. Here we use
+the signed functional equation for a MacWilliams eigenform
+\cite[(2.1)]{ky}, giving $\deg P=n+2-2d=N-4$.
+The four roots of $E_0$ have moduli $2/\sqrt3$ and $1/\sqrt3$,
+all off the critical circle.
+
+\subsection{Coordinates for the eight factors}
+Put $\alpha=e^{5\pi\ii/12}$, $\beta=e^{-\pi\ii/12}$,
+$\eta=e^{\pi\ii/4}$, $h=7-4\sqrt3$, $\lambda=h^2$, and
+\[
+ u=\frac{1+\alpha v}{1+\beta v},\qquad
+ c=-\frac1{4s(\alpha-\beta)(1-\lambda)},\qquad
+ c^3=-\frac1{192\sqrt3(1-\lambda)^3}.
+\]
+At $(x,y)=(1+v/s,v/s)$ direct multiplication gives
+\begin{align*}
+ A/(1+\beta v)^8&=c(1-u^4)(1-\lambda u^4),&
+ G/(1+\beta v)^6&=u(1+hu^4)/(1+h),\\
+ B/(1+\beta v)^{12}&=\mathcal B(u^4),&
+ \mathcal B(t)&=\frac{(1-ht)(1+34ht+h^2t^2)}{(1-h)(1+34h+h^2)} .
+\end{align*}
+The last identity can also be squared using $B^2=G^4-32A^3$
+and its sign fixed at $v=0$. It follows that
+$\mathcal W=c^m(1+\beta v)^L u^\nu(1-u^4)^m V(u^4)$ with
+\begin{align*}
+ V(t)={}&(1-\lambda t)^m\left(\frac{1+ht}{1+h}\right)^\nu
+ \mathcal B(t)^\epsilon\\
+ &\quad{}\times\left(\frac{t(1+ht)^4}{(1+h)^4}
+         +\gamma c^3(1-t)^3(1-\lambda t)^3\right).
+\end{align*}
+This real polynomial has degree at most $b=m+6+\nu+3\epsilon$
+and $V(1)=(1-\lambda)^m>0$.
+
+\subsection{A rational integral and its real zeros}
+Integrating the binomial reciprocals in \eqref{oct} by the beta
+formula and putting $v=zt/(1-t)$ for $z>0$ gives
+\[
+ R(z)\prop z^K\int_0^\infty
+ \frac{\mathcal W(1+v/s,v/s)}{(v+z)^{L+2}}\,dv.
+\]
+Set $x=\eta(1-\beta z)/(1-\alpha z)$ and
+$D_0(x)=x^2-\sqrt2 x+1$. Since $\alpha/\beta=\ii$, this maps
+the unit circle onto the real projective line. With
+\[
+ S(x)=\int_1^{\ii}\frac{u^\nu(1-u^4)^m V(u^4)}
+ {(1-\bar\eta xu)^{L+2}}\,du
+\]
+the substitution for $u$ gives
+\begin{equation}\label{face}
+ D_0(x)^K S(x)\prop(\eta\beta-\alpha x)^N
+ R\left(\frac{\eta-x}{\eta\beta-\alpha x}\right).
+\end{equation}
+Indeed $(v+z)/(1+\beta v)=((1-\beta z)u-(1-\alpha z))/(\alpha-\beta)$
+and $du/dv=(\alpha-\beta)/(1+\beta v)^2$. The degree bound
+$\deg_u(u^\nu(1-u^4)^m V(u^4))\le\nu+4(m+b)=L-\nu$ implies that the integrand has a
+rational primitive with no logarithmic term. Thus \eqref{face}
+continues rationally. At $\eta,\bar\eta$ the right side is nonzero
+by the end coefficients of $R$. Off-circle zeros correspond precisely
+to finite nonreal zeros of $S$, counting multiplicity.
+
+For $|x|<1$ integrate along the segments from $1$ to $0$ to $\ii$.
+The coefficient of $x^j$, up to one common phase and scale, is
+\[
+ \sin((j+\nu+1)\pi/4)\binom{L+1+j}{j}
+ \int_0^1 r^{j+\nu}(1-r^4)^m V(r^4)\,dr.
+\]
+For $y=(j+\nu+1)/4$ the integral equals
+$m!M(y)/(4(y)_{m+b+1})$, using rising factorials and
+\[
+ M(y)=\sum_{i=0}^b ([t^i]V(t))(y)_i(y+m+1+i)_{b-i}.
+\]
+This follows termwise by substituting $r^4$ as the integration variable.
+The leading coefficient is $V(1)>0$. The denominator removes the
+indices $\nu+1+4i$, $0\le i\le m+b$, from the factors $j+1,\ldots,
+j+L+1$, the last removed index being $L+1-\nu$. Let $\mathcal J$
+be the remaining indices in $\{1,\ldots,L+1\}$ and $E=x\,d/dx$.
+Summing the sine series yields
+\[
+ S(x)\prop\prod_{t\in\mathcal J}(E+t)
+ M\left(\frac{E+\nu+1}{4}\right)f_\nu(x),\qquad
+ f_\nu(x)=\frac{\sin((\nu+1)\pi/4)-x\sin(\nu\pi/4)}{D_0(x)}.
+\]
+
+Apply $M$ first. The denominator becomes $D_0^{b+1}$, with no
+cancellation since the highest derivative raises both pole orders by
+$b$. The real numerator has degree at most $2b+1$, hence at most
+$2b$ nonreal zeros. To preserve this bound we use the Euler count
+of \cite[Lemma 3.1]{first}. For completeness, if $p/D_0^a$ is in
+lowest terms with positive decay order $\delta=2a-\deg p$, then
+$E+t$ for $0<t<\delta$ gives numerator
+$(xp'+tp)D_0-axpD_0'$ of degree $\deg p+2$ without pole cancellation.
+On each open half-line $|x|^t p/D_0^a$ vanishes at both ends in the
+limit, so Rolle's theorem gives at least one extra real zero there,
+counting inherited multiplicities. A zero at zero retains its order.
+Thus the nonreal count cannot increase. For $t=\delta$ take a limit
+from below, isolating any nonreal zeros of the limit in small disks.
+The pole calculation still prevents cancellation.
+
+At infinity $f_\nu=\sum_{j\ge1}\sin((j-\nu-1)\pi/4)x^{-j}$.
+All deleted indices have zero coefficients, a property preserved by
+any polynomial in $E$. Take the integer shifts in increasing order.
+Before $E+t$, every coefficient of $x^{-j}$ with $1\le j<t$
+vanishes, either by deletion or because $E+j$ has already acted.
+The decay order is therefore at least $t$. We conclude from
+\eqref{face} that $R$ has at most $2b=6k+4+2\nu+6\epsilon$
+off-circle zeros. Subtracting the four from $E_0$ in \eqref{oct}
+proves the second part of Theorem~\ref{half}.
+
+\section{Finite verification and its scope}
+For $q=3/2$ we additionally verified every admissible degree through
+2400. The numbers in the last column count simple critical-circle zeros.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Sign & Polynomials & Zeros\\\midrule
+Positive & 400 & $360\,200$\\
+Negative & 399 & $361\,392$\\\midrule
+Total & 799 & $721\,592$\\\bottomrule
+\end{tabular}
+\end{center}
+Here are details for reproducing the certificate.
+The triangular cancellation above gives $W$ over $\mathbb Q$.
+Differentiate \eqref{zeta} in $y$ and set $(x,y)=(1+w,1)$.
+Then $[T^i](P(T)/(1-qT))$ equals $[w^{n-d-i}]W_y(1+w,1)$ divided by
+$n(q-1)\binom{n-1}{d+i-1}$ for $0\le i\le n-d$.
+This gives all of $P$ after multiplication and truncation.
+For negative sign divide out $1-qT^2$ exactly. Normalize the
+remaining polynomial $Q$ by its constant term, check
+$\deg Q=2g$ and $Q_{g+i}=q^i Q_{g-i}$, where $Q_j=[T^j]Q$.
+
+The real function $e^{-\ii g\theta}Q(e^{\ii\theta}/\sqrt q)$
+is evaluated by the discrete Fourier transform with ball arithmetic
+\cite{arb}, at precision $150+2g$ bits on the least power-of-two mesh
+strictly larger than $12g$ for $g>0$. On $[0,\pi]$ omit values
+whose sign is uncertain. In each case there are $g$ changes between
+successive certified signs. The resulting distinct interior zeros
+and their conjugates exhaust degree $2g$, proving simplicity and leaving
+neither endpoint for $Q$. This also proves simplicity of the removed
+roots. A constant $Q$ requires no test.
+
+Run \path{q-3-2/verify_chinen.py} with argument \texttt{2400} and
+python-flint 0.9.0 from \cite{code}, with assertions enabled.
+The programs \path{q-3-2/verify_all_family_circle_count.py} and
+\path{research/further-conjectures/verify_signed_type_iii_completion.py}
+check the coordinate formulas and the weighted derivative identity,
+the latter with $r$ indeterminate. The analytic results do not require
+the degree-2400 computation. At $q=3/2$ a full RH proof would have to
+eliminate the remaining allowance of $6k+2\nu+6\epsilon$ exceptions.
+\paragraph{AI assistance.}
+Under the direction of Christopher D. Long, OpenAI ChatGPT and Codex
+assisted in developing the arguments, writing the manuscript and verification
+programs, and checking the mathematics, computations and references.
+
+\begin{thebibliography}{99}
+\bibitem{early}
+K. Chinen, \emph{Zeta functions for formal weight enumerators and the
+extremal property}, Proc. Japan Acad. Ser. A Math. Sci. \textbf{81}
+(2005), 168--173.
+\href{https://doi.org/10.3792/pjaa.81.168}{doi:10.3792/pjaa.81.168}.
+\bibitem{three}
+K. Chinen, \emph{On some families of invariant polynomials divisible by
+three and their zeta functions},
+\href{https://www.math.okayama-u.ac.jp/mjou/mjou63/_11_Chinen.pdf}{Math. J. Okayama Univ. \textbf{63} (2021), 175--182}.
+\bibitem{arb}
+F. Johansson, \emph{Arb: Efficient arbitrary-precision midpoint-radius interval
+arithmetic}, IEEE Trans. Comput. \textbf{66} (2017), 1281--1292.
+\href{https://doi.org/10.1109/TC.2017.2690633}{doi:10.1109/TC.2017.2690633}.
+\bibitem{du}
+I. Duursma, \emph{From weight enumerators to zeta functions},
+Discrete Appl. Math. \textbf{111} (2001), 55--73.
+\href{https://doi.org/10.1016/S0166-218X(00)00344-9}{doi:10.1016/S0166-218X(00)00344-9}.
+\bibitem{ky}
+N. Kaneko and M. Yamagishi, \emph{On the Riemann hypothesis for a
+certain family of formal weight enumerators}, Kyushu J. Math.
+\textbf{76} (2022), 441--450.
+\href{https://doi.org/10.2206/kyushujm.76.441}{doi:10.2206/kyushujm.76.441}.
+\bibitem{gleason}
+C. D. Long, \emph{Duursma's Riemann hypothesis for extremal weight
+enumerators in the four classical Gleason rings},
+\href{https://hexagonmath.org/2612.00495v1}{Hexagon preprint 2612.00495v1} (2026).
+\bibitem{first}
+C. D. Long, \emph{Riemann hypotheses for formal weight enumerators:
+conjectures of Chinen and Chinen--Imamura},
+\href{https://hexagonmath.org/2612.00543v1}{Hexagon preprint 2612.00543v1} (2026).
+\bibitem{code}
+C. D. Long, \emph{Chinen's zeta conjectures for weight enumerators},
+\href{https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4}{GitHub repository, revision \texttt{e1e09bd}} (2026).
+\end{thebibliography}
+\end{document}

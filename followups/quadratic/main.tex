@@ -1,0 +1,737 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black,citecolor=blue]{hyperref}
+\hypersetup{pdftitle={Zeta polynomials of quadratic powers: sharp parameter bounds and concentration},pdfauthor={Christopher D. Long}}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{prop}[lemma]{Proposition}
+\newcommand{\D}{\mathcal D}
+\newcommand{\R}{\mathcal R}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\cat}{\mathrm{Cat}}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\title{Zeta polynomials of quadratic powers\\[2pt]
+\large Sharp parameter bounds and concentration}
+\author{Christopher D. Long}
+\date{December 6, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the weight enumerator $(x^2+(q-1)y^2)^m$, we determine exactly when
+all zeta zeros lie on the critical circle for real $q>1$. The admissible
+parameters form an interval $(1,\beta_m]$ whose endpoint is determined
+by a partial sum of the Catalan series. The endpoints decrease strictly,
+and $m(\beta_m-1)$ tends to an explicit constant. Beyond the endpoint
+exactly two zeros leave the circle. Over all $m\ge2$ the admissible real
+parameters are precisely $[2\sqrt5-4,4+2\sqrt3]\setminus\{1\}$.
+The proof of the lower bound combines a generating function with exact
+Bernstein certificates. We also prove uniform concentration at one,
+determine the complete intervals for the fifth and sixth powers, and
+correct two entries in a numerical table of Chinen and Imamura.
+\end{abstract}
+\noindent\textbf{Keywords.} Weight enumerators, zeta polynomials, Catalan
+numbers, real-rootedness, Bernstein coefficients.
+
+\section{The parameter problem}
+Let $m\ge2$ be an integer and let $q>0$, $q\ne1$. The polynomial
+\[
+ W_{m,q}(x,y)=(x^2+(q-1)y^2)^m
+\]
+is unchanged by $(x,y)\mapsto (x+(q-1)y,x-y)/\sqrt q$. Its first
+nonzero weight is two. In the zeta formalism of Duursma \cite{du},
+extended to invariant polynomials as in \cite[pp.~55--56]{ci}, let
+$P_{m,q}$ have degree at most $2m-2$ and satisfy
+\begin{equation}\label{def}
+ [T^{2m-2}]\frac{P_{m,q}(T)(xT+y(1-T))^{2m}}{(1-T)(1-qT)}
+ =\frac{W_{m,q}(x,y)-x^{2m}}{q-1}.
+\end{equation}
+Equating coefficients of $x^{2m-2-j}y^{2+j}$ in order of increasing $j$
+gives a triangular system with nonzero diagonal. Write $\R_m$ for the set of
+parameters for which every zero of $P_{m,q}$ has modulus $1/\sqrt q$.
+We call this condition RH and count zeros with multiplicity.
+
+Chinen and Imamura \cite[(1.7), \S\S5--6]{ci} studied how $\R_m$
+varies with $m$. They gave low-degree criteria, suggested intervals for
+$m=5,6$, and reported numerical ranges of $m$ at six fixed parameters.
+The fixed-$m$ neighborhood of one, the classification at $q=2$, and
+an inversion of the normalized-weight formula are treated in
+\cite[Theorem~C and Proposition~2.1]{old}, in connection with their
+Conjectures~6.1--6.3. The inversion follows from the established identity
+in \cite[Proposition~2.2]{ky}. Here we study the entire range above one
+and ask how far the parameters can extend on either side as $m$ varies.
+
+Set
+\[
+ \cat_j=\frac{1}{j+1}\binom{2j}{j},\qquad
+ H_m(t)=2t\sum_{j=0}^{m-1}\cat_jt^j.
+\]
+Let $t_m$ be the unique solution of $H_m(t_m)=1$ in $(1/4,1/2)$, whose
+existence we prove below, and put $\beta_m=(1/(2t_m)-1)^{-2}$.
+
+\begin{mainthm}\label{upper}
+For every $q>1$,
+\[
+ q\in\R_m \quad\Longleftrightarrow\quad
+ P_{m,q}(q^{-1/2})\ge0 \quad\Longleftrightarrow\quad q\le\beta_m .
+\]
+For $q>\beta_m$ the only off-circle zeros are two simple positive zeros in
+$(1/q,1)$, one on each side of $q^{-1/2}$. The endpoints decrease strictly
+from $\beta_2=4+2\sqrt3$ to one. If $A$ is the unique positive solution of
+\[
+ \sum_{k=1}^\infty\frac{A^k}{k!(2k-1)}=1,
+\]
+then $m(\beta_m-1)\to4A$, where $4A\approx3.41613062639$.
+\end{mainthm}
+
+\begin{mainthm}\label{union}
+For every $\delta>0$, all sufficiently large $m$ satisfy
+$\R_m\subset(1-\delta,1+\delta)$. Moreover,
+\[
+ \bigcup_{m\ge2}\R_m=\R_2\cup\R_3
+ =[2\sqrt5-4,4+2\sqrt3]\setminus\{1\}.
+\]
+Only $m=3$ attains the lower endpoint. For $m\ge4$ there is no
+admissible $q$ in $(0,473/1000]$.
+\end{mainthm}
+
+\begin{mainthm}\label{fixed}
+For $m=5,6$, $\R_m=[\alpha_m,\beta_m]\setminus\{1\}$, where
+$\alpha_m$ is the largest positive zero of the discriminant of the
+trace polynomial defined in \eqref{trace}. The fixed-parameter ranges are
+\[
+\begin{array}{c|cccccc}
+q&1/2&4/5&21/20&11/10&3/2&2\\ \hline
+m\text{ with }q\in\R_m&3\text{--}5&2\text{--}29&2\text{--}70&
+2\text{--}36&2\text{--}8&2\text{--}5 .
+\end{array}
+\]
+\end{mainthm}
+
+Thus the sets concentrate at one even though successive sets need
+not be nested. The cases $q=1/2$ and $q=21/20$ correct numerical
+observations in \cite[p.~73]{ci}. The row $q=3/2$ concerns only quadratic
+powers. We leave open the structure of $\R_m$ below one for arbitrary
+$m$ and the monotonicity of the full widths $\sup\R_m-\inf\R_m$.
+
+Theorem~\ref{upper} and the concentration assertion have analytic proofs.
+The sharp lower bound in Theorem~\ref{union} and the classifications in
+Theorem~\ref{fixed} use exact finite calculations. We give the algorithms
+and ranges explicitly and identify the verification data in
+Section~\ref{computations}.
+
+\section{Two differential identities}
+We use the differential approach of Duursma, Okuda and Chinen
+\cite[\S2]{chinen}. Write $P_m=P_{m,q}$, $G=x^2+(q-1)y^2$,
+$N=2m-2$, $s=\sqrt q$, $c=1/s$, and
+\[
+ V(z)=1+2cz+z^2,\quad B=2c[m-(m-1)q],\quad H(z)=1+Bz+z^2.
+\]
+For a polynomial $f(z)=\sum_{j=0}^d f_j z^j$ set
+$\D_d f=\sum_{j=0}^d j!(d-j)! f_j z^j$.
+
+\begin{lemma}\label{transform}
+We have
+\begin{equation}\label{D}
+ P_m(z/s)=\frac{\D_N(V^{m-2}H)(z)}{(2m-1)N!}.
+\end{equation}
+Consequently $P_m(0)=1/(2m-1)$, and $P_m(z/s)$ is reciprocal of degree $N$.
+\end{lemma}
+\begin{proof}
+Set $a=q-1$ and apply $\partial_y(a\partial_x-\partial_y)$ to
+\eqref{def}. Its symbol on the linear form is $-(1-T)(1-qT)$.
+It kills $x^{2m}$ and sends $G^m$ to
+$-2maG^{m-2}\{G-2(m-1)ay(x-y)\}$. Hence
+\[
+ [T^N]P_m(T)(xT+y(1-T))^N
+ =\frac{G^{m-2}\{G-2(m-1)ay(x-y)\}}{2m-1}.
+\]
+At $(x,y)=(1+t,t)$ the linear form is $t+T$. Equating coefficients
+of $t^j$ divides the right side by $\binom Nj$ to give $[T^j]P_m$.
+Rescaling $t=z/s$ yields \eqref{D}. The input is reciprocal with
+constant coefficient one, and the factorial weights are symmetric.
+\end{proof}
+
+The functional equation here agrees with \cite[(2.1)]{ky}.
+The unscaled coefficient calculation also shows that the coefficients
+of $P_m$ are polynomials in $q$. Pairing terms equidistant from the
+middle gives a real polynomial $F_m=F_{m,q}$ of degree $m-1$ with
+leading coefficient $1/(2m-1)$ such that
+\begin{equation}\label{trace}
+ P_m(T)=T^{m-1}F_m(qT+T^{-1}).
+\end{equation}
+Indeed the paired powers $(qT)^j+T^{-j}$ are $C_j(X)$ with
+$X=qT+T^{-1}$, $C_0=2$, $C_1=X$, $C_j=XC_{j-1}-qC_{j-2}$.
+This also gives polynomial dependence of $F_m$ on $q$.
+Solving $qT^2-XT+1=0$ shows that RH is equivalent to all trace roots
+lying in $[-2s,2s]$. We use $q=0,1$ only for coefficient continuation.
+
+\begin{lemma}\label{rec}
+Set $P_1=F_1=F_0=1$. For $m\ge2$,
+\begin{equation}\label{P}
+\begin{aligned}
+(2m-1)(1-2T+qT^2)P_m(T)
+={}&2m(q-1)T^2P_{m-1}(T)\\
+ &+1-qT-q^mT^{2m-1}+q^mT^{2m}.
+\end{aligned}
+\end{equation}
+In particular $P_m(1)=1$, and for $m\ge1$,
+\begin{equation}\label{F}
+ (2m-1)(X-2)F_m=2m(q-1)F_{m-1}+C_m-qC_{m-1}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+With $a=q-1$, the operator $\partial_x^2+a^{-1}\partial_y^2$
+sends $G^m$ to $4m^2G^{m-1}$. Apply it to \eqref{def} and multiply by
+$a/(2m)$. The left side is now the coefficient map
+\[
+ U\longmapsto [T^N]\,U(T)(xT+y(1-T))^N/((1-T)(1-qT))
+\]
+evaluated at the left side of \eqref{P}. The right side becomes
+$2m(G^{m-1}-x^N)+x^N$. By \eqref{def} at $m-1$ the first term is the
+image of $2maT^2P_{m-1}$, including $m=2$ by direct substitution.
+The image of $1-qT$ is $x^N$, by summing the coefficients of the
+$N$th power of the linear form at $T=1$. The map is triangular and
+injective modulo $T^{N+1}$, as one sees at $(x,y)=(1+t,t)$.
+The difference of the two terms involving $P$ obeys
+$U(T)=q^mT^{2m}U(1/(qT))$ by Lemma~\ref{transform}.
+This supplies the last two terms of \eqref{P}.
+Evaluation at one gives $P_m(1)=1$ by induction. Division by $T^m$
+gives \eqref{F}, whose case $m=1$ follows directly.
+\end{proof}
+
+\section{The transition above one}
+\subsection{A bound of two exceptional zeros}
+We recall the zero count of \cite[\S2]{gleason} in the required special
+case. A polynomial of degree $d$ is self-inversive if
+$f(z)=\omega z^d\overline{f(1/\bar z)}$ for some $|\omega|=1$.
+
+\begin{lemma}
+If $f$ is self-inversive with $f(0)\ne0$ and $\D_d f$ has $r$
+unit-circle zeros, then $\D_{d+1}((1+uz)f)$ has at least $r+1$ such
+zeros for every $|u|=1$.
+\end{lemma}
+\begin{proof}
+With $E=z\,d/dz$ and $R=\D_d f$, the new polynomial is
+$(d+1-E)R+uz(1+E)R$ by coefficient comparison. Since $R$ is
+self-inversive, write $R(e^{2it})=\kappa e^{idt}h(t)$ with $h$ real,
+$\kappa^2=\omega$, and $u=e^{-2i\theta}$. After division by a nonzero
+phase the expression becomes
+\[
+ (d+2)\cos(t-\theta)h(t)+\sin(t-\theta)h'(t)
+ =\frac{(\sin^{d+2}(t-\theta)h(t))'}{\sin^{d+1}(t-\theta)} .
+\]
+The function differentiated vanishes at both ends of
+$(\theta,\theta+\pi)$. Rolle's theorem gives a zero in every gap
+between consecutive distinct zeros including the boundaries, and a
+zero of interior multiplicity $v$ contributes $v-1$ further zeros.
+The two boundaries represent one point, where a zero of multiplicity
+$v$ retains that multiplicity since its leading coefficient acquires
+the factor $d+2+v$ up to sign. This gives the claimed increase.
+\end{proof}
+
+For $q>1$ both roots of $V$ have modulus one. Starting with $H$ and
+inserting the $2m-4$ linear factors of $V^{m-2}$ preserves
+self-inversiveness at each step. Thus \eqref{D} has at most two
+off-circle roots. Real coefficients and reciprocity force any such
+roots to be one real reciprocal pair, since a nonreal exception would
+give four distinct roots.
+
+Using $j!(N-j)!/(N+1)!=\int_0^1t^j(1-t)^{N-j}\,dt$ in \eqref{D} gives,
+with $u=t(1-t)$,
+\[
+ P_m(-c)=\int_0^1(1-(2+2c)u)^{m-2}(1-(2+B)u)\,dt>0,
+\]
+because $u\le1/4$ and $B<2c<2$. A negative reciprocal pair would give
+a negative value at $z=-1$ in \eqref{D}, since the leading coefficient
+is positive and all unit-circle roots pair into conjugates, with real
+ones of even multiplicity by \eqref{trace}. Thus only a positive pair is
+possible, and the same argument at $z=1$ excludes it if $P_m(c)>0$.
+If $P_m(c)<0$, the values at $0$ and $1$ give roots on both sides of
+$c$. They exhaust the exception bound, so they are simple, and
+reciprocity places both in $(1/q,1)$.
+
+\subsection{The Catalan equation}
+Put $Y_m=(2m-1)P_m(c)$ and $Z_m=cY_m$. Substitution in \eqref{P} gives
+\begin{equation}\label{Y}
+ Z_1=c,\qquad Z_m=\frac{m(1+c)}{2m-3}Z_{m-1}-1.
+\end{equation}
+Divide by $A_m=m!(1+c)^{m-1}/(2m-3)!!$, with $(-1)!!=1$. Telescoping
+and using $(2j-3)!!/j!=\cat_{j-1}/2^{j-1}$ gives
+\[
+ \frac{Z_m}{A_m}
+ =c-\sum_{j=2}^m\frac{(2j-3)!!}{j!(1+c)^{j-1}}
+ =\frac{1-H_m(t)}{2t},\qquad t=\frac1{2(1+c)}.
+\]
+At $c=1$ recurrence \eqref{Y} gives $Z_m=2m-1$, so $H_m(1/4)<1$.
+Also $H_m(1/2)\ge3/2$. Strict increase in $t>0$ gives the unique
+$t_m$, and $t$ increases with $q$. Thus $P_m(c)$ is positive below
+$\beta_m$, zero there, and negative above it, for $q>1$.
+At equality the limit from below in \eqref{D} has all roots on the
+unit circle by continuity, since degree and leading coefficient are
+fixed. This proves the equivalences in Theorem~\ref{upper}.
+
+The extra positive term of $H_{m+1}$ makes $t_{m+1}<t_m$.
+For fixed $t>1/4$ the ratio of consecutive Catalan terms tends to
+$4t>1$, hence $H_m(t)\to\infty$. Thus $t_m\downarrow1/4$ and
+$\beta_m\downarrow1$. Solving $Z_2=2c^2+2c-1=0$ gives the stated
+first endpoint.
+
+\subsection{The scale of the transition}
+Write $w_j=\cat_j/4^j$. The Catalan ratio gives
+$w_j=2(j+1)w_j-2(j+2)w_{j+1}$, so by Stirling's formula
+\[
+ w_j\sim\pi^{-1/2}j^{-3/2},\qquad
+ \sum_{j=m}^\infty w_j=2(m+1)w_m.
+\]
+For fixed $a\ge0$ we obtain
+\begin{align*}
+ 2\sqrt m\left(H_m\left(\frac{1+a/m}{4}\right)-1\right)
+ &=\sqrt m\sum_{j<m}w_j\{(1+a/m)^{j+1}-1\}
+   -2\sqrt m(m+1)w_m\\
+ &\longrightarrow\frac1{\sqrt\pi}
+ \left(\int_0^1\frac{e^{ax}-1}{x^{3/2}}\,dx-2\right).
+\end{align*}
+Indeed $w_j=O((j+1)^{-3/2})$ and the expression in braces is
+$O_a((j+1)/m)$, so $j<\delta m$ contributes
+$O_a(\sqrt\delta+m^{-1/2})$. The remaining sum is an ordinary
+Riemann sum away from zero. Termwise integration gives
+$2\sum_{k\ge1}a^k/(k!(2k-1))$ for the integral. It increases
+continuously from zero to infinity. Taking $a$ on either side of $A$
+and using monotonicity gives $a_m=m(4t_m-1)\to A$. Now
+\[
+ m(\beta_m-1)=\frac{4a_m}{(1-a_m/m)^2}\longrightarrow4A .
+\]
+This completes Theorem~\ref{upper}. Equivalently, if $M(q)$ is the
+largest admissible exponent for $1<q\le\beta_2$, then
+$(q-1)M(q)\to4A$ as $q\downarrow1$, by
+$\beta_{M(q)}\ge q>\beta_{M(q)+1}$.
+
+\section{Nonreal trace roots below one}\label{pole}
+For $0<q<1$, the roots of $V$ are real and have unequal moduli.
+We instead test whether $F_m$ has only real roots. For any nonconstant
+real polynomial $F$ with real roots $\xi$, counted with multiplicity,
+and any $X$ in the upper half-plane,
+\[
+ \im\frac{F'(X)}{F(X)}
+ =-(\im X)\sum_\xi |X-\xi|^{-2}<0 .
+\]
+Thus a single point with
+\begin{equation}\label{witness}
+ \im\bigl(F_m'(X)\overline{F_m(X)}\bigr)>0
+\end{equation}
+disproves RH. All derivatives in this section are taken in $X$ at fixed $q$.
+
+\subsection{A pole and two square roots}
+Put $a=1-q$, $d=2-X$, $b=a/d$, $\chi=1+q-X$ and let $\alpha,\beta$
+be the roots of $u^2-Xu+q=0$. Define
+\[
+ c_m=4^{-m}\binom{2m}{m},\qquad h_j=\frac{c_j}{2j-1}\ (j\ge1),
+ \qquad G_m=c_m F_m,\qquad D_j=C_j-qC_{j-1}.
+\]
+Since $C_j=\alpha^j+\beta^j$, we have
+$D_j=(1-\beta)\alpha^j+(1-\alpha)\beta^j$.
+Equation \eqref{F} becomes $G_m=bG_{m-1}-h_mD_m/d$, $G_0=1$.
+Using $\sum_{j\ge1}h_jt^j=1-\sqrt{1-t}$ gives
+\begin{equation}\label{gf}
+ \sum_{m\ge0}G_m t^m=
+ \frac{(1-\beta)\sqrt{1-\alpha t}+(1-\alpha)\sqrt{1-\beta t}}
+ {d-at}.
+\end{equation}
+
+Suppose $r=\max(|\alpha|,|\beta|)<\min(1,|b|)$ and put
+$\lambda=r/|b|$, $\Delta=|\alpha-\beta|>0$. At $t=1/b$,
+$1-\alpha/b=(1-\alpha)^2/a$, and similarly for $\beta$.
+Because $|\alpha/b|<1$ and $\Re(1-\alpha)>0$, the square root with
+Taylor value one at zero equals $(1-\alpha)/\sqrt a$ there.
+The pole coefficient in \eqref{gf}, relative to $(1-bt)^{-1}$, is
+$U=2\chi/(\sqrt a\,d)$. Subtracting the convergent infinite sum from
+the iterated recurrence gives
+\begin{equation}\label{error}
+ G_m=Ub^m+E_m,\qquad E_m=\frac{b^m}{d}\sum_{j>m} h_j D_j b^{-j}.
+\end{equation}
+We have $r\ge\sqrt q\ge q$, so
+$|D_j|\le4r^j$ and $|D_j'|\le4jr^j/\Delta$ by differentiating the
+power sums using $\alpha'=\alpha/(\alpha-\beta)$ and
+$\beta'=-\beta/(\alpha-\beta)$. As $h_j\le1/(2j-1)$ and $jh_j\le1$,
+\begin{equation}\label{bounds}
+\begin{aligned}
+ \frac{|E_m|}{|Ub^m|}&\le K\frac{\lambda^{m+1}}{2m+1}=:e_0,
+ &K&=\frac{4}{|d||U|(1-\lambda)},\\
+ \frac{|E_m'|}{|Ub^m|}&\le K\left(\frac1{|d|}+\frac1\Delta\right)
+ \lambda^{m+1}=:e_1 .
+\end{aligned}
+\end{equation}
+Indeed the series is locally uniformly convergent under the strict
+inequalities, and differentiating $D_j b^{m-j}/d$ replaces $D_j$ by
+$D_j'+(m-j+1)D_j/d$, with $|m-j+1|\le j$ in the tail.
+
+The logarithmic derivative of $Ub^m$ is $L_m=(m+1)/d-1/\chi$. If
+$e_0<1$, then $G_m(X)\ne0$ and
+\begin{equation}\label{log}
+ \left|\frac{F_m'}{F_m}-L_m\right|
+ \le\frac{e_1+|L_m|e_0}{1-e_0},\qquad
+ \im L_m=(\im X)\left(\frac{m+1}{|d|^2}-\frac1{|\chi|^2}\right).
+\end{equation}
+It suffices that the error bound be smaller than $\im L_m$.
+
+\subsection{Uniform concentration}
+Fix $0<\delta<1$, $S=\sqrt{1-\delta}$ and $0<s=\sqrt q\le S$.
+Set $X=2s+i\varepsilon$. The quadratic formula gives
+\begin{equation}\label{radius}
+ r\le s+\frac\varepsilon2+\frac12\sqrt{4s\varepsilon+\varepsilon^2},
+ \qquad
+ |b|=\frac{1+s}{2}\left(1+\frac{\varepsilon^2}{4(1-s)^2}\right)^{-1/2}.
+\end{equation}
+At $\varepsilon=0$ the gap $|b|-r$ is at least $(1-S)/2$.
+By compactness on $0\le s\le S$, a fixed sufficiently small
+$\varepsilon>0$ gives $r<1$ and $\lambda\le\lambda_*<1$ throughout.
+Now $\Delta=\sqrt{|4is\varepsilon-\varepsilon^2|}\ge\varepsilon$,
+and $|d|,|\chi|,|U|$ have positive uniform lower bounds.
+The error in \eqref{log} tends uniformly to zero because
+$|L_m|=O_\delta(m)$, whereas
+\[
+ \im L_m\ge\varepsilon\left(\frac{m+1}{4+\varepsilon^2}
+                 -\frac1{(1-S)^4}\right).
+\]
+Thus \eqref{witness} holds for all sufficiently large $m$ uniformly on
+$0<q\le1-\delta$. Together with Theorem~\ref{upper} this proves
+concentration. The sets are nonempty on both sides of one by
+\cite[Theorem~C(i)]{old}.
+
+\subsection{Three explicit ranges}\label{tails}
+For the sharp bound and the two fixed parameters below one we need
+effective starting indices. The three columns in the table give the
+point $X$ and bounds sufficient in \eqref{bounds} and \eqref{log}.
+All decimal entries in this paper's tables stand for exact rationals.
+\begin{center}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+$q$ & $(0,49/100]$ & $1/2$ & $4/5$\\
+\midrule
+$X$ & $2s+10^{-4}i$ & $1.414213+10^{-4}i$ & $1.788854+10^{-5}i$\\
+range of $|d|$ & $[3/5,201/100]$ & $[1/2,3/5]$ & $[1/5,11/50]$\\
+lower bound for $|\chi|$ & $9/100$ & $1/12$ & $11/1000$\\
+upper bound for $r$ & $s+9/1000$ & $18/25$ & $9/10$\\
+lower bound for $|b|$ & $999(1+s)/2000$ & $17/20$ & $47/50$\\
+lower bound for $\Delta$ & $1/10000$ & $1/60$ & $1/200$\\
+lower bound for $|U|$ & $2/25$ & $2/5$ & $1/5$\\
+upper bound $\gamma$ for $\lambda$ & $17/20$ & $72/85$ & $45/47$\\
+\midrule
+$K_0$ & $5000/9$ & $1700/13$ & $2350$\\
+$K_1$ & $(5000/9)(30005/3)$ & $105400/13$ & $481750$\\
+upper bound $L^+$ for $|L_m|$ & $(15m+115)/9$ & $2m+14$ & $5m+105$\\
+lower bound $L^-$ for $\im L_m$ & $(9m-391)/450000$ & $(25m-1271)/90000$ & $(m-399)/4840$\\
+first exponent $M$ & 140 & 100 & 450\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the first column use \eqref{radius} with $s\le7/10$ and
+$\varepsilon=10^{-4}$. The ratio $(s+9/1000)/(1+s)$ increases in
+$s$, giving the stated $\gamma$. With $v=1-s$,
+\[
+ \frac{|d|^2}{|\chi|^2}
+ =\frac{4v^2+\varepsilon^2}{v^4+\varepsilon^2}
+ \le\frac4{v^2}\le\frac{400}9,\qquad |d|^2<5.
+\]
+This yields $L^-$ for $m\ge M$. For the other columns use
+$r\le(|X|+\Delta)/2$. Upper bounds for $(|X|,\Delta)$ are
+$(283/200,17/1000)$ and $(179/100,1/100)$ respectively, checked by
+squaring and using $|\im(X^2-4q)|\le\Delta^2\le
+|\Re(X^2-4q)|+|\im(X^2-4q)|$. The lower bounds for $\Delta$ use
+the left inequality. The remaining bounds follow by substitution in
+the definitions and \eqref{log}.
+
+In each column put $u_0=K_0\gamma^{m+1}/(2m+1)$ and
+$u_1=K_1\gamma^{m+1}$. The first part of the table gives
+$e_0\le u_0$ and $e_1\le u_1$. Direct rational substitution at the
+listed $m=M$ gives
+\[
+ u_0<1/2,\qquad u_1+L^+u_0<L^-(1-u_0).
+\]
+These comparisons require only integer powers and positive denominator
+clearing. They persist since $L^+/(2m+1)$ decreases in each column
+while $L^-$ is positive and increasing. This proves \eqref{witness}
+for every $m\ge M$ in each range.
+
+\section{The sharp lower endpoint}\label{lower}
+\subsection{A certificate for a continuum of parameters}
+It remains to exclude $4\le m<140$ throughout $0<q\le473/1000$.
+For a point $X=Z/D$, $Z\in\mathbb Z[i]$, $\im Z>0$, $D$ a positive
+integer, form the polynomials in $q$
+\[
+ K_m=(2m-1)!!D^{m-1}F_m(Z/D),\qquad
+ J_m=(2m-1)!!D^{m-2}F_m'(Z/D).
+\]
+Here the double factorial runs over odd integers. Write
+$\widetilde C_j=D^jC_j(Z/D)$, with initial terms $2,Z$ and recurrence
+$\widetilde C_j=Z\widetilde C_{j-1}-qD^2\widetilde C_{j-2}$.
+Starting with $K_1=1$, $J_1=0$, use \eqref{F} in the form
+\begin{equation}\label{gauss}
+ (Z-2D)K_m=2m(q-1)D^2K_{m-1}
+ +(2m-3)!!(\widetilde C_m-qD\widetilde C_{m-1}).
+\end{equation}
+Differentiation in $Z$ gives the recurrence for $J_m$ with left side
+$K_m+(Z-2D)J_m$. All divisions by $Z-2D$ are checked exactly in the
+Gaussian integers, coefficient by coefficient. The sign in
+\eqref{witness} is exactly that of
+\[
+ Q_{m,X}(q)=\im(J_m\overline{K_m}),
+\]
+since the scaling factor is $((2m-1)!!)^2D^{2m-3}>0$ and conjugation
+acts only on the coefficients.
+
+The data file \texttt{quadratic-power-lower-certificates.json} in
+\cite{data} assigns a point $X$ to each of 763 closed rational
+intervals, grouped by exponent. For each interval $[l,r]$, remove
+positive content from $Q_{m,X}$ to obtain $p$ of degree $n$. Compute
+\[
+ p(l+(r-l)t)=\sum_{j=0}^n a_jt^j,\qquad
+ b_i=\sum_{j=0}^i a_j\binom ij\big/\binom nj.
+\]
+Expanding the binomial identity for $t^j(t+1-t)^{n-j}$ yields
+$p(l+(r-l)t)=\sum_{i=0}^n b_i\binom ni t^i(1-t)^{n-i}$.
+The basis polynomials are nonnegative and sum to one on $[0,1]$.
+Thus strict positivity of each $b_i$ suffices, including at the endpoints.
+
+The exact calculation checks all $56\,894$ coefficients are positive,
+using 102 distinct points. For each of the 136 exponents it also
+checks that the ordered intervals start at zero, meet without gaps and
+end at $473/1000$. The first column of Section~\ref{tails} covers every
+larger exponent. This proves the exclusion for all $m\ge4$. The value
+zero only closes the certificate intervals.
+
+\subsection{The powers that attain the endpoints}
+Equation \eqref{F} gives
+\[
+ 3F_2=X+2-q,\qquad 5F_3=X^2+(2-q)X+2-3q.
+\]
+These low genera were studied in \cite[\S5]{ci}. The first trace gives
+$\R_2=[4-2\sqrt3,4+2\sqrt3]\setminus\{1\}$. The monic polynomial
+$5F_3$ has discriminant $q^2+8q-4$.
+Set $q_*=2\sqrt5-4$. For $q_*\le q<1$, $s>2/3$, so the vertex
+$(q-2)/2$ is strictly inside $[-2s,2s]$. Its value in $5F_3$ is
+nonpositive. At $2s$ the value is $2+s^2+4s-2s^3>0$, and at $-2s$
+it is $h(s)=2s^3+s^2-4s+2$, with $h(2/3)=10/27$ and
+$h'(s)=2(s+1)(3s-2)$. Both trace roots therefore lie in the interval,
+including the double root at $q_*$. Below $q_*$ they are nonreal.
+Since $4/9<q_*<473/1000<4-2\sqrt3$, the exclusion just proved and
+Theorem~\ref{upper} give all of Theorem~\ref{union}.
+
+\section{Intervals and fixed-parameter cutoffs}
+\subsection{Powers five and six}
+For $m=5,6$ set
+\[
+ D_m^*(q)=\operatorname{disc}_X(F_{m,q}),\qquad
+ E_m^*(q)=\operatorname{Res}_X(F_{m,q},X^2-4q).
+\]
+These definitions with \eqref{F} specify the algebraic endpoints without
+large expanded coefficients. In the notation of \cite[pp.~72, 74]{ci}
+the quartic (5.7) and the proposed quintic are respectively
+$63F_{5,q}(-X)$ and $-231F_{6,q}(-X)$, as follows by \eqref{F}.
+Reflection and constant factors leave root counts in the symmetric interval
+unchanged and do not alter the parameter zeros of $D_m^*,E_m^*$.
+
+The following table isolates all positive zeros of the two polynomials
+for each $m$, in increasing order. Each entry $(a,b)$ denotes
+$(a/10^4,b/10^4)$. The letters identify discriminant and resultant
+zeros, respectively.
+\begin{center}
+\small
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+$m$&First&Second&Third&Fourth\\
+\midrule
+5 & $D(3289,3290)$ & $D(4929,4930)$ & $E(20436,20437)$ & ---\\
+6 & $E(2832,2833)$ & $D(3272,3273)$ & $D(5157,5158)$ & $E(18045,18046)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For clarity, the exact root counts on the complementary open intervals
+of the positive half-line are given below. In each row the lists are
+ordered from left to right. We use the coefficient continuation at one.
+\begin{center}
+\small
+\begin{tabular}{@{}clcc@{}}
+\toprule
+$m$ & Sample $q$ & Real roots & Roots in $[-2\sqrt q,2\sqrt q]$\\
+\midrule
+5 & $1/4,\ 9/25,\ 9/16,\ 9/4$ & $0,2,4,4$ & $0,2,4,3$\\
+6 & $1/4,\ 121/400,\ 9/25,\ 9/16,\ 9/4$ & $1,1,3,5,5$ & $0,1,3,5,4$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Here is a reproducible calculation for the tables. Compute the
+discriminant and resultant from the trace recurrence, then count each
+polynomial's distinct positive zeros by Sturm's theorem. For a polynomial
+$p$, start with $p,p'$ and append negatives of successive remainders
+until division is exact. Use the drop in sign variations, discarding zero
+entries, at the two bounds. At infinity use the leading term. The counts
+on $(0,\infty)$ for $(D_m^*,E_m^*)$ are $(2,1)$ and $(2,2)$,
+respectively, with one root in each listed interval of its type.
+The endpoints are nonzeros. The positive roots are simple and disjoint,
+as checked by polynomial gcd and isolation. Applying the same count to
+$F_m$ at the rational-square samples gives the second table.
+
+There can be no change within a cell since the leading coefficient
+is fixed and neither a collision nor an endpoint crossing occurs.
+The cell with all roots in the interval retains this property at both
+ends by continuity. To exclude isolated admissible parameters, note
+that a simple discriminant zero permits only one double root. Indeed
+two double roots or a root of order at least three make the Sylvester
+matrix of $F_m,F_m'$ have nullity at least two, so all first cofactors
+vanish and its determinant has zero derivative. At the smaller
+discriminant zero in each row, the cell on the left has at least four
+nonreal roots, so at least two remain nonreal at the collision. At the
+smallest resultant zero for $m=6$ the roots are simple and four remain
+nonreal. Thus the admissible interval starts at the larger discriminant
+zero and ends at the largest resultant zero, which equals $\beta_m$ by
+Theorem~\ref{upper}.
+
+\subsection{The six fixed parameters}
+For $q>1$ it suffices to evaluate $Y_m$ at two consecutive exponents.
+The open intervals in the table enclose $1000Y_m$.
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+$q$ & $M$ & $1000Y_M$ & $1000Y_{M+1}$\\
+\midrule
+$2$ & 5 & $(191,192)$ & $(-1196,-1195)$\\
+$3/2$ & 8 & $(714,715)$ & $(-447,-446)$\\
+$11/10$ & 36 & $(25,26)$ & $(-1023,-1022)$\\
+$21/20$ & 70 & $(200,201)$ & $(-823,-822)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+To obtain these bounds, start at $(a,b)=(1,0)$ representing
+$Y_1=a+b\sqrt q$. For $j=2,\dots,M+1$ replace the pair simultaneously by
+\[
+ \left(\frac{j(a+b)}{2j-3},
+       \frac{j(a/q+b)}{2j-3}-1\right)
+\]
+by \eqref{Y}. Compare against rational bounds by squaring when the
+terms have opposite signs. Theorem~\ref{upper} and strict decrease
+then prove the four cutoffs. In particular the exponent 71 at $q=21/20$
+in \cite[p.~73]{ci} fails.
+
+For $q=1/2$, $P_2=(T+1)(T+2)/6$ gives the other correction to that
+table. Sturm counts for $F_m$ give $m-1$ distinct roots in
+$[-2\sqrt q,2\sqrt q]$ for each of $m=3,4,5$ at $q=1/2$ and
+$m=2,\ldots,29$ at $q=4/5$. These counts use \eqref{F} and the
+same remainder procedure as above, evaluating endpoint signs in
+$\mathbb Q(\sqrt q)$.
+
+The table below supplies all 514 remaining finite exclusions before the
+analytic bounds in Section~\ref{tails} apply. Each entry $Z$ specifies
+$X=Z/D$. For every indicated integer $m$ direct iteration of
+\eqref{gauss} and its derivative gives $\im(J_m\overline{K_m})>0$.
+All steps use Gaussian integers, since $qD$ is integral and each
+division is checked for zero remainder.
+\begin{center}
+\small
+\begin{tabular}{@{}cr@{\qquad\qquad}cl@{}}
+\toprule
+\multicolumn{2}{c}{$q=1/2,\ D=1000$} & \multicolumn{2}{c}{$q=4/5,\ D=10000$}\\
+\cmidrule(r){1-2}\cmidrule(l){3-4}
+$Z$ & $m$ & $Z$ & $m$\\
+\midrule
+$500+20i$ & 6 & $17385+5i$ & 30--34\\
+$854+40i$ & 7--9 & $17555+5i$ & 35--48\\
+$926+40i$ & 10 & $17715+20i$ & 49--71 and 95--118\\
+$1164+80i$ & 11--16 & $17790+20i$ & 72--94 and 128--449\\
+$1304+20i$ & 17--99 & $17720+60i$ & 119--127\\
+\bottomrule
+\end{tabular}
+\end{center}
+These witnesses and the tails starting at 100 and 450 prove the two
+remaining cutoffs by \eqref{witness}. This completes Theorem~\ref{fixed}.
+
+\section{Verification and reproducibility}\label{computations}
+Use the directory \texttt{research/further-conjectures} at the fixed
+revision in \cite{data}. Run the files below with Python, assertions
+enabled, SymPy 1.14.0 \cite{sympy} and python-flint 0.9.0 \cite{flint}.
+Each filename begins with \texttt{verify\_quadratic\_power\_}.
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Suffix and arguments & Purpose\\
+\midrule
+\texttt{global\_envelope.py} & Bernstein certificates and uniform tail\\
+\texttt{intervals.py} & Critical parameters and sample counts\\
+\verb|thresholds.py --small-q| & Fixed-parameter Sturm counts, including $q<1$\\
+\texttt{small\_q.py} & Gaussian witnesses and both fixed-parameter tails\\
+\texttt{upper\_classification.py} & Transform, endpoint signs and limiting constant\\
+\texttt{upper\_envelope.py} & Catalan formula and normalization\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, the first record in the data file gives
+$m=4$, $[l,r]=[0,6149/100000]$, and $X=(-125+128i)/200$.
+Each record consists of $m$, two numerator--denominator pairs for
+the bounds, then $\Re Z$, $\im Z$ and $D$ in the notation of
+\eqref{gauss}. The first program reads the adjacent JSON file described in
+Section~\ref{lower} and imports the defining zeta construction from
+the fifth program. It recomputes the Bernstein coefficients, clearing
+only positive denominators. The last two programs audit the analytic
+argument above one. In particular the displayed approximation to $4A$
+can be checked by summing the first 30 terms at rational bounds for $A$
+in $(0,1)$ and bounding the remaining positive series by its first
+omitted term times $32/31$. The interval and fixed-parameter calculations
+and the finite cover below one are parts of the proofs.
+No floating-point root location is used as a premise.
+
+\paragraph{AI assistance.}
+OpenAI ChatGPT and Codex were used under the direction of Christopher
+D. Long to develop arguments, prepare the manuscript and verification
+programs, and check the mathematics, computations and references.
+
+\clearpage
+\begin{thebibliography}{9}
+\bibitem{chinen}
+K. Chinen, \emph{On some families of divisible formal weight enumerators
+and their zeta functions}, \href{https://arxiv.org/abs/1709.03396v1}
+{arXiv:1709.03396v1} (2017).
+\bibitem{ci}
+K. Chinen and Y. Imamura, \emph{On the Riemann hypothesis for self-dual
+weight enumerators of genera three and four}, SUT J. Math. \textbf{57}
+(2021), no.~1, 55--75.
+\href{https://www.rs.tus.ac.jp/sutjmath/_userdata/57-1/04-chinen-imamura.pdf}
+{Publisher PDF}.
+\bibitem{du}
+I. Duursma, \emph{From weight enumerators to zeta functions},
+Discrete Appl. Math. \textbf{111} (2001), nos.~1--2, 55--73.
+\href{https://doi.org/10.1016/S0166-218X(00)00344-9}{doi:10.1016/S0166-218X(00)00344-9}.
+\bibitem{ky}
+N. Kaneko and M. Yamagishi, \emph{On the Riemann hypothesis for a
+certain family of formal weight enumerators}, Kyushu J. Math.
+\textbf{76} (2022), no.~2, 441--450.
+\href{https://doi.org/10.2206/kyushujm.76.441}{doi:10.2206/kyushujm.76.441}.
+\bibitem{gleason}
+C. D. Long (contributor), \emph{Duursma's Riemann hypothesis for
+extremal weight enumerators in the four classical Gleason rings},
+\href{https://hexagonmath.org/2612.00495v1}{Hexagon preprint 2612.00495v1} (2026).
+\bibitem{old}
+C. D. Long (contributor), \emph{Riemann hypotheses for formal weight
+enumerators: conjectures of Chinen and Chinen--Imamura},
+\href{https://hexagonmath.org/2612.00543v1}{Hexagon preprint 2612.00543v1} (2026).
+\bibitem{data}
+C. D. Long, \emph{Chinen's zeta conjectures for weight enumerators},
+\href{https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4/research/further-conjectures}
+{verification programs and certificates}, GitHub revision
+\texttt{e1e09bd704b4df31d8a007b358d588b48287a9a4} (2026).
+\bibitem{sympy}
+A. Meurer et al., \emph{SymPy: symbolic computing in Python}, PeerJ
+Comput. Sci. \textbf{3} (2017), e103.
+\href{https://doi.org/10.7717/peerj-cs.103}{doi:10.7717/peerj-cs.103}.
+\bibitem{flint}
+The python-flint developers, \emph{python-flint}, version 0.9.0 (2026).
+\href{https://pypi.org/project/python-flint/0.9.0/}{Official package record}.
+\end{thebibliography}
+\end{document}

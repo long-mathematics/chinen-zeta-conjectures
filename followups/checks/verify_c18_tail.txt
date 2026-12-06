@@ -1,0 +1,7 @@
+left endpoint gap lower bound: 0.048483158321775285
+interior minimum gap lower bound: 0.002689966772817963
+right endpoint gap lower bound: 0.003279504521921319
+C upper bound: 25.68851984848624
+H^2 upper bound: 0.613110470901614
+34*(193/200)^100: 0.9642957472215485
+All exact rational certificates passed.

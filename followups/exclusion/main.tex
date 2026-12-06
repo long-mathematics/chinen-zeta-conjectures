@@ -1,0 +1,608 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,xcolor}
+\usepackage[margin=1in]{geometry}
+\definecolor{ink}{RGB}{12,66,109}
+\usepackage[colorlinks=true,urlcolor=ink,citecolor=ink,linkcolor=ink]{hyperref}
+\hypersetup{pdftitle={A sharp parameter bound and four existence questions for zeta polynomials of weight enumerators},pdfauthor={Christopher D. Long}}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\M}{\mathcal M}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\setlength{\emergencystretch}{1em}
+\widowpenalty=10000
+\clubpenalty=10000
+\title{A sharp parameter bound and four existence questions\\
+for zeta polynomials of weight enumerators}
+\author{Christopher D. Long}
+\date{December 6, 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For normalized MacWilliams eigenpolynomials even in the second variable,
+we prove that a nonconstant zeta polynomial can satisfy the Riemann
+hypothesis only if $q\le 4+2\sqrt3$. At equality the unique such enumerator
+is $(x^2+(q-1)y^2)^2$. In Chinen's invariant ring at $q=6+2\sqrt5$
+only the quadratic generator satisfies the hypothesis, with constant
+zeta polynomial. We also exclude every normalized anti-invariant in the
+three rings at $4+2\sqrt2$, $2+2/\sqrt5$ and $8+4\sqrt3$.
+The proof uses differential descent and odd moments of translated
+reciprocal roots. At the middle parameter we combine an analytic estimate
+in all degrees at least $100$ with exact certificates in the $45$ smaller
+admissible degrees. An appendix gives a coefficient test for either
+MacWilliams sign by applying the Hermite--Sylvester criterion.
+\end{abstract}
+
+\section{Four existence questions}
+
+Duursma's zeta polynomial for linear codes \cite{D} extends to
+homogeneous polynomials with complex coefficients. For a real parameter
+$q>0$, $q\ne1$, put $a=q-1$ and $s=\sqrt q$. We consider
+\[
+ W(x,y)=x^n+\sum_{i=d}^n A_i x^{n-i}y^i,\qquad
+ A_d\ne0,\quad d\ge2,\qquad
+ W^{\sigma_q}:=W\left(\frac{x+ay}{s},\frac{x-y}{s}\right)
+ =\eps W
+\]
+with $\eps\in\{1,-1\}$. We call $d$ the first weight. The zeta polynomial
+$P=P_W$ has degree at most $n-d$ and is determined by
+\begin{equation}\label{eq:def}
+ \frac{W(x,y)-x^n}{a}=[T^{n-d}]\frac{P(T)(y(1-T)+xT)^n}{(1-T)(1-qT)}.
+\end{equation}
+The Riemann hypothesis (RH) for $W$ means that every zero of $P$ lies on
+$|T|=1/s$. We allow a nonzero constant $P$, which satisfies RH vacuously.
+For the main results $W$ is divisible by two, meaning $W(x,-y)=W(x,y)$.
+We impose neither extremality nor coefficient positivity.
+
+\begin{mainthm}\label{thm:upper}
+Set $q_0=4+2\sqrt3$ and $G=x^2+ay^2$. For $q>q_0$ the only $W$
+as above divisible by two and satisfying RH is $G$. At $q=q_0$ the
+complete list is $G,G^2$, with zeta polynomials $1,(1-sT)^2/3$.
+\end{mainthm}
+
+For $q>1$ write
+\[
+ \Phi_\ell=\tfrac12\big((x+i\sqrt a\,y)^\ell+(x-i\sqrt a\,y)^\ell\big).
+\]
+At $q=6+2\sqrt5$ Chinen's invariant ring is $\C[G,\Phi_5]$
+\cite[Theorem~2.2]{C1}. Chinen exhibited extremal failures of RH and
+asked whether any member satisfies it \cite[Problem~4.3]{C1}.
+Since $6+2\sqrt5>q_0$, Theorem~\ref{thm:upper} gives exactly one
+normalized positive-degree example, $G$. In particular there is no example
+with nonconstant zeta polynomial.
+
+Chinen's other three questions concern formal weight enumerators
+with \emph{negative} sign \cite[Definition~1.2 and Problem~6.2(ii)]{C2}.
+All problem numbers here refer to the specified preprints.
+The three parameters appear in the following table.
+\begin{equation}\label{eq:angles}
+\begin{array}{ccc}
+m&j&q=\sec^2(j\pi/m)\\[2pt] \hline
+8&3&4+2\sqrt2\\[2pt]
+10&3&2+2/\sqrt5\\[2pt]
+12&5&8+4\sqrt3
+\end{array}
+\end{equation}
+For each row, the negative part of $\C[G,\Phi_m]$ is $\M_m^-=\Phi_m\C[G,\Phi_m^2]$.
+
+\begin{mainthm}\label{thm:negative}
+For each row of \eqref{eq:angles}, no normalized homogeneous member of
+$\M_m^-$ satisfies RH.
+\end{mainthm}
+
+The full algebras contain $G$ in the positive part. For the primitive
+generators $\Phi_m$, the three failures are recorded in
+\cite[Table~1]{KY} and follow from the classification in
+\cite[Theorem~1.1]{KY}. Theorem~\ref{thm:negative} treats arbitrary
+homogeneous combinations, including those with cancellations at low
+weights. We make no assertion here about the corresponding smaller
+conjugate parameters.
+
+The main idea is to lower $d$ to two while preserving RH. The missing odd
+weights then prescribe odd power sums of translated reciprocal zeta roots.
+The largest available moment gives Theorem~\ref{thm:upper} and the cases
+$m=8,12$. For $m=10$ the first and third moments instead bound $|P(0)|$,
+which makes $W$ too close to $1$ at a forced zero in large degree.
+We give the finite part of that proof in Section~\ref{sec:finite}.
+
+\section{Normalization and descent}
+
+We recall the signed functional equation and Duursma's normalized weight
+identity \cite[Proposition~2.2 and (2.1)]{KY}. For clarity we derive
+both in the normalization of \eqref{eq:def}, including odd $n$.
+
+\begin{lemma}\label{lem:fe}
+Let $N=n-d$, $D=n+2-2d$ and $p_k=[T^k]P(T)$. Then
+\begin{equation}\label{eq:fe}
+ p_0=\frac{A_d}{a\binom nd}\ne0,\qquad P(1)=1,\qquad
+ P(T)=\eps(sT)^D P(1/(qT)),\qquad \deg P=D\ge0.
+\end{equation}
+With $b_i=A_i/(a\binom ni)$ one has
+\begin{equation}\label{eq:norm}
+ \sum_{i=d}^n b_i v^{i-d}\equiv
+ \frac{P(v/(1+v))}{(1+v)^{d-1}(1-av)}\pmod {v^{N+1}}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The coefficient of $x^{n-i}y^i$ in \eqref{eq:def} gives
+$b_i=[T^{i-d}]P(T)(1-T)^{i-1}/(1-qT)$. This triangular system
+gives existence, uniqueness and $p_0$. Changing variables $T=v/(1+v)$
+in the coefficient residue, with $dT=dv/(1+v)^2$, gives \eqref{eq:norm}.
+
+Write $L(T)=y(1-T)+xT$ and
+$\mathcal A(F)=[T^N]F(T)L(T)^n/((1-T)(1-qT))$.
+Upon transforming $x,y$, the linear form becomes $sT L(1/(qT))$.
+The sum of the residues of the transformed integrand
+\[
+ \frac{P(T)(sT)^n L(1/(qT))^n}{T^{N+1}(1-T)(1-qT)}\,dT
+\]
+at $0,1,1/q,\infty$ is zero. The residues at $1$ and $1/q$ are
+$P(1)((x+ay)/s)^n/a$ and $-s^DP(1/q)x^n/a$, respectively.
+At infinity the substitution $u=1/(qT)$ gives $-\mathcal A(P^*)$
+where $P^*(u)=(su)^DP(1/(qu))$. Thus
+\[
+ W^{\sigma_q}=(1-P(1))((x+ay)/s)^n+s^DP(1/q)x^n+a\mathcal A(P^*).
+\]
+The exponents of $P^*$ lie between $2-d$ and $D\le N$. On Laurent
+polynomials supported in $[2-d,N]$ the map $\mathcal A$ is injective.
+Indeed the lowest term $cT^k$ contributes the first nonzero weight
+$d+k\ge2$, with coefficient $c\binom{n}{d+k}$. Comparing weight one
+with $\eps W$ yields $P(1)=1$, and weight zero gives $s^DP(1/q)=\eps$.
+Injectivity now gives $P^*=\eps P$. Since $p_0\ne0$, the degree is $D$.
+\end{proof}
+
+Under RH the reciprocal pairing $\alpha\mapsto1/(q\alpha)$ is
+conjugation. Consequently the monic polynomial with those zeros is real,
+and $P(1)=1$ makes $P$ real. Equation~\eqref{eq:def} makes $W$ real too.
+If $q>1$, each real zero is less than $1$ and each nonreal pair gives a
+positive factor at $1$. The leading coefficient is therefore positive.
+By \eqref{eq:fe},
+\begin{equation}\label{eq:negative}
+ q>1,\ \eps=-1,\ \text{RH}\quad\Longrightarrow\quad p_0<0.
+\end{equation}
+
+\begin{lemma}\label{lem:descent}
+Suppose $q>1$, $W$ is even in $y$ and $d\ge4$. Then
+\[
+ W^*=\frac{(\partial_x^2+a^{-1}\partial_y^2)W}{n(n-1)}
+\]
+is normalized of degree $n-2$, sign $\eps$ and first weight $d-2$. It is
+even in $y$ and satisfies RH exactly when $W$ does.
+\end{lemma}
+
+\begin{proof}
+In coordinates $X=x$, $Y=\sqrt a\,y$ the operator in the numerator is
+the ordinary Laplacian, and the MacWilliams substitution is orthogonal.
+The hypothesis $A_2=0$ preserves normalization and the first new
+coefficient is $d(d-1)A_d/(a n(n-1))$. Applying the operator to
+\eqref{eq:def} leaves the extraction index unchanged and yields
+\begin{equation}\label{eq:desc}
+ P_{W^*}(T)=a^{-1}(1-2T+qT^2)P_W(T).
+\end{equation}
+Indeed the candidate has degree $D+2\le N$, so uniqueness applies.
+Both added roots $(1\pm i\sqrt a)/q$ lie on the circle.
+\end{proof}
+
+For the rows of \eqref{eq:angles}, the reflection in scaled coordinates
+takes the polar angle $t$ to $j\pi/m-t$. The restriction of $\Phi_\ell$
+to the unit circle is $\cos(\ell t)$, in agreement with the generator
+formula in \cite[Proposition~2.1]{KY}. Thus $G$ is fixed and $\Phi_m$
+changes sign. In even degree $n$ a basis of the negative part is
+\begin{equation}\label{eq:basis}
+ H_\ell=G^{(n-\ell)/2}\Phi_\ell,\qquad
+ \ell=m,3m,5m,\ldots,\quad\ell\le n.
+\end{equation}
+Indeed the odd powers of $\cos(mt)$ expand triangularly in the odd
+multiples of $mt$ with nonzero diagonal. Restriction to the circle is
+injective on forms of fixed degree. The space vanishes for $n<m$ and
+for odd $n$. The Laplacian sends $G^r\Phi_\ell$ to
+$4r(r+\ell)G^{r-1}\Phi_\ell$ for $r>0$ and kills $\Phi_\ell$, so
+descent stays in the indicated module.
+
+Iteration ends at first weight two in degree $n'=n-d+2$. If $d\ge4$,
+then $D\ge0$ implies $n'\ge d\ge4$. In particular descent cannot end at
+the quadratic exception.
+
+\section{Odd moments and the sharp bound}\label{sec:mom}
+
+Assume $d=2$ and $W$ is even in $y$. Denote the zeros of $P$ with
+multiplicity by $\alpha_1,\ldots,\alpha_{n-2}$ and put
+$\beta_j=\alpha_j^{-1}-1$. The right side of \eqref{eq:norm} divided by
+$p_0$ is
+\[
+ \frac{\prod_{j=1}^{n-2}(1-\beta_jv)}{(1+v)^{n-1}(1-av)}.
+\]
+It has constant term one and no odd terms up to degree $n-2$. Its formal
+logarithm has the same odd vanishing. Comparing coefficients gives
+\begin{equation}\label{eq:mom}
+ \sum_{j=1}^{n-2}\beta_j^k=a^k-(n-1)
+ \qquad(1\le k\le n-2,\ k\text{ odd}).
+\end{equation}
+For odd $n$ the last identity uses $A_n=0$. Under RH, $|\beta_j+1|=s$.
+For $q>1$ the triangle inequality and $a=(s-1)(s+1)$ give
+\begin{equation}\label{eq:ineq}
+ (s-1)^k\le n-2+\frac{n-1}{(s+1)^k}.
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{thm:upper}]
+First take $d=2$, $q\ge q_0$ and $n\ge5$. For the largest admissible
+odd $k$, we have $(s-1)^k\ge 3^{k/2}>n-1$. In fact $k=3$ for
+$n=5,6$, and for $n\ge6$ the estimate $3^{(n-3)/2}>n-1$ follows by
+induction from $3\sqrt3>5$ and $\sqrt3(n-1)>n$. The right side
+of \eqref{eq:ineq} is then less than $n-1$, a contradiction.
+
+In degrees $3,4$, the first moment and RH yield
+\[
+ q-2=\sum_j\alpha_j^{-1}\le(n-2)s\le2s.
+\]
+Here the sum is real and the first inequality uses its modulus.
+Since $q-2\ge2s$, equality requires $q=q_0$, $n=4$ and both reciprocal
+roots equal to $s$. Normalization at $1$ gives $P=(1-sT)^2/3$.
+Direct substitution gives $P_G=1$ and
+$P_{G^2}=(1+(2-q)T+qT^2)/3$ for every $q>1$,
+consistent with the genus-one range in \cite[\S5]{CI}.
+Thus \eqref{eq:def} identifies $G^2$ in the equality case and $G$ in
+degree two. For $d\ge4$ descent would end in degree at least four
+with a nonreal pair from \eqref{eq:desc}. The only possible final
+polynomial in that range has a double real root, which is impossible.
+\end{proof}
+
+For $m=12$, Theorem~\ref{thm:upper} applies since $8+4\sqrt3>q_0$.
+For $m=8$, we have $s>13/5$ since $4+2\sqrt2>169/25$.
+After descent, $n\ge8$ is even. Taking $k=n-3$ gives
+$(s-1)^k>(8/5)^{n-3}>n-1$ by induction from $n=8$.
+Again \eqref{eq:ineq} fails. This proves two rows of Theorem~\ref{thm:negative}.
+
+\section{A forced zero in the order-ten module}\label{sec:tail}
+
+For the rest of the proof of Theorem~\ref{thm:negative}, set
+\[
+ q=2+2/\sqrt5,\qquad t_*=\frac{\tan(\pi/20)}{\sqrt a}.
+\]
+By Lemma~\ref{lem:descent} it suffices to consider $d=2$ and even
+$n\ge10$. Every member is divisible by $\Phi_{10}$, so
+$W(1,t_*)=0$. We show that RH implies $|W(1,t_*)-1|<1$ for $n\ge100$.
+
+\begin{lemma}\label{lem:log}
+For $|\beta+1|=s$ one has
+\begin{equation}\label{eq:log}
+ \log|\beta|\ge-\frac1{20}-\frac49\Re\beta+\frac1{96}\Re(\beta^3).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Write $x=\Re\beta$. Then $-s-1\le x\le s-1$,
+$|\beta|^2=a-2x$ and $\Re(\beta^3)=4x^3+6x^2-3ax$.
+The difference between the two sides of \eqref{eq:log} is
+\[
+ f(x)=\tfrac12\log(a-2x)+\tfrac1{20}
+       +(\tfrac49+\tfrac a{32})x-x^2/16-x^3/24.
+\]
+The sign of its derivative is that of
+\[
+ 288(a-2x)f'(x)=
+ 72x^3+(72-36a)x^2-(256+54a)x+128a+9a^2-288.
+\]
+For all computations in this section we enclose $a,s$ by squaring the bounds
+\begin{equation}\label{eq:boxes}
+ \begin{aligned}
+  1.894427190999915&<a<1.894427190999916,\\
+  1.701301616704079&<s<1.701301616704080.
+ \end{aligned}
+\end{equation}
+Substitution into the cubic gives the following signs at the interval endpoints. All decimals here denote rational numbers.
+\[
+\begin{array}{ccc}
+\text{interval}&\text{left}&\text{right}\\ \hline
+(-2.238881,-2.238880)&-&+\\
+(-0.036875,-0.036874)&+&-\\
+(2.222968,2.222970)&-&+
+\end{array}
+\]
+These are all three roots and the last lies outside the domain.
+At $-s-1$, throughout the first interval and at $s-1$, respectively,
+rational interval evaluation gives lower bounds $0.04848$, $0.00268$
+and $0.00327$ for $f$. These cover every possible minimum.
+
+For reproducibility, apply \eqref{eq:boxes} to the displayed formula
+for $f$, bounding each power by interval multiplication and the logarithm
+by monotonicity. At either endpoint $y\ge1$ of a logarithm argument use
+$z=(y-1)/(y+1)$ and
+\[
+ 0\le\log y-2\sum_{r=0}^{119}\frac{z^{2r+1}}{2r+1}
+ \le \frac{2z^{241}}{241(1-z^2)}.
+\]
+This is the geometric bound for the omitted series. For $0<y<1$
+use $-\log(1/y)$. This proves \eqref{eq:log}.
+\end{proof}
+
+\begin{proposition}\label{prop:tail}
+In the order-ten module RH is impossible for $d=2$ and $n\ge100$.
+\end{proposition}
+\begin{proof}
+Put $D=n-2$ and
+\[
+ L=\frac{553}{1440},\qquad C_0=\frac{125}{288}-\frac{4a}{9}+\frac{a^3}{96}.
+\]
+Under RH, summing \eqref{eq:log} and using \eqref{eq:mom} at $k=1,3$
+gives $\sum_j\log|\beta_j|\ge LD+C_0$. Since $P(1)=1$,
+\[
+ |p_0|=\prod_j|\beta_j|^{-1}\le e^{-LD-C_0}.
+\]
+For $|T|=\rho=1/3$, write $A=1+q\rho^2$. The arithmetic mean of
+$|1-T/\alpha_j|^2$ is $A-2(q-2)\Re(T)/D$, by the first moment.
+The geometric mean bound gives
+\[
+ |P(T)|\le |p_0|\left(A+\frac{2\rho(q-2)}D\right)^{D/2}
+ \le |p_0|A^{D/2}\exp\left(\frac{\rho(q-2)}{A}\right).
+\]
+Because $\rho<1/q$ and $0<t_*<1$, Cauchy's estimate in
+\eqref{eq:def} gives
+\[
+ |W(1,t_*)-1|
+ \le\frac{a\rho^2(1+2t_*)^n}{(1-\rho)(1-q\rho)}
+       \max_{|T|=\rho}|P(T)|
+ \le C B^n,
+\]
+where $t_*+(1-t_*)\rho=\rho(1+2t_*)$ and
+\[
+ B=e^{-L}\sqrt A\,(1+2t_*),\qquad
+ C=\frac{a\rho^2}{(1-\rho)(1-q\rho)A}
+       \exp\left(2L-C_0+\frac{\rho(q-2)}A\right).
+\]
+For $u=\pi/20$ use $\pi<22/7$, $\sin u<u$, $\cos u>1-u^2/2$ and
+$\sqrt a>11/8$ to get $t_*<1120/9679<29/250$.
+Using \eqref{eq:boxes} gives $C<34$ and $A e^{-2L}<(7831/10000)^2$.
+To check both rational comparisons one may use, at each nonnegative
+exponent $v<102$,
+\[
+ 0\le e^v-\sum_{j=0}^{100}v^j/j!
+ \le \frac{v^{101}}{101!(1-v/102)}
+\]
+and take reciprocals for negative arguments. Consequently
+$B<(7831/10000)(1+58/250)<193/200$ and
+$CB^n<34(193/200)^{100}<1$. This contradicts $W(1,t_*)=0$.
+\end{proof}
+
+\section{Exact separation in the remaining degrees}\label{sec:finite}
+
+For even $10\le n\le98$ put $h=n/2-2$. Let $U_k$ be the Chebyshev
+polynomial of the second kind and set
+\[
+ F_W(X)=\sum_{k=0}^h p_k s^{-k}U_{h-k}(X),\qquad
+ D_r(W)=\frac{F_W^{(r)}(1)}{2^r r!}.
+\]
+The negative sign in \eqref{eq:fe} gives
+\begin{equation}\label{eq:trace}
+ P(u/s)=(1-u^2)u^h F_W\big((u+u^{-1})/2\big),
+\end{equation}
+since each $U_{h-k}$ multiplied by the prefactor gives
+$u^k-u^{2h+2-k}$ and the middle coefficient vanishes.
+Under RH all roots of $F_W$ lie in $[-1,1]$, and its leading coefficient
+$2^h p_0$ is negative by \eqref{eq:negative}. Expanding the factorization
+of $F_W(1+v/2)$ shows that
+\begin{equation}\label{eq:cone}
+ D_r(W)\le0\quad(0\le r\le h),\qquad -p_0(W)>0.
+\end{equation}
+
+To work on a vector space, extend the first-weight-two formulas linearly
+to all degree-$n$ forms in $\M_{10}^-$. Explicitly,
+\begin{align}
+ p_k&=\sum_{\substack{2\le i\le k+2\\ i\ {\rm even}}}
+ \frac{A_i}{a\binom ni}\left(\binom{k+1}{i-1}-q\binom{k}{i-1}\right),
+ \label{eq:pk}\\
+ D_r&=\sum_{k=0}^h p_ks^{-k}\binom{h-k+r+1}{2r+1}.
+ \label{eq:dr}
+\end{align}
+We use zero for out-of-range binomial coefficients. For \eqref{eq:pk}
+substitute $v=T/(1-T)$ in \eqref{eq:norm} with $d=2$. For
+\eqref{eq:dr} take $[v^r]$ in the generating function
+$\sum_{j\ge0}U_j(1+v/2)t^j=((1-t)^2-vt)^{-1}$.
+Only on normalized forms with actual $d=2$ do we need the zeta
+interpretation of these linear functionals.
+
+\begin{lemma}[Finite certificate]\label{lem:finite}
+In each indicated even degree there exist positive real numbers
+$\lambda_r$ indexed by the set $S_n$ of Table~\ref{tab:support} such that
+\begin{equation}\label{eq:certificate}
+ \sum_{r\in S_n}\lambda_r D_r=-p_0
+ \qquad\text{on the entire degree-$n$ component of }\M_{10}^-.
+\end{equation}
+\end{lemma}
+
+\begin{table}[htbp]
+\centering
+\caption{Derivative indices in increasing order. Each range includes
+every even degree between its endpoints.}\label{tab:support}
+\small
+\begin{tabular}{@{}rl@{\qquad}rl@{\qquad}rl@{}}
+\toprule
+$n$ & $S_n$ & $n$ & $S_n$ & $n$ & $S_n$\\
+\midrule
+10--28 & $0$     & 50--54 & $0,5,6$ & 70 & $4,5,8,9$\\
+30 & $2,3$       & 56 & $0,4,6$ & 72--78 & $5,6,9,10$\\
+32 & $1,3$       & 58 & $0,1,6$ & 80 & $5,6,10,11$\\
+34--36 & $2,3$   & 60 & $0,6,7$ & 82--86 & $6,7,10,11$\\
+38 & $3,4$       & 62 & $3,5,7$ & 88 & $6,7,11,12$\\
+40 & $2,4$       & 64 & $0,4,7$ & 90 & $0,7,8,11,12$\\
+42--44 & $3,4$   & 66 & $0,3,7$ & 92--94 & $0,7,8,12,13$\\
+46 & $4,5$       & 68 & $0,7,8$ & 96 & $0,8,9,12,13$\\
+48 & $0,5$       &    &         & 98 & $0,8,9,13,14$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[Proof by exact computation]
+Use the basis \eqref{eq:basis} in increasing order of $\ell=10,30,\ldots$
+up to $n$. In this basis let $M$ have columns $(D_r(H_\ell))_\ell$
+for $r\in S_n$ in increasing order, and let $b=(-p_0(H_\ell))_\ell$.
+There are as many columns as rows. Write $M_r$ for $M$ with column $r$
+replaced by $b$, using the derivative index as column label.
+The finite assertions and their counts are
+\[
+\begin{array}{c|rrrrr|r}
+ n&10\text{--}28&30\text{--}48&50\text{--}68&70\text{--}88&90\text{--}98&
+ \text{total}\\ \hline
+ \det M>0&10&10&10&10&5&45\\
+ \det M_r>0&10&20&30&40&25&125
+\end{array}
+\]
+Here is a complete algorithm for the sign checks. All arithmetic before
+the final interval evaluations takes place modulo $5s^4-20s^2+16$ over
+$\Q$, with $q=s^2$, $a=s^2-1$ and $s^{-1}=5s/4-5s^3/16$.
+\begin{enumerate}
+\item For each even $n=10,12,\ldots,98$ and each basis index $\ell$, use
+\[
+ A_{2i}(H_\ell)=a^i\sum_{j=0}^i(-1)^j
+ \binom{\ell}{2j}\binom{(n-\ell)/2}{i-j}.
+\]
+Compute $p_k$ for $0\le k\le h$ by \eqref{eq:pk} and then the entries
+by \eqref{eq:dr}. Check $p_0(H_\ell)=(n-\ell^2)/(n(n-1))$.
+\item Expand each determinant by permutations, reducing powers by
+$s^4=4s^2-16/5$. The largest matrices are $5$ by $5$.
+\item Bisect $[17/10,171/100]$ exactly $512$ times, retaining the sign
+change of $5x^4-20x^2+16$. Its derivative $20x(x^2-2)$ is positive
+there, so this isolates the required $s$. Evaluate each reduced cubic
+by interval Horner evaluation on the resulting rational interval.
+In all $170$ cases the lower endpoint is positive.
+\end{enumerate}
+Cramer's rule now gives $\lambda_r=\det M_r/\det M>0$. Since the
+equations hold on a basis, they hold on the full component.
+\end{proof}
+
+This is the computer-assisted part of the argument. Table~\ref{tab:support}
+contains all information needed to regenerate the multipliers.
+A second verification \cite{data} checks the stored multipliers directly
+by substitution in \eqref{eq:certificate}, with rational intervals for
+their signs. No numerical choice of candidate enumerators is required.
+
+\begin{proof}[Completion of Theorem~\ref{thm:negative}]
+For $m=10$ the two sides of \eqref{eq:certificate} have incompatible
+signs by \eqref{eq:cone}. This excludes all $45$ degrees below $100$
+after descent. Proposition~\ref{prop:tail} covers the rest, and the
+other two rows were proved in Section~\ref{sec:mom}.
+\end{proof}
+
+\appendix
+\section{A finite criterion in weight coefficients}\label{sec:criterion}
+
+Chinen asks for an equivalent condition for invariant polynomials to
+satisfy RH \cite[Problem~4.4]{C1}. For low-genus conditions see
+\cite{CI}. Here is an application of the classical Hermite--Sylvester
+criterion \cite{N} in arbitrary degree, with a second quadratic form to
+enforce interval support. We allow both signs and all $q>0$, $q\ne1$,
+with $d\ge2$, dropping the evenness assumption.
+
+First reject any nonreal $A_i$, by the reality consequence of
+Lemma~\ref{lem:fe}. For real data compute $P$ from \eqref{eq:norm},
+or explicitly for $0\le k\le n-d$ by
+\[
+ p_k=\sum_{i=d}^{d+k}\frac{A_i}{a\binom ni}
+ \left(\binom{k+d-1}{i-1}-q\binom{k+d-2}{i-1}\right).
+\]
+Indeed the inverse substitution gives
+$P(T)\equiv(1-qT)\sum_{i=d}^n b_i T^{i-d}(1-T)^{-i}\pmod{T^{N+1}}$.
+Put $Q(z)=P(z/s)$, $D=\deg P$, and remove the forced factors
+\[
+ B(z)=(z-1)^{(1-\eps)/2}(z+1)^{(1-\eps(-1)^D)/2}.
+\]
+By \eqref{eq:fe}, $Q(z)=\eps z^DQ(1/z)$, so $Q/B$ is reciprocal of
+even degree $2g$. Thus $Q(z)/B(z)=z^g F(z+z^{-1})$ for a unique real
+polynomial $F$ of degree $g$. Indeed each $z^j+z^{-j}$ is a monic
+polynomial of degree $j$ in $z+z^{-1}$ for $j\ge1$.
+
+If $g=0$, RH holds. Otherwise let $s_k$ be the Newton sums of the roots of
+$F$, with multiplicity and $s_0=g$, calculated from its coefficients.
+
+\begin{proposition}
+For $g>0$ and real data as above, RH holds exactly when both real
+symmetric matrices
+\[
+ H=(s_{i+j})_{0\le i,j<g},\qquad K=(4s_{i+j}-s_{i+j+2})_{0\le i,j<g}
+\]
+are positive semidefinite.
+\end{proposition}
+
+\begin{proof}
+Both solutions of $z+z^{-1}=x$ have modulus one exactly for
+$x\in[-2,2]$. For the distinct roots $\xi_j$ of $F$ with multiplicities
+$\mu_j$, the quadratic forms on coefficient vectors of real polynomials
+$f$ of degree $<g$ are
+\[
+ \sum_j\mu_j f(\xi_j)^2,\qquad
+ \sum_j\mu_j(4-\xi_j^2) f(\xi_j)^2.
+\]
+They are nonnegative for roots in the interval. If a nonreal conjugate
+pair occurs, interpolate $i,-i$ at that pair and zero elsewhere. The
+interpolant of degree less than the number of distinct roots is real by
+conjugation and uniqueness, and the first form is negative. Once all roots
+are real, interpolation of one at any chosen root and zero elsewhere
+in the second form forces $4-\xi_j^2\ge0$ at that root.
+\end{proof}
+
+This test accommodates repeated roots and extra endpoint factors.
+For real algebraic input it is an exact decision procedure, for instance
+by checking all principal minors of the two matrices.
+
+\clearpage
+\section*{Verification and acknowledgments}
+The archived programs \texttt{verify\_c18\_tail.py} and
+\texttt{verify\_c18\_finite.py} in \cite{data} use the Python standard
+library. The first checks the rational estimates of
+Section~\ref{sec:tail}. The second reads
+\texttt{c18\_finite\_certificates.json} in the same directory and checks all
+$125$ multiplier signs and all $125$ basis identities.
+The companion script \texttt{verify\_determinants.py} reproduces the
+determinant check in Section~\ref{sec:finite}. It uses the triangular equations of Lemma~\ref{lem:fe} and the recurrence
+for $U_j$ as an alternative to \eqref{eq:pk}--\eqref{eq:dr}.
+
+AI tools, including OpenAI ChatGPT, were used in developing the arguments,
+preparing the manuscript, and auditing the algebra, computations, and
+references, under the direction of Christopher D. Long.
+
+\begin{thebibliography}{9}
+\bibitem{C1}
+K. Chinen, \emph{Extremal invariant polynomials not satisfying the
+Riemann hypothesis}, Appl. Algebra Engrg. Comm. Comput. \textbf{30}
+(2019), no.~4, 275--284. \doi{10.1007/s00200-018-0372-0}.
+Numbering from \href{https://arxiv.org/abs/1709.03389v1}{arXiv:1709.03389v1}.
+
+\bibitem{C2}
+K. Chinen, \emph{Divisible formal weight enumerators and extremal
+polynomials not satisfying the Riemann hypothesis}, Discrete Math.
+\textbf{342} (2019), no.~12, 111601. \doi{10.1016/j.disc.2019.111601}.
+Numbering from \href{https://arxiv.org/abs/1709.03380v2}{arXiv:1709.03380v2},
+whose title begins \emph{Construction of divisible formal weight enumerators}.
+
+\bibitem{CI}
+K. Chinen and Y. Imamura, \emph{On the Riemann hypothesis for self-dual
+weight enumerators of genera three and four}, SUT J. Math. \textbf{57}
+(2021), no.~1, 55--75. \doi{10.55937/sut/1622825731}.
+
+\bibitem{D}
+I. Duursma, \emph{From weight enumerators to zeta functions}, Discrete
+Appl. Math. \textbf{111} (2001), nos.~1--2, 55--73.
+\doi{10.1016/S0166-218X(00)00344-9}.
+
+\bibitem{KY}
+N. Kaneko and M. Yamagishi, \emph{On the Riemann hypothesis for a
+certain family of formal weight enumerators}, Kyushu J. Math.
+\textbf{76} (2022), no.~2, 441--450. \doi{10.2206/kyushujm.76.441}.
+
+\bibitem{data}
+C. D. Long, \emph{Negative answers to Chinen's three irrational-parameter
+existence questions}, proof, programs and certificates (2026).
+\href{https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4/research/further-conjectures/nonexistence}{GitHub archive, revision \texttt{e1e09bd704b4}}.
+
+\bibitem{N}
+M. B. Nathanson, \emph{The Hermite--Sylvester criterion for real-rooted
+polynomials}, Math. Gaz. \textbf{105} (2021), no.~562, 122--125.
+\doi{10.1017/mag.2021.19}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,7 @@
+PASS: both harmonic endpoint identities, moment Jacobian, and norm identity.
+PASS: all rational inequalities for the uniform +1 endpoint tail k>=20.
+PASS: 10 independent differential residual and zeta-transform checks.
+PASS: all 100 zeros in the 10 low-k cases satisfy RH by exact Sturm counts.
+PASS: 90 exact +1 derivative signs for 2<=k<20.
+The positive real reciprocal-pair exclusion is complete in every degree.
+C28 remains unresolved: the all-degree negative-endpoint moment comparison is not proved.

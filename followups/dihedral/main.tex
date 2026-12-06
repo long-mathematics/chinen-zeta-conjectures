@@ -1,0 +1,871 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sharp weights and critical-circle zeros in dihedral modules of formal weight enumerators},pdfauthor={Christopher D. Long}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\allowdisplaybreaks[1]
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\title{Sharp weights and critical-circle zeros in dihedral modules of formal weight enumerators}
+\author{Christopher D. Long}
+\date{December 6, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove the Riemann hypothesis for all extremal MacWilliams
+anti-invariants in the dihedral families at $q=4/3$ and $q=6-2\sqrt5$.
+An inverse-binomial transform and a count of nonreal zeros leave at most
+one real reciprocal pair to exclude. Endpoint derivatives determine whether
+that pair occurs. At $6-2\sqrt5$ the leading endpoint estimate is degenerate,
+and we use a beta-moment bound and a polynomial certificate for integration
+by parts. Exact and validated finite calculations complete both proofs.
+For dihedral modules of arbitrary harmonic order we also determine the
+sharp first weight, its coefficient sign, and the unique extremal, and
+derive a degree-lowering identity and a Chebyshev determinant formula.
+\end{abstract}
+
+\section{The two circle theorems}
+Write $q=1+a$ with $a>0$ and let
+$\sigma_q(x,y)=q^{-1/2}(x+ay,x-y)$.
+For an integer $\ell\ge3$ define
+\[
+ G=x^2+ay^2,\qquad F=\operatorname{Re}(x+i\sqrt a\,y)^\ell,
+ \qquad A=\frac{\operatorname{Im}(x+i\sqrt a\,y)^\ell}{\ell\sqrt a}.
+\]
+Real and imaginary parts here act on the coefficients.
+Since $F^2+\ell^2aA^2=G^\ell$, the two modules
+\[
+ \cM_\epsilon=F^\epsilon\C[G,A^2]=F^\epsilon\C[G,F^2],
+ \qquad \epsilon=0,1,
+\]
+describe the even and odd powers of $F$. If $q=\sec^2\theta$ for
+$\theta=j\pi/\ell\in(0,\pi/2)$, the reflection $\sigma_q$ sends
+$x+i\sqrt a\,y$ to $e^{i\theta}(x-i\sqrt a\,y)$, so its sign on
+$\cM_\epsilon$ is $(-1)^{j\epsilon}$.
+
+A normalized homogeneous polynomial has the form
+$W=x^n+\sum_{w=d}^n A_w x^{n-w}y^w$ with $A_d\ne0$.
+Its first weight is $d$, and it is \emph{extremal} if $d$ is as large
+as possible for its degree in the indicated module. For $d\ge2$ the
+Duursma zeta polynomial $P$ of degree at most $n-d$ is defined by
+\begin{equation}\label{zeta}
+ [T^{n-d}]\frac{P(T)(xT+y(1-T))^n}{(1-T)(1-qT)}
+       =\frac{W(x,y)-x^n}{q-1}.
+\end{equation}
+Equating the coefficients of successive weights gives a triangular
+system with nonzero diagonal. If $W\circ\sigma_q=\delta W$,
+$\delta=\pm1$, the degree is $M=n+2-2d$ and, writing $Q(z)=P(z/\sqrt q)$,
+\begin{equation}\label{fe}
+ Q(z)=\delta z^M Q(1/z),\qquad Q(0)=A_d\big/\left(a\binom nd\right).
+\end{equation}
+See Duursma \cite{duursma} and the signed formulation
+in \cite[p.~445, (2.1)]{ky}. The Riemann hypothesis (RH) means that
+every zero of $Q$ has modulus one.
+
+\begin{theorem}\label{main}
+Let $\ell=5$ or $6$, and put $q=\sec^2(\pi/\ell)$, respectively
+$6-2\sqrt5$ or $4/3$. For every $k\ge0$ and $0\le r<\ell$ the unique
+normalized extremal of degree $n=\ell+2\ell k+2r$ in $\cM_1$ satisfies RH.
+\end{theorem}
+
+The two assertions appear as observations in Chinen's report
+\cite[\S5, internal pp.~8--9]{report}. The sign in that report is
+negative. The theorem of Kaneko and Yamagishi \cite[Theorem~1.1]{ky}
+treats the primitive generators, including $k=r=0$ here. The
+positive-sign $4/3$ case is treated in \cite[Theorem~B]{long}, which also supplies
+the Euler zero count and motivates our estimates at order six.
+For the negative sign the transformed polynomial vanishes at both
+endpoints, so the relevant quantities are its derivatives.
+
+Section~\ref{weights} gives the sharp weights and the transport of
+extremals. Section~\ref{reduction} bounds the number of exceptions
+to RH by two when $k\ge2$. Sections~\ref{end}--\ref{gold} establish
+the endpoint signs in unbounded degree. Section~\ref{finite} gives
+the essential finite calculations, including $k=0,1$. The determinant
+in Appendix~\ref{det} is independent of the circle argument.
+
+\section{Sharp weights and differential transport}\label{weights}
+\begin{theorem}\label{sharp}
+For all $a>0$, $\ell\ge3$, and $\epsilon=0,1$, let
+$n=\epsilon\ell+2\ell k+2r>0$, $k\ge0$, $0\le r<\ell$.
+In $\cM_\epsilon$ the sharp bound is $d\le2k+2$.
+Exactly one normalized form attains it. This form is real and
+$(-1)^\epsilon A_{2k+2}>0$.
+\end{theorem}
+\begin{proof}
+Set $x=1$, $t=y^2$, and write $G(t)=1+at$, $F(t)=F(1,y)$,
+$A(1,y)=yB(t)$. Evaluating the imaginary part at
+$\arctan\sqrt{at}=h\pi/\ell$ gives all roots of $B$, hence
+\[
+ B(t)=\prod_{1\le h<\ell/2}(1-a\cot^2(h\pi/\ell)t).
+\]
+Every coefficient of every negative integral power of $B$ is positive.
+Put $N_0=\ell k+r$, $w=tB^2/G^\ell=t+O(t^2)$. The monomials of the
+module show that every normalized candidate has the unique form
+$F^\epsilon G^{N_0}H(w)$ with $\deg H\le k$, $H(0)=1$.
+Indeed the successive basis terms start in distinct powers $t^i$.
+In the inverse series $t=t(w)$ write
+\[
+ F(t(w))^{-\epsilon}G(t(w))^{-N_0}=\sum_{i\ge0}c_i w^i.
+\]
+The unique choice cancelling weights $2,\ldots,2k$ is its truncation
+at $i=k$, giving $A_{2k+2}=-c_{k+1}$.
+Writing $t=\tan^2\psi/a$ gives $w=\sin^2(\ell\psi)/(\ell^2a)$,
+so $w'=BF/G^{\ell+1}$. For $\epsilon=1$, taking the residue after
+substituting $w=w(t)$ into $F^{-1}G^{-N_0}w^{-i-1}\,dw$ gives
+\begin{equation}\label{res}
+ c_i=[t^i]G^{\ell i-N_0-1}B^{-2i-1}.
+\end{equation}
+For $\epsilon=0$, integrating the residue by parts instead gives
+$c_i=-(N_0a/i)[t^{i-1}]G^{\ell i-N_0-1}B^{-2i}$ for $i\ge1$.
+At $i=k+1$ the exponent of $G$ is $\ell-r-1\ge0$ and $N_0>0$
+in the latter case. These formulas give the strict signs.
+\end{proof}
+
+In particular the odd sector at $6+2\sqrt5$ has positive MacWilliams
+sign, although its first coefficient is negative. The following
+specializations of $\cM_1$ address the weight questions of
+\cite[Problem~4.2]{odd}, \cite[remark after Example~4.3]{tokyo}
+and \cite[Problem~6.2(i)]{div}. Numbering for these three papers
+always refers to the cited preprints. We make no priority claim for
+individual bounds or transports.
+\[
+\begin{array}{cccl}
+\toprule
+ \ell & j & q & \text{sharp upper bound}\\
+\midrule
+ 5&2&6+2\sqrt5&2\lfloor(n-5)/10\rfloor+2\\
+ 6&1&4/3&2\lfloor(n-6)/12\rfloor+2\\
+ 8&1,3&4\mp2\sqrt2&2\lfloor(n-8)/16\rfloor+2\\
+ 10&1,3&2\mp2/\sqrt5&2\lfloor(n-10)/20\rfloor+2\\
+ 12&1,5&8\mp4\sqrt3&2\lfloor(n-12)/24\rfloor+2\\
+\bottomrule
+\end{array}
+\]
+
+\begin{proposition}\label{trans}
+If $r=0$, $k\ge1$, the normalized extremal $W$ maps to the
+normalized extremal of degree $n-2$ by
+$W^*=(\partial_x^2+a^{-1}\partial_y^2)W/(n(n-1))$.
+In the MacWilliams eigenmodules above,
+$P^*(T)=(T^2+(1-T)^2/a)P(T)$, and RH is equivalent in the two degrees.
+\end{proposition}
+\begin{proof}
+For $\Delta=\partial_x^2+a^{-1}\partial_y^2$ direct differentiation gives
+\[
+ \Delta(G^sF^p)=4s(s+p\ell)G^{s-1}F^p+
+ p(p-1)\ell^2 G^{s+\ell-1}F^{p-2},
+\]
+omitting terms with zero prefactors. The module is preserved. Since
+$d\ge4$, normalization is unchanged and the first weight drops by two,
+as required by Theorem~\ref{sharp} with indices $k-1,\ell-1$.
+Applying the same derivative to \eqref{zeta} leaves $n-d$ unchanged
+and gives the stated multiplier. By \eqref{fe} the resulting degree
+$n+4-2d$ is at most $n-d$. The new zeros are $(1\pm i\sqrt a)/q$.
+\end{proof}
+For $\ell=6$, $q=4/3$, $\epsilon=1$, this is the transport from
+$12k+6$ to $12k+4$ with factor $4T^2-6T+3$ suggested in
+\cite[remark after Example~4.7]{tokyo}.
+
+\section{At most one exceptional pair}\label{reduction}
+Henceforth $\theta=\pi/\ell$, $\ell\in\{5,6\}$, $\epsilon=1$, and
+$W$ is as in Theorem~\ref{main}. Assume $k\ge2$ and put
+\[
+ m=d-5=2k-3,\qquad L=n-\ell,\qquad N=L-2m,\qquad b_0=\ell-5.
+\]
+Thus $m$ is positive and odd. Normalize the symbol $p(X,Y)$ proportional
+to $A(X,Y/a)$ by taking
+\[
+ p_5=5a^2X^4Y-10aX^2Y^3+Y^5,\qquad
+ p_6=XY(X^2-Y^2)(X^2-9Y^2).
+\]
+
+\subsection{Harmonic reduction}
+Let $H=p(\partial_x,\partial_y)W$. Its first $y$ power is $m$ with
+coefficient
+$\alpha_0=[X^{b_0}Y^5]p\,(n-d)^{\underline{b_0}}d^{\underline5}A_d<0$,
+where underlines denote falling factorials. In scaled coordinates
+$x,\sqrt a\,y$ the symbol is a constant times the same imaginary
+harmonic as $A$. The two reflections $\sigma_q$ and $y\mapsto-y$
+act orthogonally and give $A$ signs $+,-$, respectively.
+The chain rule therefore gives $H$ signs $-,-$.
+The orbit of $y=0$ under the generated rotation by $\theta$ comprises
+the $\ell$ distinct lines of $A=0$, so $A^m\mid H$ with exact multiplicity
+on each line. The quotient has signs $-,+$ and belongs to $\cM_1$.
+Indeed, writing $Z=x+i\sqrt a\,y$, invariance under conjugation pairs
+the terms $Z^i\bar Z^j$ with their reversals, and the negative rotation
+sign forces $i-j$ to be an odd multiple of $\ell$. Each pair is a power
+of $G$ times an odd multiple-angle harmonic, a member of $\cM_1$
+by the Chebyshev formula. Counting degrees gives
+\begin{equation}\label{diff}
+ H=\alpha_0 A^mFG^r\{G^\ell-4\ell^2 a\lambda A^2\}
+\end{equation}
+for a real $\lambda$. Set
+\[
+ \cF(z)=\left.\frac{H(1+w,w)}{\alpha_0 w^m}\right|_{w=z/\sqrt q},
+ \qquad R(z)=\sum_{j=0}^N\frac{[z^j]\cF}{\binom L{m+j}}z^j .
+\]
+The exact multiplicities at $y=0$ and $x=y$ give $\cF(0)=1$ and
+$\deg\cF=N$. Applying $p(\partial)$ to \eqref{zeta} and setting
+$(x,y)=(1+w,w)$ gives $[w^{m+j}]H(1+w,w)$ proportional to
+\[
+ \binom L{m+j}[T^{b_0+j}]
+   \frac{p(T,1-T)P(T)}{(1-T)(1-qT)}
+\]
+with a constant independent of $j$. Factoring $p(T,1-T)$, removing
+$T^{b_0}(1-T)(1-qT)$ and normalizing at zero yields
+\begin{equation}\label{factor}
+ R=c_0 E_\ell Q,\qquad
+ E_5=(1+z)(z^2-3z+1),\qquad E_6=1-4z/\sqrt3+z^2 .
+\end{equation}
+The degree on the right is $N$ by \eqref{fe}, and $c_0<0$ by the
+constant terms. In each case $E_\ell$ has exactly two off-circle zeros.
+
+\subsection{The Euler count}
+Write $\cE=x\,d/dx$. We include the argument from \cite[Lemma~3.1]{long}.
+\begin{lemma}\label{euler}
+For a positive real quadratic $D$, let $f=p_0/D^s$ be in lowest terms,
+$s\ge1$, with decay order $d_0=2s-\deg p_0>0$. For $0<h\le d_0$ the
+numerator of $(\cE+h)f$ has at most as many finite nonreal zeros as
+$p_0$, counting multiplicity.
+\end{lemma}
+\begin{proof}
+When $h<d_0$, $|x|^hf$ vanishes at both ends of each open half-line.
+Rolle's theorem gives at least one additional real zero of $(\cE+h)f$
+on each half-line, counting inherited multiplicities. Multiplicity at
+zero is unchanged. The new numerator $(xp_0'+hp_0)D-sxp_0D'$ has degree
+$\deg p_0+2$ and is nonzero at the roots of $D$, even when $h=d_0$.
+At equality take the limit from below, using continuity of every
+finite nonreal root cluster with multiplicity.
+\end{proof}
+
+\begin{proposition}\label{two}
+For $k\ge2$, $Q$ has at most two zeros off the unit circle with multiplicity.
+\end{proposition}
+\begin{proof}
+Let $\eta=e^{i\theta}$, $x=(\eta-z)/(1-\eta z)$ and
+$D(x)=1-2\cos\theta\,x+x^2$. The beta integral gives, for $z>0$,
+\begin{equation}\label{beta}
+ \frac{R(z)}{L+1}=\int_0^1[t(1-t)]^m\cF_h(1-t,zt)\,dt
+ =z^{L-m+1}\int_0^\infty\frac{v^m\cF(v)}{(v+z)^{L+2}}\,dv ,
+\end{equation}
+where $\cF_h(a_1,b_1)=a_1^N\cF(b_1/a_1)$. The first equality follows
+termwise and holds for every $z$. Put $u=(1+\eta v)/(1+\bar\eta v)$.
+In \eqref{diff}, the two linear forms $Z,\bar Z$ become
+$1+\eta v,1+\bar\eta v$. Thus $v^m\cF(v)$ is proportional to
+$(1+\bar\eta v)^L u^r(1-u^\ell)^m\cB(u^\ell)$ with
+$\cB(t)=(1+t)\{t+\lambda(1-t)^2\}$. Substituting
+$v=(u-1)/(\eta-\bar\eta u)$ in \eqref{beta} now gives
+\begin{align}
+ S(x)&=\int_1^{\eta^2}
+ \frac{u^r(1-u^\ell)^m\cB(u^\ell)}{(1-\bar\eta xu)^{L+2}}\,du,\nonumber\\
+ D(x)^{L+1-m}S(x)&\ \propto\
+ (1-\eta x)^N R\big((\eta-x)/(1-\eta x)\big).\label{project}
+\end{align}
+In fact the prefactor of $S$ in $R$ is proportional to
+$z^{L-m+1}/(1-\eta z)^{L+2}$. The integrand has numerator degree
+at most $L$ and hence a rational primitive in $u$. We may continue
+the integral rationally and expand near $x=0$ along the two segments
+through $u=0$. Up to a nonzero common constant, $[x^j]S$ equals
+\[
+ \sin((j+r+1)\theta)\binom{L+1+j}{j}
+ \int_0^1 t^{j+r}(1-t^\ell)^m\cB(t^\ell)\,dt .
+\]
+With $y=(j+r+1)/\ell$ and $(y)_s$ a rising factorial, the integral is
+$m!M_0(y)/(\ell(y)_{m+4})$, by expansion of $\cB$ and beta integration,
+where
+\[
+ M_0(y)=(2y+m+3)\{y(y+m+3)+\lambda(m+1)(m+2)\}.
+\]
+Since $m+3=2k$, cancelling the denominator against the binomial gives
+\[
+ S\ \propto\
+ \prod_{h\in I}(\cE+h)\,M_0((\cE+r+1)/\ell)\,
+ \frac{\sin((r+1)\theta)-x\sin(r\theta)}{D(x)},
+\]
+where $I=\{1,\ldots,L+1\}\setminus\{r+1+\ell i:0\le i\le2k\}$.
+Apply the quadratic factor of $M_0$ first. Its output has real numerator
+of degree at most five over $D^3$, hence at most four nonreal zeros.
+Both poles persist since the highest derivative has nonzero leading
+coefficient. The linear factor supplies one more shift $\ell k+r+1$.
+Apply this and the shifts in $I$ in increasing order.
+The coefficient of $x^{-j}$ in the original fraction at infinity is
+$\sin((j-r-1)\theta)$, zero at every omitted index. Euler polynomials
+preserve those zeros and a shift $h$ annihilates the coefficient at
+index $h$. Thus just before each shift all earlier indices vanish,
+and Lemma~\ref{euler} applies. The count stays at most four.
+
+The transformation in \eqref{project} carries the real projective
+line to the unit circle. Neither root of $D$ is a zero of the right
+side, by the nonzero leading and constant coefficients of $R$.
+Consequently $R$ has at most four off-circle zeros. Removing the two
+from $E_\ell$ proves the assertion.
+\end{proof}
+
+\section{The endpoint tests}\label{end}
+By \eqref{fe}, $Q$ is anti-reciprocal with positive leading coefficient.
+Dividing by $z-1$ for $\ell=5$ or $z^2-1$ for $\ell=6$ leaves a
+reciprocal polynomial of even degree. A nonreal off-circle zero would
+require a quartet, excluded by Proposition~\ref{two}. A positive real
+reciprocal pair gives a negative quadratic factor at $1$, and a negative
+pair does so at $-1$. The other conjugate pairs on the circle contribute
+nonnegative factors there. Hence strict positivity of the quotient at
+both endpoints suffices. Since $E_\ell(1)<0$, $E_5'(-1)=5$ and
+$E_6(-1)>0$, \eqref{factor} reduces these requirements to
+\begin{equation}\label{tests}
+ R'(1)>0,\qquad R'(-1)>0.
+\end{equation}
+
+\subsection{Derivative integrals}
+Set $\kappa=4\ell^2 a/q$, $V=1+2z/\sqrt q+z^2$ and
+$C=F(1+z/\sqrt q,z/\sqrt q)$. The factor $A(1+w,w)/w$ at $w=z/\sqrt q$
+is
+\[
+ B_5^*(z)=(1+z)(1+\sqrt5\,z+z^2),\qquad
+ B_6^*(z)=(1+7z/(2\sqrt3)+z^2)(1+4z/\sqrt3+z^2).
+\]
+Thus $\cF=(B_\ell^*)^m V^r C\{V^\ell-\kappa\lambda z^2(B_\ell^*)^2\}$.
+Write $u=t(1-t)$, $\varepsilon=\pm1$, $h(t)=\cF_h(1-t,\varepsilon t)$.
+In each case $h(1-t)=-h(t)$, as the factorizations below show.
+Euler's homogeneous identity gives
+$z\partial_z\cF_h(1-t,zt)|_{z=\varepsilon}=u h'+Nt h$.
+Integrating by parts in \eqref{beta}, with boundary term $u^{m+1}h$,
+therefore gives
+\begin{equation}\label{deriv}
+ \frac{\varepsilon R'(\varepsilon)}{L+1}
+ =\int_0^1((L+2)t-m-1)u^m h(t)\,dt
+ =-\frac{L+2}{2}I_\varepsilon,\quad
+ I_\varepsilon=\int_0^1(1-2t)u^m h(t)\,dt .
+\end{equation}
+We need $I_+<0<I_-$. Put $v_\pm=1-(2\mp2/\sqrt q)u$.
+For $\ell=6$ define
+\[
+ b_\pm=u\left(1-\left(2\mp\frac7{2\sqrt3}\right)u\right)
+          \left(1-\left(2\mp\frac4{\sqrt3}\right)u\right),\qquad
+ c_\pm=1+(-4\pm3\sqrt3)u+(21/2\mp6\sqrt3)u^2 .
+\]
+For $\ell=5$ define
+\begin{align*}
+ b_\pm&=u(1-(2\mp\sqrt5)u),\\
+ c_+&=1+\tfrac14(5\sqrt5-7)u+\tfrac14(5\sqrt5-11)u^2,
+ &c_-&=(1-5u)(1-5(1+\sqrt5)u/4).
+\end{align*}
+The homogeneous value of $C$ is $(1-2t)c_\pm$ for order six and for
+the positive endpoint at order five. In these three cases
+\begin{equation}\label{ints}
+ I_\pm=\int_0^1(1-4u)c_\pm b_\pm^m v_\pm^r
+          (v_\pm^\ell-\kappa\lambda b_\pm^2)\,dt.
+\end{equation}
+At order five and the negative endpoint $C$ gives $c_-$, but $(1+z)^m$
+gives $(1-2t)^m$. These identities follow by substituting
+$(x,y)=(1-t+\varepsilon t/\sqrt q,\varepsilon t/\sqrt q)$ in $F$.
+Changing variables on each half of $[0,1]$ gives, for this last case,
+\begin{equation}\label{goldint}
+ I_-=2\int_0^{1/4} b_-^m(1-4u)^{m/2}c_-v_-^r
+       (v_-^5-\kappa\lambda b_-^2(1-4u))\,du .
+\end{equation}
+
+\subsection{The residual coefficient}
+Return briefly to $t=y^2$ at $x=1$. Define
+\[
+ B=(1-t)(1-\gamma t),\qquad
+ \gamma=\begin{cases}9-4\sqrt5&\ell=5,\\1/9&\ell=6,\end{cases}
+ \qquad C_0=G^{\ell-1-r}B^{-2k-3},\qquad
+ J=\frac{[t^{k+2}]C_0 G^\ell B^{-2}}{[t^{k+1}]C_0}.
+\]
+By \eqref{res}, $J=c_{k+2}/c_{k+1}$. Put $D_0=(k-1)(2k-1)$ and
+$A_0'=(k+2)(2k+3)$. The formulas for \eqref{diff} are
+\begin{align}
+ \lambda_5&=\frac{\cN_5-A_0' J/a}{100D_0},&
+ \cN_5&=400k^2+150kr+350k+20r^2+45r+145,\label{lam5}\\
+ \lambda_6&=\frac{\cN_6-9A_0'(5k+r+1)J}{432D_0(5k+r+2)},\label{lam6}
+\end{align}
+\noindent where
+\[
+ \cN_6=4320k^3+(1728r+6048)k^2+(270r^2+1458r+3798)k
+       +20r^3+75r^2+619r+564 .
+\]
+Here and below a subscript on $\lambda$ may indicate the harmonic order.
+For details of coefficient comparison, expanding the omitted tail of
+the series in Theorem~\ref{sharp} gives
+\[
+ A_{d+2}/A_d=J+[t]F+(r-\ell)a+2(k+1)[t]B .
+\]
+Let $s_j=[X^{\ell-j}Y^j]p$. The ratio of the $y^{m+2}$ and $y^m$
+coefficients of $H(1,y)$, computed first by differentiation and then
+by \eqref{diff}, is
+\begin{align*}
+ &\frac{s_5(n-d-2)^{\underline{b_0}}(d+2)^{\underline5}A_{d+2}/A_d
+       +s_3(n-d)^{\underline{b_0+2}}d^{\underline3}}
+ {s_5(n-d)^{\underline{b_0}}d^{\underline5}}\\
+ &\hspace{22mm}=m[t]B+[t]F+(r+\ell)a-4\ell^2a\lambda .
+\end{align*}
+Substitution yields \eqref{lam5}--\eqref{lam6}.
+
+For $k\ge20$ we will use
+\begin{equation}\label{rough}
+ 1<\lambda_5<5/2,\qquad 1/2<\lambda_6<6/5 .
+\end{equation}
+Indeed, writing $\nu=2k+3$, $c'_j=[t^j]C_0$, convolution with
+$(1-t)^{-\nu}$ gives $c'_{j-1}/c'_j\le j/(\nu+j-1)$.
+Consequently $c'_{k+2-j}/c'_{k+2}\le(7/20)^j$ for $0\le j\le k+2$.
+For $h_j=[t^j]B^{-\nu}$ we have
+$(j+1)h_{j+1}\le(j+\nu(1+\gamma))h_j$ by comparing coefficients
+in $(1-t)(B^{-\nu})'$ and using the nonpositive nonconstant
+coefficients of $(1-t)/(1-\gamma t)$.
+Convolving with $G^{\ell-1-r}$, the decreasing forward-ratio bound
+gives $c'_{k+2}/c'_{k+1}<4$. Indeed, the bounds for orders five and
+six are $(156k+9)/(50(k-2))$ and $(29k-6)/(9(k-3))$, respectively,
+using $\gamma<3/50$ at order five.
+Thus $0<J<4(G^\ell B^{-2})(7/20)$, which is less than 24 and 20,
+respectively. For order five,
+$\cN_5-48A_0'-100D_0>0$ and $250D_0-\cN_5>0$ by expansion in
+$k-20$ for each $r$, and $a>1/2$. For order six the polynomials
+\[
+ \cN_6-180A_0'(5k+r+1)-216D_0(5k+r+2),\qquad
+ 2592D_0(5k+r+2)-5\cN_6
+\]
+likewise have strictly positive coefficients in $k-20$ for $r=0,\ldots,5$.
+This proves \eqref{rough}.
+
+\subsection{Both positive endpoints}
+For either order, $1\le c_+<4/3$, $v_+^r>1/2$, and $b_+$ is increasing.
+The interval $u\ge6/25$ has weighted length
+$\int_{2/5}^{3/5}(1-2t)^2\,dt=1/375$.
+At order five $\kappa=25(5-\sqrt5)/2>34$. Up to $u=9/50$ we have
+$b_+<19/100$, and from there on $b_+>187/1000$, making the bracket
+in \eqref{ints} negative by \eqref{rough}. For $u\ge6/25$,
+$b_+>253/1000$ and the bracket is less than $-1$. Therefore
+\[
+ I_+<\tfrac43(19/100)^m-\tfrac1{750}(253/1000)^m<0
+ \qquad(k\ge20),
+\]
+since $(190/253)^{37}<1/1000$.
+At order six $\kappa=36$. At $u=23/100$, $b_+<1/4$ and
+$18b_+^2>1$, so the bracket is negative from there on.
+For $u\ge6/25$ we have $b_+>129/500$ and $18b_+^2-1>1/10$.
+It follows that
+\[
+ I_+<\tfrac43(1/4)^m-\tfrac1{7500}(129/500)^m<0
+ \qquad(k\ge160),
+\]
+using $(125/129)^{317}<1/10000$. The displayed radical comparisons
+follow, for example, by bounding each square root between consecutive
+multiples of $10^{-5}$.
+
+\subsection{The negative endpoint at order six}
+We adapt the estimates of \cite[\S5.5]{long} to the factor $(1-4u)c_-$.
+Here $b_-=u(1-A_1u)(1-A_2u)$ with
+$4.02<A_1<4.03$, $4.309<A_2<4.31$ and $v_-=1-(2+\sqrt3)u$.
+On $[0,1/10]$, $c_-$ is positive and decreasing,
+$0\le b_-\le u(1-4u)^2$ and $v_-\ge1-15u/4$.
+The cubic $(1-15u/4)^3-(20/3)u(1-4u)^2$ is positive there:
+its second derivative is decreasing and positive, its terminal slope
+is negative and its terminal value is $53/12800$. Since
+$(20/3)^2>216/5>36\lambda$, the bracket in \eqref{ints} is positive.
+
+On $3/40\le u\le9/100$ we have
+\[
+ c_->1/3,\quad 1-4u\ge16/25,\quad
+ b_->351/10000,\quad v_-^r\ge(53/80)^5>1/8,\quad
+ v_-^6-36\lambda b_-^2>1/40.
+\]
+For the bound on $b_-$ use the endpoint values of the concave lower
+bound $u(1-4.03u)(1-4.31u)$, and for the bracket use $b_-\le1/27$.
+The total $t$-length is $\sqrt{7/10}-4/5>3/100$.
+
+For $1/10\le u\le1/4$ one has $|c_-|\le1$ by its quadratic formula,
+$0<v_-<63/100$ and $|b_-|<341/10000$. Indeed, up to $1/A_2$ use the
+decreasing upper bound $u(1-4.02u)(1-4.309u)$, whose convex derivative
+is negative at $1/10$ and $1/4.309$. Thereafter both linear factors
+have absolute value below $1/10$. Thus
+$|v_-^r(v_-^6-36\lambda b_-^2)|\le(63/100)^6+(216/5)(341/10000)^2<1/8$.
+Collecting the bounds,
+\[
+ I_->\tfrac1{60000}(351/10000)^m-\tfrac18(341/10000)^m>0
+ \qquad(k\ge160)
+\]
+because $(341/351)^{317}<1/7500$. This completes the order-six tail.
+
+
+\section{The negative endpoint at order five}\label{gold}
+Here $\kappa=25(5-\sqrt5)/2$. Abbreviate
+\[
+ \alpha=2+\sqrt5,\quad \beta=(5+\sqrt5)/2,\quad b=b_-=u(1-\alpha u),
+ \quad v=v_-=1-\beta u,\quad c=c_-,\quad F_0=b^2(1-4u).
+\]
+Write $I(\lambda)$ for \eqref{goldint}. The vanishing of the comparison
+bracket at the dominant maximum of $F_0$ requires a sharper estimate
+than \eqref{rough}.
+
+\subsection{A positive measure}
+The integrand changes sign, yet $I(\lambda)$ decreases strictly with
+$\lambda$. Indeed, set $Z=F_0/v^5$. Direct differentiation gives
+\[
+ Z'=2bc/v^6,\qquad c^2+\kappa F_0/4=v^5 .
+\]
+The four successive intervals with endpoints
+$0,1/5,\sqrt5-2,(\sqrt5-1)/5,1/4$ therefore map onto $[0,4/\kappa]$
+with orientations $+,-,+,-$. Write $u_i(Z)$ for the four inverse
+images in increasing order. Changing variables separately on these
+intervals gives
+\[
+ I(\lambda)=\int_0^{4/\kappa} Z^{k-2}(1-\kappa\lambda Z)
+ \sum_{i=1}^4(-1)^{i+1}v(u_i)^{5k+r+1}\sqrt{1-4u_i}\,dZ .
+\]
+The alternating sum is positive in the interior since its unsigned
+summands decrease strictly. This proves the monotonicity.
+
+\subsection{An upper bound for the residual coefficient}
+Put
+\[
+ \lambda_0=1+\sqrt2/2,\qquad
+ e_r=(33+17\sqrt2+r(6+4\sqrt2))/16+1/10,\qquad
+ \Lambda=\lambda_0+e_r/(k-2).
+\]
+We show $\lambda<\Lambda$ for $k\ge500$.
+Rescaling $t$ by $1/a$ in the coefficient formula for $J$ gives
+\[
+ \frac{J}{a}=
+ \frac{[t^{k+2}](1+t)^{9-r}D(t)^{-2k-5}}
+ {[t^{k+1}](1+t)^{4-r}D(t)^{-2k-3}},\qquad D(t)=1-2t+t^2/5.
+\]
+Let $h_j^{(\nu)}=[t^j]D^{-\nu}$, $\nu=2k+3$, and
+$r_j=h_j^{(\nu)}/h_{j-1}^{(\nu)}$. With $a_\pm=1\pm2/\sqrt5$
+and $X$ beta distributed with parameters $(\nu,\nu)$, expansion gives
+\[
+ \mathbb E\big[(a_+X+a_-(1-X))^j\big]=j!h_j^{(\nu)}/(2\nu)_j .
+\]
+Cauchy--Schwarz gives log-convexity of these positive moments.
+Together with logarithmic differentiation of $D^{-\nu}$ this gives
+\[
+ r_{j-1}\le r_j\frac{j(j+2\nu-2)}{(j-1)(j+2\nu-1)},\qquad
+ jr_j=2(j+\nu-1)-\frac{j+2\nu-2}{5r_{j-1}}\quad(j\ge2).
+\]
+Hence $k^2r_k^2-(6k^2+4k)r_k+k^2-1\le0$, so
+$r_k\le(3k+2+\sqrt{8k^2+12k+5})/k$. Define
+\[
+ U_k=3+2\sqrt2+(2+3\sqrt2/2)/k+\sqrt2/(16k^2),\qquad
+ \bar\rho=6-1/U_k .
+\]
+Squaring the proposed majorant $2\sqrt2 k+3\sqrt2/2+\sqrt2/(16k)$
+for the radical gives excess $3/(8k)+1/(128k^2)$.
+Thus $0<\rho:=r_{k+1}=6-1/r_k<\bar\rho<6$.
+
+For reproducibility, the five rational functions
+$L_r(\rho)=\lambda$ are specified below by $D_0L_r$.
+\begin{align*}
+ D_0L_0&=\frac{(500k^3+500k^2+155k+29)\rho-3500k^3-3800k^2-1275k-225}
+ {50((20k+13)\rho-120k-81)},\\
+ D_0L_1&=\frac{-2((50k^2+45k+7)\rho+500k^3+600k^2+265k+69)}
+ {25((10k+7)\rho-70k-51)},\\
+ D_0L_2&=((100k^2+160k+63)\rho+100k^2+40k+27)/200,\\
+ D_0L_3&=\frac{2((50k^2+95k+51)\rho-10k-4)}{25(\rho+1)},\\
+ D_0L_4&=\frac{(350k^2+805k+539)\rho-50k^2-125k-78}{100\rho}.
+\end{align*}
+To recover this list, use the linear recurrence for $h_j^{(\nu)}$
+obtained by clearing the ratios above, starting with the consecutive
+values $1,\rho$ at indices $k,k+1$ after division by $h_k^{(\nu)}$.
+Apply twice the coefficient identity
+\[
+ 8\nu h_j^{(\nu+1)}=5(j+1)h_{j+1}^{(\nu)}-(j+2\nu)h_j^{(\nu)}
+\]
+from differentiating $D^{-\nu}$. Expand the two powers of $1+t$ in
+$J/a$ and substitute into \eqref{lam5}. The lowest required index
+is $k-7$, so the symbolic calculation applies for $k\ge7$. Direct
+coefficient extraction verifies the formulas at $2\le k\le6$.
+
+All five functions increase on $0<\rho<6$ for integral $k\ge2$.
+The first two denominators are negative there, the others positive.
+For each displayed fraction $(a_1\rho+b_1)/(c_1\rho+d_1)$ the
+determinant $a_1d_1-b_1c_1$ has positive coefficients in $k-2$.
+For the last comparison form $\Lambda-L_r(\bar\rho)$, cancel common
+factors, orient the denominator to have positive leading coefficient,
+and substitute $k=500+X$. The numerator and denominator have degrees
+$(7,8),(7,8),(4,5),(6,7),(6,7)$, respectively. All 75 coefficients
+are strictly positive, as verified over $\Q(\sqrt2)$ in \cite{code}.
+This proves $\lambda<\Lambda$ on the entire half-line.
+
+\subsection{A certificate for integration by parts}
+It remains to show $I(\Lambda)>0$. Define
+\[
+ U=1-(6+2\alpha)u+10\alpha u^2,\qquad
+ u_0=\frac{5+\sqrt5-\sqrt{10}}{10\alpha},\quad
+ u_1=\frac{5+\sqrt5+\sqrt{10}}{10\alpha}.
+\]
+We have $0<u_0<3/20<u_1$, $U=10\alpha(u-u_0)(u-u_1)$,
+$F_0'=2bU$ and $B_0:=v^5-\kappa\lambda_0 F_0$ vanishes at $u_0$,
+all by substitution. Set
+\begin{align*}
+ \tau_r&=10^{-6}(15235,9934,6477,4223,2754)_r,&
+ h_r&=\frac{cv^rB_0}{2U}+\tau_r\frac{u-u_0}{u_1-u},\\
+ w&=F_0^{k-2}\sqrt{1-4u},&
+ p_{k,r}&=bcv^r((k-2)B_0-\kappa e_r F_0).
+\end{align*}
+Here the tuple is indexed from zero, and $h_r$ is regular on $[0,3/20]$.
+We have $(k-2)I(\Lambda)/2=\int_0^{1/4}wp_{k,r}\,du$.
+Differentiating $w F_0 h_r$ gives
+\begin{align}
+ wp_{k,r}-(w F_0 h_r)'&=wbq_{k,r},\label{ibp}\\
+ q_{k,r}&=20\alpha\tau_r(k-2)(u-u_0)^2-2Uh_r
+      -b(1-4u)h_r'+2bh_r-\kappa e_r F_0cv^r.\nonumber
+\end{align}
+We give the finite polynomial tests for the two signs
+\begin{equation}\label{bern}
+ q_{500,r}>10^{-4}\quad(0\le u\le3/20),\qquad h_r(3/20)>0 .
+\end{equation}
+Put $D_1=u_1-u$ and $J_r=-cv^r(B_0/(u-u_0))/(20\alpha)+\tau_r(u-u_0)$,
+so $h_r=J_r/D_1$. Exact division gives a polynomial $J_r$.
+Its value at $3/20$ is positive, and
+$D_1^2(q_{500,r}-10^{-4})$ is a polynomial of degree $9+r$.
+On each $[j/200,(j+1)/200]$ for $0\le j<30$ all its Bernstein
+coefficients are positive. Explicitly, for a polynomial $P$ of degree
+$n_0$ on $[l,h]$, write $P(l+(h-l)t)=\sum a_j t^j$ and check
+\[
+ \sum_{j=0}^i a_j\binom ij\big/\binom{n_0}j>0
+ \qquad(0\le i\le n_0).
+\]
+These are the coefficients in the nonnegative basis
+$\binom{n_0}i t^i(1-t)^{n_0-i}$, which sums to one.
+The 1,800 signs and the boundary values in \eqref{bern} are checked
+in \cite{code}. The arithmetic uses $\Q(\sqrt2,\sqrt5)$, with signs
+obtained by interval evaluation in $\sqrt2+\sqrt5$, enclosing each
+radical by integer square roots at denominator $10^{30}$.
+
+Now $q_{k,r}-q_{500,r}=20\alpha\tau_r(k-500)(u-u_0)^2\ge0$.
+In \eqref{ibp} the lower boundary term is zero, the upper one positive
+at $3/20$, and $b\ge0$ on the interval. Hence
+\[
+ \int_0^{3/20}wp_{k,r}\,du>10^{-4}\int_0^{3/20}wb\,du
+ >\frac3{80000000}(99/50000)^{k-2}.
+\]
+For the second bound restrict to $[9/100,1/10]$, where
+$F_0>99/50000$, $b>1/20$ and $\sqrt{1-4u}>3/4$.
+On $[3/20,1/4]$ we have $0\le F_0<3/2500$.
+The two central polynomial bounds and the last upper bound follow
+by the same Bernstein test on respectively two, two and twenty equal
+subintervals. Also $|b|<1/16$ on $[0,1/4]$ by the quadratic formula,
+$|c|\le1$ by its two factors, and $0<v\le1$.
+Since $\kappa\lambda_0<60$ and $\kappa e_r<250$,
+$|p_{k,r}|\le67(k-2)/1000+3/160<k/10$ on the last interval.
+Its contribution has absolute value below $(k/100)(3/2500)^{k-2}$.
+At $k=500$, $5(20/33)^{498}<3/80000000$, and the ratio decreases
+thereafter since $20(k+1)/(33k)<1$. This proves $I(\lambda)>I(\Lambda)>0$
+for $k\ge500$.
+
+\section{Finite completion and reproducibility}\label{finite}
+We specify the finite calculations in the proof. All residue classes
+$0\le r<\ell$ are included in each line. The source and archived output
+are fixed in \cite{code}.
+\begin{center}
+\begin{tabular}{clrl}
+\toprule
+$\ell$ & Range & Cases & Test\\
+\midrule
+6 & $k=0,1$ & 12 & 156 circle zeros by validated signs\\
+6 & $2\le k<160$ & 948 & Both derivative signs\\
+5 & $k=0,1$ & 10 & 100 circle zeros by Sturm counts\\
+5 & $2\le k<20$ & 90 & Positive endpoint derivative\\
+5 & $2\le k<500$ & 2,490 & Negative endpoint integral\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the first two values of $k$ we construct $W$ by triangular
+cancellation and solve \eqref{zeta}. At order six, divide by $qT^2-1$,
+normalize the constant term to one and let the quotient be $p(T)$ of
+degree $2g$. The real function $z^{-g}p(z/\sqrt q)$ on $|z|=1$
+is evaluated on the upper semicircle using a uniform mesh on the circle.
+Its size is the first power of two strictly greater than $12g$. The discrete
+Fourier transform uses Arb balls \cite{arb} at $150+2g$ bits. Ignoring
+intervals containing zero gives $g$ sign changes. Conjugation and the
+two removed roots exhaust the degree. At order five, write
+$Q(z)/(z-1)=z^g H(z+z^{-1})$ by expanding $z^j+z^{-j}$ recursively.
+The signed remainder sequence of $H,H'$ in $\Q(\sqrt5)$ ends in a
+nonzero constant and its variation drops by $g$ from $-2$ to $2$,
+neither of which is a root. Each trace root supplies two circle roots.
+
+For the order-six derivatives calculate $R(\sqrt q\,T)$ over $\Q$ by
+\eqref{lam6} and the coefficient transform. Its derivative at
+$T=\pm\sqrt3/2$ has values $a_1\pm b_1\sqrt3/2$, and in all cases
+$a_1>0$, $a_1^2>3b_1^2/4$. For the order-five positive endpoint
+evaluate $R'(1)$ directly in $\Q(\sqrt5)$.
+
+For the order-five negative endpoint put
+\[
+ B_j=\int_0^{1/4}u^j(1-4u)^{k-3/2}\,du,\qquad
+ \mu_j=B_m^{-1}\int_0^{1/4}u^{m+j}(1-\alpha u)^m(1-4u)^{k-3/2}\,du.
+\]
+Initialize $\mu_0,\mu_1$ by binomial expansion with
+$B_{j+1}/B_j=(j+1)/(4(j+k+1/2))$. Integrating the derivative of
+the product of the $\mu_j$ integrand and $u(1-\alpha u)(1-4u)$ gives
+\[
+ \alpha(4j+20k-18)\mu_{j+2}
+ =((\alpha+4)j+4\alpha(k-1)+12k-10)\mu_{j+1}-(j+2k-2)\mu_j .
+\]
+Compute through $\mu_{11}$ and test
+$\sum_{j=0}^{11}[u^j]\{cv^r(v^5-\kappa\lambda F_0)\}\mu_j>0$.
+This equals $I(\lambda)/(2B_m)>0$ in all 2,490 cases. Signs in
+$\Q(\sqrt5)$ reduce to rational comparisons by squaring when terms
+have opposite signs. Together with the two tails and \eqref{tests}
+this proves Theorem~\ref{main}.
+
+The finite calculations use three programs from \cite{code}.
+\begin{small}
+\begin{verbatim}
+verify_negative_q43_rh.py
+verify_small_golden_endpoint.py
+verify_small_golden_rh_completion.py
+\end{verbatim}
+\end{small}
+Run each with
+Python, assertions enabled and default arguments, using python-flint
+0.9.0 \cite{flint} and SymPy 1.14.0 \cite{sympy}. Keep the three files together with
+\texttt{small-golden-rh-certificates.json}. The last program rebuilds
+and compares the polynomial certificate data. The middle program
+checks just the positive endpoint and the initial cases for order five,
+and the last program completes its negative endpoint.
+
+
+\appendix
+\section{A harmonic proof of the binomial determinant}\label{det}
+Chinen \cite[Conjecture~6.1]{div} attributes the recurrence below to
+Masakazu Yamagishi, whose subsequent paper \cite{yama} relates the
+existence of formal weight enumerators to Chebyshev polynomials.
+We include a direct derivation for the specific matrix normalization
+in \cite{div}, without claiming priority for the identity.
+Let $T_s$ be the Chebyshev polynomial of the first kind and put
+\[
+ D_n(q)=\det_{0\le\nu,i\le n}
+ \left(\binom{2n-2i}{\nu}+q^{n-\nu}\binom{2n-2i}{2n-\nu}\right)
+\]
+with out-of-range entries in the binomial coefficients taken as zero.
+For $N'=n(n+1)/2$ we have
+\[
+ D_n(q)=2^{n+1}(-1)^{N'}\prod_{s=1}^n q^{s/2}T_s(q^{-1/2}).
+\]
+In particular, $D_0=2$ and
+$D_n=2(-1)^n q^{n/2}T_n(q^{-1/2})D_{n-1}$ for $n\ge1$.
+
+To prove this, first take $q>1$ and $\cos\theta=q^{-1/2}$ with
+$0<\theta<\pi/2$. For any form let $E$ extract coefficients of degrees
+$0,\ldots,n$ after setting $(x,y)=(1+t,1)$. Our matrix has columns
+$E(m_i+m_i\circ\sigma_q)$ for $m_i=x^{2n-2i}y^{2i}$, since the second
+term specializes to $q^{-n}t^{2i}(t+q)^{2n-2i}$.
+With $Z=x+i\sqrt a\,y$, use the forms
+\[
+ H_s=G^{n-s}\operatorname{Re}Z^{2s},\qquad
+ K_s=G^{n-s}\operatorname{Re}(e^{-is\theta}Z^{2s})\quad(0\le s\le n).
+\]
+Then $H_s+H_s\circ\sigma_q=2\cos(s\theta)K_s$.
+Let $B$ have columns the coordinates of $H_s$ in the $m_i$, and $C$
+have columns $E(K_s)$. It follows that
+$D_n\det B=\det C\prod_{s=0}^n2\cos(s\theta)$.
+
+Write $X=x^2,Y=ay^2$. Since
+$H_s=(X+Y)^nT_s((X-Y)/(X+Y))$,
+\[
+ \det B=a^{N'}(-2)^{N'}2^{n(n-1)/2}=(-1)^{N'}2^{n^2}a^{N'} .
+\]
+The three factors come from scaling $Y$, substituting $(X+Y,X-Y)$
+and taking Chebyshev leading coefficients. The degree-$n$ symmetric
+power raises a two-by-two determinant to $N'$, by multiplying eigenvalues
+for diagonalizable matrices and then using polynomial continuation.
+After specialization, put $R_0=t^2+q$.
+Then $G=R_0+2t$ and
+$V_0=\operatorname{Re}(e^{-i\theta}Z^2)=R_0/\sqrt q+2\sqrt q\,t$.
+Since $K_s=G^nT_s(V_0/G)$ and $E(R_0^{n-i}t^i)$ form a triangular
+matrix with diagonal $q^{n-i}$, we obtain
+\[
+ \det C=q^{N'}(2a/\sqrt q)^{N'}2^{n(n-1)/2}=2^{n^2}a^{N'}q^{N'/2}.
+\]
+This gives the product. Each $q^{s/2}T_s(q^{-1/2})$ is polynomial
+in $q$ by parity, so the identity holds identically.
+
+\section*{Acknowledgment of AI assistance}
+AI tools, including OpenAI ChatGPT, were used in developing the arguments,
+preparing the manuscript, and auditing the algebra, computations, and
+references, under the direction of Christopher D. Long.
+
+\begin{thebibliography}{99}
+\bibitem{div}
+K. Chinen, \emph{Divisible formal weight enumerators and extremal
+polynomials not satisfying the Riemann hypothesis}, Discrete Math.
+\textbf{342} (2019), no.~12, 111601.
+\doi{10.1016/j.disc.2019.111601}. Preprint under the title
+\emph{Construction of divisible formal weight enumerators and extremal
+polynomials not satisfying the Riemann hypothesis}, \arx{1709.03380v2}.
+
+\bibitem{odd}
+K. Chinen, \emph{Extremal invariant polynomials not satisfying the
+Riemann hypothesis}, Appl. Algebra Engrg. Comm. Comput.
+\textbf{30} (2019), no.~4, 275--284.
+\doi{10.1007/s00200-018-0372-0}. \arx{1709.03389v1}.
+
+\bibitem{tokyo}
+K. Chinen, \emph{On some families of certain divisible polynomials
+and their zeta functions}, Tokyo J. Math. \textbf{43} (2020), no.~1,
+1--23. \doi{10.3836/tjm/1502179317}. Preprint under the title
+\emph{On some families of divisible formal weight enumerators and
+their zeta functions}, \arx{1709.03396v1}.
+
+\bibitem{report}
+K. Chinen, \emph{Construction of extremal invariant polynomials not
+satisfying the Riemann hypothesis} (in Japanese, title translated),
+RIMS K\^oky\^uroku \textbf{2148}, paper 13, flash report for the
+December 2018 meeting, internal pp.~1--11.
+\href{https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/2148-13.pdf}{Kyoto University PDF}.
+
+\bibitem{duursma}
+I. Duursma, \emph{From weight enumerators to zeta functions},
+Discrete Appl. Math. \textbf{111} (2001), nos.~1--2, 55--73.
+\doi{10.1016/S0166-218X(00)00344-9}.
+
+\bibitem{arb}
+F. Johansson, \emph{Arb: Efficient arbitrary-precision midpoint-radius
+interval arithmetic}, IEEE Trans. Comput. \textbf{66} (2017), no.~8,
+1281--1292. \doi{10.1109/TC.2017.2690633}.
+
+\bibitem{ky}
+N. Kaneko and M. Yamagishi, \emph{On the Riemann hypothesis for a
+certain family of formal weight enumerators}, Kyushu J. Math.
+\textbf{76} (2022), no.~2, 441--450. \doi{10.2206/kyushujm.76.441}.
+
+\bibitem{long}
+C. D. Long, \emph{Riemann hypotheses for formal weight enumerators:
+conjectures of Chinen and Chinen--Imamura},
+\href{https://hexagonmath.org/2612.00543v1}{Hexagon preprint 2612.00543v1} (2026).
+
+\bibitem{code}
+C. D. Long, \emph{Chinen's zeta conjectures for weight enumerators},
+verification programs, data and logs (2026).
+\href{https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4/research/further-conjectures}{Repository revision \texttt{e1e09bd}, research/further-conjectures}.
+
+\bibitem{sympy}
+A. Meurer et al., \emph{SymPy: symbolic computing in Python},
+PeerJ Comput. Sci. \textbf{3} (2017), e103. \doi{10.7717/peerj-cs.103}.
+
+\bibitem{flint}
+The python-flint developers, \emph{python-flint}, version 0.9.0 (2026).
+\href{https://pypi.org/project/python-flint/0.9.0/}{Versioned package record}.
+
+\bibitem{yama}
+M. Yamagishi, \emph{Formal weight enumerators and Chebyshev polynomials},
+Appl. Algebra Engrg. Comm. Comput. \textbf{33} (2022), no.~5, 551--568.
+\doi{10.1007/s00200-020-00469-1}.
+\end{thebibliography}
+\end{document}

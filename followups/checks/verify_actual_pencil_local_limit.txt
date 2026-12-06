@@ -1,0 +1,4 @@
+PASS: eight exact positive-coefficient certificates give mu>2/5 and gamma>686/5
+PASS: normalized actual residuals have constant 1 and uniformly bounded coefficient parameters
+PASS: all conjugation phases, local circle center, and denominator shifts
+PASS: actual-family local-limit algebra; no global RH claim

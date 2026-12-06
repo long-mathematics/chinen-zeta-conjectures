@@ -1,0 +1,7 @@
+PASS: 21 independent original-zeta/trace/Gaussian-derivative comparisons.
+PASS: 763 exact closed-interval certificates, 56894 positive Bernstein coefficients, 102 rational Gaussian points.
+PASS: every 4<=m<140 and every 0<=q<=473/1000 is covered without gaps.
+PASS: all rational uniform-tail bounds; every m>=140 and 0<q<=49/100 fails RH.
+PASS: exact m=2 and m=3 boundary comparisons and the sharp lower parameter.
+PASS: sharp union over all m>=2 is [2*sqrt(5)-4, 4+2*sqrt(3)] excluding q=1.
+The arbitrary-degree below-one interval description and width monotonicity remain open.

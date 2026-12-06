@@ -1,0 +1,4 @@
+Original-definition, reciprocity, and exact Sturm circle checks: 51 passed
+Mellin recurrence and exact root-location checks: 27 passed
+Euler index/decay bookkeeping cases: 1248 passed
+All checks passed. Unbounded parameters are justified by the proof, not by this finite run.

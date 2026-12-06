@@ -1,142 +1,75 @@
-# Chinen's zeta conjectures for weight enumerators
+# Chinen’s zeta conjectures for weight enumerators
 
-This repository studies conjectures about Duursma zeta polynomials, including
-the original four groups of questions and a broader source-by-source survey.
-For an enumerator with parameter $q$, the Riemann hypothesis (RH) means that every
-zero of its zeta polynomial $P(T)$ lies on $|T|=1/\sqrt q$.
+**December 6, 2026 · 39 assertion groups · 32 resolved · 7 partial**
 
-**Original submission results, December 5, 2026:** the manuscripts below give complete proofs for the
-signed classical Types I, II, and IV; every extremal invariant at $q=4/3$; and
-Chinen–Imamura Conjectures 6.1–6.3. **The all-degree $q=3/2$ RH assertions remain
-open for both MacWilliams signs.** The $q=3/2$ first-weight bounds were already
-proved in the original notes.
+For a normalized weight enumerator the Riemann hypothesis (RH) asks whether every zero of Duursma's zeta polynomial has modulus $1/\sqrt q$. The 2006 kernel questions use a reduced polynomial. This inventory includes numbered conjectures, questions, numerical observations, corrections and applications of known results. The labels track proofs in this project and in the literature. They do not establish publication priority or external refereeing.
 
-Start with the **[unified submission paper](paper/main.pdf)**,
-*Riemann hypotheses for formal weight enumerators: conjectures of Chinen and
-Chinen–Imamura*. The **[standalone LaTeX](paper/main.tex)** and
-**[Hexagon source ZIP](paper/hexagon-source.zip)** contain the complete paper
-and bibliography. See the **[final audit](paper/final-audit.md)**,
-[reference checks](paper/reference-audit.md), and
-[submission package guide](paper/README.md).
+## Papers
 
-The earlier **[combined research report](audit/chinen-conjectures-audit.pdf)**
-preserves the three component proofs and the precise remaining problem. The
-[verification and scope record](audit/verification.md) distinguishes analytic
-proofs, the essential finite certificate, and finite evidence for the open case.
-The new manuscripts were developed with AI assistance under Christopher D.
-Long's direction and received separate internal mathematical cross-checks;
-they await independent external review.
+[**Riemann hypotheses for formal weight enumerators: conjectures of Chinen and Chinen–Imamura**](https://hexagonmath.org/2612.00543v1) is public as Hexagon 2612.00543v1. It covers seven groups, C01–C03, C21 and C33–C35. The [PDF](paper/main.pdf), [source](paper/main.tex), [uploaded archive](paper/hexagon-source.zip), [receipt](paper/submission-metadata.md) and [original audit](paper/final-audit.md) are preserved.
 
-The [pre-submission review](audit/submission-readiness.md) records the proof
-checks and corrections made before consolidation. The unified paper now
-includes the checked citations, shared preliminaries, complete proofs, and
-reproducibility appendices. Hexagon received the paper as **hexagon:2612.00543**
-on December 5, 2026, at 10:17 PM EST (December 6, 03:17 UTC). At receipt, the
-submission was queued for processing; moderator approval and publication had
-not yet been confirmed. See the [submission record](paper/submission-metadata.md)
-for the license, disclosures, and receipt details.
+The **[six follow-up papers](followups/README.md)** cover the other 25 resolved groups. Each paper has a standalone source, review PDF, TeX-only archive and draft metadata. **None of the six has been submitted.** See the [final internal audit](followups/audit.md) for proof dependencies, exact runs and literature limitations.
 
-## Broader literature survey and further results
+| Paper | Resolved groups | Additional scope |
+|---|---|---|
+| [Extremal weight enumerators divisible by three](followups/divisible-three/main.pdf) | C04, C29, C30 | Signed Type III RH and sharp bounds at $3/2$. Partial RH results for C31 and C32. |
+| [Simple zeta zeros for Hamming symmetrizations](followups/hamming/main.pdf) | C10, C11 | All binary and ternary redundancies $r\ge3$. |
+| [Kernel powers and dihedral products](followups/kernels/main.pdf) | C05–C09 | Both product observations and a general harmonic product theorem. |
+| [A sharp parameter bound and four existence questions](followups/exclusion/main.pdf) | C13, C14, C17–C19 | Equality at the sharp threshold and a classical coefficient criterion. |
+| [Sharp weights and critical-circle zeros in dihedral modules](followups/dihedral/main.pdf) | C12, C15, C16, C22–C24, C28 | Two all-degree RH theorems. The determinant is an attributed appendix. |
+| [Zeta polynomials of quadratic powers](followups/quadratic/main.pdf) | C36–C38 | Also settles the upper side and the union over all exponents in C39. |
 
-The **[further-conjectures research record](research/further-conjectures/README.md)**
-now includes a **[conjecture-by-conjecture status inventory](research/further-conjectures/literature-status.md)**,
-complete new proofs, exact verifiers, and explicit accounts of the remaining
-gaps. The complete results cover the three 2006 kernel-power RH assertions
-and both product extensions, binary and ternary Hamming symmetrizations,
-the determinant–Chebyshev identity, sharp dihedral first-weight bounds,
-and further quadratic-power interval and cutoff questions.
+## Conjecture inventory
 
-The December 6 followup also gives **complete negative answers to C17--C19**:
-no normalized anti-invariant in any admissible degree satisfies RH at
-$q=4+2\sqrt2$, $2+2/\sqrt5$, or $8+4\sqrt3$.
-The [nonexistence proof and exact certificates](research/further-conjectures/nonexistence/README.md)
-cover arbitrary complex coefficients, all first weights, and nonextremal
-forms. C18 combines a complete exact finite certificate with an analytic
-tail; C17 and C19 have elementary all-degree moment obstructions.
+The [source-by-source inventory](research/further-conjectures/literature-status.md) gives original locations, hypotheses, prior work and proof notes. Identifiers are local to the project. Each row here counts once, including rows with several assertions.
 
-A second pass closes two more substantive questions. The
-[sharp parameter obstruction](research/further-conjectures/golden-invariant-nonexistence.md)
-proves that at $q=6+2\sqrt5$ the only normalized RH member is the quadratic
-generator with constant zeta polynomial; no nonconstant-zeta example exists
-(C13). More generally, this holds for every even-in-$y$ MacWilliams
-eigenpolynomial when $q>4+2\sqrt3$, with a sharp threshold. The
-[negative-sign $q=4/3$ theorem](research/further-conjectures/negative-q43-rh.md)
-proves RH for every extremal in that module (C24), by new endpoint-derivative
-estimates and a certified finite completion.
+| ID | Status | Question and result | Evidence |
+|---|---|---|---|
+| C01 | Resolved | Signed Type II extremal RH. | [First paper](paper/main.pdf) |
+| C02 | Resolved | Signed Type I extremal RH. | [First paper](paper/main.pdf) |
+| C03 | Resolved | Signed Type IV extremal RH. | [First paper](paper/main.pdf) |
+| C04 | Resolved | Signed Type III extremal RH in all three residue classes. | [Divisibility by three](followups/divisible-three/main.pdf) |
+| C05 | Resolved | Reduced RH for powers of $xy(x^2-y^2)$. | [Kernels](followups/kernels/main.pdf) |
+| C06 | Resolved | Reduced RH for powers of $xy(x^4-y^4)$. | [Kernels](followups/kernels/main.pdf) |
+| C07 | Resolved | Reduced RH for powers of $y(x^3-y^3)$. | [Kernels](followups/kernels/main.pdf) |
+| C08 | Resolved | Binary products with arbitrary quadratic and octic exponents. | [Kernels](followups/kernels/main.pdf) |
+| C09 | Resolved | Products of powers of $y(x-y)$ with quadratic powers for real $q>1$. | [Kernels](followups/kernels/main.pdf) |
+| C10 | Resolved | Binary Hamming symmetrizations, including simplicity. | [Hamming](followups/hamming/main.pdf) |
+| C11 | Resolved | Ternary Hamming symmetrizations, including simplicity. | [Hamming](followups/hamming/main.pdf) |
+| C12 | Resolved | Sharp odd-degree weight bound at $6+2\sqrt5$. | [Dihedral](followups/dihedral/main.pdf) |
+| C13 | Resolved | At $6+2\sqrt5$ only the normalized quadratic satisfies RH, vacuously. | [Existence](followups/exclusion/main.pdf) |
+| C14 | Resolved | Equivalent coefficient test via classical Hermite–Sylvester theory. | [Existence](followups/exclusion/main.pdf) |
+| C15 | Resolved | Chebyshev determinant recurrence attributed to Yamagishi. Priority undetermined. | [Dihedral](followups/dihedral/main.pdf) |
+| C16 | Resolved | Sharp first-weight bounds in the six irrational negative sectors. | [Dihedral](followups/dihedral/main.pdf) |
+| C17 | Resolved | No negative-sector RH member at $4+2\sqrt2$. | [Existence](followups/exclusion/main.pdf) |
+| C18 | Resolved | No negative-sector RH member at $2+2/\sqrt5$. | [Existence](followups/exclusion/main.pdf) |
+| C19 | Resolved | No negative-sector RH member at $8+4\sqrt3$. | [Existence](followups/exclusion/main.pdf) |
+| C20 | **Partial** | Large conjugates excluded in the negative sectors. The small sides C25–C27 remain open. | [Comparison](research/further-conjectures/remaining-open-questions.md) |
+| C21 | Resolved | Invariant extremal RH at $4/3$. | [First paper](paper/main.pdf) |
+| C22 | Resolved | Sharp anti-invariant first-weight bound at $4/3$. | [Dihedral](followups/dihedral/main.pdf) |
+| C23 | Resolved | Anti-invariant degree transport from $12k+6$ to $12k+4$ for $k\ge1$. | [Dihedral](followups/dihedral/main.pdf) |
+| C24 | Resolved | Anti-invariant extremal RH at $4/3$. | [Dihedral](followups/dihedral/main.pdf) |
+| C25 | **Partial** | At $4-2\sqrt2$, at most four exceptions for $k\ge3$. | [Bounds](research/further-conjectures/small-parameter-rh-attempts.md) |
+| C26 | **Partial** | At $2-2/\sqrt5$, at most six exceptions for $k\ge4$. | [Bounds](research/further-conjectures/small-parameter-rh-attempts.md) |
+| C27 | **Partial** | At $8-4\sqrt3$, at most eight exceptions for $k\ge5$. | [Bounds](research/further-conjectures/small-parameter-rh-attempts.md) |
+| C28 | Resolved | Anti-invariant extremal RH at $6-2\sqrt5$. | [Dihedral](followups/dihedral/main.pdf) |
+| C29 | Resolved | Sharp invariant first weight at $3/2$, with uniqueness. | [Divisibility by three](followups/divisible-three/main.pdf) |
+| C30 | Resolved | Sharp anti-invariant first weight at $3/2$, with uniqueness. | [Divisibility by three](followups/divisible-three/main.pdf) |
+| C31 | **Partial** | Invariant extremal RH at $3/2$. Uniform count and local limits. | [Divisibility by three](followups/divisible-three/main.pdf) · [Local proof](q-3-2/actual-pencil-local-limit.md) |
+| C32 | **Partial** | Anti-invariant extremal RH at $3/2$. Same scope as C31. | [Divisibility by three](followups/divisible-three/main.pdf) · [Local proof](q-3-2/actual-pencil-local-limit.md) |
+| C33 | Resolved | Punctured neighborhood of one for every fixed quadratic power. | [First paper](paper/main.pdf) |
+| C34 | Resolved | Coefficients by inversion of the established Duursma transform. | [First paper](paper/main.pdf) |
+| C35 | Resolved | At $q=2$, precisely $m=2,3,4,5$ satisfy RH among $m\ge2$. | [First paper](paper/main.pdf) |
+| C36 | Resolved | Exact fifth-power parameter interval, excluding one. | [Quadratic powers](followups/quadratic/main.pdf) |
+| C37 | Resolved | Exact sixth-power parameter interval, excluding one. | [Quadratic powers](followups/quadratic/main.pdf) |
+| C38 | Resolved | Fixed-parameter cutoffs. At $21/20$ the maximum is 70, and at $1/2$ only $m=3,4,5$ work. | [Quadratic powers](followups/quadratic/main.pdf) |
+| C39 | **Partial** | Sharp union, uniform concentration and complete $q>1$ classification. General ranges below one and width monotonicity remain open. | [Quadratic powers](followups/quadratic/main.pdf) |
 
-The [general coefficient criterion](research/further-conjectures/general-rh-criterion.md)
-also answers C14 in its stated equivalent-condition sense for all degrees
-and all $q>0$, $q\ne1$. This is an application of classical Hermite theory,
-with its full scope made explicit; it is not a new structural classification.
+For C25–C27 the degrees are $\ell+2\ell k+2r$ with $0\le r<\ell$ and $\ell=8,10,12$, respectively. For C05–C09 the kernel exponent is at least two. For C33–C39 the exponent is at least two and $q>0$, $q\ne1$.
 
-Two numerical entries in Chinen–Imamura's 2021 table are corrected:
-at $q=21/20$ the exact quadratic-power cutoff is **$m=70$, not 71**;
-at $q=1/2,m=2$, the polynomial $(T+1)(T+2)/6$ fails RH, and the complete
-corrected range at that parameter is $m=3,4,5$. All six fixed-parameter
-rows are now classified in unbounded degree. The admissible parameters
-also concentrate uniformly at $q=1$ as the degree grows.
-The [cutoff proof](research/further-conjectures/quadratic-power-thresholds.md)
-contains the exact counterexamples and infinite-tail argument.
+## Research history and reproduction
 
-The third pass completes **C28: every negative-sign extremal at
-$q=6-2\sqrt5$ satisfies RH in every admissible degree**. The
-[proof and exact certificates](research/further-conjectures/small-golden-rh-completion.md)
-combine a positive beta-moment bound, an integration-by-parts certificate
-valid in unbounded degree, and an exact finite completion. This closes
-the last endpoint inequality left by the earlier order-five reduction.
-
-The same pass gives a [complete quadratic-power classification for every
-$q>1$](research/further-conjectures/quadratic-power-upper-classification.md).
-For each $m\ge2$, RH holds exactly for $1<q\le\beta_m$, where the explicit
-Catalan endpoints strictly decrease to one. For $q>\beta_m$ there are exactly
-two simple positive real off-circle zeros, with every other zero on the
-critical circle. The exact asymptotic is
-$m(\beta_m-1)\to3.416130626392787959\ldots$. The full parameter-set
-classification below one remains open.
-
-The fourth pass completes **C04: every signed Type III extremal satisfies
-RH in every admissible degree**. The
-[all-degree proof](research/further-conjectures/signed-type-iii-completion.md)
-expresses its transformed trace as a positive weighted derivative of a
-comparison trace supported on the critical interval. A uniform beta-integral
-estimate supplies the needed comparison support. This eliminates the last
-possible nonreal quartet and completes **all four signed classical types**.
-The exact verifier checks the identities with indeterminate degree; no
-essential finite-degree completion is needed for this theorem.
-
-The [sharp quadratic-power parameter union](research/further-conjectures/quadratic-power-global-envelope.md)
-also proves that some power $m\ge2$ satisfies RH exactly when
-$2\sqrt5-4\le q\le4+2\sqrt3$, excluding $q=1$. The lower endpoint
-occurs only at $m=3$. Exact Bernstein certificates exclude every
-$4\le m<140$ on $0<q\le473/1000$, and uniform analytic estimates
-exclude every $m\ge140$ on the larger interval $0<q\le49/100$.
-The classification below one for each arbitrary degree and full-width
-monotonicity remain open parts of C39.
-
-The order-eight, order-ten, and order-twelve negative-sign families retain
-exceptional-zero bounds of four, six, and eight. A new
-[general dihedral kernel-product theorem](research/further-conjectures/dihedral-kernel-products.md)
-proves circle support for every separate kernel summand of their residual
-transforms, for all harmonic orders and allowed angle embeddings. Their
-required linear combinations remain uncontrolled.
-
-Both divisible-by-three extremal RH assertions at $q=3/2$ remain open.
-The [all-family partial circle count](q-3-2/all-family-circle-count.md) is
-now supplemented by an [actual-pencil local-limit theorem](q-3-2/actual-pencil-local-limit.md):
-all eight extremal families have eventual simple critical-circle zeros
-in every fixed quartic scaling window, and in an existentially growing
-scaled window containing unboundedly many zeros. The complementary zeros
-are not located by that theorem.
-
-The [fourth-pass review](research/further-conjectures/fourth-pass-review.md)
-records the complete results and the seven remaining partial groups.
-These new research notes received independent internal checks and await
-external review; literature-priority qualifications are recorded explicitly.
-The submitted paper and source archive remain unchanged.
-The [publication plan](research/further-conjectures/publication-plan.md)
-groups the completed followup results into five proposed papers.
-The inventory now has **32 solved and 7 partially solved groups**, with no
-wholly unsolved group; the seven partial groups still contain open assertions.
+The [research notes](research/further-conjectures/README.md), [fourth-pass review](research/further-conjectures/fourth-pass-review.md), [earlier combined report](audit/chinen-conjectures-audit.pdf), [pre-submission review](audit/submission-readiness.md) and [original verification record](audit/verification.md) document the work leading to the papers. Earlier proposals and status reports describe their own revisions. The [current grouping and build instructions](followups/README.md) supersede the [five-paper proposal](research/further-conjectures/publication-plan.md).
 
 ## Status of the original four groups
 
@@ -391,9 +324,7 @@ uv run --python 3.13 --with python-flint==0.9.0 --with sympy==1.14.0 q-3-2/verif
 Expected totals for the first are **360,200** zeros for sign $+1$ and **361,392**
 for sign $-1$. The second checks two coordinate identities, the full degree-48
 transform, and a Rouché certificate for the auxiliary polynomial in degree 240.
-The December 5 audit independently reran the first command only through degree
-240, obtaining **7,352** certified zeros; it did not rerun the whole reported
-range through degree 2400.
+The December 6 follow-up audit reran the full range through degree 2400 and reproduced both totals. See the [complete run](followups/checks/verify_chinen.txt).
 
 ## Build the PDFs
 

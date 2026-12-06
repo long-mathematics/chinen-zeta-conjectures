@@ -1,0 +1,9 @@
+PASS: 9 symbolic differential/defining-zeta/transform comparisons.
+PASS: 4 independent symbolic beta integrals and exact m=2 boundary.
+PASS: 66 exact Sturm audits of the complete root configuration, on both sides of the endpoint.
+PASS: q=2: RH exactly for 2<=m<=5; endpoint is negative at m=6.
+PASS: q=3/2: RH exactly for 2<=m<=8; endpoint is negative at m=9.
+PASS: q=11/10: RH exactly for 2<=m<=36; endpoint is negative at m=37.
+PASS: q=21/20: RH exactly for 2<=m<=70; endpoint is negative at m=71.
+PASS: Catalan telescoping and exact enclosure 0.85403265659819698978463 < A < 0.85403265659819698978465.
+All upper-side classification audits passed. Infinite degree and real-parameter coverage are supplied by the proof.

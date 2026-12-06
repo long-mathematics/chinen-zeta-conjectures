@@ -1,0 +1,232 @@
+[
+  {
+    "script": "followups/exclusion/verify_determinants.py",
+    "arguments": [],
+    "script_sha256": "d2f2be7f03c1a0532d093ccb4a84f912ab9680c5f82b203c91ddd59820d3f079",
+    "log": "verify_determinants.txt",
+    "log_sha256": "2ba63903c7a57b271dde4c02f9c8324a93c6f98edbe12833eb2363740ff86144"
+  },
+  {
+    "script": "followups/quadratic/audit_cover.py",
+    "arguments": [],
+    "script_sha256": "f0f4a6be8d6c90b1288389cad83f236faa67f106ccb726d6b55b0c624e294523",
+    "log": "audit_cover.txt",
+    "log_sha256": "4cdb47967bc1161b31365d3ba5184b044898ea7b4512b698f57b41a7d7e5fbfb"
+  },
+  {
+    "script": "q-3-2/verify_actual_pencil_local_limit.py",
+    "arguments": [],
+    "script_sha256": "628bed4df8ba41a34abc940f2a8ca2b94ad7f774d694cc76f8e03dca11dcfa1e",
+    "log": "verify_actual_pencil_local_limit.txt",
+    "log_sha256": "98a2fe0bff014831cc5620f7c7f60f92a246a8c021d947a360d939b2e20d8c7c"
+  },
+  {
+    "script": "q-3-2/verify_all_family_circle_count.py",
+    "arguments": [],
+    "script_sha256": "da9468d2790963685421c989e91445d5da658cb0f8bd531c6a35864422dc36bf",
+    "log": "verify_all_family_circle_count.txt",
+    "log_sha256": "0cb491cb8b70429a1305c902143a587f67d4d5c391304e7745874163403215f0"
+  },
+  {
+    "script": "q-3-2/verify_chinen.py",
+    "arguments": [
+      "2400"
+    ],
+    "script_sha256": "0222a63c5ce12b35752a60ea604d41a7283bc6200754709cf06705369f92e8eb",
+    "log": "verify_chinen.txt",
+    "log_sha256": "e1b91679c9cf1428edcf47bb7c37f6b9cc600690a48ba8c4c261a9af2b40df3e"
+  },
+  {
+    "script": "q-3-2/verify_face.py",
+    "arguments": [],
+    "script_sha256": "f096e5da12df6d0e79d397597a2563abfbfe5e4866d496eff5bc9736d33d0b49",
+    "log": "verify_face.txt",
+    "log_sha256": "476b50f4ff3b86c6e9587cbd9ec93bff0a9d1ab508bfe2613dba874ad442acbc"
+  },
+  {
+    "script": "research/further-conjectures/nonexistence/verify_c18_finite.py",
+    "arguments": [],
+    "script_sha256": "0183bd467e55c7508f5da93cb825235dd2b549d9aca2fc774f559bec78570988",
+    "log": "verify_c18_finite.txt",
+    "log_sha256": "1d4d219953fa9555882c525ad4980c811a3fed795a3ae56dfeb92035ad987fb4"
+  },
+  {
+    "script": "research/further-conjectures/nonexistence/verify_c18_tail.py",
+    "arguments": [],
+    "script_sha256": "07ef968b73f6afed89954458c98c943925e5f567559009c4c59749dc62f5a5b8",
+    "log": "verify_c18_tail.txt",
+    "log_sha256": "61a3b2900db62dfd7a8f5f89965919b3fc094fd878248e0859a44e48968990de"
+  },
+  {
+    "script": "research/further-conjectures/verify_determinant_chebyshev.py",
+    "arguments": [],
+    "script_sha256": "c3fe0360f3a95dfcb14567ddc9ef99ede140eaf09d2befa04f6a4997d02a0a2e",
+    "log": "verify_determinant_chebyshev.txt",
+    "log_sha256": "60f8d46877de17f2b228781170dd09effad937f46a706848d635e1c706642b91"
+  },
+  {
+    "script": "research/further-conjectures/verify_dihedral_bounds.py",
+    "arguments": [],
+    "script_sha256": "5045f5b4bf0eea65f55b0637f720fc18637194fccea8dd5d9d0b992ccfa6f38c",
+    "log": "verify_dihedral_bounds.txt",
+    "log_sha256": "0d5555a1c92c6db2567e2301371337fc3b104b0f70051806426cbc9116b4eb56"
+  },
+  {
+    "script": "research/further-conjectures/verify_dihedral_kernel_products.py",
+    "arguments": [],
+    "script_sha256": "323c328d0ae7968c25cf413d5c007c5e92dd699ff8ec62bcbeca79690dd8e100",
+    "log": "verify_dihedral_kernel_products.txt",
+    "log_sha256": "b340469657432c350a8e1df7b45a1d083623e65a4249657c911e1610fd0b8529"
+  },
+  {
+    "script": "research/further-conjectures/verify_general_rh_criterion.py",
+    "arguments": [],
+    "script_sha256": "1416e7663165885fb2bf263386167eb508c13bb82a55854a19f0cf38181b43c3",
+    "log": "verify_general_rh_criterion.txt",
+    "log_sha256": "827f72f4a40054f75f3124e48b6a8f154e49816da16a44d9fef8b69e99a54286"
+  },
+  {
+    "script": "research/further-conjectures/verify_golden_invariant_nonexistence.py",
+    "arguments": [],
+    "script_sha256": "85e62b0b923c1ce702bfd3fa31971b4e6cbcebd47205ee14241306dd0e31acc6",
+    "log": "verify_golden_invariant_nonexistence.txt",
+    "log_sha256": "519eb32afd65778772a8787a8f258b100ba305506844b0bf8d197f272059257c"
+  },
+  {
+    "script": "research/further-conjectures/verify_hamming_rh.py",
+    "arguments": [],
+    "script_sha256": "cdad18f8ed5cb1d7e88205bdfd150743e8452e32f5a1f6b7afb60edd9d66fc41",
+    "log": "verify_hamming_rh.txt",
+    "log_sha256": "5c3ebeb1ac26e73e22d3a880881c8bf6114117e7851afdfe07b6fd0d0aa956be"
+  },
+  {
+    "script": "research/further-conjectures/verify_higher_small_parameter_obstruction.py",
+    "arguments": [],
+    "script_sha256": "604dc16e9c595e6b75346260bc1b699729d0a8e6d5b15fb27088eef232e2ed69",
+    "log": "verify_higher_small_parameter_obstruction-extra.txt",
+    "log_sha256": "eaf4eb38abf8c7232f88ee5ea60ebcaa98fc85d27abf282fbae0303fcfe1a9ef"
+  },
+  {
+    "script": "research/further-conjectures/verify_kernel_powers.py",
+    "arguments": [],
+    "script_sha256": "52d747fbd312ceef85bff11b85df825b167bed8542d1048a3a2f6c26e868e2f3",
+    "log": "verify_kernel_powers.txt",
+    "log_sha256": "bdc367c54d138fb4a0f7f774bfcf742c043bb4778cc0c96526065e709a4cbd38"
+  },
+  {
+    "script": "research/further-conjectures/verify_kernel_powers.py",
+    "arguments": [
+      "--extended"
+    ],
+    "script_sha256": "52d747fbd312ceef85bff11b85df825b167bed8542d1048a3a2f6c26e868e2f3",
+    "log": "verify_kernel_powers-extra.txt",
+    "log_sha256": "64f7318ac476e773155410e33c83b748d64fc6480fdb0bb4fc0f6aef6476cc92"
+  },
+  {
+    "script": "research/further-conjectures/verify_negative_q43_rh.py",
+    "arguments": [],
+    "script_sha256": "acaf51bc57bae01eb681d9a53908580f1402262270c57295619fe62896217da3",
+    "log": "verify_negative_q43_rh.txt",
+    "log_sha256": "1a89bb2332eb55e7f28b1acf1c2496a6cf2fe90386d3afca775c6c08eacffe85"
+  },
+  {
+    "script": "research/further-conjectures/verify_quadratic_power_global_envelope.py",
+    "arguments": [],
+    "script_sha256": "545a6ca5ca95800689d2415e40713f144a6432a37fa982222172667ec97a4278",
+    "log": "verify_quadratic_power_global_envelope.txt",
+    "log_sha256": "67af1412d558996cef53d0534eee7f5b4f162ecc3e4e00f32476946b29d57267"
+  },
+  {
+    "script": "research/further-conjectures/verify_quadratic_power_intervals.py",
+    "arguments": [],
+    "script_sha256": "18dd91de855f0c1aeec302987cc55f8379bd138cc51d833d4927948d3ab738e7",
+    "log": "verify_quadratic_power_intervals.txt",
+    "log_sha256": "f1e27e145f99df7b8fe93008a2bacb51c0f5426400d03b63943a7d395419a2c4"
+  },
+  {
+    "script": "research/further-conjectures/verify_quadratic_power_small_q.py",
+    "arguments": [],
+    "script_sha256": "0f611e4ee19466e98da15d1f9a39527110e062515c98ba254d82fae4c8dd8a1a",
+    "log": "verify_quadratic_power_small_q.txt",
+    "log_sha256": "f546ef4f39950024a280b2f4e900d81ff4ffca2ee7d672c7f1cd3458980c969c"
+  },
+  {
+    "script": "research/further-conjectures/verify_quadratic_power_thresholds.py",
+    "arguments": [],
+    "script_sha256": "dbc3578b2d3164b849a75f3f398f8d6c3102ca4f3ec65e8516695b64f685ae98",
+    "log": "verify_quadratic_power_thresholds.txt",
+    "log_sha256": "8e9b45aeafab191586f7f5de4b44210016d3e9c81735ff6ded28baa8a68bb662"
+  },
+  {
+    "script": "research/further-conjectures/verify_quadratic_power_thresholds.py",
+    "arguments": [
+      "--small-q"
+    ],
+    "script_sha256": "dbc3578b2d3164b849a75f3f398f8d6c3102ca4f3ec65e8516695b64f685ae98",
+    "log": "verify_quadratic_power_thresholds-extra.txt",
+    "log_sha256": "13cea1cbf8620d93478dce11cd54bfbb9d091fdfac02902fb7bc611c39d59ab4"
+  },
+  {
+    "script": "research/further-conjectures/verify_quadratic_power_upper_classification.py",
+    "arguments": [],
+    "script_sha256": "6ed316b5a56a7ea03f63612dacb3d4f00a9f7399bd0bb1176d3a7cad351ac42d",
+    "log": "verify_quadratic_power_upper_classification.txt",
+    "log_sha256": "957db62b5846242b5908645f7fdd237dbbdcd0dce4577727149955cbfa2777f9"
+  },
+  {
+    "script": "research/further-conjectures/verify_quadratic_power_upper_envelope.py",
+    "arguments": [],
+    "script_sha256": "c93937666d488961ffa6dfcbfce0d35e59b95a560a760fc8c696b506a14a2e34",
+    "log": "verify_quadratic_power_upper_envelope.txt",
+    "log_sha256": "f440e21acbfc97a1ec6ae9036fd8ea23bf450c4ec4b522a66562f2508ae8b7d9"
+  },
+  {
+    "script": "research/further-conjectures/verify_signed_type_iii.py",
+    "arguments": [],
+    "script_sha256": "b90740dc2d2fd0d00b1a81f1d1a448ace1a0d7aa949f8b3313ad7083401ff672",
+    "log": "verify_signed_type_iii.txt",
+    "log_sha256": "a618b06af6ebcb975936eab1d7f4a6fa31dc499f0d1e24255bca24fe5d9c7c4d"
+  },
+  {
+    "script": "research/further-conjectures/verify_signed_type_iii_completion.py",
+    "arguments": [],
+    "script_sha256": "4b7fd376dd1f2f62ed2aa1c2f4e08eba59534af4cbd4575a8478fc36f8cc7dca",
+    "log": "verify_signed_type_iii_completion.txt",
+    "log_sha256": "c60352daf339faa10b1678fa904fb5654d851f1353b537389c9cf9636b54f8a1"
+  },
+  {
+    "script": "research/further-conjectures/verify_signed_type_iii_real_support.py",
+    "arguments": [],
+    "script_sha256": "081103b3f6db344ad79ee40c8b2239d1a7a1074ec532a5f5bc4d4c295e5bdd8b",
+    "log": "verify_signed_type_iii_real_support.txt",
+    "log_sha256": "c446e8c6b98e7ec74aab309e081c630821d7f5ed519f7491bdbe3d027c2fe866"
+  },
+  {
+    "script": "research/further-conjectures/verify_small_golden_endpoint.py",
+    "arguments": [],
+    "script_sha256": "2401d5c3ab00fa716dd19582b0f780e6627c3277e6546658cd34139ca89483b4",
+    "log": "verify_small_golden_endpoint.txt",
+    "log_sha256": "ab4d296f3aaf8276c12ce135f927b870caadec632a4a14ec2b088a85a2279fcb"
+  },
+  {
+    "script": "research/further-conjectures/verify_small_golden_rh_completion.py",
+    "arguments": [],
+    "script_sha256": "e187931f16fce815e215ec33124bd0d97e2481b437b7e8404c17cd7eb4e72b28",
+    "log": "verify_small_golden_rh_completion.txt",
+    "log_sha256": "1f019626931697991cd8e07b1d7ce0addff3bec4508753e68139c2725d3ef155"
+  },
+  {
+    "script": "research/further-conjectures/verify_small_parameter_reduction.py",
+    "arguments": [],
+    "script_sha256": "48de3e7b7d5318f28824cdec38cdffe1b3b1f57b63100f7fcb54297f9cba20c5",
+    "log": "verify_small_parameter_reduction-extra.txt",
+    "log_sha256": "b580d782784836bb3a56f56390ba2a9ed725f5ec7dd68ca24f1a50437c928897"
+  },
+  {
+    "script": "research/further-conjectures/verify_third_pass_review.py",
+    "arguments": [],
+    "script_sha256": "f7f3e3c8fcf03da17489b03f5b0ab043ddc26a052b548f6484fa3ac03a956f25",
+    "log": "verify_third_pass_review.txt",
+    "log_sha256": "b01ba21edc53d59e98847a5ffeeb54fe9604ba5ee4c807d30f46f05d3818fcbc"
+  }
+]

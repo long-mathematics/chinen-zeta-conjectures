@@ -1,0 +1,6 @@
+PASS: exact transform identity with indeterminate r, for nu=0,1,2.
+PASS: continuous quartic-Jacobian identity with indeterminate r and a.
+PASS: 26 complete factorial/trace identities and 468 exact interior trace-root checks.
+PASS: every uniform beta inequality and four independent exact integral identities.
+PASS: 16 independent actual extremal/zeta identities, eight full W/P transports, and both initial cases.
+PASS: C04 all-degree completion identities; weighted interval support closes every residue class.

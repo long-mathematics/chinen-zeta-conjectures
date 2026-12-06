@@ -1,0 +1,217 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Christopher D. Long},pdftitle={Simple zeta zeros for binary and ternary Hamming symmetrizations}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\D}{\mathcal D}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\prop}{\mathrel{\propto}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\title{\vspace{-1.5em}Simple zeta zeros for binary and ternary Hamming symmetrizations}
+\author{Christopher D. Long}
+\date{December 6, 2026}
+\begin{document}
+\maketitle
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\begin{abstract}
+For every binary or ternary Hamming code of redundancy at least three,
+the zeta polynomial of its MacWilliams-invariant symmetrization has
+only simple zeros on the critical circle. This settles the two field
+sizes left by Chinen's general Hamming theorem. A second difference of
+the reversed simplex polynomial gives a uniform zero-free estimate in
+the closed disk. The argument of a finite Blaschke product then counts
+the zeros of the symmetrization.
+\end{abstract}
+
+\section{The two remaining field sizes}
+For a linear code $C$ of length $n$ over $\mathbb F_q$, write
+$W_C=\sum_{c\in C}x^{n-\mathrm{wt}(c)}y^{\mathrm{wt}(c)}$.
+If $k=\dim C$, the MacWilliams identity makes
+\[
+ \widetilde W_C=\frac{W_C+q^{k-n/2}W_{C^\perp}}{1+q^{k-n/2}}
+\]
+invariant under $(x,y)\mapsto (x+(q-1)y,x-y)/\sqrt q$.
+For a normalized homogeneous form $W=x^n+\sum_{j=\delta}^n
+A_jx^{n-j}y^j$, $A_\delta\ne0$, we use Duursma's zeta polynomial
+\cite{du}, determined in degree at most $n-\delta$ by
+\begin{equation}\label{def}
+ [T^{n-\delta}]\frac{P_W(T)}{(1-T)(1-qT)}
+ (xT+y(1-T))^n=\frac{W(x,y)-x^n}{q-1}.
+\end{equation}
+The Riemann hypothesis (RH) asks that all its zeros have modulus
+$q^{-1/2}$.
+
+\begin{theorem}\label{th}
+Let $q\in\{2,3\}$ and $r\ge3$. For $C=\operatorname{Ham}(r,q)$,
+of length $n=(q^r-1)/(q-1)$ and dimension $n-r$, all $n-4$ zeros
+of $P_{\widetilde W_C}$ are simple and lie on $|T|=q^{-1/2}$.
+\end{theorem}
+
+Chinen proved RH for $r\ge3$, $q\ge4$, and treated $r=2$ by his MDS
+result \cite[Theorems 4 and 5]{chinen}. The general argument there
+requires a coefficient inequality which fails for $q=2,3$.
+The binary cases $r=3,4$ were already treated, the latter in
+Appendix B of the journal version. See also the discussion following
+Theorem 4.1 in \cite{later}. Theorem~\ref{th} therefore completes
+RH for the Hamming symmetrizations. Our assertion about simplicity is
+restricted to the range of the theorem. The averaging in $\widetilde W_C$
+is essential to the formulation.
+
+\section{From a simplex polynomial to a circle problem}
+The parity-check matrix of $C$ contains one representative of each
+projective point in $\mathbb F_q^r$. The complement of a hyperplane
+has $d=q^{r-1}$ points, so the dual simplex code has just one nonzero
+weight $d$. Set
+\[
+ m=n-d-1=(d-q)/(q-1),\qquad s=d-3,\qquad
+ p_0(T)=\sum_{j=0}^m a_j T^j.
+\]
+Up to a positive constant, its zeta polynomial is $p_0$, where
+\begin{equation}\label{aj}
+ a_j=\binom{d+j-1}{j}-q\binom{d+j-2}{j-1}
+ =\frac{m+1-j}{m+1}\binom{d+j-2}{j}.
+\end{equation}
+Indeed \eqref{def} for the simplex enumerator gives the truncation of
+$(1-qT)(1-T)^{-d}$ through degree $n-d$, whose last coefficient
+vanishes. The binomial with lower index $-1$ is zero.
+Put $p(z)=p_0(z/\sqrt q)$ and $p^*(z)=z^mp(1/z)$. Then
+\begin{equation}\label{split}
+ P_{\widetilde W_C}(z/\sqrt q)\ \prop\ p^*(z)+z^s p(z),
+\end{equation}
+where $\prop$ suppresses a nonzero constant.
+For the precise normalization see \cite[Proposition 4.4 and
+equation (4.5), preprint numbering]{chinen}. In that formula the
+simplex term is $T^{d-3}p_0(T)$ and the dual term is
+$q^{n/2+1-d}T^m p_0(1/(qT))$. Their scale factors after substitution
+are both $q^{-s/2}$. Equivalently one can start with the dual code in
+the symmetrization, which gives the same normalized form.
+
+Suppose all roots $\alpha_j$ of $p$ are strictly inside the disk.
+Since the roots are closed under conjugation,
+\[
+ B(z)=z^s\frac{p(z)}{p^*(z)}
+     =z^s\prod_{j=1}^m\frac{z-\alpha_j}{1-\overline{\alpha_j}z}
+\]
+has modulus less than one there. Thus \eqref{split} has no interior
+zero. Its right side is reciprocal of degree $m+s=n-4$ with nonzero
+constant term, ruling out exterior zeros too. On the circle,
+\[
+ \frac{d}{d\theta}\arg B(e^{\ii\theta})
+ =s+\sum_{j=1}^m\frac{1-|\alpha_j|^2}{|e^{\ii\theta}-\alpha_j|^2}>0.
+\]
+Because $p^*$ has no circle zeros, each solution of $B=-1$ is simple.
+For $(q,r)=(2,3)$ strict containment fails, but the right side of
+\eqref{split} is $(1+z)(1+\sqrt2z+z^2)$, with three distinct unit roots.
+
+\section{A second difference of the reversed polynomial}
+It remains to prove strict containment in every other case. Write
+$D=qm+q-2$, $c=q^{-1/2}$ and use falling factorials $t^{\underline i}$.
+Reversing \eqref{aj} gives
+\[
+ f(z)=\frac{p^*(z)}{[z^m]p(z)}
+      =\sum_{i=0}^m (i+1)c^iu_i z^i,\qquad
+ u_i=q^i\frac{m^{\underline i}}{D^{\underline i}}.
+\]
+Here $u_0=1$ and $0<u_i\le1$, since the ratio at step $i$ is
+$q(m-i+1)/(D-i+1)\le1$ by $(q-1)i\ge1$. The coefficients resemble
+those of $(1-cz)^{-2}$, suggesting the correction
+\[
+ (1-cz)^2 f(z)=1+\sum_{i=1}^{m+2}e_i z^i.
+\]
+It suffices to have $\sum |e_i|<1$, for then $f$ is zero-free on
+the closed disk. The first coefficient is $e_1=-2c(q-2)/D$. Subtracting
+twice the preceding coefficient times $c$ and adding $c^2$ times its
+predecessor gives, for $2\le i\le m+2$,
+\begin{align}
+ e_i&=\frac{c^i u_{i-2}N_i}{(D-i+2)(D-i+1)},\label{diff}\\
+ N_i&=(q-1)^2i^3-\{3q(q-1)m+4q^2-5q+1\}i+q(q+1)(m+1).\notag
+\end{align}
+Taking the two missing coefficients of $f$ as zero gives the same formula
+at the upper end. Both denominator factors are positive in the cases
+under consideration.
+
+\paragraph{The binary tail.}
+Here $e_1=0$, $N_i=(i-1)(i^2+i-6m-6)$ and the denominator in
+\eqref{diff} is at least $m(m-1)$. Summing geometric derivatives gives
+\begin{align*}
+ \sum |e_i| &\le
+ \frac{6(m+1)\sum_{i\ge2}(i-1)c^i+\sum_{i\ge2}(i^3-i)c^i}{m(m-1)}\\
+ &=\frac{6(m+1)c^2/(1-c)^2+6c^2/(1-c)^4}{m(m-1)}
+ <\frac{300m+3975}{8m(m-1)},
+\end{align*}
+using $c<5/7$. The last function decreases for $m>1$ and is
+$22575/30256$ at $m=62$, covering $r\ge7$.
+
+\paragraph{The ternary tail.}
+Now $N_i=4i^3-(18m+22)i+12m+12$ and the denominator is at least
+$2m(2m+1)$. For $S_j=\sum_{i\ge2}i^j(3/5)^i$ we have
+$(S_0,S_1,S_3)=(9/10,63/20,3501/40)$. Since $c<3/5$,
+\begin{align*}
+ \sum |e_i|&\le\frac{2c}{3m+1}
+ +\frac{m(18S_1+12S_0)+4S_3+22S_1+12S_0}{2m(2m+1)}\\
+ &<\frac{6}{5(3m+1)}+\frac{675m+4302}{20m(2m+1)}.
+\end{align*}
+This decreases for $m>0$ and equals $122931/242372$ at $m=39$,
+covering $r\ge5$.
+
+\paragraph{Five short sums.}
+For clarity, the following table gives integer ceilings of $1000$ times
+the rational bound obtained with $b=5/7$ or $3/5$, respectively.
+Each entry can be reproduced by starting at $u_0=1$, multiplying by
+$q(m-i+1)/(D-i+1)$ at step $i$, and evaluating
+\[
+ \left\lceil1000\left(\frac{2b(q-2)}{D}
+ +\sum_{i=2}^{m+2}
+ \frac{b^i u_{i-2}|N_i|}{(D-i+2)(D-i+1)}\right)\right\rceil .
+\]
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+$(q,r)$ & $(2,4)$ & $(2,5)$ & $(2,6)$ & $(3,3)$ & $(3,4)$\\
+$m$ & 6 & 14 & 30 & 3 & 12\\
+Ceiling & 681 & 379 & 220 & 673 & 284\\
+\bottomrule
+\end{tabular}
+\end{center}
+All five ceilings are below $1000$. This proves strict containment in
+the remaining cases and completes the proof of Theorem~\ref{th}.
+
+\enlargethispage{1\baselineskip}
+\paragraph{Reproducibility.}
+The exact fractions, coefficient identity and sample reconstructions
+from \eqref{def} can be checked with \path{verify_hamming_rh.py}
+in \path{research/further-conjectures} of \cite{code}.
+\paragraph{AI assistance.}
+Under the direction of Christopher D. Long, OpenAI ChatGPT and Codex
+assisted in developing the arguments, writing the manuscript and verification
+programs, and checking the mathematics, computations and references.
+
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\bibitem{chinen}
+K. Chinen, \emph{An abundance of invariant polynomials satisfying the
+Riemann hypothesis}, Discrete Math. \textbf{308} (2008), 6426--6440.
+\href{https://doi.org/10.1016/j.disc.2007.12.022}{doi:10.1016/j.disc.2007.12.022}.
+Preprint \href{https://arxiv.org/abs/0704.3903}{arXiv:0704.3903}.
+\bibitem{later}
+K. Chinen, \emph{Distribution of the zeros of certain self-reciprocal
+polynomials}, \href{https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1665-03.pdf}{RIMS K\^oky\^uroku \textbf{1665}} (2009), 9--16.
+\bibitem{du}
+I. Duursma, \emph{From weight enumerators to zeta functions},
+Discrete Appl. Math. \textbf{111} (2001), 55--73.
+\href{https://doi.org/10.1016/S0166-218X(00)00344-9}{doi:10.1016/S0166-218X(00)00344-9}.
+\bibitem{code}
+C. D. Long, \emph{Chinen's zeta conjectures for weight enumerators},
+\href{https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4}{GitHub, revision \texttt{e1e09bd}} (2026).
+\end{thebibliography}
+\end{document}

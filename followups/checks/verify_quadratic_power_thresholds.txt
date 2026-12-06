@@ -1,0 +1,20 @@
+q=2: through m=6, elapsed 0.02s
+{'q': '2', 'rh_m': '1..5', 'first_negative_endpoint_m': 6, 'independent_definition_checks': 5, 'seconds': 0.019}
+q=3/2: through m=9, elapsed 0.03s
+{'q': '3/2', 'rh_m': '1..8', 'first_negative_endpoint_m': 9, 'independent_definition_checks': 6, 'seconds': 0.034}
+q=11/10: through m=10, elapsed 0.04s
+q=11/10: through m=20, elapsed 0.09s
+q=11/10: through m=30, elapsed 0.19s
+q=11/10: through m=37, elapsed 0.30s
+{'q': '11/10', 'rh_m': '1..36', 'first_negative_endpoint_m': 37, 'independent_definition_checks': 6, 'seconds': 0.296}
+q=21/20: through m=10, elapsed 0.04s
+q=21/20: through m=20, elapsed 0.09s
+q=21/20: through m=30, elapsed 0.19s
+q=21/20: through m=40, elapsed 0.40s
+q=21/20: through m=50, elapsed 0.83s
+q=21/20: through m=60, elapsed 1.53s
+q=21/20: through m=70, elapsed 2.83s
+q=21/20: through m=71, elapsed 2.83s
+{'q': '21/20', 'rh_m': '1..70', 'first_negative_endpoint_m': 71, 'independent_definition_checks': 6, 'seconds': 2.83}
+Independent Fraction/isqrt interval: -823/1000 < Y_71 < -822/1000 at q=21/20.
+All fixed-q cutoff certificates passed. Infinite exclusion uses the proved endpoint recurrence.

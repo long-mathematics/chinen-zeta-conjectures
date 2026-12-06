@@ -1,0 +1,3 @@
+Polynomial norm and Jacobian identities: ell=3,...,16, symbolic a.
+Residue formula versus independent triangular construction: 281 cases.
+Differential extremal transport and independent zeta identity: 20 cases.

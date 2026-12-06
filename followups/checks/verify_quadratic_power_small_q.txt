@@ -1,0 +1,15 @@
+q=1/2: exact upper-half-plane witness (500, 20)/1000 certifies ((6, 6),)
+q=1/2: exact upper-half-plane witness (854, 40)/1000 certifies ((7, 9),)
+q=1/2: exact upper-half-plane witness (926, 40)/1000 certifies ((10, 10),)
+q=1/2: exact upper-half-plane witness (1164, 80)/1000 certifies ((11, 16),)
+q=1/2: exact upper-half-plane witness (1304, 20)/1000 certifies ((17, 99),)
+q=1/2: all rational tail inequalities passed at m=100; monotonicity proves every larger degree.
+PASS: q=1/2, every m>=6 has a nonreal trace root.
+q=4/5: exact upper-half-plane witness (17385, 5)/10000 certifies ((30, 34),)
+q=4/5: exact upper-half-plane witness (17555, 5)/10000 certifies ((35, 48),)
+q=4/5: exact upper-half-plane witness (17715, 20)/10000 certifies ((49, 71), (95, 118))
+q=4/5: exact upper-half-plane witness (17790, 20)/10000 certifies ((72, 94), (128, 449))
+q=4/5: exact upper-half-plane witness (17720, 60)/10000 certifies ((119, 127),)
+q=4/5: all rational tail inequalities passed at m=450; monotonicity proves every larger degree.
+PASS: q=4/5, every m>=30 has a nonreal trace root.
+The affirmative finite ranges are certified separately by the trace Sturm verifier.

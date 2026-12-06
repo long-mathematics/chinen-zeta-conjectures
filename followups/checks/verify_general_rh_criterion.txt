@@ -1,0 +1,5 @@
+PASS: 90 independent exact coefficient-inversion comparisons.
+PASS: 56 exact matrix tests cover both signs, both parities, both q ranges,
+      repeated roots, extra forced endpoints, and independent known outcomes.
+PASS: nonreal normalized invariant examples are rejected for q below and above one.
+The proof in general-rh-criterion.md supplies the all-degree theorem.

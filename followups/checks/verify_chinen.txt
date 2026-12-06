@@ -1,0 +1,12 @@
+sign 1 maximum degree 2400
+  n =  0 mod 24: 100 polynomials, 90500 simple zeros
+  n =  6 mod 24: 100 polynomials, 89300 simple zeros
+  n = 12 mod 24: 100 polynomials, 89900 simple zeros
+  n = 18 mod 24: 100 polynomials, 90500 simple zeros
+  total 400 360200
+sign -1 maximum degree 2400
+  n =  0 mod 24: 100 polynomials, 91100 simple zeros
+  n =  6 mod 24: 99 polynomials, 89892 simple zeros
+  n = 12 mod 24: 100 polynomials, 89900 simple zeros
+  n = 18 mod 24: 100 polynomials, 90500 simple zeros
+  total 399 361392

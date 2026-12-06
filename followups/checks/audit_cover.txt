@@ -1,0 +1,2 @@
+PASS: division-free recurrence and two affine shifts verified 56,894 strict signs on 763 intervals.
+PASS: all eight exact endpoint enclosures in Section 6.2.

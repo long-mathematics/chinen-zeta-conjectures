@@ -1,0 +1,27 @@
+# Dihedral manuscript audit
+
+Internal review on December 6, 2026. The [paper](main.pdf) and [standalone LaTeX source](main.tex) cover C12, C16, C22, C23, C24 and C28. Appendix A gives a supporting proof for C15. The two circle theorems concern the negative MacWilliams sign only. No claim of priority is made for the structural formulas, the transport or the determinant.
+
+## Mathematical scope and computation
+
+- Theorem 2.1 treats both parity modules in positive degree, including complex coefficients. Its residue sign depends on parity. The odd sector at the larger golden parameter has positive MacWilliams sign.
+- Proposition 3.2 applies from `k = 2`. The cubic Mellin numerator has a central Euler factor. The quadratic remaining after removing that factor costs at most four nonreal zeros. Exactly two off-circle roots belong to the auxiliary factor in each order. Counting multiplicities leaves at most one real pair for the zeta polynomial.
+- The endpoint argument uses derivatives of the transformed polynomial at both endpoints. For order five the factor at minus one comes from the auxiliary polynomial. The order-six estimate starts at `k = 160`. The order-five positive and negative estimates start at 20 and 500, respectively.
+- An independent symbolic calculation rederived (12) and (13) from the two lowest differential coefficients with the degree, residue and coefficient ratio indeterminate. It also checked both harmonic endpoint substitutions for both orders, both fixed factors by division of the dual symbols, both substituted imaginary harmonics and the Mellin cubic by direct expansion.
+- Section 6 was compared against the [pinned programs, exact certificate data and archived runs](https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4/research/further-conjectures). Order six requires 12 initial polynomials and 948 pairs of derivative signs. Order five requires ten initial polynomials, 90 positive-endpoint signs and 2,490 negative-endpoint signs. The positive-endpoint program predates the negative-endpoint proof. Its historical closing message describes the scope of that intermediate calculation. The completion program supplies the remaining result.
+- The analytic tail for order five also uses exact polynomial signs, including the 75 coefficients of the upper-bound comparisons and the 1,800 Bernstein coefficients of the integration-by-parts tests. They are regenerated from the formulas and checked against the stored data. These finite checks are essential parts of the proof.
+
+## Sources and attribution
+
+| Entries | Checked evidence and limits |
+|---|---|
+| [1], [2], [3] | Checked [Chinen's determinant and six-ring questions, p. 16](https://arxiv.org/pdf/1709.03380v2#page=16), [the odd bound, p. 8](https://arxiv.org/pdf/1709.03389v1#page=8), and [the remarks after Examples 4.3 and 4.7, pp. 18–19](https://arxiv.org/pdf/1709.03396v1#page=18). Crossref records confirm titles, volumes, pages or article number, and DOIs, including [the Tokyo article](https://api.crossref.org/works/10.3836/tjm/1502179317). All problem numbering refers to the preprints. The final Tokyo text was unavailable for direct comparison. |
+| [4] | Visually checked [RIMS 2148, paper 13, internal pp. 8–9](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/2148-13.pdf#page=8). Section 5 defines the negative sign and records both RH observations. The [contents](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/2148.html) identify this as a flash report. The date is the meeting date and the English title is a translation. |
+| [5], [7] | Checked Duursma's bibliographic record via [Crossref](https://api.crossref.org/works/10.1016/S0166-218X(00)00344-9). The [Kaneko–Yamagishi full text](https://www.jstage.jst.go.jp/article/kyushujm/76/2/76_441/_pdf/-char/en) establishes the precise signed formulation on p. 445, equation (2.1), and the primitive-generator result in Theorem 1.1. |
+| [6], [10], [11] | Matched titles, authors, volumes, years and pages or article numbers to the publisher-deposited records for [Arb](https://api.crossref.org/works/10.1109/TC.2017.2690633) and [SymPy](https://api.crossref.org/works/10.7717/peerj-cs.103), and verified the [python-flint release](https://pypi.org/project/python-flint/0.9.0/). |
+| [8], [9] | Verified the [Hexagon record](https://hexagonmath.org/2612.00543v1) and [public PDF](https://hexagonmath.org/pdf/2612.00543v1), specifically Theorem B, Lemma 3.1 and §5.5. Checked the fixed Git revision and the presence of the three essential programs and the certificate file. |
+| [12] | Checked the [publisher preview](https://link.springer.com/article/10.1007/s00200-020-00469-1) and [author's institutional record](https://pure.nitech.ac.jp/en/publications/formal-weight-enumerators-and-chebyshev-polynomials/). They confirm the Chebyshev existence results and journal metadata. Full subscription text was unavailable, so the paper makes no claim about whether that article contains the identical determinant proof. Chinen explicitly attributes the conjectured recurrence to Yamagishi. |
+
+## Production
+
+The standalone source compiled with pdfLaTeX through latexmk. All 12 bibliography entries are cited, all cross-references resolve and no overfull or underfull boxes were reported. The 13 pages were rendered and inspected, including the pages changed after adding the public Hexagon citation. This internal review does not establish literature priority or constitute external peer review.

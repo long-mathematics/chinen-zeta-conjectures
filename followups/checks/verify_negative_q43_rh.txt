@@ -1,0 +1,12 @@
+PASS: exact harmonic endpoint identities; all uniform lambda and tail inequalities over Q.
+PASS: 18 independent differential, residual, and zeta-transform identities.
+PASS: 12 low-k polynomials; 156 critical-circle zeros.
+Certified derivative signs through k=20: 114 cases.
+Certified derivative signs through k=40: 234 cases.
+Certified derivative signs through k=60: 354 cases.
+Certified derivative signs through k=80: 474 cases.
+Certified derivative signs through k=100: 594 cases.
+Certified derivative signs through k=120: 714 cases.
+Certified derivative signs through k=140: 834 cases.
+PASS: 948 pairs of exact endpoint derivative signs; 960 total extremals through degree 1924.
+The complete finite remainder k<160 is covered; analytic tail covers every k>=160.
