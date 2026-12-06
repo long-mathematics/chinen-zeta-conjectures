@@ -36,56 +36,57 @@ PDF is <https://www.jstage.jst.go.jp/article/kyushujm/76/2/76_441/_pdf/-char/en>
 
 In fact the argument below works for every integer `ell>=3`. Put
 
-$$
+```math
 \theta=\frac\pi\ell,\qquad a=\tan^2\theta,\qquad q=1+a,
-$$
-$$
-G=x^2+ay^2,\qquad F=\operatorname{Re}(x+i\sqrt a\,y)^\ell,
-\qquad A=\frac{\operatorname{Im}(x+i\sqrt a\,y)^\ell}{\ell\sqrt a}.
+```
+
+```math
+G=x^2+ay^2,\qquad F=\mathrm{Re}(x+i\sqrt a\,y)^\ell,
+\qquad A=\frac{\mathrm{Im}(x+i\sqrt a\,y)^\ell}{\ell\sqrt a}.
 \tag{1}
-$$
+```
 
 Thus `F(1,0)=1`, `A=x^(ell-1)y+...`, and
 
-$$
+```math
 F^2+\ell^2aA^2=G^\ell.
-$$
+```
 
 Let `W` be the normalized extremal in
 
-$$
+```math
 F\mathbb R[G,A^2],\qquad
 n=\ell+2\ell k+2r,\quad0\le r<\ell.
-$$
+```
 
 By the all-degree result in `dihedral-bounds.md`, its first positive weight is
 `d=2k+2`, its first coefficient `A_d` is negative, and it is unique. Let
 
-$$
+```math
 h=2\left\lfloor\frac{\ell-1}{2}\right\rfloor+1,
 \quad b=\ell-h\in\{0,1\},
 \quad m=d-h=2k+2-h,
 \quad s=\frac{h-3}{2}.
 \tag{2}
-$$
+```
 
 Assume `m>=1`, equivalently `k>=(h-1)/2`. The integer `m` is odd. Use the
 dual harmonic differential symbol
 
-$$
+```math
 p(X,Y)=A(X,Y/a),\qquad H=p(\partial_x,\partial_y)W,
 \qquad L=n-\ell.
 \tag{3}
-$$
+```
 
 The symbol is even under the dual MacWilliams reflection and odd under
 `Y -> -Y`. Its largest `Y` exponent is `h`, with a nonzero coefficient of
 `X^bY^h`. It annihilates `x^n`, and the coefficient at the lowest possible
 `y` power in `H` is
 
-$$
+```math
 [X^bY^h]p\;(n-d)_b(d)_h A_d\ne0,
-$$
+```
 
 where the factorials are falling factorials. In particular `y^m` divides
 `H`, and its multiplicity there is exactly `m`.
@@ -95,9 +96,9 @@ lines dividing `A`. Hence `A^m` divides `H`. The quotient is even in `y`
 and has negative MacWilliams sign, so it belongs to `F R[G,A^2]`. Counting
 degrees now gives the **exact identity**
 
-$$
+```math
 H=A^m F G^r J(G^\ell,A^2), \tag{4}
-$$
+```
 
 where `J(U,V)` is a homogeneous real polynomial of degree `s` and the
 coefficient of `U^s` is nonzero. That nonzero coefficient is the displayed
@@ -112,41 +113,41 @@ It does not assume that those coefficients have a favorable sign.
 
 Set
 
-$$
+```math
 N=L-2m,
 \qquad
 \mathcal F(z)=\left.
 \frac{H(1+w,w)}{w^m}\right|_{w=z/\sqrt q}.
-$$
+```
 
 The line `x=y` also divides `A`, so `mathcal F` has degree exactly `N`.
 Its constant and leading coefficients are nonzero. Define
 
-$$
+```math
 R(z)=\sum_{j=0}^N
 \frac{[z^j]\mathcal F(z)}{\binom L{m+j}}z^j.
 \tag{5}
-$$
+```
 
 Let `P(T)` be the zeta polynomial of `W`. Then
 
-$$
+```math
 R(z)\ \propto\ E(z)P(z/\sqrt q),
 \qquad
 E(z)=\left.
 \frac{p(T,1-T)}{T^b(1-T)(1-qT)}\right|_{T=z/\sqrt q}.
 \tag{6}
-$$
+```
 
 All proportionality constants in this note are nonzero and independent of
 the polynomial variable. To see (6) directly, apply `p(partial_x,partial_y)`
 to the defining zeta coefficient identity and put `(x,y)=(1+w,w)`. The
 coefficient of `w^(m+j)` is proportional to
 
-$$
+```math
 \binom L{m+j}
 [T^{b+j}]\frac{p(T,1-T)P(T)}{(1-T)(1-qT)}.
-$$
+```
 
 The `T^b` factor removes the shift. The degree on the right of (6) equals
 `N`, so this is a full polynomial identity, not just a truncation.
@@ -158,9 +159,9 @@ The linear factors of `p` are real and distinct. The univariate polynomial
 because `p(1,-1)=0`, whereas for odd `ell` it does not. The removed factors
 in (6) are distinct. Consequently
 
-$$
+```math
 \deg E=h-b-2.
-$$
+```
 
 All its zeros are real and simple. It has no zero at `z=1`. It has a zero
 at `z=-1` exactly when `ell` is odd; this zero is simple. Indeed, the
@@ -169,38 +170,38 @@ power has zero imaginary part at the negative endpoint precisely in the
 odd case. These are the only real points of the unit circle. Thus the
 number of its off-circle zeros is
 
-$$
-e_{\rm off}=h-b-2-\mathbf1_{\ell\text{ odd}}.
+```math
+e_{\mathrm{off}}=h-b-2-\mathbf1_{\ell\text{ odd}}.
 \tag{7}
-$$
+```
 
 ## 3. The Mellin residual and a central factor
 
 Let `eta=exp(i theta)` and `L_+(v)=1+eta v`, `L_-(v)=1+conjugate(eta)v`.
 At `(x,y)=(1+v/sqrt(q),v/sqrt(q))`,
 
-$$
+```math
 G=L_+L_-,\qquad
 F=\frac{L_+^\ell+L_-^\ell}{2},\qquad
 A=\frac{L_+^\ell-L_-^\ell}{2i\ell\sqrt a}.
-$$
+```
 
 Use the beta integral for the inverse-binomial coefficient transform (5),
 and set `u=L_+/L_-`. The homogeneous numerator becomes, up to a nonzero
 constant,
 
-$$
+```math
 u^r(1-u^\ell)^m\mathcal B(u^\ell), \tag{8}
-$$
+```
 
 where
 
-$$
+```math
 \mathcal B(v)=(1+v)
 \sum_{j=0}^{s}\gamma_jv^{s-j}(1-v)^{2j},
 \qquad \gamma_0\ne0.
 \tag{9}
-$$
+```
 
 The constants `gamma_j` absorb the powers of `-1/(4 ell^2 a)` arising
 from `A^2`. The polynomial `mathcal B` is reciprocal of degree at most
@@ -210,64 +211,64 @@ from `A^2`. The polynomial `mathcal B` is reciprocal of degree at most
 
 The Cayley coordinate
 
-$$
+```math
 x=\frac{\eta-z}{1-\eta z},\qquad
 D_\theta(x)=1-2\cos\theta\,x+x^2
-$$
+```
 
 maps the unit circle to the real projective line. The beta integral is
 proportional to
 
-$$
+```math
 S(x)=\int_1^{e^{2i\theta}}
 \frac{u^r(1-u^\ell)^m\mathcal B(u^\ell)}
      {(1-\bar\eta xu)^{L+2}}\,du.
 \tag{10}
-$$
+```
 
 The numerator degree is at most `L`; the only possible finite pole has
 zero residue, so the integrand has a rational primitive. We may deform
 the contour through zero where convergent and then continue rationally.
 The coefficient of `x^j` is proportional to
 
-$$
+```math
 \sin((j+r+1)\theta)\binom{L+1+j}{j}
 \int_0^1 t^{j+r}(1-t^\ell)^m\mathcal B(t^\ell)\,dt.
-$$
+```
 
 Put `y=(j+r+1)/ell`. The integral is
 
-$$
+```math
 \frac{m!}{\ell}\frac{M(y)}{(y)_{m+D+1}},
 \qquad
 M(y)=\sum_{j=0}^{D}\rho_j
  (y)_j(y+m+1+j)_{D-j}.
 \tag{11}
-$$
+```
 
 Here all factorials are rising. Since `rho_j=rho_(D-j)`, direct reversal
 of the factors proves
 
-$$
+```math
 M(-y-m-D)=(-1)^D M(y)=-M(y).
-$$
+```
 
 Thus `M` has the central factor `2y+m+D`. It has degree exactly `D`,
 because its leading coefficient is `mathcal B(1) !=0`. Write
 
-$$
+```math
 M(y)=(2y+m+D)Q(y),\qquad \deg Q=2s. \tag{12}
-$$
+```
 
 The central root is real. Crucially, in the Euler variable it gives an
 admissible positive shift:
 
-$$
+```math
 2\frac{\mathcal E+r+1}{\ell}+m+D
 \ \propto\ \mathcal E+\ell k+r+1,
 \qquad \mathcal E=x\frac d{dx},
 \tag{13}
-$$
+```
 
 because `m+D=2k`. The shift is `ell*k+r+1`, not a generic unconstrained
 root of a residual polynomial.
@@ -277,19 +278,21 @@ root of a residual polynomial.
 Cancelling the rising-factorial denominator in (11) against the binomial
 numerator gives
 
-$$
-S(x)\ \propto\
+```math
+S(x)\propto
 \prod_{h\in I}(\mathcal E+h)
 M\!\left(\frac{\mathcal E+r+1}{\ell}\right)s_r(x),
 \tag{14}
-$$
-$$
+```
+
+```math
 I=\{1,\ldots,L+1\}
 \setminus\{r+1+\ell j:0\le j\le m+D\},
-$$
-$$
+```
+
+```math
 s_r(x)=\frac{\sin((r+1)\theta)-x\sin(r\theta)}{D_\theta(x)}.
-$$
+```
 
 The last omitted index is `2ell*k+r+1<=L+1`. Apply `Q` from (12) first.
 Its numerator over `D_theta^(2s+1)` has degree at most `4s+1` and real
@@ -317,12 +320,12 @@ met here. Hence `S` has at most `4s` finite nonreal zeros.
 
 The projective identity from the beta change of variables is
 
-$$
+```math
 D_\theta(x)^{L+1-m}S(x)
-\ \propto\
+\propto
 (1-\eta x)^N R\!\left(\frac{\eta-x}{1-\eta x}\right).
 \tag{15}
-$$
+```
 
 The two nonreal roots of `D_theta` do not introduce zeros on the right:
 this follows from the nonzero constant and leading coefficients of `R`.
@@ -330,14 +333,14 @@ The point at infinity corresponds to a point on the unit circle.
 Therefore `R` has at most `4s` off-circle zeros. Removing the fixed factor
 `E` in (6), whose off-circle zeros are counted exactly by (7), yields
 
-$$
+```math
 \#\{\text{off-circle zeros of }P\}
-\le 4s-e_{\rm off}
+\le 4s-e_{\mathrm{off}}
 =\begin{cases}
 \ell-4,&\ell\text{ even},\\
 \ell-3,&\ell\text{ odd}.
 \end{cases} \tag{16}
-$$
+```
 
 This proves the table at the start of the note. As consistency checks,
 `ell=3` and `ell=4` give zero exceptional zeros in their applicable range,
@@ -347,28 +350,28 @@ matching the signed Types IV and I mechanism.
 
 Here `ell=6`, `m=2k-3`, `0<=r<=5`, and (4) reads
 
-$$
+```math
 H=A^mFG^r(\alpha G^6+\beta A^2),\qquad\alpha\ne0.
-$$
+```
 
 Normalize by `alpha` and put `lambda=-beta/(48 alpha)`. Then
 
-$$
+```math
 \mathcal B(v)=(1+v)\{v+\lambda(1-v)^2\}.
-$$
+```
 
 The Mellin numerator in (11) factors exactly as
 
-$$
+```math
 M(y)=(2y+m+3)
 \{y(y+m+3)+\lambda(m+1)(m+2)\}. \tag{17}
-$$
+```
 
 After centering at `y=-(m+3)/2`, the remaining quadratic is
 
-$$
+```math
 w^2+\lambda(m+1)(m+2)-\frac{(m+3)^2}{4}.
-$$
+```
 
 Thus one must not count all three residual roots as arbitrary exceptional
 sources. The central factor is a real Euler factor with shift `6k+r+1`
@@ -377,37 +380,40 @@ bound is two possible off-circle zeros of `P`, rather than four.
 
 For a fully explicit algebraic description of `lambda`, set
 
-$$
+```math
 B(t)=(1-t)(1-t/9),\qquad G(t)=1+t/3,
-$$
-$$
+```
+
+```math
 Q_{k,r}=\frac{[t^{k+2}]G(t)^{11-r}B(t)^{-2k-5}}
                   {[t^{k+1}]G(t)^{5-r}B(t)^{-2k-3}}.
-$$
+```
 
 The denominator is strictly positive. The residue construction of the
 extremal gives
 
-$$
+```math
 \frac{A_{d+2}}{A_d}=Q_{k,r}-7+\frac r3-\frac{20(k+1)}9.
-$$
+```
 
 Comparison of the next coefficient in (4), using
 `p=XY(X^2-Y^2)(X^2-9Y^2)` up to an irrelevant scalar, gives
 
-$$
+```math
 \lambda=U_{k,r}-V_{k,r}Q_{k,r},
-$$
-$$
+```
+
+```math
 V_{k,r}=\frac{(k+2)(2k+3)(5k+r+1)}
  {48(k-1)(2k-1)(5k+r+2)},
-$$
-$$
+```
+
+```math
 U_{k,r}=\frac{4320k^3+1728k^2r+6048k^2+270kr^2+1458kr+3798k
  +20r^3+75r^2+619r+564}
  {432(k-1)(2k-1)(5k+r+2)}.
 \tag{18}
-$$
+```
 
 Equations (17)–(18) are exact in every applicable degree. No numerical
 root-location hypothesis is used in obtaining them.
@@ -421,12 +427,12 @@ reciprocal polynomial with positive leading coefficient. Bound (16)
 leaves at most one real reciprocal pair off the circle; a nonreal
 off-circle root would require a quartet. Consequently the strict signs
 
-$$
+```math
 \frac d{dz}P(z/\sqrt q)\bigg|_{z=1}>0,
 \qquad
 \frac d{dz}P(z/\sqrt q)\bigg|_{z=-1}<0
 \tag{19}
-$$
+```
 
 exclude the remaining pair and prove RH in this range. They are now
 established for every degree in [negative-q43-rh.md](negative-q43-rh.md),
@@ -438,10 +444,10 @@ For `ell=5`, the odd-degree anti-reciprocal zeta polynomial has the
 forced zero `z=1`. Bound (16) again leaves at most one real reciprocal
 pair. After dividing by `z-1`, sufficient endpoint signs become
 
-$$
+```math
 \frac d{dz}P(z/\sqrt q)\bigg|_{z=1}>0,
 \qquad P(-1/\sqrt q)<0.
-$$
+```
 
 The first sign is now proved in every degree by
 [small-golden-endpoint.md](small-golden-endpoint.md), including its finite

@@ -20,7 +20,7 @@ $$
 B=x^{12}-11x^9y^3-\frac{11}{8}x^3y^9-\frac1{64}y^{12}.
 $$
 
-Fix $k\ge2$, $0\le\nu\le3$, $\epsilon\in\{0,1\}$, and put
+Fix $k\ge2$, $0\le\nu\le3$, $`\epsilon\in\{0,1\}`$, and put
 
 $$
 m=3k-4,\quad M=m+3=3k-1,\quad
@@ -121,23 +121,23 @@ $$
 
 where, for the positive sign,
 
-$$
+```math
 \tau=\frac{k+1}{k+2}
 \frac{[u^{k+1}]G^{7-\nu}G'C^{-3k-6}}
      {[u^k]G^{3-\nu}G'C^{-3k-3}},
 \tag{6+}
-$$
+```
 
 and, for the negative sign,
 
-$$
+```math
 \tau=
 \frac{[u^{k+2}]G^{7-\nu}C^{-3k-7}}
      {[u^{k+1}]G^{3-\nu}C^{-3k-4}}.
 \tag{6-}
-$$
+```
 
-Here $[u^j]$ means formal coefficient extraction.
+Here $`[u^j]`$ means formal coefficient extraction.
 
 To derive (5), write the extremal form as
 
@@ -174,7 +174,7 @@ which is (5).
 
 ### Positive coefficient estimates
 
-For $a>0$, write $C(u)^{-a}=\sum f_j u^j$. Then $f_j>0$ and
+For $`a>0`$, write $C(u)^{-a}=\sum f_j u^j$. Then $`f_j>0`$ and
 
 $$
 (j+1)f_{j+1}
@@ -264,11 +264,11 @@ $$
 the only negative coefficients in the first term are outweighed by the
 displayed coefficients at $u,u^2$. Thus (9) yields
 
-$$
+```math
 0<\tau\le\frac{[u^{N+1}]FQ}{F_N}
 <6+3\bigl(Q(1/3)-1\bigr)<102.
 \tag{10}
-$$
+```
 
 The factor $(k+1)/(k+2)$ in the positive case only decreases this bound.
 
@@ -310,21 +310,21 @@ $$
 Write $a(t)=A(x(t),y(t))$, $g(t)=G(x(t),y(t))$,
 $b(t)=B(x(t),y(t))$. Then
 
-$$
+```math
 \frac{\mathcal H}{\mathcal A}(-\sqrt6)
 =R\frac{\int_0^1 t^\epsilon a(t)^{M-3}g(t)^{\nu+4}b(t)^\epsilon\,dt}
          {\int_0^1 t^\epsilon a(t)^Mg(t)^\nu b(t)^\epsilon\,dt},
 \tag{12}
-$$
+```
 
 whenever the denominator is nonzero.
 
 For completeness, the full inverse-binomial transform of any homogeneous
 form $W$ of degree $L$ is proportional to
 
-$$
+```math
 I_W(T)=\int_0^1 W(1-s+Ts,Ts)\,ds.
-$$
+```
 
 More explicitly, if the source has first weight $r_0$ and leading
 coefficient one, its normalized inverse-binomial transform is
@@ -335,7 +335,7 @@ $$
 
 The two first weights differ by three, as do the powers of $T$ in
 their trace forms. These powers cancel, leaving
-$\mathcal H/\mathcal A=R\,I_{W_H}/I_{W_A}$.
+$`\mathcal H/\mathcal A=R\,I_{W_H}/I_{W_A}`$.
 At $T=-1/r$, substitute $t=2s-1$; after a common rescaling of the
 two binary arguments one obtains the line above. The restrictions of
 $A,G,B$ have parities even, even, odd, respectively.
@@ -344,10 +344,10 @@ For $\epsilon=0$, (12) follows immediately. For $\epsilon=1$, both
 integrals $I_W(-1/r)$ vanish. Differentiate under the integral and use
 homogeneity plus integration by parts:
 
-$$
+```math
 I_W'(T)=\frac1T\int_0^1\bigl((L+2)s-1\bigr)
                        W(1-s+Ts,Ts)\,ds.
-$$
+```
 
 At the endpoint, the odd parity leaves precisely the factor $t$ in
 (12). This cancels the common signed zero without assuming RH.
@@ -379,8 +379,8 @@ b(t)=c_b t(t^2+\vartheta)
 \tag{13}
 $$
 
-In particular, $a<0$ on $(\vartheta,1)$, $g>0$ on
-$(\sqrt\vartheta,1)$, and $b<0$ on $(0,1]$. Moreover,
+In particular, $`a<0`$ on $(\vartheta,1)$, $`g>0`$ on
+$(\sqrt\vartheta,1)$, and $`b<0`$ on $`(0,1]`$. Moreover,
 
 $$
 a(\vartheta/t)=\frac{\vartheta^4}{t^8}a(t),\quad
@@ -403,32 +403,32 @@ F_H=(-a)^{M-3}g^{\nu+4}(-tb)^\epsilon.
 $$
 
 Both functions and $w$ are positive in the open interval. Pairing
-$[\vartheta,\sqrt\vartheta]$ with $[\sqrt\vartheta,1]$ by (14), the integrals
+$`[\vartheta,\sqrt\vartheta]`$ with $`[\sqrt\vartheta,1]`$ by (14), the integrals
 in (12), after removal of their fixed signs, become
 
-$$
+```math
 J_A^*=I_A+sE_A,\qquad J_H^*=I_H-sE_H,
 \quad s=(-1)^{M+\nu},
 \tag{15}
-$$
+```
 
 where
 
-$$
+```math
 I_A=\int_{\sqrt\vartheta}^1F_Aw\,dt,\qquad
 I_H=\int_{\sqrt\vartheta}^1F_Hw\,dt,
-$$
+```
 
-and $E_A,E_H\ge0$ are the absolute integrals on $[0,\vartheta]$.
-The original ratio of integrals is $-J_H^*/J_A^*$.
+and $E_A,E_H\ge0$ are the absolute integrals on $`[0,\vartheta]`$.
+The original ratio of integrals is $`-J_H^*/J_A^*`$.
 
 ### Explicit concentration bounds
 
 Let
 
-$$
+```math
 t_0=41/50,\qquad [t_1,t_2]=[171/200,87/100].
-$$
+```
 
 The following inequalities are exact algebraic inequalities:
 
@@ -436,8 +436,8 @@ The following inequalities are exact algebraic inequalities:
 |---|---|
 | $\sqrt\vartheta\le t\le t_0$ | $-a\le684/25,\quad0\le g\le74,\quad0\le-tb\le4600$ |
 | $t_1\le t\le t_2$ | $-a\ge57/2,\quad g\ge90,\quad-tb\ge7000$ |
-| $t_0\le t<1$ | $g^4/(-a)^3>1400$ |
-| $0\le t\le\vartheta$ | $\lvert a\rvert<1,\quad\lvert g\rvert<1,\quad\lvert tb\rvert<1$ |
+| $`t_0\le t<1`$ | $`g^4/(-a)^3>1400`$ |
+| $0\le t\le\vartheta$ | $`\lvert a\rvert<1,\quad\lvert g\rvert<1,\quad\lvert tb\rvert<1`$ |
 
 Here is an algebraic verification of their interval scope. The derivative
 of $a$, apart from a positive factor, is
@@ -448,27 +448,27 @@ $$
 
 The cubic in $t^2$ has exactly one positive root by Descartes' rule.
 Its value at $t_0$ is negative. Hence $-a$ is increasing up to
-$t_0$, and its minimum on $[t_1,t_2]$ is at one of the endpoints.
+$t_0$, and its minimum on $`[t_1,t_2]`$ is at one of the endpoints.
 The factorizations in (13) show that $g$ and $-tb$ increase on
-$[\sqrt\vartheta,1]$. For the ratio, the exact identity
+$`[\sqrt\vartheta,1]`$. For the ratio, the exact identity
 
-$$
+```math
 4ag'-3a'g=3\sqrt6\,b
-$$
+```
 
 makes $g^4/(-a)^3$ strictly increasing there. It remains only to check
 the displayed bounds at the indicated rational endpoints; the verifier
-does so by exact signs in $\mathbb Q(\sqrt6)$. On $[0,\vartheta]$, use
+does so by exact signs in $\mathbb Q(\sqrt6)$. On $`[0,\vartheta]`$, use
 $0\le x(t)\le1/4$, $|y(t)|\le9/8$, and $t\le1/8$ directly in the
 binary forms.
 
-On $t\ge t_0$, one has $\vartheta/t^2<1/5$, hence $w>99/100$.
+On $t\ge t_0$, one has $`\vartheta/t^2<1/5`$, hence $`w>99/100`$.
 Everywhere in the paired interval, $w\le2$. Set
 
-$$
+```math
 \mathcal G=\int_{t_0}^1 F_Aw\,dt,\qquad
 \mathcal B=\int_{\sqrt\vartheta}^{t_0}F_Aw\,dt.
-$$
+```
 
 Then
 
@@ -485,7 +485,7 @@ $$
 $$
 
 For the last inequality, the integer check
-$400\cdot24^{150}<25^{150}$ suffices. The central tails satisfy
+$`400\cdot24^{150}<25^{150}`$ suffices. The central tails satisfy
 
 $$
 E_A,E_H<\frac18<\frac{\mathcal G}{1000}
@@ -496,13 +496,13 @@ $$
 In fact the last comparison already follows from the displayed lower
 bound for $\mathcal G$ at $M=3$.
 
-Finally, $I_H>1400\mathcal G$. Equations (15)--(17) show that the
+Finally, $`I_H>1400\mathcal G`$. Equations (15)--(17) show that the
 denominator is nonzero and
 
-$$
+```math
 \frac{J_H^*}{J_A^*}
 >\frac{1400-1/1000}{1+1/3+1/1000}>1000.
-$$
+```
 
 For all eight classes and $M\ge150$,
 
@@ -527,20 +527,20 @@ $$
 h=7-4\sqrt3,\quad\lambda=h^2,
 $$
 
-$$
+```math
 a_*(u)=(u^4-1)(u^4-\lambda),\quad
 g_*(u)=u(u^4+h),\quad
 b_*(u)=(u^4-h)(u^8+34hu^4+\lambda).
-$$
+```
 
 Let $\delta=0$ for $\nu=0,1,2$, and $\delta=1$ for $\nu=3$.
 Define
 
-$$
+```math
 J_A=\int_0^1u^\delta a_*^M g_*^\nu b_*^\epsilon\,du,
 \quad
 J_H=\int_0^1u^\delta a_*^{M-3}g_*^{\nu+4}b_*^\epsilon\,du.
-$$
+```
 
 Then the canceled ratio at the endpoint has the exact formula
 
@@ -569,10 +569,10 @@ $$
 
 With $u=(1+\alpha v)/(1+\beta v)$, the exact substitutions are
 
-$$
+```math
 \frac{A(1+v/\sqrt q,v/\sqrt q)}{(1+\beta v)^8}
  =c\,a_f(u),\qquad a_f(u)=(1-u^4)(1-\lambda u^4),
-$$
+```
 
 $$
 \frac{G(1+v/\sqrt q,v/\sqrt q)}{(1+\beta v)^6}
@@ -594,7 +594,7 @@ $$
 The identity for $B$ follows either by direct substitution or from
 $B^2=G^4-32A^3$ and its value at $v=0$, where $u=1$.
 
-Write $z=\sqrt q\,T$. The real face coordinate is
+Write $`z=\sqrt q\,T`$. The real face coordinate is
 
 $$
 X=\eta\frac{1-\beta z}{1-\alpha z},
@@ -609,9 +609,9 @@ $$
 
 Thus
 
-$$
+```math
 Y(X)-\rho_-=-\frac{\sqrt2\,\rho_+}{X}+O(X^{-2}),
-$$
+```
 
 so $Y-\rho_-$ has a simple zero at $X=\infty$.
 
@@ -623,23 +623,23 @@ $\nu\pmod4$, and $L\equiv2\nu\pmod4$, so the powers in $\check p$
 are also congruent to $\nu\pmod4$. For every integer $\delta\ge0$,
 reversal followed by radial integration gives the exact phase identity
 
-$$
+```math
 \begin{aligned}
 \int_1^i p(u)u^{-L-2-\delta}\,du
  &=-\int_1^{-i}v^\delta\check p(v)\,dv\\
  &=\bigl(1-(-i)^{\nu+\delta+1}\bigr)
        \int_0^1v^\delta\check p(v)\,dv.
 \end{aligned}
-$$
+```
 
 The two reversed polynomials, apart from their displayed scalar
-factors, are exactly $a_*^Mg_*^\nu b_*^\epsilon$ and
-$a_*^{M-3}g_*^{\nu+4}b_*^\epsilon$.
+factors, are exactly $`a_*^Mg_*^\nu b_*^\epsilon`$ and
+$`a_*^{M-3}g_*^{\nu+4}b_*^\epsilon`$.
 
 To see that these are the appropriate coefficients of the face period,
 expand it at infinity:
 
-$$
+```math
 \begin{aligned}
 S_p(X)
 &=\int_1^i\frac{p(u)}{(1-\bar\eta Xu)^{L+2}}\,du\\
@@ -648,7 +648,7 @@ S_p(X)
        (\bar\eta X)^{-\delta}
        \int_1^i p(u)u^{-L-2-\delta}\,du.
 \end{aligned}
-$$
+```
 
 For $\nu=0,1,2$, the phase for $\delta=0$ is nonzero. For $\nu=3$,
 that phase is zero, while the phase for $\delta=1$ is $1+i\ne0$.
@@ -671,24 +671,24 @@ polynomials in all eight classes at $M=5,8$.
 
 ### Sign of the dual integrals
 
-For $3/5\le u<1$, $a_*<0$, $g_*>0$, $b_*>0$. Thus any wrong-sign
-contribution is confined to $u<3/5$.
+For $`3/5\le u<1`$, $`a_*<0`$, $`g_*>0`$, $`b_*>0`$. Thus any wrong-sign
+contribution is confined to $`u<3/5`$.
 
-For either integral, write its exponent of $a_*$ as $r$, and that
-of $g_*$ as $j$. Here $r=M$ or $M-3$, $0\le j\le7$, and
+For either integral, write its exponent of $`a_*`$ as $r$, and that
+of $`g_*`$ as $j$. Here $r=M$ or $M-3$, $0\le j\le7$, and
 $0\le\delta\le1$. On $0\le u\le3/5$,
 
-$$
+```math
 |a_*|<13/100,\qquad |u^\delta g_*^j b_*^\epsilon|<10.
-$$
+```
 
-On the fixed interval $[41/50,43/50]$,
+On the fixed interval $`[41/50,43/50]`$,
 
-$$
+```math
 -a_*>1/5,\qquad u^\delta g_*^j b_*^\epsilon>1/20000.
-$$
+```
 
-These estimates follow directly from $7/100<h<8/100$. For example,
+These estimates follow directly from $`7/100<h<8/100`$. For example,
 
 $$
 (1-(43/50)^4)((41/50)^4-(8/100)^2)>1/5,
@@ -700,8 +700,8 @@ $$
 ((41/50)^4-8/100)(41/50)^8>1/20.
 $$
 
-Also $(4/5)^8>1/6$, $u^4+h>1/2$ on the good interval, and
-$(1/6)2^{-7}(1/20)>1/20000$.
+Also $`(4/5)^8>1/6`$, $`u^4+h>1/2`$ on the good interval, and
+$`(1/6)2^{-7}(1/20)>1/20000`$.
 
 Consequently the wrong-sign contribution is less than
 $6(13/100)^r$, while the good-sign contribution is greater than
@@ -713,10 +713,10 @@ $$
 
 shows that the latter dominates. Thus for $M\ge150$,
 
-$$
-\operatorname{sgn}J_A=(-1)^M,\qquad
-\operatorname{sgn}J_H=(-1)^{M-3}.
-$$
+```math
+\mathrm{sgn}\,J_A=(-1)^M,\qquad
+\mathrm{sgn}\,J_H=(-1)^{M-3}.
+```
 
 Both are nonzero and their signs are opposite. Equation (19) proves
 
@@ -737,7 +737,7 @@ or (5).
 
 ## 6. Exact completion below the analytic threshold
 
-The actual parameters are $M=3k-1$. Therefore $M<150$ is exactly
+The actual parameters are $M=3k-1$. Therefore $`M<150`$ is exactly
 $2\le k\le50$, a total of $49\cdot8=392$ cases.
 
 For each case, `verify_endpoints.py` independently constructs both
@@ -747,18 +747,18 @@ monic trace forms, and constructs $\mu$ in two independent ways:
 1. From the two remainders modulo $e(Y)$.
 2. From the coefficient formulas (4)--(6).
 
-The two values agree exactly. The program verifies $0<\mu<2$, cancels
+The two values agree exactly. The program verifies $`0<\mu<2`$, cancels
 $k_0$ exactly when $\nu=3$, and checks
 
-$$
-\operatorname{sgn}(\mathcal H+\tfrac52\mathcal A)(-\sqrt6)
-\operatorname{sgn}\mathcal A(-\sqrt6)=-1,
-$$
+```math
+\mathrm{sgn}(\mathcal H+\tfrac52\mathcal A)(-\sqrt6)
+\mathrm{sgn}\,\mathcal A(-\sqrt6)=-1,
+```
 
-$$
-\operatorname{sgn}\mathcal H(\rho_-)
-\operatorname{sgn}\mathcal A(\rho_-)=1.
-$$
+```math
+\mathrm{sgn}\,\mathcal H(\rho_-)
+\mathrm{sgn}\,\mathcal A(\rho_-)=1.
+```
 
 Evaluations are reduced modulo $Y^2-6$ or $Y^2-3Y+3/2$. The sign of
 an element $a+b\sqrt D$, $a,b\in\mathbb Q$, is decided exactly by

@@ -1,19 +1,19 @@
 {
   "README.md": {
-    "bytes": 2742,
-    "sha256": "49a15072cdf17bc02aedaf80fb87aeab4de66acf280a7a6f8729e9ab320fd69b"
+    "bytes": 2767,
+    "sha256": "196095f0d10bfce86777125b35e9300a669955860db5d0aa5403a48d813a0f01"
   },
   "c18_finite_certificates.json": {
     "bytes": 299460,
     "sha256": "a40f1c7f7355111666a4964a91f73e88c60bb1aa17a75e01c8121338bbdfe1f3"
   },
   "certificate_supports.md": {
-    "bytes": 4348,
-    "sha256": "a28155ee72e66b5e074d3c7f2f182ff4d9fe4fbbde52c0bceb0e8c6ddabc9311"
+    "bytes": 4468,
+    "sha256": "a941caf20d6dbff78e6df0fa9bcb7369697d961bd92db13bb087eb2171e01136"
   },
   "chinen_c17_c19.md": {
-    "bytes": 17337,
-    "sha256": "3a147234b12741648d9c7246fd42031250954a7a5f299cd7a3b48c8e745c90bd"
+    "bytes": 17980,
+    "sha256": "ea640e310c1365c3e66def2a35e2dff7a802b26297f22cabce3101188a15e94e"
   },
   "integration.md": {
     "bytes": 1985,

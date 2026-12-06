@@ -29,49 +29,49 @@ objective from the original equivalent-condition problem.
 
 Let
 
-$$
+```math
  W(x,y)=x^n+\sum_{i=d}^n A_i x^{n-i}y^i,
  \qquad A_d\ne0,\quad d\ge2,
  \qquad W^{\sigma_q}=\epsilon W,
  \quad \epsilon\in\{1,-1\}.
-$$
+```
 
 Assume `q>0`, `q!=1`; the coefficients may initially be complex. Its
 zeta polynomial has nonzero constant term and satisfies
 
-$$
+```math
  P(T)=\epsilon q^{M/2}T^M P(1/(qT)),
  \qquad M=n+2-2d=\deg P\ge0.
  \tag{A}
-$$
+```
 
 The usual zeta coefficient identity gives, for `0<=k<=n-d`,
 
-$$
+```math
  p_k=\frac1{q-1}\sum_{i=d}^{\min(n,d+k)}
  \frac{A_i}{\binom ni}
  \left\{\binom{k+d-1}{i-1}
        -q\binom{k+d-2}{i-1}\right\}.
  \tag{B}
-$$
+```
 
 Here `p_k=[T^k]P`, and a binomial coefficient is zero when its lower
 index exceeds its nonnegative upper index. In particular,
 `p_0=A_d/((q-1) binom(n,d))!=0`; coefficients with `k>M` vanish.
 One derivation is to put
 
-$$
+```math
  b_i=\frac{A_i}{(q-1)\binom ni},\qquad
  E(v)=\sum_{j=0}^{n-d}b_{d+j}v^j.
-$$
+```
 
 The coefficient identity and the substitution `T=v/(1+v)` give
 
-$$
+```math
  E(v)\equiv
  \frac{P(v/(1+v))}{(1+v)^{d-1}(1-(q-1)v)}
  \pmod{v^{n-d+1}}.
-$$
+```
 
 Substituting back and expanding
 `P(T)=(1-qT) sum_i b_i T^(i-d)/(1-T)^i`
@@ -81,11 +81,11 @@ computable from the weight coefficients without finding any roots.
 We also have `P(1)=1`. Indeed, evaluating the zeta identity at `x=y=1`
 and using (A) gives
 
-$$
+```math
  \epsilon q^{n/2}-1
  =q^{n-d+1}P(1/q)-P(1)
  =(\epsilon q^{n/2}-1)P(1).
-$$
+```
 
 The common factor is nonzero because `q!=1` and `n>=2`.
 
@@ -105,24 +105,24 @@ answer; otherwise one applies the following two real matrix tests.
 Let `P` be the real zeta polynomial obtained above. Put
 `Q(z)=P(z/sqrt(q))`. By (A),
 
-$$
+```math
  Q(z)=\epsilon z^M Q(1/z),\qquad \epsilon\in\{1,-1\},
  \quad Q(0)\ne0.
-$$
+```
 
 Remove one copy of each forced endpoint factor:
 
-$$
+```math
  B(z)=(z-1)^{(1-\epsilon)/2}
        (z+1)^{(1-\epsilon(-1)^M)/2}.
-$$
+```
 
 The quotient `R=Q/B` is reciprocal of even degree `2g`. Consequently
 there is a unique real polynomial `F` of degree `g` such that
 
-$$
+```math
  R(z)=z^gF(z+z^{-1}).
-$$
+```
 
 For `g=0`, all zeros of `Q` are already forced endpoints, and RH holds.
 Otherwise normalize `F` to be monic. Let `s_k` be its Newton power sums,
@@ -130,17 +130,17 @@ including multiplicity, with `s_0=g`. They are computed from the
 coefficients of `F`, without computing its roots. Define two `g` by `g`
 real symmetric matrices, with indices `0,...,g-1`:
 
-$$
+```math
  H=(s_{i+j}),\qquad K=(4s_{i+j}-s_{i+j+2}).
-$$
+```
 
 **Theorem (complete coefficient criterion).** A normalized MacWilliams
 eigenpolynomial in the stated domain satisfies RH if and only if its
 weight coefficients are real and, when `g>0`,
 
-$$
- H\succeq0\quad\hbox{and}\quad K\succeq0. \tag{1}
-$$
+```math
+ H\succeq0\quad\text{and}\quad K\succeq0. \tag{1}
+```
 
 Together with (B), this is a finite necessary-and-sufficient condition
 in the weight coefficients. For rational or real algebraic data it is
@@ -158,11 +158,11 @@ Write the distinct roots of `F` as `lambda_j`, of multiplicities `mu_j`.
 For a real polynomial `h` of degree at most `g-1`, the two quadratic
 forms are
 
-$$
+```math
  h^\mathsf{T}Hh=\sum_j\mu_j h(\lambda_j)^2,
  \qquad
  h^\mathsf{T}Kh=\sum_j\mu_j(4-\lambda_j^2)h(\lambda_j)^2,
-$$
+```
 
 where `h` on the left denotes its coefficient vector. If all roots are
 real and in the interval, both forms are nonnegative.
@@ -221,10 +221,10 @@ classification of codes.
 Let `q>=2` be an integer and `P` a real rational polynomial of even degree
 `2g` with `P(0)!=0`. Normalize `p(T)=P(T)/P(0)` and define
 
-$$
+```math
  p(T)=\prod_{i=1}^{2g}(1-\omega_iT),\qquad
  s_j=\sum_{i=1}^{2g}\omega_i^j,
-$$
+```
 
 with multiplicities included. The reciprocal roots form a positive Weil
 system exactly when the following finite tests all hold:
@@ -236,10 +236,10 @@ system exactly when the following finite tests all hold:
    `omega=+-sqrt(q)` are even.
 4. For `1<=j<M`, the rational numbers
 
-   $$
+   ```math
    B_j=\frac1j\sum_{d\mid j}\mu(j/d)(q^d+1-s_d)
    \tag{2}
-   $$
+   ```
 
    are nonnegative. Here `M>=2` may be any integer satisfying
    `q^M>=(4g+4)^4`.
@@ -253,10 +253,10 @@ coefficients are rational, and rational algebraic integers are integers.
 Newton's identities give every `s_d` exactly from the coefficients.
 Formula (2) follows by taking the logarithm of
 
-$$
+```math
  \frac{p(T)}{(1-T)(1-qT)}
  =\prod_{j\ge1}(1-T^j)^{-B_j}
-$$
+```
 
 and applying Möbius inversion. This agrees with the survey's exponent
 definition, rather than substituting positivity of point-count analogues
@@ -270,16 +270,16 @@ It remains to justify the finite cutoff. Under RH, `|s_d|<=2gq^(d/2)`.
 For `j>=2`, the constant terms in the Möbius sum cancel. Every proper
 divisor of `j` is at most `j/2`, so
 
-$$
+```math
 \begin{aligned}
  jB_j
  &\ge q^j-2gq^{j/2}
        -\sum_{1\le d\le j/2}(q^d+2gq^{d/2})\\
  &\ge q^j-\left(2g+\frac q{q-1}\right)q^{j/2}
        -\frac{2g\sqrt q}{\sqrt q-1}q^{j/4}\\
- &\ge x^4-(2g+2)x^2-7gx,\qquad x=q^{j/4}. \tag{3}
-\end{aligned}
-$$
+ &\ge x^4-(2g+2)x^2-7gx,\qquad x=q^{j/4}.
+\end{aligned} \tag{3}
+```
 
 We used `q/(q-1)<=2` and
 `2sqrt(q)/(sqrt(q)-1)<=4+2sqrt(2)<7`. If `j>=M`, then

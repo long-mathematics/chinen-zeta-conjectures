@@ -13,11 +13,11 @@ The auxiliary support and mixed-residue inequalities in
 
 Put `q=3/2`. Write the degree and sign of a normalized extremal as
 
-$$
+```math
 n=24k+6\nu+12\epsilon,
 \qquad 0\le\nu\le3,\quad\epsilon\in\{0,1\},
 \qquad W^{\sigma_q}=(-1)^\epsilon W.
-$$
+```
 
 **Theorem.** For every `k>=2`, at least
 
@@ -140,7 +140,7 @@ $$
 
 where the real polynomial
 
-$$
+```math
 \begin{aligned}
 V(t)={}&(1-\lambda t)^m
 \left(\frac{1+ht}{1+h}\right)^\nu\mathcal B(t)^\epsilon\\
@@ -149,7 +149,7 @@ V(t)={}&(1-\lambda t)^m
  +\gamma c^3(1-t)^3(1-\lambda t)^3\right\}
 \end{aligned}
 \tag{6}
-$$
+```
 
 has degree at most
 
@@ -168,23 +168,23 @@ $$
 
 the resulting rational period is, up to a nonzero constant,
 
-$$
+```math
 S(x)=\int_1^i
 \frac{u^\nu(1-u^4)^mV(u^4)}{(1-\bar\eta xu)^{L+2}}\,du.
 \tag{8}
-$$
+```
 
 The numerator degree in `u` is at most
 `nu+4(m+b)=L-nu<=L`, so the differential has zero residue at its
 possible pole and has a rational primitive. The beta identity therefore
 continues rationally, and gives
 
-$$
-D(x)^K S(x)\ \propto\
+```math
+D(x)^K S(x)\propto
 (\eta\beta-\alpha x)^N
 R\!\left(\frac{\eta-x}{\eta\beta-\alpha x}\right).
 \tag{9}
-$$
+```
 
 The two roots of `D` are not roots of the polynomial on the right: they
 correspond to the nonzero constant and leading coefficients of `R`.
@@ -196,20 +196,20 @@ zero and causes no difficulty for this correspondence.
 For `|x|<1`, use the radial path from `1` to `0` to `i` in (8).
 The coefficient at `x^j`, after one common nonzero phase is removed, is
 
-$$
+```math
 \sin\frac{(j+\nu+1)\pi}{4}
 \binom{L+1+j}{j}
 \int_0^1r^{j+\nu}(1-r^4)^mV(r^4)\,dr.
 \tag{10}
-$$
+```
 
 With `y=(j+nu+1)/4`, write the last integral as
 
-$$
+```math
 \frac{m!\,M(y)}{4(y)_{m+b+1}},\qquad
 M(y)=\sum_{l=0}^b[t^l]V(t)\,(y)_l(y+m+1+l)_{b-l}.
 \tag{11}
-$$
+```
 
 Here `deg M=b`: the coefficient of `y^b` is
 `sum_l [t^l]V(t)=V(1)=(1-lambda)^m>0`.
@@ -222,29 +222,29 @@ $$
 
 The last is `L-nu+1`, so all are in `{1,...,L+1}`. Define
 
-$$
+```math
 J_\nu=\{1,\ldots,L+1\}
  \setminus\{\nu+1+4r:0\le r\le m+b\}.
 \tag{12}
-$$
+```
 
 The shifted sine generating function is
 
-$$
+```math
 f_\nu(x)=
 \sum_{j\ge0}\sin\frac{(j+\nu+1)\pi}{4}\,x^j
 =\frac{\sin((\nu+1)\pi/4)-x\sin(\nu\pi/4)}{D(x)}.
 \tag{13}
-$$
+```
 
 Thus, with `mathcal D=x d/dx`, coefficient comparison proves
 
-$$
-S(x)\ \propto\
+```math
+S(x)\propto
 \prod_{a\in J_\nu}(\mathcal D+a)
 \,M\!\left(\frac{\mathcal D+\nu+1}{4}\right)f_\nu(x).
 \tag{14}
-$$
+```
 
 This shifted seed and shifted deleted progression are the changes needed
 for the other residue classes. The factor `B^epsilon` changes the real
@@ -270,12 +270,12 @@ pole order without cancellation.
 It remains to check the decay hypothesis throughout the integer block.
 At infinity,
 
-$$
+```math
 f_\nu(x)
 =-\sum_{j\ge1}
 \sin\frac{(\nu+1-j)\pi}{4}\,x^{-j}.
 \tag{15}
-$$
+```
 
 In particular, every coefficient with
 `j=nu+1+4r` vanishes. The residual operator is a polynomial in

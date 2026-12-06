@@ -19,7 +19,7 @@ uv run --with python-flint==0.9.0 python followups/quadratic/audit_cover.py
 
 The [second checker](audit_cover.py) reads only the same interval data. It imports no research verifier. With the notation of Section 5 and $L=Z-2D$, it iterates $S_m=L^{m-1}K_m$ and $V_m=L^m J_m$ without Gaussian division. For the trace power sums it computes derivatives as $m U_{m-1}$, where $U_{-1}=0$, $U_0=1$, and $U_j=Z U_{j-1}-qD^2 U_{j-2}$. This identity follows by differentiating the two characteristic powers. The imaginary part of $V_m\overline{L S_m}$ multiplies the required witness by $|L|^{2m}>0$.
 
-For a degree-$n$ witness $p$ on $[l,r]$, the checker forms $(1+t)^n p((l+rt)/(1+t))$ by two affine shifts and reversal. Its coefficients are positive multiples of the Bernstein coefficients. The run passed all 56,894 strict signs on 763 intervals for the 136 exponents, including the coverage checks. It also reproduced all eight rational enclosures of the four pairs of endpoint values in Section 6.2 by exact quadratic-field arithmetic. This check shares the stated recurrence and the FLINT integer polynomial library with the main calculation.
+For a witness $p$ of degree $n$ on $[l,r]$, the checker forms $(1+t)^n p((l+rt)/(1+t))$ by two affine shifts and reversal. Its coefficients are positive multiples of the Bernstein coefficients. The run passed all 56,894 strict signs on 763 intervals for the 136 exponents, including the coverage checks. It also reproduced all eight rational enclosures of the four pairs of endpoint values in Section 6.2 by exact quadratic-field arithmetic. This check shares the stated recurrence and the FLINT integer polynomial library with the main calculation.
 
 ## References
 

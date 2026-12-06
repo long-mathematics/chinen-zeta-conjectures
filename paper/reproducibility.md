@@ -50,7 +50,7 @@ smaller maximum does not supply the finite part of the all-degree proof.
 |---|---|---|
 | Signed classical | Ten exact initial trace identities, full reciprocal reconstructions, squarefreeness and Sturm interval counts; thirty coefficient transforms; seven complete contour/Euler identities | [Follow-up complete output](https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/audit/submission-readiness-output.txt) |
 | $q=4/3$ | Eighteen exact differential/coefficient-transform checks; exact polynomial and rational tail inequalities; all 779 initial extremal enumerators | [Original complete output](https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/audit/verification-output.txt) |
-| Chinen--Imamura | General coefficient inversion in 39 non-invariant examples; symbolic-$q$ checks for $m=2,\ldots,9$; differential coefficient identity for $m=4,\ldots,20$; the four affirmative $q=2$ cases; exact uniform negative-center bounds | [Original complete output](https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/audit/verification-output.txt) |
+| Chinen--Imamura | General coefficient inversion in 39 non-invariant examples; checks with symbolic $q$ for $m=2,\ldots,9$; differential coefficient identity for $m=4,\ldots,20$; the four affirmative $q=2$ cases; exact uniform negative-center bounds | [Original complete output](https://github.com/long-mathematics/chinen-zeta-conjectures/blob/02093e01bb1bbfb68b1f0000acf1f21cfe081136/audit/verification-output.txt) |
 
 The signed verifier was strengthened after the original run: the original
 transcript printed the ten initial traces, whereas the frozen version asserts
@@ -77,9 +77,9 @@ must exit successfully.
 
 For
 
-$$
+```math
 n=12k+2r,\qquad d=2k+2,\qquad 0\le r\le5,
-$$
+```
 
 the extremal enumerator and its zeta polynomial are constructed over the
 rational numbers. The program verifies the vanished initial weights,
@@ -92,12 +92,12 @@ identity checks the full polynomial independently.
 
 Let the zeta polynomial have degree $2g$ and set
 
-$$
+```math
 F(\theta)=
 \frac{e^{-ig\theta}}{P(0)}
 P\!\left(\frac{e^{i\theta}}{\sqrt q}\right),
 \qquad 0\le\theta\le\pi.
-$$
+```
 
 The exact reciprocal functional equation makes $F$ real. The program uses
 Arb complex-ball arithmetic to evaluate its finite Fourier expansion on a
@@ -123,17 +123,17 @@ The degree-zero zeta polynomial at enumerator degree two is checked directly.
 
 The finite certificate covers
 
-$$
+```math
 0\le k\le129,\qquad 0\le r\le5,\qquad (k,r)\ne(0,0).
-$$
+```
 
 These are exactly the 779 positive even degrees from 2 through 1558. For
 $k=0$ there are five enumerators and twenty zeta zeros. For each $k\ge1$ the
 six residue classes contribute $48k+18$ zeros. Thus the total is
 
-$$
+```math
 20+\sum_{k=1}^{129}(48k+18)=404822.
-$$
+```
 
 The largest zeta degree is 1040. The analytic part of the paper applies for
 $k\ge130$, starting at degree 1560, in all six residue classes. The two ranges

@@ -137,10 +137,10 @@ is a formal-weight-enumerator family in the terminology of [C17a].
 
 For completeness, the binary moment matrix in C15 is
 
-$$
+```math
 A(n,q)_{\nu i}=\binom{2n-2i}{\nu}
  +q^{n-\nu}\binom{2n-2i}{2n-\nu},\qquad 0\leq\nu,i\leq n,
-$$
+```
 
 with out-of-range binomial coefficients interpreted as zero. The bars in
 Chinen's notation denote determinants, not absolute values.
@@ -252,15 +252,15 @@ they are not the two divisible-by-three extremal assertions C31–C32.
 
 For the primitive normalized generator `phi_(n,q)`, write
 
-$$
+```math
 q^{-1/2}=\cos(j\pi/n),\qquad 0<j<n/2,\quad \gcd(n,j)=1.
-$$
+```
 
 Let `C_j>=2j` be determined by
 
-$$
+```math
 1-\cos(j\pi/C_j)=2/C_j.
-$$
+```
 
 [KY22], Theorem 1.1, proves that the zeta polynomial has at most one exceptional
 pair of distinct positive real zeros, with product `1/q`; RH holds exactly when
@@ -488,9 +488,9 @@ The proof in `dihedral-bounds.md` was read independently during this audit.
 Its key cancellation is valid: with `G=1+at`, `F=Re(1+i sqrt(at))^ell`,
 `A(1,y)=yB(t)`, and `z=tB^2/G^ell`, one indeed has
 
-$$
+```math
 z'=BF/G^{\ell+1}.
-$$
+```
 
 For the odd-power module, the residue transformation of
 `C(z)=1/(F G^N)` therefore removes `F` rather than leaving an uncontrolled

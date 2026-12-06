@@ -10,12 +10,12 @@ The [first note](chinen.pdf) proves sharp first-weight bounds and uniqueness of
 the normalized extremal enumerator in every admissible degree. With
 MacWilliams sign $(-1)^\epsilon$, the first weight is
 
-$$
+```math
 d_{\max}=3\left(1+\left\lfloor\frac{n-12\epsilon}{24}\right\rfloor\right),
 \qquad \epsilon\in\{0,1\}.
-$$
+```
 
-The first surviving coefficient satisfies $(-1)^\epsilon A_{d_{\max}}>0$.
+The first surviving coefficient satisfies $`(-1)^\epsilon A_{d_{\max}}>0`$.
 This resolves Chinen's Conjecture 5. The separate, unnumbered RH conjecture
 immediately following it remains open.
 
@@ -25,7 +25,7 @@ December 5 audit reran the initial range through degree 240, certifying 7,352
 zeros. Neither finite range establishes the unbounded-degree statement.
 
 The [all-family circle count](all-family-circle-count.md) now extends the
-[original degree-$24k$ result](face-count.pdf) to both signs and every residue.
+[original result](face-count.pdf) for degree $24k$ to both signs and every residue.
 For $n=24k+6\nu+12\epsilon$, $k\ge2$, $0\le\nu\le3$, and sign
 $(-1)^\epsilon$, at least $12k-4+4\nu+6\epsilon$ of the
 $18k-4+6\nu+12\epsilon$ zeta zeros lie on the critical circle, counted
@@ -46,9 +46,9 @@ degree:
 - For both signs and every $k\ge0$, the extremal at
   $n=24k+18+12\epsilon$ has the zeta factor
   $9T^4-18T^3+18T^2-12T+4$. Its four roots have critical-circle arguments
-  $\pm\pi/12$ and $\pm5\pi/12$ after $z=\sqrt{3/2}\,T$.
-- Write $\nu=2r+\delta$, and put $U=\{x(x^3-y^3)\}^3$ and
-  $V=\{2y(x^3+y^3/8)\}^3$. Every extremal can be written
+  $\pm\pi/12$ and $\pm5\pi/12$ after $`z=\sqrt{3/2}\,T`$.
+- Write $\nu=2r+\delta$, and put $`U=\{x(x^3-y^3)\}^3`$ and
+  $`V=\{2y(x^3+y^3/8)\}^3`$. Every extremal can be written
   $W=B^\epsilon G^\delta T(U,V)$, where $T$ is symmetric of degree $2k+r$
   with every coefficient strictly positive.
 
@@ -100,12 +100,12 @@ linear combinations. The required alternating binomial sum is not covered
 by those pairwise intervals.
 
 A general extension based only on positivity of the residual is false.
-For every positive even $b$, the note constructs $M(y)=1+\delta y^b>0$ on
+For every positive even $b$, the note constructs $`M(y)=1+\delta y^b>0`$ on
 the real axis such that
 
-$$
+```math
 M\!\left(\frac{X\,d/dX+1}{4}\right)\frac1{1+X^2}
-$$
+```
 
 has exactly $2b$ nonreal numerator zeros. A Rouché argument retains these
 growing clusters after any fixed admissible integer Euler block. This
@@ -114,9 +114,9 @@ residual or either RH assertion.
 
 There is also a rigorous local result at the quartic degeneracy. The function
 
-$$
+```math
 f(t)=\sum_{j\ge0}\frac{t^j}{j!\,\Gamma(3/4-j/4)}
-$$
+```
 
 and all its derivatives have only simple real zeros. A locally uniform limit
 then proves eventual real and simple zeros of the base face transforms in
@@ -141,7 +141,7 @@ bounded remaining coefficients. The actual scaled limits are the
 corresponding derivatives $f^{(\nu)}$ with the explicit constants in
 that theorem. Their simple real zeros transfer to simple critical-circle
 zeros of the actual zeta polynomials near
-$T_0=\sqrt{2/3}\,e^{\pi i/12}$. The same existential growing-window
+$`T_0=\sqrt{2/3}\,e^{\pi i/12}`$. The same existential growing-window
 conclusion holds simultaneously in all eight families. No effective
 growth rate, global zero count improvement, or solution of the auxiliary
 support and mixed residue-sign hypotheses follows from this local theorem.
@@ -152,12 +152,12 @@ support and mixed residue-sign hypotheses follows from this local theorem.
 
 Remove the forced signed endpoints and write
 
-$$
+```math
 \frac{P(T)}{P(0)(1-\frac32T^2)^\epsilon}
 =T^gH\!\left(\frac32T+\frac1T\right),
 \qquad
 e(X)=X^2-\frac92X+\frac{21}4.
-$$
+```
 
 Here $H$ is monic. The extraneous quartic satisfies
 $E(T)=4T^2e(\frac32T+1/T)$. Let $N=g+2$, let $s_j$ be the root power sums
@@ -170,14 +170,14 @@ $$
 
 The note proves the exact equivalence
 
-$$
+```math
 \boxed{\quad
 \text{RH for }P
 \quad\Longleftrightarrow\quad
 \left[6s_{i+j}-s_{i+j+2}+\frac{27}{16}v_i v_j\right]_{0\le i,j<N}
 \succeq0.
 \quad}
-$$
+```
 
 This weighted Hermite criterion accounts for the four forced off-circle
 zeros by a fixed rank-one correction, while allowing the matrix dimension
@@ -196,7 +196,7 @@ $$
 $$
 
 Its argument is nonincreasing around $|v|=1$ exactly when $a\ge7$, or
-$0<\lambda\le97-56\sqrt3$. The actual parameter has $a=7$, exactly the
+$`0<\lambda\le97-56\sqrt3`$. The actual parameter has $a=7$, exactly the
 boundary, where
 
 $$
@@ -219,10 +219,10 @@ The [conditional closure note](uniform-closure.md) isolates the actual
 pencil uniformly in the eight degree/sign families. For $m=3k-4$, $k\ge2$,
 its trace is
 
-$$
+```math
  \mathcal H(Y)+\mu\mathcal A(Y)=e(Y)P_*(Y),
  \qquad e(Y)=Y^2-\frac92Y+\frac{21}4.
-$$
+```
 
 It proves an exact fourth-transvectant relation between the two auxiliary
 polynomials. The note also proves that auxiliary roots in
@@ -234,7 +234,7 @@ $$
  \quad\text{at every root }\alpha\text{ of }\mathcal A,
 $$
 
-and two explicit endpoint inequalities would imply RH for $P_*$.
+and two explicit endpoint inequalities would imply RH for $`P_*`$.
 Here $\rho_\pm=(3\pm\sqrt3)/2$; the known common quadratic is first
 canceled when $\nu=3$. The implication is proved. The
 [uniform endpoint theorem](endpoint-signs.md) now proves the endpoint
@@ -296,25 +296,25 @@ The same note explains the additional spectral construction required by
 the recent finite-field tensor-power method.
 
 The [rational polar theorem](rational-polar-preserver.md) proves a general
-all-degree preservation result. If $a=2s-n>0$ and
-$\mathcal L_aF(y)=\sum_j b_j(a)_jy^j$ has its roots in $[-1,0]$, where
+all-degree preservation result. If $`a=2s-n>0`$ and
+$`\mathcal L_aF(y)=\sum_j b_j(a)_jy^j`$ has its roots in $`[-1,0]`$, where
 $F(t)=\sum_j b_jt^{\underline j}$, then
 
-$$
+```math
 D^{s+\deg F}F(x\partial_x)[p/D^s]
-$$
+```
 
 is real-rooted whenever $p$ is real-rooted of degree at most $n$ and $D$
 is a positive quadratic. The proof acts on the whole polynomial $F$ and
 allows $F$ itself to have nonreal roots.
 
 For the octic residual, the resulting sufficient hypothesis would be
-that $\mathcal L_{8m+2}[M_m((t+1)/4)]$ has all roots in $[-1,0]$.
+that $`\mathcal L_{8m+2}[M_m((t+1)/4)]`$ has all roots in $`[-1,0]`$.
 This hypothesis is false. At $m=200$, its nonreal pair is approximately
 
-$$
+```math
 -0.3515141952844676694\ \pm\ 0.0010792027145187314\,i.
-$$
+```
 
 The [verifier](verify_q32_weighted_euler_obstruction.py) constructs its
 coefficients exactly over $\mathbb Q(\sqrt3)$ and uses rigorous Arb root

@@ -13,24 +13,24 @@ The [negative `q=4/3` proof](negative-q43-rh.md) derives an endpoint-derivative
 identity from the beta integral and antisymmetry. The integration-by-parts
 identity itself applies more generally: if
 
-$$
+```math
 R(z)=(L+1)\int_0^1[t(1-t)]^m H(1-t,zt)\,dt,
-$$
+```
 
 where `H` is homogeneous of degree `N=L-2m`, and
 `h_epsilon(t)=H(1-t,epsilon t)` is antisymmetric under `t -> 1-t`, then
 
-$$
+```math
 \frac{\varepsilon R'(\varepsilon)}{L+1}
 =(L+2)\int_0^1t[t(1-t)]^m h_\varepsilon(t)\,dt.
-$$
+```
 
 If `h_epsilon(t)=(1-2t)K_epsilon(t(1-t))`, this equals
 
-$$
+```math
 -\frac{L+2}{2}\int_0^1(1-4u)u^mK_\varepsilon(u)\,dt,
 \qquad u=t(1-t).
-$$
+```
 
 For even `ell=8,10,12`, the harmonic factor has precisely this
 antisymmetry at both endpoints. However, the residual polynomial now has
@@ -45,21 +45,22 @@ of the same sign. No new all-degree endpoint inequalities are claimed here.
 
 Use the notation of [small-parameter-rh-attempts.md](small-parameter-rh-attempts.md):
 
-$$
+```math
 q=\sec^2(\pi/\ell),\quad n=\ell+2\ell k+2r,\quad
 m=2k+3-\ell,\quad s=\frac{\ell-4}{2},
-$$
-$$
+```
+
+```math
 M(y)=(2y+2k)Q(y),\qquad \deg Q=2s=\ell-4.
-$$
+```
 
 The central factor and the remaining admissible Euler factors are applied
 after the initial rational function
 
-$$
+```math
 Q\!\left(\frac{\mathcal E+r+1}{\ell}\right)s_r(x),
 \qquad \mathcal E=x\frac d{dx}.
-$$
+```
 
 One possible shortcut would be to improve its initial nonreal-zero bound
 from `4s` to the number of off-circle zeros supplied by the fixed factor
@@ -69,16 +70,16 @@ Take `r=0` and rescale the Cayley coordinate by
 `x=cos(pi/ell)v`. Euler's operator is unchanged; after removing a nonzero
 constant the starting function is
 
-$$
+```math
 \frac1{D_q(v)},\qquad D_q(v)=1-\frac{2v}{q}+\frac{v^2}{q}.
-$$
+```
 
 Define the actual intermediate numerator by
 
-$$
+```math
 N_{\ell,k}(v)=D_q(v)^{\ell-3}
  Q\!\left(\frac{v\,d/dv+1}{\ell}\right)\frac1{D_q(v)}.
-$$
+```
 
 | `ell` | `k` | Extremal degree `n` | Degree of `N` | Sturm variations at `-infinity` | At `+infinity` | Real zeros of `N` | Fixed-factor off-circle zeros |
 |---:|---:|---:|---:|---:|---:|---:|---:|

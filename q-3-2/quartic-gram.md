@@ -32,17 +32,17 @@ $$
 
 Direct identities are
 
-$$
-\operatorname{Hess}F=-36H,\quad
-\operatorname{Hess}H=-36F,\quad
+```math
+\mathrm{Hess}\,F=-36H,\quad
+\mathrm{Hess}\,H=-36F,\quad
 (F,H)_1=8G,
-$$
+```
 
 $$
 (F,H)_2=(F,H)_3=0,\qquad (F,H)_4=432.
 $$
 
-On the degree-$L$ binary forms define
+On the binary forms of degree $L$ define
 
 $$
 U_L W=(F,W)_2,\quad V_LW=(H,W)_2,\quad
@@ -79,7 +79,7 @@ The accompanying verifier performs precisely these five identities.
 
 ## 3. Positive Fischer form, with the normalization fixed
 
-In the **original coordinates**, give degree-$L$ binary forms the
+In the **original coordinates**, give binary forms of degree $L$ the
 positive Hermitian inner product in which
 
 $$
@@ -91,9 +91,9 @@ $$
 
 Then
 
-$$
+```math
 \boxed{U_L^*=V_L.}\tag{3}
-$$
+```
 
 For an elementary verification, with nonexistent indices omitted,
 
@@ -110,13 +110,13 @@ $$
 The weight ratios in (2) give the adjoint equality term by term.
 Consequently (1) gives the positive Gram identity
 
-$$
+```math
 \boxed{
 \langle W,\mathcal J_{A,L}W\rangle
  +21L(L-1)(L+2)(L+3)\|W\|^2
 =\frac{35}{12}(\|U_LW\|^2+\|V_LW\|^2)\ge0.}
 \tag{4}
-$$
+```
 
 There is a useful normalization check. Under $y=\sqrt2Y$, the forms
 become $\widetilde F=X^4-2\sqrt2XY^3$ and
@@ -129,28 +129,28 @@ version of (1) is $84L(L-1)(L+2)(L+3)$, not 21.
 
 ## 4. Quartic ladders, including the odd $G$ sector
 
-Let $\delta\in\{0,1\}$, let $a,b$ be nonnegative integers, and put
+Let $`\delta\in\{0,1\}`$, let $a,b$ be nonnegative integers, and put
 $L=4(a+b)+6\delta$. Then
 
-$$
+```math
 \boxed{\begin{aligned}
 U_L[G^\delta F^aH^b]
 ={}&-24a(2a+4b+1+6\delta)
  G^\delta F^{a-1}H^{b+1}\\
 &+48b(b-1)G^\delta F^{a+2}H^{b-2},
 \end{aligned}}\tag{5}
-$$
+```
 
 and
 
-$$
+```math
 \boxed{\begin{aligned}
 V_L[G^\delta F^aH^b]
 ={}&-24b(2b+4a+1+6\delta)
  G^\delta F^{a+1}H^{b-1}\\
 &+48a(a-1)G^\delta F^{a-2}H^{b+2}.
 \end{aligned}}\tag{6}
-$$
+```
 
 A term whose coefficient vanishes is omitted; no negative power is then
 present in the identity. The verifier proves both formulas for symbolic
@@ -185,14 +185,14 @@ Every interior pair of opposite off-diagonal coefficients has positive
 product. In fact, a positive diagonal inner product making the block
 self-adjoint has weights
 
-$$
+```math
 \boxed{
 w_b=\frac{1}{\displaystyle
 \binom Nb\,
 \Gamma\!\left(\frac{2N-b+3/2+3\delta}{3}\right)
 \Gamma\!\left(\frac{N+b+3/2+3\delta}{3}\right)}.}
 \tag{9}
-$$
+```
 
 Multiplying all weights in a block by the same positive constant is
 immaterial. The required ratio is
@@ -210,7 +210,7 @@ after diagonal rescaling. Their spectra, after adding the scalar in
 (4), are nonnegative by the original positive Fischer form.
 
 Every one of the eight actual source families is covered. Write
-$\nu=2r+\delta$, $r,\delta\in\{0,1\}$. Then
+$\nu=2r+\delta$, $`r,\delta\in\{0,1\}`$. Then
 
 $$
 A^MG^\nu B^\epsilon
@@ -240,11 +240,11 @@ Let $q=3/2$, $Y=qT+1/T$, $Z=qT-1/T$, so that
 $Z^2=Y^2-6$. Write $F_d(T)=F(1-T,-T)$, and similarly for the
 other forms. Direct substitution gives
 
-$$
+```math
 T^{-2}F_d=\tfrac12[(Y-3)^2-(Y-2)Z],\qquad
 T^{-2}H_d=\tfrac12[(Y-3)^2+(Y-2)Z].
 \tag{11}
-$$
+```
 
 On the RH interval, take $Z=i\sqrt{6-Y^2}$; the two expressions are
 complex conjugates. With $e(Y)=Y^2-9Y/2+21/4$ and
@@ -274,12 +274,12 @@ Cancel the known common quadratic when $\nu=3$, and let
 $\mathcal A$ be monic of degree $d$. Conditional on its roots being
 distinct and real, put
 
-$$
-R(Y)=\operatorname{rem}_{\mathcal A}[-K_0(Y)\mathcal H(Y)].
-$$
+```math
+R(Y)=\mathrm{rem}_{\mathcal A}[-K_0(Y)\mathcal H(Y)].
+```
 
 The desired mixed residue law is exactly positive definiteness of the
-$d$-by-$d$ Bezoutian whose polynomial kernel is
+$d\times d$ Bezoutian whose polynomial kernel is
 
 $$
 \boxed{
@@ -297,7 +297,7 @@ $$
 $$
 
 They are positive precisely when
-$K_0(\alpha_i)\mathcal H(\alpha_i)/\mathcal A'(\alpha_i)<0$.
+$`K_0(\alpha_i)\mathcal H(\alpha_i)/\mathcal A'(\alpha_i)<0`$.
 
 What is not proved is an identity expressing (13) as a positive Gram
 form built from (4), the Jacobi blocks, or the common gamma kernel.

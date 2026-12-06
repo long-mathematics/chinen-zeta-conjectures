@@ -2,7 +2,7 @@
 
 **December 6, 2026 · 39 assertion groups · 32 resolved · 7 partial**
 
-These papers study [Duursma’s analogue of the Riemann hypothesis](https://doi.org/10.1090/dimacs/056/09) for weight enumerators. The classical hypothesis places the nontrivial zeros of the Riemann zeta function on the line $\operatorname{Re}s=1/2$. Under $T=q^{-s}$ this line maps to the circle $|T|=1/\sqrt q$. Here **RH** asks whether every zero of the associated zeta polynomial lies on that circle. The kernel questions use [Chinen’s reduced polynomial](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1476-30.pdf#page=4), which removes the factors $(1-T)(1-qT)$.
+These papers study [Duursma’s analogue of the Riemann hypothesis](https://doi.org/10.1090/dimacs/056/09) for weight enumerators. The classical hypothesis places the nontrivial zeros of the Riemann zeta function on the line $`\mathrm{Re}\,s=1/2`$. Under $T=q^{-s}$ this line maps to the circle $|T|=1/\sqrt q$. Here **RH** asks whether every zero of the associated zeta polynomial lies on that circle. The kernel questions use [Chinen’s reduced polynomial](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1476-30.pdf#page=4), which removes the factors $(1-T)(1-qT)$.
 
 This inventory includes numbered conjectures, questions, numerical observations, corrections and applications of known results. The labels track proofs in this project and in the literature. They do not establish publication priority or external refereeing.
 
@@ -95,7 +95,7 @@ both MacWilliams signs satisfy RH.
 
 The first note proves both weight bounds are sharp in every admissible positive
 degree. In degree $n$, with MacWilliams sign $(-1)^\epsilon$ for
-$\epsilon\in\{0,1\}$, there is a unique normalized extremal enumerator and its
+$`\epsilon\in\{0,1\}`$, there is a unique normalized extremal enumerator and its
 first weight is $3(1+\lfloor(n-12\epsilon)/24\rfloor)$.
 The accompanying certificate places all **721,592 zeros** from 400 invariant
 and 399 anti-invariant extremal polynomials through degree 2400 on the circle
@@ -106,9 +106,9 @@ The second note proves that, for invariants of degree $24k$ with $k\ge2$, at
 least $12k-4$ of the $18k-4$ zeta zeros lie on the circle, counted with
 multiplicity. In this class, it suffices to show that the four zeros of
 
-$$
+```math
 E(T)=(3T^2-6T+4)(3T^2-3T+1)
-$$
+```
 
 are the only off-circle zeros of $E(T)P_k(T)$, uniformly in $k$.
 [PDF](q-3-2/face-count.pdf) · [LaTeX](q-3-2/face-count.tex) · [Verifier](q-3-2/verify_face.py)
@@ -126,9 +126,9 @@ unproved auxiliary support or residue signs.
 The third note proves two further statements in unbounded degree. In both
 signs, every extremal at degree $n=24k+18+12\epsilon$ has the fixed zeta factor
 
-$$
+```math
 9T^4-18T^3+18T^2-12T+4,
-$$
+```
 
 whose four roots lie on the critical circle. In all eight families, the
 extremal enumerator has strictly positive coefficients in a symmetric
@@ -148,7 +148,7 @@ matrix positivity remain uncontrolled. The fourth pass proves the missing
 coefficient hypotheses for the **actual extremal pencils in all eight
 families**, so the local conclusion now applies to their actual zeta zeros.
 It gives a shrinking neighborhood of
-$T_0=\sqrt{2/3}\,e^{\pi i/12}$ containing unboundedly many simple circle
+$`T_0=\sqrt{2/3}\,e^{\pi i/12}`$ containing unboundedly many simple circle
 zeros, with existential radii and degree thresholds. It does not improve
 the global exceptional-zero bound by itself.
 [Actual-pencil theorem and verifier](q-3-2/actual-pencil-local-limit.md).
@@ -237,10 +237,10 @@ are proved in the signed manuscript itself.
 
 Chinen's **Conjecture 4.5** predicts RH for every extremal invariant in
 
-$$
+```math
 R_{4/3}=\mathbb C\left[x^2+y^2/3,
 \{xy(x^2-y^2)(x^2-y^2/9)\}^2\right].
-$$
+```
 
 The new proof covers every positive even degree $n=12k+2r$, $0\le r\le5$.
 A sixth-order differential transform and an Euler zero count leave at most
@@ -254,9 +254,9 @@ establishes the circle property without asserting simplicity.
 
 Chinen's Theorem 4.6 already gives
 
-$$
+```math
 P_{12k-2}(T)=(4T^2-6T+3)P_{12k}(T),\qquad k\ge1.
-$$
+```
 
 The new proof treats all six residue classes, including those not coupled by
 this relation. [Original conjecture and reduction](https://arxiv.org/pdf/1709.03396#page=19)

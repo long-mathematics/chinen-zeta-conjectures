@@ -56,8 +56,8 @@
     {
       "path": "paper/reproducibility.md",
       "role": "verification_guide",
-      "bytes": 8276,
-      "sha256": "e92babd1b10cd32e86142f00ae1b7d98b9fba54472268664e2e60ed6a8b1f56a"
+      "bytes": 8305,
+      "sha256": "9af492deef22013c1adbf34acbb23361eb25eb718787db8ef77cc2a6d238d262"
     },
     {
       "path": "paper/verification-manifest.json",

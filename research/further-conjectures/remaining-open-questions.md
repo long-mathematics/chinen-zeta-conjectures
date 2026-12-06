@@ -54,11 +54,11 @@ For `ell=5,6`, the reduction leaves only a possible real reciprocal pair.
 The order-six case C24 is now completely proved in
 [negative-q43-rh.md](negative-q43-rh.md). The missing inequalities were
 
-$$
+```math
  \left.\frac d{dz}P(z/\sqrt q)\right|_{z=1}>0,
  \qquad
  \left.\frac d{dz}P(z/\sqrt q)\right|_{z=-1}<0.
-$$
+```
 
 The new endpoint-derivative beta identity proves them analytically for
 every `k>=160`. Exact rational signs cover all 948 cases with
@@ -102,25 +102,25 @@ of C25--C27 or their negations.
 Chinen's Problem 6.2(ii) asks for an RH formal weight enumerator in each
 of the rings at
 
-$$
+```math
  4+2\sqrt2,\qquad 2+\frac2{\sqrt5},\qquad8+4\sqrt3.
-$$
+```
 
 In these cases write
 
-$$
+```math
  q=\sec^2(j\pi/\ell),
  \quad (\ell,j)=(8,3),(10,3),(12,5),
-$$
+```
 
 with `G,F,A` as in [dihedral-bounds.md](dihedral-bounds.md). Every
 normalized element of degree `ell+2N` in the negative module has the
 explicit parameterization
 
-$$
+```math
  W=F\sum_{h=0}^{\lfloor N/\ell\rfloor}
        c_hG^{N-\ell h}A^{2h},\qquad c_0=1. \tag{1}
-$$
+```
 
 The [complete nonexistence theorem](nonexistence/chinen_c17_c19.md) now
 excludes every normalized member of these negative modules in every
@@ -201,10 +201,10 @@ fails at `m=2` and succeeds at `m=3`.
 
 The fourth pass resolves the sharp union over all degrees:
 
-$$
+```math
 \{q>0:q\ne1,\ \exists m\ge2\text{ with RH}\}
 =[2\sqrt5-4,\,4+2\sqrt3]\setminus\{1\}.
-$$
+```
 
 The [global union proof](quadratic-power-global-envelope.md) shows that
 only `m=3` attains the lower endpoint, and excludes all `m>=4` for
@@ -238,7 +238,7 @@ structural questions remain open, but are not additional conditions in
 C14. No unrelated claimed proof of the classical Riemann
 hypothesis is used as a premise anywhere in this research.
 
-## 7. Both divisible-by-three RH assertions at q=3/2
+## 7. Both divisible-by-three RH assertions at $q=3/2$
 
 C31 and C32 remain open. The new
 [all-family circle-count theorem](../../q-3-2/all-family-circle-count.md)

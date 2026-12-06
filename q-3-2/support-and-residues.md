@@ -10,8 +10,8 @@ proved by the [uniform endpoint theorem](endpoint-signs.md).
 ## 1. The actual auxiliary pair
 
 Use the normalization of the [conditional closure note](uniform-closure.md).
-For $k\ge2$, put $M=3k-1$, and let $\nu\in\{0,1,2,3\}$ and
-$\epsilon\in\{0,1\}$. The source forms are
+For $k\ge2$, put $M=3k-1$, and let $`\nu\in\{0,1,2,3\}`$ and
+$`\epsilon\in\{0,1\}`$. The source forms are
 
 $$
 W_A=A^M G^\nu B^\epsilon,\qquad
@@ -29,10 +29,10 @@ $$
 K_0(Y)=2Y^2-6Y+3,
 $$
 
-$$
-R(Y)=\operatorname{rem}_{\mathcal A}[-K_0(Y)\mathcal H(Y)].
+```math
+R(Y)=\mathrm{rem}_{\mathcal A}[-K_0(Y)\mathcal H(Y)].
 \tag{1}
-$$
+```
 
 The two missing hypotheses assert that $\mathcal A$ has distinct roots
 $\alpha$ in $(\ell,r)$ and that
@@ -49,32 +49,32 @@ This strict inequality also excludes $\alpha=\rho_-$, since $K_0(\rho_-)=0$.
 
 Let $A_0$ be any monic real polynomial of degree $d\ge1$, and let $R_0$
 be real of degree less than $d$. For a polynomial $S$ of degree less than
-$d$, define the symmetric coefficient matrix $\operatorname{Bez}(A_0,S)$
+$d$, define the symmetric coefficient matrix $\mathrm{Bez}(A_0,S)$
 by
 
-$$
-v(X)^{\mathsf T}\operatorname{Bez}(A_0,S)v(Y)
+```math
+v(X)^{\mathsf T}\,\mathrm{Bez}(A_0,S)v(Y)
 =\frac{A_0(X)S(Y)-A_0(Y)S(X)}{X-Y},
 \qquad v(Y)=(1,Y,\ldots,Y^{d-1})^{\mathsf T}.
 \tag{3}
-$$
+```
 
-For real $\ell<r$, put
+For real $`\ell<r`$, put
 
-$$
+```math
 \begin{aligned}
-B_\ell&=\operatorname{Bez}\!\left(A_0,
-  \operatorname{rem}_{A_0}[(Y-\ell)R_0]\right),\\
-B_r&=\operatorname{Bez}\!\left(A_0,
-  \operatorname{rem}_{A_0}[(r-Y)R_0]\right).
+B_\ell&=\mathrm{Bez}\left(A_0,
+  \mathrm{rem}_{A_0}[(Y-\ell)R_0]\right),\\
+B_r&=\mathrm{Bez}\left(A_0,
+  \mathrm{rem}_{A_0}[(r-Y)R_0]\right).
 \end{aligned}
 \tag{4}
-$$
+```
 
 **Theorem.** The following statements are equivalent:
 
 1. $A_0$ has $d$ distinct roots in $(\ell,r)$, and
-   $R_0(\alpha)/A_0'(\alpha)>0$ at each root.
+   $`R_0(\alpha)/A_0'(\alpha)>0`$ at each root.
 2. Both matrices in (4) are positive definite.
 
 In particular, two positive Gram factorizations for (4), with
@@ -85,17 +85,17 @@ hypotheses at once. Real-rootedness is a conclusion of the matrix criterion.
 Linearity of polynomial remainders gives
 
 $$
-B:=\operatorname{Bez}(A_0,R_0)
+B:=\mathrm{Bez}(A_0,R_0)
 =\frac{B_\ell+B_r}{r-\ell}>0.
 \tag{5}
 $$
 
 A nonreal root $z$ of $A_0$ would satisfy
 
-$$
+```math
 v(z)^*Bv(z)
 =\frac{A_0(\bar z)R_0(z)-A_0(z)R_0(\bar z)}{\bar z-z}=0,
-$$
+```
 
 contradicting positive definiteness. A repeated real root $\alpha$ would
 likewise give
@@ -131,20 +131,20 @@ argument of (3) while leaving the kernel unchanged.
 The [quartic-operator identity](quartic-gram.md) proves, in the positive
 source Fischer space,
 
-$$
+```math
 U_L^*=V_L,\qquad
 \mathcal J_{A,L}+21L(L-1)(L+2)(L+3)I
 =\frac{35}{12}(U_L^*U_L+U_LU_L^*)\ge0.
-$$
+```
 
 This does not identify either matrix in (4) with a Gram matrix. A useful
 completion would give explicit linear maps $C_\ell,C_r$ and positive
 inner-product matrices $G_\ell,G_r$ such that
 
-$$
+```math
 B_\ell=C_\ell^*G_\ell C_\ell,
 \qquad B_r=C_r^*G_r C_r,
-$$
+```
 
 with both $C_\ell$ and $C_r$ injective. No such factorization is established
 here. The distinction matters because positivity on a source space does
@@ -161,7 +161,8 @@ arbitrarily high roots of the bound. A reciprocal functional equation
 and a positive source norm alone do not supply those maps.
 
 For example, the base source $A^M$ has a transformed polynomial of degree
-$6M$. Its companion space has a $j$th tensor power of dimension $(6M)^j$,
+$6M$. The tensor power of order $j$ of its companion space has dimension
+$(6M)^j$,
 whereas the transform of $A^{Mj}$ has degree $6Mj$. Thus ordinary source
 powers cannot realize the tensor-power injection used in that argument.
 A separate spectral construction would be necessary.

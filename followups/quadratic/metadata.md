@@ -12,7 +12,7 @@ Christopher D. Long
 
 ## Abstract
 
-We study Duursma's analogue of the Riemann hypothesis for $(x^2+(q-1)y^2)^m$, with $m\ge2$ and real $q>0$, $q\ne1$. For $q>1$ all zeta zeros lie on $|T|=q^{-1/2}$ exactly when $q\le\beta_m$. A partial sum of the Catalan series determines $\beta_m$. These endpoints decrease strictly to one, and $m(\beta_m-1)$ tends to an explicit constant. Above $\beta_m$ exactly two zeros leave the circle. The union of admissible parameters over all exponents is $[2\sqrt5-4,4+2\sqrt3]\setminus\{1\}$. A generating function and exact Bernstein certificates give the lower bound. We prove uniform concentration at one, determine the complete ranges for the fifth and sixth powers, and correct two entries in Chinen and Imamura's numerical table.
+We study Duursma's analogue of the Riemann hypothesis for $(x^2+(q-1)y^2)^m$, with $m\ge2$ and real $q>0$, $q\ne1$. For $q>1$ all zeta zeros lie on $|T|=q^{-1/2}$ exactly when $q\le\beta_m$. A partial sum of the Catalan series determines $\beta_m$. These endpoints decrease strictly to one, and $m(\beta_m-1)$ tends to an explicit constant. Above $\beta_m$ exactly two zeros leave the circle. The union of admissible parameters over all exponents is $`[2\sqrt5-4,4+2\sqrt3]\setminus\{1\}`$. A generating function and exact Bernstein certificates give the lower bound. We prove uniform concentration at one, determine the complete ranges for the fifth and sixth powers, and correct two entries in Chinen and Imamura's numerical table.
 
 ## Suggested classification
 

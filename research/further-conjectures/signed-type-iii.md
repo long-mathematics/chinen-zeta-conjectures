@@ -16,15 +16,15 @@ all-degree RH assertion is still open.
 
 Write
 
-$$
+```math
  G=x^4+8xy^3,\qquad C=x^6-20x^3y^3-8y^6.
-$$
+```
 
 The signed Type III family is
 
-$$
+```math
  C\,\mathbb C[G,C^2],\qquad q=3.
-$$
+```
 
 Its normalized members have MacWilliams sign minus and weights divisible
 by three. Chinen's final 2005 paper, Section 4, p. 172, defines this family
@@ -34,9 +34,9 @@ The paper lists the zeta polynomials at degrees 6, 10, 14, and 18. [1]
 
 Chinen subsequently proved the sharp bound
 
-$$
+```math
  d\le 3\left\lfloor\frac{n-6}{12}\right\rfloor+3
-$$
+```
 
 and the degree-lowering differential identity used in Section 4 below.
 These are Theorems 1.1 and 1.2 of the 2021 paper. That paper proves the
@@ -45,21 +45,21 @@ Type III RH. [2]
 
 Consequently the normalized extremal member in degree
 
-$$
+```math
  n=12k+6+4\nu,\qquad k\ge0,\quad \nu\in\{0,1,2\},
-$$
+```
 
 has first nonzero weight $d=3k+3$. The relation
 
-$$
+```math
  G^3-C^2=64\Delta,\qquad \Delta=y^3(x^3-y^3)^3
-$$
+```
 
 gives the triangular basis
 
-$$
+```math
  C G^{3(k-j)+\nu}\Delta^j,\qquad 0\le j\le k.
-$$
+```
 
 After setting $x=1$, $Y=y^3$, its $j$-th element begins with
 $Y^j$. Therefore successive cancellation determines one normalized
@@ -68,106 +68,106 @@ that its coefficient at weight $3k+3$ does not also vanish.
 
 The zeta degree and functional equation are
 
-$$
+```math
  \deg P=6k+4\nu+2=2g,
  \qquad
  P(T)=-3^gT^{2g}P(1/(3T)).
-$$
+```
 
-In particular $1-3T^2\mid P(T)$. The two forced real roots are on the
+In particular $`1-3T^2\mid P(T)`$. The two forced real roots are on the
 critical circle; they are not exceptional zeros.
 
 ## 2. Exact coefficient transform
 
-For $k\ge1$, put
+For $`k\ge1`$, put
 
-$$
+```math
  m=3k-1,\qquad N=2m+6+4\nu,
  \qquad
  \mathcal D_{m,N}\left(\sum_{j=0}^N f_jz^j\right)
  =\sum_{j=0}^N(m+j)!(m+N-j)!f_jz^j.
-$$
+```
 
 Define
 
-$$
+```math
  U(z)=1+\sqrt3z+z^2,
  \quad
  B(z)=(1+z^2)(1+4z/\sqrt3+z^2),
-$$
+```
 
-$$
+```math
  C_*(z)=(1-z^2)(U(z)^2+z^2).
-$$
+```
 
 Then, up to one nonzero constant independent of $z$,
 
-$$
+```math
  \boxed{\ (1+z^2)P(z/\sqrt3)
   \asymp\mathcal D_{m,N}\bigl[U(z)^m B(z)^\nu C_*(z)\bigr].\ }
  \tag{2.1}
-$$
+```
 
 ### Proof
 
 Use the differential symbol and covariant
 
-$$
+```math
  L(X,Y)=Y(8X^3-Y^3),\qquad A(x,y)=y(x^3-y^3).
-$$
+```
 
 They have the same covariance properties as in the invariant ternary
 coefficient transform in the Duursma reference paper. Since the enumerator
-has MacWilliams sign minus, $L(\partial_x,\partial_y)W$ has that same
+has MacWilliams sign minus, $`L(\partial_x,\partial_y)W`$ has that same
 sign. Its first possible $y$-weight is $d-4=m$; covariance transfers
 this multiplicity to every line in the orbit of $y=0$. Thus
-$A^m\mid L(\partial_x,\partial_y)W$. This divisibility is also
+$`A^m\mid L(\partial_x,\partial_y)W`$. This divisibility is also
 Chinen's Proposition 4 in the 2021 paper. [2]
 
 The quotient has degree
 
-$$
+```math
  n-4-4m=6+4\nu.
-$$
+```
 
-It is a signed Type III member. Since $4\nu<12$, that homogeneous
-space is spanned by $CG^\nu$. The lowest nonzero coefficient of the
+It is a signed Type III member. Since $`4\nu<12`$, that homogeneous
+space is spanned by $`CG^\nu`$. The lowest nonzero coefficient of the
 differentiated enumerator comes from its first nonzero weight and cannot
 cancel. Hence
 
-$$
+```math
  L(\partial_x,\partial_y)W\asymp A^mCG^\nu.
-$$
+```
 
 Direct substitution gives
 
-$$
+```math
  L(T,1-T)=-(1-T)(1-3T)(1+3T^2),
-$$
+```
 
-$$
+```math
  A(1+w,w)/w=1+3w+3w^2,
-$$
+```
 
-$$
+```math
  G(1+w,w)=(1+3w^2)(1+4w+3w^2),
-$$
+```
 
-$$
+```math
  C(1+w,w)=(1-3w^2)(1+6w+18w^2+18w^3+9w^4).
-$$
+```
 
 Applying the differential operator to the defining zeta identity, then
 putting $(x,y)=(1+w,w)$, therefore yields
 
-$$
+```math
  \sum_j\binom{n-4}{m+j}[T^j]\bigl((1+3T^2)P(T)\bigr)w^j
  \asymp (1+3w+3w^2)^mC(1+w,w)G(1+w,w)^\nu.
-$$
+```
 
 Here $n-4=2m+N$. Dividing the $j$-th coefficient by the binomial
-coefficient is, up to a common scalar, precisely $\mathcal D_{m,N}$.
-Setting $w=z/\sqrt3$ proves (2.1).
+coefficient is, up to a common scalar, precisely $`\mathcal D_{m,N}`$.
+Setting $`w=z/\sqrt3`$ proves (2.1).
 
 ## 3. An all-degree exceptional-zero bound
 
@@ -175,11 +175,11 @@ Setting $w=z/\sqrt3$ proves (2.1).
 degree, the extremal signed Type III zeta polynomial has at most four
 zeros off its critical circle, counted with multiplicity. They must be
 nonreal, so a failure of RH consists of exactly one nonreal
-reciprocal-conjugate quartet. The forced real roots $T=\pm1/\sqrt3$
+reciprocal-conjugate quartet. The forced real roots $`T=\pm1/\sqrt3`$
 are simple.
 
 The direct circle count below first gives four exceptions in the
-$6,2\pmod{12}$ classes and six in the $10\pmod{12}$ class. The real-zero
+$`6,2\pmod{12}`$ classes and six in the $`10\pmod{12}`$ class. The real-zero
 argument here handles the first two classes. The
 [new kernel-ratio proof](signed-type-iii-real-support.md) handles the third;
 its exclusion of real exceptions reduces six to four, since any nonreal
@@ -189,7 +189,7 @@ off-circle root requires a quartet.
 
 The circle-factor insertion lemma, rederived in full in
 [kernel-powers.md, Section 2](kernel-powers.md), says the following: if
-$\mathcal D_{m,d}f$ has $r$ unit-circle roots and $f$ is
+$`\mathcal D_{m,d}f`$ has $r$ unit-circle roots and $f$ is
 self-inversive with nonzero constant term, then adjoining one
 unit-circle linear factor gives at least $r+1$ such roots after the
 corresponding factorial transform. The assertion includes multiplicities
@@ -198,72 +198,72 @@ and both reciprocal signs. Its proof is a direct Rolle count on the circle.
 All roots of $U$, $1-z^2$, and $1+z^2$ lie on the unit circle.
 The remaining quartic is
 
-$$
+```math
  V_4(z)=U(z)^2+z^2
  =z^2\bigl((z+z^{-1})^2+2\sqrt3(z+z^{-1})+4\bigr).
-$$
+```
 
-Its trace roots are $-\sqrt3\pm i$, so all four of its roots are
+Its trace roots are $`-\sqrt3\pm i`$, so all four of its roots are
 off the unit circle. The remaining quadratic in $B$ has a negative
-real reciprocal pair because $4/\sqrt3>2$.
+real reciprocal pair because $`4/\sqrt3>2`$.
 
-For $\nu=0$, start with the self-reciprocal degree-four factor
-$V_4$, then insert the $2m+2$ unit-circle factors of
+For $`\nu=0`$, start with the self-reciprocal degree-four factor
+$`V_4`$, then insert the $2m+2$ unit-circle factors of
 $U^m(1-z^2)$. The output has at least $N-4$ unit-circle roots.
-For $\nu=1$, start with
-$V_4(1+4z/\sqrt3+z^2)$, of degree six, and insert the other
+For $`\nu=1`$, start with
+$`V_4(1+4z/\sqrt3+z^2)`$, of degree six, and insert the other
 $2m+4$ factors. This gives at least $N-6$ circle roots.
 The auxiliary factor $1+z^2$ on the left of (2.1) already has circle
 roots, so these are the same exceptional-zero bounds for $P$.
-The $\nu=2$ improvement from the naive bound of eight to four follows
+The $`\nu=2`$ improvement from the naive bound of eight to four follows
 from Section 4. The three $k=0$ cases follow from Section 5.
 
-### Exclusion of additional real roots for $\nu=0$
+### Exclusion of additional real roots for $`\nu=0`$
 
 This step is an exact integral argument, valid for **every** integer
-$m\ge0$, not just $m\equiv2\pmod3$. Put
+$`m\ge0`$, not just $`m\equiv2\pmod3`$. Put
 
-$$
+```math
  F(z)=U(z)^m(1-z^2)(U(z)^2+z^2),\qquad
  R=\mathcal D_{m,N}F,\quad N=2m+6,
-$$
+```
 
-and $p=2m+N+2$. For $r>0$, the beta integral and the substitution
+and $p=2m+N+2$. For $`r>0`$, the beta integral and the substitution
 $u=rt/(1-t)$ give
 
-$$
+```math
  \frac{R(\pm r)}{(p-1)!\,r^{m+N+1}}
  =\int_0^\infty\frac{u^m F(\pm u)}{(u+r)^p}\,du.
-$$
+```
 
 Both $F(z)=-z^NF(1/z)$ and the evenness of $N$ hold. Pairing
 $u$ with $1/u$ consequently gives
 
-$$
+```math
  \frac{R(\pm r)}{(p-1)!\,r^{m+N+1}}
  =\int_0^1 u^m F(\pm u)
  \left\{\frac1{(u+r)^p}-\frac1{(1+ru)^p}\right\}\,du.
  \tag{3.1}
-$$
+```
 
-For $0<r<1$ and $0<u<1$, the expression in braces is positive.
+For $`0<r<1`$ and $`0<u<1`$, the expression in braces is positive.
 Also
 
-$$
+```math
  U(u)>0,\qquad U(-u)=u^2-\sqrt3u+1>0,
-$$
+```
 
 because the second quadratic has negative discriminant. Hence
-$F(u)>0$ and $F(-u)>0$ on this interval. Equation (3.1) proves
-$R(r)>0$ and $R(-r)>0$ for $0<r<1$. Anti-reciprocity excludes
+$`F(u)>0`$ and $`F(-u)>0`$ on this interval. Equation (3.1) proves
+$`R(r)>0`$ and $`R(-r)>0`$ for $`0<r<1`$. Anti-reciprocity excludes
 real roots with absolute value greater than one. The constant term is
 nonzero, so the only real roots of $R$ are $1$ and $-1$.
 
 Differentiating the expression in braces at $r=1$ gives
 
-$$
+```math
  -\frac{p(1-u)}{(1+u)^{p+1}}<0.
-$$
+```
 
 The other factors are positive, and the prefactor in (3.1) has no effect
 on the derivative at a zero. Both endpoint roots are therefore simple.
@@ -277,21 +277,21 @@ the asserted quartet alternative.
 ## 4. The third residue class is already reducible
 
 Chinen's Theorem 1.2 gives, for the extremal enumerator of degree
-$n=12k+6$, $k\ge1$,
+$n=12k+6$, $`k\ge1`$,
 
-$$
+```math
  W^*=\frac{(n-4)!}{n!}
  (\partial_x^4+\partial_x\partial_y^3)W,
-$$
+```
 
-where $W^*$ is extremal of degree $n-4$, and
+where $`W^*`$ is extremal of degree $n-4$, and
 
-$$
+```math
  \boxed{\ P_{n-4}(T)=(1-3T+3T^2)P_n(T).\ }
  \tag{4.1}
-$$
+```
 
-Both roots of the multiplier have modulus $1/\sqrt3$. Thus the
+Both roots of the multiplier have modulus $`1/\sqrt3`$. Thus the
 class $n=12k+14$, including degree 14, is equivalent for RH to
 the next member of the class $n=12k+18$. This is a published reduction,
 not a new resolution of the remaining classes. It also transfers the
@@ -302,10 +302,10 @@ four-exception bound and the real-root exclusion from Section 3.
 Normalize $P$ to have constant term one. Removing its forced factor,
 write
 
-$$
+```math
  \frac{P(T)}{P(0)(1-3T^2)}
  =T^h H(3T+T^{-1}),\qquad h=3k+2\nu.
-$$
+```
 
 The first four traces are
 
@@ -316,7 +316,7 @@ The first four traces are
 | 14 | $(X^2-9)(X^2-3)$ |
 | 18 | $(X+3)(X^2-3)$ |
 
-Their roots lie strictly in $(-2\sqrt3,2\sqrt3)$. Each trace root
+Their roots lie strictly in $`(-2\sqrt3,2\sqrt3)`$. Each trace root
 gives two critical-circle roots by solving $3T^2-XT+1=0$.
 
 The accompanying `verify_signed_type_iii.py` independently performs:
@@ -346,61 +346,61 @@ and indexing errors. It does **not** settle unbounded degree.
 ## 6. The exact remaining obstruction
 
 For a more direct real-polynomial formulation, put
-$x=z+z^{-1}$, $r=m+2+2\nu$. Then
+$x=z+z^{-1}$, $`r=m+2+2\nu`$. Then
 
-$$
+```math
  F(z)=(1-z^2)z^r h_\nu(x),
-$$
+```
 
-$$
+```math
  h_\nu(x)=(x+\sqrt3)^m\bigl((x+\sqrt3)^2+1\bigr)
              \bigl(x(x+4/\sqrt3)\bigr)^\nu.
-$$
+```
 
-Let $U_j$ denote the Chebyshev polynomial of the second kind. In
-the basis $U_j(x/2)$, the trace form of the factorial transform is
+Let $`U_j`$ denote the Chebyshev polynomial of the second kind. In
+the basis $`U_j(x/2)`$, the trace form of the factorial transform is
 diagonal, with multipliers
 
-$$
+```math
  \lambda_j=(m+r-j)!(m+r+j+2)!,\qquad 0\le j\le r.
  \tag{6.1}
-$$
+```
 
 Indeed
 
-$$
+```math
  (1-z^2)z^r U_j((z+z^{-1})/2)
  =z^{r-j}-z^{r+j+2},
-$$
+```
 
 and both terms receive the same factorial multiplier. At
 $m=3k-1$, the transformed trace has a forced factor $x$, coming
 from $1+z^2$ in (2.1). The signed Type III RH is exactly the assertion
 that, after this forced factor is removed, every trace root lies in
-$[-2,2]$.
+$`[-2,2]`$.
 
 The obstacle is specific: the input quadratic
-$(x+\sqrt3)^2+1$ has the nonreal roots $-\sqrt3\pm i$.
+$`(x+\sqrt3)^2+1`$ has the nonreal roots $`-\sqrt3\pm i`$.
 Ordinary real-rootedness preservation or insertion of circle factors
 cannot itself eliminate the possible quartet. The negative-real-root
 beta-multiplier lemma in `kernel-powers.md` does not apply directly to
-this quadratic. The remaining $\nu=1$ class has, in addition, the
-trace root $-4/\sqrt3$ outside the critical interval.
+this quadratic. The remaining $`\nu=1`$ class has, in addition, the
+trace root $`-4/\sqrt3`$ outside the critical interval.
 
 One useful algebraic identity, verified by the program, is that the
 sextic residual is a Jacobian. For
 
-$$
+```math
  A_a(x,y)=xy(x^2+a xy+y^2),\qquad
- \mathcal H_a=\det\operatorname{Hess}(A_a),
-$$
+ \mathcal H_a=\det\mathrm{Hess}(A_a),
+```
 
-$$
- \frac1{36}\operatorname{Jac}(A_a,\mathcal H_a)
+```math
+ \frac1{36}\,\mathrm{Jac}(A_a,\mathcal H_a)
  =(x^2-y^2)\bigl((x^2+a xy+y^2)^2+(4-a^2)x^2y^2\bigr).
-$$
+```
 
-At $a=\sqrt3$, this is precisely the residual occurring in (2.1).
+At $`a=\sqrt3`$, this is precisely the residual occurring in (2.1).
 This suggests a differential or interlacing argument, but the identity
 alone supplies no root-location theorem. It is recorded as a possible
 route, not a proved missing lemma.

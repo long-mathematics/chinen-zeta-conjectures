@@ -11,7 +11,7 @@ assertions or the full operator claim for the fixed octic quadratic.
 ## 1. Statement
 
 Write $t^{\underline j}=t(t-1)\cdots(t-j+1)$ and
-$(a)_j=a(a+1)\cdots(a+j-1)$. For $a>0$, define the linear isomorphism
+$`(a)_j=a(a+1)\cdots(a+j-1)`$. For $`a>0`$, define the linear isomorphism
 
 $$
  F(t)=\sum_{j=0}^m b_jt^{\underline j},\qquad
@@ -19,7 +19,7 @@ $$
 \tag{1}
 $$
 
-**Theorem.** Let $n\ge0$ be an integer, $s>n/2$, and
+**Theorem.** Let $n\ge0$ be an integer, $`s>n/2`$, and
 
 $$
  a=2s-n>0,\qquad D(x)=(x-c)^2+d^2,
@@ -27,17 +27,17 @@ $$
 $$
 
 Let $F$ be a nonzero real polynomial of degree $m$. If every zero of
-$\mathcal L_aF$ belongs to $[-1,0]$, then for every nonzero real-rooted
+$\mathcal L_aF$ belongs to $`[-1,0]`$, then for every nonzero real-rooted
 polynomial $p$ of degree at most $n$, the polynomial
 
-$$
+```math
  \boxed{\quad
  \mathcal T_Fp(x)
  =D(x)^{s+m}F\!\left(x\frac d{dx}\right)
        \left[\frac{p(x)}{D(x)^s}\right]
  \quad}
 \tag{2}
-$$
+```
 
 is nonzero and real-rooted. Although $s$ need not be an integer, (2) is a
 polynomial: differentiating $j$ times creates denominator $D^{s+j}$,
@@ -52,30 +52,30 @@ possibly smaller degree of an individual input $p$.
 
 ## 2. One rational polar derivative preserves multivariate stability
 
-Let $\mathbb H=\{z:\operatorname{Im}z>0\}$. A polynomial is stable if it
+Let $`\mathbb H=\{z:\mathrm{Im}\,z>0\}`$. A polynomial is stable if it
 does not vanish when every variable belongs to $\mathbb H$.
 
 Suppose that $P(x,\mathbf z)$ is stable and has degree at most $n$ in
-$x$. Put $a=2s-n>0$, and introduce another variable $w$. Then
+$x$. Put $`a=2s-n>0`$, and introduce another variable $w$. Then
 
-$$
+```math
  \boxed{\quad
  Q(x,w,\mathbf z)=
  \{s(x+w)D'(x)-aD(x)\}P(x,\mathbf z)
  -(x+w)D(x)\partial_xP(x,\mathbf z)
  \quad}
 \tag{3}
-$$
+```
 
 is stable, and has degree at most $n+1$ in $x$.
 
 To prove this, fix $x,w,\mathbf z\in\mathbb H$, and first assume
 $D(x)\ne0$. For these fixed auxiliary variables, factor
 
-$$
+```math
  P(x,\mathbf z)=C\prod_{j=1}^{r}(x+\zeta_j),
- \qquad r\le n,\qquad \operatorname{Im}\zeta_j\ge0.
-$$
+ \qquad r\le n,\qquad \mathrm{Im}\,\zeta_j\ge0.
+```
 
 If (3) were zero, division by $(x+w)D(x)P(x,\mathbf z)$ would give
 
@@ -87,8 +87,8 @@ $$
 \tag{4}
 $$
 
-For $v=\operatorname{Im}x>0$, every number
-$1/(x+\zeta)$, with $\operatorname{Im}\zeta\ge0$, lies in the closed
+For $`v=\mathrm{Im}\,x>0`$, every number
+$1/(x+\zeta)$, with $`\mathrm{Im}\,\zeta\ge0`$, lies in the closed
 disk
 
 $$
@@ -97,17 +97,17 @@ $$
 $$
 
 The point $0$ lies on its boundary. The term $1/(x+w)$ lies strictly
-inside the disk because $\operatorname{Im}w>0$. Pad the left side of (4)
+inside the disk because $`\mathrm{Im}\,w>0`$. Pad the left side of (4)
 with $n-r$ copies of zero, and divide by $2s=n+a$. This is a convex
 average lying strictly inside (5), since the strictly interior term has
-positive weight $a$. Therefore it equals $1/(x+\zeta_*)$ for some
-$\zeta_*\in\mathbb H$.
+positive weight $a$. Therefore it equals $`1/(x+\zeta_*)`$ for some
+$`\zeta_*\in\mathbb H`$.
 
 Equation (4) would then force
 
-$$
+```math
  \zeta_*=-c+\frac{d^2}{x-c},
-$$
+```
 
 whose imaginary part is strictly negative. This is a contradiction.
 
@@ -120,7 +120,7 @@ $$
 
 This proves stability. If the degree of $P$ in $x$ is $n$, the
 coefficient of $x^{n+2}$ in (3) is
-$(-n-a+2s)\operatorname{lc}_xP=0$. If its degree is smaller, the degree
+$`(-n-a+2s)\,\mathrm{lc}_x\,P=0`$. If its degree is smaller, the degree
 bound $n+1$ is immediate. This proves the asserted bookkeeping, including
 specializations at which the degree drops.
 
@@ -137,11 +137,11 @@ This rational or locally analytic homogeneous function has degree $-a$.
 For an independent parameter $w$, the directional derivative
 $(-w\partial_X+\partial_Y)R$, evaluated at $(X,Y)=(x,1)$, is
 
-$$
+```math
  -(x+w)\frac d{dx}\left(\frac p{D^s}\right)
- -a\frac p{D^s}=rac{Q(x,w)}{D(x)^{s+1}}.
+ -a\frac p{D^s}=\frac{Q(x,w)}{D(x)^{s+1}}.
 \tag{6}
-$$
+```
 
 Its numerator is homogeneous of degree $n+1$, and its denominator
 exponent is $s+1$. Thus its negative homogeneous degree is $-a-1$.
@@ -188,7 +188,7 @@ differentiating in $X,Y$.
 
 For completeness, the exact operator identity is
 
-$$
+```math
  \boxed{
  \prod_{i=1}^{m}
    \{\rho_i\partial_Y-(1-\rho_i)x\partial_X\}
@@ -196,7 +196,7 @@ $$
  =(-1)^m(a)_m F(E)\left[\frac p{D^s}\right],
  \qquad E=x\partial_x.}
 \tag{8}
-$$
+```
 
 Here is an all-degree coefficient proof. Write
 $f(x)=p(x)/D(x)^s$, $\tau=\sum t_i$, and $r=\sum\rho_it_i$.
@@ -210,13 +210,13 @@ $$
 
 Expansion gives that coefficient as
 
-$$
+```math
  (-1)^m\sum_{j=0}^m
  e_{m-j}(\rho_1,\ldots,\rho_m)
  (a+j)_{m-j}\,x^jf^{(j)}(x).
-$$
+```
 
-Since $(a+j)_{m-j}=(a)_m/(a)_j$ and
+Since $`(a+j)_{m-j}=(a)_m/(a)_j`$ and
 $E^{\underline j}f=x^jf^{(j)}$, this is exactly (8).
 
 The preceding stability argument therefore proves (2) for interior roots
@@ -226,7 +226,7 @@ zero polynomial, which is excluded next.
 
 ## 5. Nonvanishing, degree, and strictness
 
-Let $\eta=c+id$, and let $b_m=\operatorname{lc}(F)\ne0$. Evaluating
+Let $\eta=c+id$, and let $b_m=\mathrm{lc}(F)\ne0$. Evaluating
 the cleared expression (2) at $\eta$, all terms except the highest
 derivative term vanish, leaving
 
@@ -243,8 +243,8 @@ half-plane zeros, so all of its zeros are real.
 If $\deg p=n$, its leading coefficient after (2) is
 
 $$
- \operatorname{lc}(p)F(-a)
- =\operatorname{lc}(p)g(-1).
+ \mathrm{lc}(p)F(-a)
+ =\mathrm{lc}(p)g(-1).
 \tag{10}
 $$
 
@@ -283,11 +283,11 @@ $$
 
 and
 
-$$
+```math
  F_m(t)=M_m((t+1)/4),\qquad
  M_m(y)=(m+1)_m\,{}_2F_1(-m,y;-2m;1-\lambda),
  \quad \lambda=(2-\sqrt3)^4.
-$$
+```
 
 For an individual $m$, interval-rootedness of
 $\mathcal L_{8m+2}F_m$ is therefore a sufficient certificate for the
@@ -296,10 +296,10 @@ numerator produced by the integer Euler block. This condition cannot hold
 in every degree. At $m=200$, the polynomial
 $\mathcal L_{1602}F_{200}$ has a certified pair approximately
 
-$$
+```math
  -0.3515141952844676694355459835857
  \mathbin{\pm}0.00107920271451873141646806684443\,i.
-$$
+```
 
 The [separate counterexample note](weighted-euler-obstruction.md) gives the
 exact recurrence and normalization. Its certificate is constructed by
@@ -345,7 +345,7 @@ root persists for sufficiently small positive $d$ when
 $D_d=(x-1)^2+d^2$. This proves the assertion.
 
 This argument neither proves that all real roots of $g$ must belong to
-$[-1,0]$ nor supplies a counterexample at the fixed octic pole angle.
+$`[-1,0]`$ nor supplies a counterexample at the fixed octic pole angle.
 
 ### The condition is not necessary at a fixed quadratic
 
@@ -367,7 +367,7 @@ $$
 strictly interlace. Indeed, the squared positive roots of the first are
 $t_1,t_2=(9\mp4\sqrt3)/11$; those of the second, besides its root at
 zero, are $1/t_2,1/t_1$. The inequalities
-$0<t_1<1/t_2<t_2<1/t_1$ follow from $t_1t_2=3/11$ and $t_2>1$.
+$`0<t_1<1/t_2<t_2<1/t_1`$ follow from $t_1t_2=3/11$ and $`t_2>1`$.
 The alternating signs at the four roots of the first polynomial, together
 with the two unbounded intervals, show that every real linear combination
 of these two polynomials is real-rooted. Thus this fixed-quadratic operator

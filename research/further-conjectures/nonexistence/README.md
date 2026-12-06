@@ -13,10 +13,10 @@ and all first weights are covered; no extremality assumption is imposed.
 
 | Case | Complete argument |
 |---|---|
-| C17, q=4+2 sqrt(2) | First-weight-two reduction and an all-degree odd-moment contradiction |
-| C19, q=8+4 sqrt(3) | The same analytic contradiction in every admissible degree |
-| C18, q=2+2/sqrt(5), first weight two, n>=100 | Logarithmic root-circle inequality and a Cauchy estimate contradict the forced primitive root |
-| C18, first weight two, n=10,12,...,98 | Exact finite certificates cover every homogeneous negative space |
+| C17, $`q=4+2\sqrt{2}`$ | First-weight-two reduction and an all-degree odd-moment contradiction |
+| C19, $`q=8+4\sqrt{3}`$ | The same analytic contradiction in every admissible degree |
+| C18, $`q=2+2/\sqrt{5}`$, first weight two, $`n\ge100`$ | Logarithmic root-circle inequality and a Cauchy estimate contradict the forced primitive root |
+| C18, first weight two, $`n=10,12,\ldots,98`$ | Exact finite certificates cover every homogeneous negative space |
 | C18, higher first weight | Invariant Laplacian descent reaches a first-weight-two case |
 
 ## Reproduce the essential certificates

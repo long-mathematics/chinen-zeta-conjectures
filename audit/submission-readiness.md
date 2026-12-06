@@ -65,9 +65,9 @@ The rational Euler lemma now explicitly assumes a positive integer pole
 exponent $s$. At either root $\xi$ of the positive quadratic $D$, the
 transformed numerator equals
 
-$$
+```math
 -s\xi p(\xi)D'(\xi)\ne0.
-$$
+```
 
 This makes noncancellation and nonvanishing explicit, including the limiting
 case where the shift equals the decay order. The adjacent-coefficient
@@ -101,9 +101,9 @@ The manuscript does not claim a new general transform.
 
 For $q=4/3$, the finite range is
 
-$$
+```math
 0\le k\le129,\qquad 0\le r\le5,\qquad (k,r)\ne(0,0).
-$$
+```
 
 This is exactly the 779 positive even degrees through 1558. The analytic
 argument covers $k\ge130$, hence every even degree starting at 1560.

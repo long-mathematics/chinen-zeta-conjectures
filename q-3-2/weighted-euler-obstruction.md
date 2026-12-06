@@ -16,10 +16,10 @@ $$
 
 and use the monic normalization of the octic residual
 
-$$
+```math
 F_m(t)=\frac{4^m}{(1-\lambda)^m}
  (m+1)_m\,{}_2F_1\left(-m,\frac{t+1}{4};-2m;1-\lambda\right).
-$$
+```
 
 The scalar normalization does not change any zeros of its weighted-Euler
 transform. Define
@@ -66,7 +66,7 @@ $$
 
 In the monic Krawtchouk recurrence with $p=1/(1-\lambda)$ and $N=2m$,
 the substitution of the spectral variable $-(t+1)/4$ gives diagonal
-coefficient $1+4[p(2m-j)+(1-p)j]$ and coefficient of $F_{j-1}$
+coefficient $`1+4[p(2m-j)+(1-p)j]`$ and coefficient of $F_{j-1}$
 $-16p(1-p)j(2m-j+1)$. The exact identities
 
 $$
@@ -78,10 +78,10 @@ coefficients in the finite hypergeometric sums above.
 
 The identity
 
-$$
+```math
 \mathcal L_a[tF]
 =y(1+y)(\mathcal L_aF)' +ay\,\mathcal L_aF
-$$
+```
 
 gives an independent recurrence for $P_j=\mathcal L_aF_j$:
 
@@ -100,22 +100,22 @@ $\mathbb Q(\sqrt3)$ arithmetic.
 For $m=200$, $a=1602$, the polynomial $P_{200}$ has a nonreal conjugate
 pair with approximate values
 
-$$
+```math
 \boxed{
 -0.35151419528446766943554598358572518
-\ \pm\
+\pm
 0.00107920271451873141646806684442932\,i.}
 \tag{3}
-$$
+```
 
 The actual certificate uses isolating complex balls, not the displayed
 decimal approximations. Both imaginary intervals exclude zero. In
 particular, it verifies the much coarser strict bounds
 
-$$
--0.352<\operatorname{Re}z<-0.351,\qquad
-0.001079<|\operatorname{Im}z|<0.001080.
-$$
+```math
+-0.352<\mathrm{Re}\,z<-0.351,\qquad
+0.001079<|\mathrm{Im}\,z|<0.001080.
+```
 
 The other 198 roots are separately certified as real by 198 disjoint
 real intervals in $(-1,0)$ on which the polynomial has opposite strict
@@ -124,10 +124,10 @@ degree 200, this accounts for every root.
 
 Consequently the assertion
 
-$$
+```math
 \text{“all zeros of }\mathcal L_{8m+2}F_m
 \text{ lie in }[-1,0]\text{ for every }m\text{”}
-$$
+```
 
 is false. Any valid general theorem using that assertion as a sufficient
 hypothesis therefore cannot be applied to these residuals in all degrees.
@@ -159,8 +159,8 @@ By default the same script also checks the corresponding actual auxiliary
 pair
 
 $$
-\mathcal A=\operatorname{Trace}(A^{200}),\qquad
-\mathcal H=\operatorname{Trace}(A^{197}G^4),
+\mathcal A=\mathrm{Trace}(A^{200}),\qquad
+\mathcal H=\mathrm{Trace}(A^{197}G^4),
 $$
 
 with the normalization in the [conditional-closure note](uniform-closure.md). This is the
@@ -191,11 +191,11 @@ coefficient precision. For the derivative and residue numerator, a
 degree-seven Taylor polynomial is supplemented by the rigorous remainder
 bound
 
-$$
+```math
 \delta^8\sum_j\left|[x^j]\frac{f^{(8)}(x)}{8!}\right|
  (|c|+\delta)^j,
 \qquad |x-c|\le\delta.
-$$
+```
 
 This controls interval overestimation near the roots. The opposite endpoint
 signs and degree exhaustion establish the roots; the numerical candidate
@@ -207,7 +207,7 @@ The intermediate weighted-Euler polynomials need not be real-rooted.
 For the recurrence (2), the quadratic discriminant is exactly
 
 $$
-\operatorname{disc}(P_2)
+\mathrm{disc}(P_2)
 =-\frac43(4m+1)(10m^2-351m-58).
 $$
 

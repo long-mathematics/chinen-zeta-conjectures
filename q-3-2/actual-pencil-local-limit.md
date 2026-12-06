@@ -13,35 +13,35 @@ conditions remain open.
 
 Write
 
-$$
+```math
 n=24k+6\nu+12\epsilon,\qquad
 0\le\nu\le3,\quad\epsilon\in\{0,1\},\quad
 m=3k-4,\qquad k\ge2.
-$$
+```
 
 Let `P(T)` be the corresponding normalized extremal zeta polynomial. Put
 
-$$
+```math
 q=\frac32,\qquad
 \alpha=e^{5\pi i/12},\quad\beta=e^{-\pi i/12},\quad
 \eta=e^{\pi i/4},\qquad
 X=\eta\frac{1-\beta\sqrt q\,T}{1-\alpha\sqrt q\,T}.
 \tag{1}
-$$
+```
 
 This Möbius transformation sends the critical circle to the real
 projective line. The point `X=0` corresponds to
 
-$$
+```math
 T_0=\sqrt{\frac23}\,e^{\pi i/12}.
-$$
+```
 
 Define
 
-$$
+```math
 f(t)=\sum_{j\ge0}\frac{t^j}{j!\,\Gamma(3/4-j/4)},\qquad
 h=7-4\sqrt3,\quad\lambda=h^2,\quad c=1+\lambda.
-$$
+```
 
 **Theorem.** For each fixed `nu, epsilon`, the actual transformed pencil,
 after the explicit scalar normalization in Section 3, converges locally
@@ -111,7 +111,7 @@ $$
 
 where, with `d=3k+3`,
 
-$$
+```math
 \begin{aligned}
 V&=\frac{(d+1)(d+2)(d+3)}{(n-d)(n-d-1)(n-d-2)},\\
 b_1&=-\frac{21}{8}k-\frac{101}{8}
@@ -120,7 +120,7 @@ U&=\frac78+
 R\left(\frac78(d-7)-\frac52(\nu+4)+11\epsilon\right)+Vb_1.
 \end{aligned}
 \tag{6}
-$$
+```
 
 For all eight choices and every `k>=2`,
 
@@ -166,19 +166,19 @@ The exact face identities and full beta/Cayley transform are proved and
 audited in [the all-family count](all-family-circle-count.md). They give,
 up to a nonzero scalar, the period
 
-$$
+```math
 S_m(X)=\int_1^i
 \frac{u^\nu(1-u^4)^m(1-\lambda u^4)^m
              Q_m(u^4)}
      {(1-\bar\eta Xu)^{8m+2+\ell}}\,du,
 \qquad \ell=24+6\nu+12\epsilon,
 \tag{9}
-$$
+```
 
 where the path is `1 -> 0 -> i` and the residual has been normalized to
 have constant term one:
 
-$$
+```math
 \begin{aligned}
 Q_m(v)={}&(1+hv)^\nu
 \bigl((1-hv)(1+34hv+\lambda v^2)\bigr)^\epsilon\\
@@ -189,17 +189,17 @@ Q_m(v)={}&(1+hv)^\nu
 c_3={}&-\frac1{192\sqrt3(1-\lambda)^3}.
 \end{aligned}
 \tag{10}
-$$
+```
 
 More explicitly, the unnormalized residual in equation (6) of the
 all-family count is
 
-$$
+```math
 (1-\lambda v)^m\,
 \frac{\gamma c_3}{(1+h)^\nu}
 \left(\frac1{(1-h)(1+34h+\lambda)}\right)^\epsilon Q_m(v).
 \tag{11}
-$$
+```
 
 Thus the normalization is always legitimate by (8), and does not change
 any zero. The degree of `Q_m` is at most `6+nu+3epsilon`, independent of
@@ -236,10 +236,10 @@ segment, `v=r` or `v=ir`, with `0<=r<=m^(1/4)`. For `|t|<=R` and all
 sufficiently large `m`, the absolute value of the scaled integrand is
 bounded by
 
-$$
+```math
 C r^\nu\exp\{-c r^4+3Rr\}.
 \tag{15}
-$$
+```
 
 Indeed, `(1-r^4/m)^m(1-lambda r^4/m)^m<=exp(-c r^4)`;
 the logarithm bound `-log|1-z|<=2|z|` controls the denominator; and (14)
@@ -247,20 +247,20 @@ controls the residual. The fixed exponent shift `ell` only changes the
 threshold on `m`. The majorant is integrable. Equations (13)--(15) and
 dominated convergence, uniformly on compact complex `t`-sets, yield
 
-$$
+```math
 \frac{2m^{(\nu+1)/4}}{\pi i\eta^{\nu+1}}
 S_m\!\left(\frac{t}{8m^{3/4}}\right)
 \longrightarrow
 c^{-(\nu+1)/4}f^{(\nu)}(c^{-1/4}t).
 \tag{16}
-$$
+```
 
 The constant follows by differentiating the radial-contour identity
 
-$$
+```math
 \int_{\infty}^{i\infty}e^{-v^4+\bar\eta tv}\,dv
 =\frac{\pi i\eta}{2}f(t).
-$$
+```
 
 The finite transforms preserve conjugation after this fixed phase is
 removed. To see this directly, expand their denominator at `X=0`.

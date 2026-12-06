@@ -25,7 +25,7 @@ $$
 
 ## 1. Exact trace normalization of the actual pencil
 
-Fix $m\ge 2$, $\nu\in \{0,1,2,3\}$, $\epsilon\in \{0,1\}$, and put
+Fix $m\ge 2$, $`\nu\in \{0,1,2,3\}`$, $`\epsilon\in \{0,1\}`$, and put
 
 $$
  M=m+3,\qquad L=8M+6\nu+12\epsilon.
@@ -80,8 +80,8 @@ $$
  e(Y)=Y^2-\tfrac92Y+\tfrac{21}4,
 $$
 
-so (1) equals $e(Y)P_*(Y)$, with $P_*$ monic of degree $a+1$. Notice that
-$e>0$ on the real axis and its zeros are $9/4\pm i \sqrt{3}/4$.
+so (1) equals $`e(Y)P_*(Y)`$, with $`P_*`$ monic of degree $a+1$. Notice that
+$`e>0`$ on the real axis and its zeros are $9/4\pm i \sqrt{3}/4$.
 
 In finite calculations, the same $\mu$ can be constructed without the
 octic derivative: write $\mathcal H\bmod e=h_0+h_1Y$, $\mathcal A\bmod e=a_0+a_1Y$, check
@@ -96,7 +96,7 @@ $$
 $$
 
 One should cancel this common factor from $\mathcal A,\mathcal H$ before
-using simple-pole residue formulas. It is also a factor of $P_*$, and its
+using simple-pole residue formulas. It is also a factor of $`P_*`$, and its
 two roots are already in the RH interval.
 
 ### Universal polynomial part
@@ -134,10 +134,10 @@ is exactly $Y/2$, independently of $\mu$.
 
 After the factor $e$ has been removed, one also has
 
-$$
+```math
  \frac{P_*}{\mathcal A}=Y+\tfrac32+O(Y^{-2}).
  \tag{3}
-$$
+```
 
 The coefficient of $Y^{-1}$ is zero. This follows either by polynomial
 division or from
@@ -151,35 +151,35 @@ $$
 The following lemma isolates a relatively small set of concrete
 inequalities that would imply the desired zero count.
 
-**Lemma.** Let $\ell<\rho<r$, let $A_0$ be a monic real polynomial of degree
+**Lemma.** Let $`\ell<\rho<r`$, let $A_0$ be a monic real polynomial of degree
 $d$, and let $H_0$ be monic of degree $d+3$. Suppose:
 
 1. $A_0$ has $d$ distinct roots $\alpha_i$ in $(\ell,r)$, none equal to $\rho$.
 2. A positive quadratic $e$ divides $H_0+\mu A_0$; set
    $P_0=(H_0+\mu A_0)/e$, of degree $d+1$.
 3. At every root $\alpha$ of $A_0$,
-   $\operatorname{sgn}(H_0(\alpha)/A_0'(\alpha))=\operatorname{sgn}(\alpha-\rho)$.
+   $\mathrm{sgn}(H_0(\alpha)/A_0'(\alpha))=\mathrm{sgn}(\alpha-\rho)$.
 4. $(H_0+\mu A_0)/A_0$ is negative at $\ell$ and positive at $\rho$.
 
 Then all $d+1$ roots of $P_0$ are distinct and lie in $(\ell,r)$.
 
-**Proof.** Order the roots $\alpha_1<...<\alpha_d$, and insert $\rho$ in
+**Proof.** Order the roots $`\alpha_1<...<\alpha_d`$, and insert $\rho$ in
 their ordered list. Since $e$ is positive, condition 3 gives
 
-$$
- \operatorname{sgn}P_0(\alpha_i)
+```math
+ \mathrm{sgn}\,P_0(\alpha_i)
  =\begin{cases}
    (-1)^{d-i+1},&\alpha_i<\rho,\\
    (-1)^{d-i},&\alpha_i>\rho.
   \end{cases}
-$$
+```
 
 If $j$ of the roots lie below $\rho$, condition 4 gives
 
-$$
- \operatorname{sgn}P_0(\ell)=(-1)^{d+1},\qquad
- \operatorname{sgn}P_0(\rho)=(-1)^{d-j}.
-$$
+```math
+ \mathrm{sgn}\,P_0(\ell)=(-1)^{d+1},\qquad
+ \mathrm{sgn}\,P_0(\rho)=(-1)^{d-j}.
+```
 
 Consequently the signs alternate at every consecutive pair in the list
 $\ell, \alpha_1,...,\alpha_j,\rho,\alpha_{j+1},...,\alpha_d$. The list has
@@ -196,7 +196,7 @@ $$
 $$
 
 For a moving root in $(\ell,r)$,
-$\operatorname{sgn}(\alpha-\rho_-)=-\operatorname{sgn} K_0(\alpha)$. Therefore it would suffice to prove,
+$`\mathrm{sgn}(\alpha-\rho_-)=-\mathrm{sgn}\,K_0(\alpha)`$. Therefore it would suffice to prove,
 for the actual auxiliary polynomials, all of the following:
 
 $$
@@ -234,17 +234,17 @@ $m=3k-4$, $k\ge 2$, in the eight choices of $\nu,\epsilon$.
 ### Equivalent positive-residue form
 
 Under (4), (5), and the exact factorization by $e$, the partial fractions
-of $P_*/\mathcal A$ have residues $d_\alpha$ with
-$\operatorname{sgn} d_\alpha=\operatorname{sgn}(\alpha-\rho_-)$. Put
-$v_\alpha=d_\alpha/(\alpha-\rho_-)>0$. Equation (3) gives
+of $`P_*/\mathcal A`$ have residues $d_\alpha$ with
+$`\mathrm{sgn}\,d_\alpha=\mathrm{sgn}(\alpha-\rho_-)`$. Put
+$`v_\alpha=d_\alpha/(\alpha-\rho_-)>0`$. Equation (3) gives
 $\sum d_\alpha=0$. Hence
 
-$$
+```math
  \frac{P_*}{(Y-\rho_-)\mathcal A}
  =1+\frac{\rho_-+3/2-\sum v_\alpha}{Y-\rho_-}
        +\sum_\alpha\frac{v_\alpha}{Y-\alpha}.
  \tag{7}
-$$
+```
 
 The second inequality in (6) is exactly positivity of the remaining
 residue at $\rho_-$. Thus (7) would be a constant plus a Cauchy transform
@@ -265,23 +265,23 @@ with at most one positive residue $c_j$. Then it has at most one
 conjugate pair of nonreal zeros, counted with multiplicity.
 
 Here is a finite-dimensional proof. Write $c_j/a=-\epsilon_j u_j^2$, with
-$u_j>0$ and $\epsilon_j\in \{1,-1\}$. The real arrowhead matrix
+$`u_j>0`$ and $`\epsilon_j\in \{1,-1\}`$. The real arrowhead matrix
 
-$$
+```math
  M=\begin{pmatrix}
  -b/a&u_1&\cdots&u_N\\
  \epsilon_1u_1&t_1&&0\\
  \vdots&&\ddots&\\
  \epsilon_Nu_N&0&&t_N
  \end{pmatrix}
-$$
+```
 
 satisfies $J M=M^T J$ for
-$J=\operatorname{diag}(1,\epsilon_1,...,\epsilon_N)$, whose negative index is at most one.
+$J=\mathrm{diag}(1,\epsilon_1,...,\epsilon_N)$, whose negative index is at most one.
 Its characteristic polynomial is
 $\prod_j(Y-t_j) R(Y)/a$. The generalized eigenspaces for eigenvalues in the
 upper half-plane form a totally isotropic subspace for the Hermitian
-form $J$: the identity $M^*J=JM$ and the disjoint upper/lower spectra give
+form $J$: the identity $`M^*J=JM`$ and the disjoint upper/lower spectra give
 this by the usual Sylvester equation, or by induction along generalized
 eigenvector chains. Such a subspace has dimension at most the negative
 index, namely one. Conjugation supplies the claim in the lower half-plane.
@@ -319,8 +319,8 @@ $$
  \tag{9}
 $$
 
-Here $(M)_3=M(M-1)(M-2)$ is a falling factorial. In the formulas below
-write $x_{[r]}=x(x-1)...(x-r+1)$ to avoid confusion with rising factorials.
+Here $`(M)_3=M(M-1)(M-2)`$ is a falling factorial. In the formulas below
+write $`x_{[r]}=x(x-1)...(x-r+1)`$ to avoid confusion with rising factorials.
 Put
 
 $$
@@ -329,14 +329,14 @@ $$
 
 Then one explicit formula for the other coefficient is
 
-$$
+```math
 \begin{aligned}
  b_0={}&-\frac78\sum_{j=0}^4(-1)^j\binom4j
  4_{[4-j]}4_{[j]}(L-M)_{[j]}M_{[4-j]}\\
  &+840c_1(M+3)_{[3]}(2M-L+3)
        -a_0(c_1+101/8).
 \end{aligned}
-$$
+```
 
 For example, when $\nu=\epsilon=0$,
 
@@ -359,7 +359,7 @@ avoids relying on numerical extrapolation. Divide (8) by
 $W=A^M G^\nu B^\epsilon$ and work over the rational function field in
 an affine coordinate. For fixed $\nu,\epsilon$, each $W^{(j)}/W$ is a
 polynomial in $M$ of degree at most $j$. In the affine fourth-transvectant,
-the coefficient of the $j$th derivative has degree at most $4-j$ in
+the coefficient of the derivative of order $j$ has degree at most $4-j$ in
 $L$, hence in $M$. The left-hand quotient therefore has degree at most
 four in $M$. The displayed right-hand quotient
 $a_0G^4/A^3+b_0$ has degree at most five before cancellations.
@@ -377,14 +377,14 @@ all eight classes; it does not involve arbitrary positive residuals.
 For a degree-eight affine polynomial $a$ and a homogeneous weight $n$,
 write $\partial=d/dx$. The fourth-transvectant operator in affine coordinates is
 
-$$
+```math
 \begin{aligned}
  \mathcal J_{n,a}={}&1680a\partial^4-840(n-3)a'\partial^3
  +180(n-2)(n-3)a''\partial^2\\
  &-20(n-1)(n-2)(n-3)a'''\partial
  +n(n-1)(n-2)(n-3)a''''.
 \end{aligned}
-$$
+```
 
 The precise coefficient duality is as follows. For a polynomial
 $w(t)=\sum_{i=0}^Lw_it^i$, put
@@ -398,16 +398,16 @@ $w(t)$ is supported in degrees $M,\ldots,L-M$, with $M\ge3$.
 These are precisely the support properties of the sheared octic
 $A(1+t,t)$ and $W_A(1+t,t)$ used here. Under these hypotheses,
 
-$$
+```math
  \mathcal J_{-L-2,a(-T)}
    [T^{-L-1}\Phi_Lw(T)]
  =T^{-L-1}\Phi_L[\mathcal J_{L,a}w](T).
-$$
+```
 
 This identity follows term by term on $a(t)=t^l$, $w(t)=t^i$.
 The verifier checks the resulting rational polynomial identity with
 symbolic $L,i$ for each $l=0,\ldots,8$. In the actual supported inputs,
-every shifted index $i+l-4$ lies in $[0,L]$, and the binomial ratios are
+every shifted index $i+l-4$ lies in $`[0,L]`$, and the binomial ratios are
 well-defined. Without a support restriction the unprojected identity can
 have additional Laurent boundary terms and is not asserted.
 Thus the duality sends the weight $L$ to $-L-2$ and reflects the octic;
@@ -429,10 +429,10 @@ $$
 
 Define
 
-$$
+```math
  A_r=\prod_{i=0}^{r-1}(\Theta+4-i)Q(Y),\qquad
  F_s[P]=\prod_{i=0}^{s-1}(\Theta+\sigma-i)(Z^\epsilon P(Y)),
-$$
+```
 
 and
 
@@ -444,24 +444,24 @@ $$
 
 Then
 
-$$
+```math
  \boxed{
  \mathscr D_{L,\epsilon}P
    =-Z^{-\epsilon}\sum_{r=0}^4 c_r A_r F_{4-r}[P].}
  \tag{11}
-$$
+```
 
 The right side reduces to a polynomial in $Y$, of the form
 $\sum_{j=0}^4 D_j(Y)P^{(j)}(Y)$, with $\deg D_j\le j+3$.
 For the normalization, take $Z=qT-1/T$, so that
-$T\,d/dT=\Theta$ on $Y,Z$ and $1-qT^2=-TZ$.
+$`T\,d/dT=\Theta`$ on $Y,Z$ and $1-qT^2=-TZ$.
 Since $M+a=L/2-\epsilon$,
 
-$$
+```math
  T^{-L-1}\Phi_L[W_A(1+t,t)](T)
  =\frac{(-1)^\epsilon}{\binom LM}
  T^{-L/2-1}Z^\epsilon\mathcal A(Y).
-$$
+```
 
 The same power of $T$ occurs for $W_H$, with $M$ replaced by $M-3$
 in the binomial normalization. Substituting the source identity (8) into
@@ -524,10 +524,10 @@ $$
 
 Its affine Hessian expression is
 
-$$
+```math
  8a_d a_d''-7(a_d')^2
  =1344h\,x^2(x^4-h)^2.
-$$
+```
 
 The trace and face coordinates satisfy
 
@@ -555,8 +555,8 @@ quadratic is canceled in the $\nu=3$ cases.
 
 These are diagnostics, not an all-degree zero-location proof. A separate
 [endpoint proof](endpoint-signs.md) now establishes (6) uniformly, with
-$0<\mu<2$, $\mathcal H/\mathcal A(-\sqrt6)<-5/2$, and
-$\mathcal H/\mathcal A(\rho_-)>0$. It combines explicit estimates for
+$`0<\mu<2`$, $`\mathcal H/\mathcal A(-\sqrt6)<-5/2`$, and
+$`\mathcal H/\mathcal A(\rho_-)>0`$. It combines explicit estimates for
 $M\ge150$ with the exact finite certificate for $2\le k\le50$.
 
 The outstanding work is to establish the auxiliary support (4) and mixed
@@ -576,10 +576,10 @@ Let $D(x)=x^2-\sqrt2x+1$, $E=x\partial_x$, $n=4m$, and $s=6m+1$.
 The first intermediate Krawtchouk operator, after clearing its denominator,
 is
 
-$$
+```math
  \mathcal L_m[p]=D(E+a)p-sxD'p,
  \qquad a=\left(4+\frac7{\sqrt3}\right)m+1.
-$$
+```
 
 Set
 
@@ -588,35 +588,35 @@ $$
  \qquad r=\frac{\sqrt2(s+\delta)}{2s-a}.
 $$
 
-For every integer $m\ge25$, one has $\delta>0$, $2s-a>0$, $a-s>0$,
-and $r>0$: the exact threshold is $m>12+7\sqrt3$, which lies strictly
+For every integer $m\ge25$, one has $`\delta>0`$, $`2s-a>0`$, $`a-s>0`$,
+and $`r>0`$: the exact threshold is $`m>12+7\sqrt3`$, which lies strictly
 between 24 and 25. Although $p(x)=(x-r)^n$ has only positive real roots,
 direct expansion gives
 
-$$
+```math
  \mathcal L_m[p]=(x-r)^{n-1}(\delta x^3+C x-ar),
  \qquad C=n+a+\sqrt2r(a-s)>0.
-$$
+```
 
 The coefficient of $x^2$ is zero by the choice of $r$. The derivative of
-the cubic is $3\delta x^2+C>0$, so the cubic has exactly one real zero and
-two nonreal conjugate zeros. At $x=r$ its value is $nrD(r)>0$; at either
+the cubic is $`3\delta x^2+C>0`$, so the cubic has exactly one real zero and
+two nonreal conjugate zeros. At $x=r$ its value is $`nrD(r)>0`$; at either
 root of $D$ the original expression is nonzero. Thus the pair is genuine,
 with no cancellation.
 
 The full residual is
 
-$$
+```math
  M_m(y)=(m+1)_m\,{}_2F_1(-m,y;-2m;1-\lambda),
  \qquad\lambda=(2-\sqrt3)^4,
-$$
+```
 
 and the candidate full preserver is
 
-$$
+```math
  \mathcal T_m[p]=D^{7m+1}M_m((E+1)/4)[p/D^{6m+1}],
  \qquad\deg p\le4m.
-$$
+```
 
 Its monic Krawtchouk continuants have first factor $E+a$ as above.
 Consequently, an induction requiring every intermediate operator to preserve
@@ -630,8 +630,8 @@ symbolically.
 
 The [rational polar theorem](rational-polar-preserver.md) supplies a valid
 sufficient criterion for the completed operator: the weighted Euler
-polynomial $\mathcal L_{8m+2}[M_m((t+1)/4)]$ must have its roots in
-$[-1,0]$. The theorem is proved by simultaneous polar differentiation and
+polynomial $`\mathcal L_{8m+2}[M_m((t+1)/4)]`$ must have its roots in
+$`[-1,0]`$. The theorem is proved by simultaneous polar differentiation and
 does not assume that the intermediate Krawtchouk continuants preserve
 real-rootedness.
 

@@ -11,21 +11,22 @@ remains partially solved.
 
 Let
 
-$$
+```math
 W_{m,q}=(x^2+(q-1)y^2)^m,
 \qquad m\ge2,\quad q>1,
-$$
+```
 
 and let `P_(m,q)` be its zeta polynomial. Write
 
-$$
+```math
 C_j=\frac1{j+1}\binom{2j}{j},\qquad
 2t_m\sum_{j=0}^{m-1}C_jt_m^j=1,
 \qquad \frac14<t_m<\frac12,
-$$
-$$
+```
+
+```math
 \beta_m=\left(\frac1{2t_m}-1\right)^{-2}.
-$$
+```
 
 The existence and uniqueness of `t_m` are proved in the preceding note.
 
@@ -33,7 +34,7 @@ The existence and uniqueness of `t_m` are proved in the preceding note.
 
 **Theorem 1.** For every integer `m>=2` and every real `q>1`,
 
-$$
+```math
 \boxed{\quad
 W_{m,q}\text{ satisfies RH}
 \quad\Longleftrightarrow\quad
@@ -41,7 +42,7 @@ P_{m,q}(q^{-1/2})\ge0
 \quad\Longleftrightarrow\quad
 1<q\le\beta_m.
 \quad} \tag{1}
-$$
+```
 
 For every `q>1`, the polynomial has at least `2m-4` zeros on its critical
 circle, counted with multiplicity. If `q>beta_m`, its only off-circle
@@ -50,10 +51,10 @@ In fact they both belong to `(1/q,1)`.
 
 The exact upper endpoints satisfy
 
-$$
+```math
 \beta_2=4+2\sqrt3,\qquad
 \beta_{m+1}<\beta_m,\qquad \beta_m\longrightarrow1.
-$$
+```
 
 Thus the admissible parameter intervals above one are strictly nested.
 Equivalently, for every fixed `q>1`, the affirmative degrees `m>=2` form
@@ -69,72 +70,72 @@ only one exceptional quadratic factor.
 
 Put
 
-$$
+```math
 a=q-1,\qquad s=\sqrt q,\qquad c=s^{-1},\qquad
 G=x^2+ay^2,\qquad N=2m-2.
-$$
+```
 
 Apply the operator
 
-$$
+```math
 \mathcal L=\partial_y(a\partial_x-\partial_y)
-$$
+```
 
 to the defining zeta identity. Its symbol satisfies
 
-$$
+```math
 L(T,1-T)=-(1-T)(1-qT), \tag{2}
-$$
+```
 
 and it annihilates `x^(2m)`. Direct differentiation gives
 
-$$
+```math
 \mathcal LG^m
 =-2maG^{m-2}\{G-2(m-1)a y(x-y)\}. \tag{3}
-$$
+```
 
 The factor `(2m)(2m-1)` from differentiating the power of the linear
 form, together with (2), therefore gives
 
-$$
+```math
 [T^N]P_{m,q}(T)(xT+y(1-T))^N
 =\frac{G^{m-2}\{G-2(m-1)a y(x-y)\}}{2m-1}. \tag{4}
-$$
+```
 
 Set `(x,y)=(1+t,t)`. Then `xT+y(1-T)=t+T`,
 `y(x-y)=t`, and `G(1+t,t)=1+2t+qt^2`. Comparing coefficients of `t`
 in (4) proves the exact identity
 
-$$
+```math
 P_{m,q}(T)=\frac1{2m-1}
 \sum_{j=0}^{N}
 \frac{[t^j](1+2t+qt^2)^{m-2}
        \{1+2[m-(m-1)q]t+qt^2\}}
      {\binom Nj}T^j. \tag{5}
-$$
+```
 
 In particular, after setting `z=sT`, define
 
-$$
+```math
 V(z)=1+2cz+z^2,\qquad
 B=\frac{2[m-(m-1)q]}{\sqrt q},\qquad
 H(z)=1+Bz+z^2.
-$$
+```
 
 If
 
-$$
+```math
 \mathcal D_{0,N}\left(\sum_{j=0}^N f_jz^j\right)
 =\sum_{j=0}^N j!(N-j)!f_jz^j,
-$$
+```
 
 then (5) says
 
-$$
+```math
 \boxed{\quad
 P_{m,q}(z/s)=\frac{\mathcal D_{0,N}(V^{m-2}H)(z)}{(2m-1)N!}.
 \quad} \tag{6}
-$$
+```
 
 This derivation applies directly in every degree, including `m=2`.
 Its normalization gives `P(0)=1/(2m-1)` and leading coefficient
@@ -154,20 +155,20 @@ counted with multiplicity, and `|u|=1`, then
 
 Indeed, if `R=D_(0,d)f` and `E=z d/dz`, coefficient comparison gives
 
-$$
+```math
 \mathcal D_{0,d+1}((1+uz)f)
 =(d+1-E)R+uz(1+E)R. \tag{7}
-$$
+```
 
 Write `z=exp(2it)`, `u=exp(-2i alpha)`, and
 `R(exp(2it))=kappa exp(idt)h(t)`, choosing `kappa` so `h` is real.
 Up to a nonzero phase, (7) becomes
 
-$$
+```math
 (d+2)\cos(t-\alpha)h(t)+\sin(t-\alpha)h'(t)
 =\frac{\{\sin^{d+2}(t-\alpha)h(t)\}'}{
         \sin^{d+1}(t-\alpha)}.
-$$
+```
 
 On `(alpha,alpha+pi)`, Rolle's theorem, including the zero boundary
 values of the numerator before differentiation, adds one zero to the
@@ -195,39 +196,39 @@ form one real reciprocal pair, counted with multiplicity.
 
 The beta-integral identity
 
-$$
+```math
 \binom Nj^{-1}=(N+1)\int_0^1t^j(1-t)^{N-j}\,dt
-$$
+```
 
 and `N+1=2m-1` turn (5) into the especially simple formula
 
-$$
+```math
 \begin{aligned}
 P_{m,q}(z/s)=\int_0^1
 &\{(1-t)^2+2cz t(1-t)+z^2t^2\}^{m-2}\\
 &\cdot\{(1-t)^2+Bz t(1-t)+z^2t^2\}\,dt.
 \end{aligned} \tag{8}
-$$
+```
 
 At `z=-1`, put `u=t(1-t)`, so `0<=u<=1/4`. The factors in the
 integrand are
 
-$$
+```math
 1-(2+2c)u>0,\qquad 1-(2+B)u>0. \tag{9}
-$$
+```
 
 The first is positive because `c<1`. For the second,
 
-$$
+```math
 B=2c-\frac{2(m-1)(q-1)}{\sqrt q}<2c<2;
-$$
+```
 
 if `2+B>=0`, its minimum is `(2-B)/4>0`, and if `2+B<0`, its
 minimum is one. Therefore
 
-$$
+```math
 \boxed{P_{m,q}(-q^{-1/2})>0\qquad(q>1).} \tag{10}
-$$
+```
 
 A negative real reciprocal pair would make the value at `z=-1`
 negative: its monic quadratic factor has negative value there, while
@@ -247,14 +248,15 @@ positivity implies RH.
 The preceding [Catalan theorem](quadratic-power-upper-envelope.md)
 proves
 
-$$
+```math
 P_{m,q}(q^{-1/2})>0\quad(1<q<\beta_m),
-$$
-$$
+```
+
+```math
 P_{m,\beta_m}(\beta_m^{-1/2})=0,
 \qquad
 P_{m,q}(q^{-1/2})<0\quad(q>\beta_m). \tag{11}
-$$
+```
 
 This proves RH throughout the open interval `(1,beta_m)`. At its upper
 boundary, take parameters increasing to `beta_m`. The scaled zeta
@@ -281,25 +283,25 @@ The explicit endpoint description also gives a quantitative limit.
 
 **Theorem 3.** Let `A` be the unique positive solution of
 
-$$
+```math
 \sum_{k=1}^{\infty}\frac{A^k}{k!(2k-1)}=1. \tag{12}
-$$
+```
 
 Then
 
-$$
+```math
 \boxed{\quad
 m(\beta_m-1)\longrightarrow4A
 =3.416130626392787959\ldots.
 \quad} \tag{13}
-$$
+```
 
 If `M(q)` is the largest affirmative degree parameter `m` for a fixed
 `q>1` sufficiently close to one, then
 
-$$
+```math
 (q-1)M(q)\longrightarrow4A\qquad(q\downarrow1). \tag{14}
-$$
+```
 
 ### Proof
 
@@ -307,30 +309,30 @@ Put `c_j=C_j/4^j` and `H_m(t)=2t sum_(j=0)^(m-1) C_j t^j` as in
 the preceding endpoint theorem. The Catalan coefficient ratio gives the
 exact telescoping identity
 
-$$
+```math
 c_j=2(j+1)c_j-2(j+2)c_{j+1},\qquad
 \sum_{j=m}^{\infty}c_j=2(m+1)c_m. \tag{15}
-$$
+```
 
 Stirling's formula gives `c_j ~ 1/(sqrt(pi) j^(3/2))`. In particular
 the tail in (15), multiplied by `sqrt(m)`, tends to `2/sqrt(pi)`.
 For any fixed `a>=0`, set `t=(1+a/m)/4`. Using `sum_(j>=0)c_j=2`,
 
-$$
+```math
 \begin{aligned}
 2\sqrt m\{H_m(t)-1\}
 ={}&\sqrt m\sum_{j=0}^{m-1}c_j
        \{(1+a/m)^{j+1}-1\}\\
 &-\sqrt m\sum_{j=m}^{\infty}c_j.
 \end{aligned} \tag{16}
-$$
+```
 
 The first sum converges to the improper Riemann integral
 
-$$
+```math
 \frac1{\sqrt\pi}\int_0^1
        \frac{e^{ax}-1}{x^{3/2}}\,dx.
-$$
+```
 
 Here is a bound at the endpoint that justifies that passage. For `a`
 in a fixed compact interval and `0<=j<m`,
@@ -341,37 +343,37 @@ On `delta<=j/m<=1`, Stirling's asymptotic and the ordinary Riemann-sum
 limit apply uniformly. Letting `delta` decrease to zero proves the
 assertion. Thus
 
-$$
+```math
 2\sqrt m\{H_m((1+a/m)/4)-1\}
 \longrightarrow
 \frac1{\sqrt\pi}\left\{
 \int_0^1\frac{e^{ax}-1}{x^{3/2}}\,dx-2\right\}. \tag{17}
-$$
+```
 
 The integral is continuous and strictly increasing in `a>=0`, begins
 at zero, and tends to infinity. Its unique value equal to two is `A`
 from (12), because termwise integration of the positive exponential
 series gives
 
-$$
+```math
 \int_0^1\frac{e^{ax}-1}{x^{3/2}}\,dx
 =2\sum_{k=1}^{\infty}\frac{a^k}{k!(2k-1)}.
-$$
+```
 
 Since `H_m` is strictly increasing, the sign limit (17), applied to any
 fixed numbers on either side of `A`, gives
 
-$$
+```math
 a_m:=m(4t_m-1)\longrightarrow A.
-$$
+```
 
 The endpoint transformation is exactly
 
-$$
+```math
 \beta_m=\left(\frac{1+a_m/m}{1-a_m/m}\right)^2,
 \qquad
 m(\beta_m-1)=\frac{4a_m}{(1-a_m/m)^2}.
-$$
+```
 
 This proves (13). Strict decrease of the exact endpoints gives
 `beta_(M(q))>=q>beta_(M(q)+1)`. As `q` decreases to one, `M(q)` tends

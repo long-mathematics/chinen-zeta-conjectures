@@ -67,10 +67,10 @@ symmetrizations, not the unsymmetrized code enumerators.
 Chinen–Imamura, SUT J. Math. 57 (2021), p. 73, explicitly reports the
 quadratic-power range through `m=71` at `q=21/20`. The new recurrence gives
 
-$$
+```math
 Y_m=\frac{m(1+q^{-1/2})}{2m-3}Y_{m-1}-\sqrt q,
 \quad Y_1=1,\quad Y_m=(2m-1)P_{m,q}(q^{-1/2}).
-$$
+```
 
 At `q=21/20`, two independent exact-arithmetic calculations prove
 `-823/1000<Y_71<-822/1000`. Negative values persist, proving the entire

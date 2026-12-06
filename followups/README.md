@@ -2,7 +2,7 @@
 
 Prepared December 6, 2026 for later submission to Hexagon. **No follow-up has been submitted.** Christopher D. Long is the contributor, consistent with the [first preprint](https://hexagonmath.org/2612.00543v1). Its deposited files are unchanged.
 
-Each paper studies a finite polynomial analogue of the Riemann hypothesis. Under $T=q^{-s}$ the critical line $\operatorname{Re}s=1/2$ becomes the circle $|T|=q^{-1/2}$. The kernel paper uses Chinen’s reduced zeta polynomial. The other five use the zeta polynomial of a normalized weight enumerator.
+Each paper studies a finite polynomial analogue of the Riemann hypothesis. Under $T=q^{-s}$ the critical line $`\mathrm{Re}\,s=1/2`$ becomes the circle $|T|=q^{-1/2}$. The kernel paper uses Chinen’s reduced zeta polynomial. The other five use the zeta polynomial of a normalized weight enumerator.
 
 | Review PDF | Pages | Source | Preparation records |
 |---|---:|---|---|
