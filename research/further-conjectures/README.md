@@ -2,9 +2,10 @@
 
 Research date: December 5, 2026 (America/New_York).
 Updated December 6, 2026 to integrate the complete C17--C19 nonexistence proof,
-the second-pass closures of C13, C14, and C24, and the third-pass completion
-of C28. The third pass also classifies the full `q>1` side of the quadratic
-family and strengthens the partial results at `q=3/2`.
+the second-pass closures of C13, C14, and C24, the third-pass completion
+of C28, and the fourth-pass completion of C04. The latest pass also proves
+the sharp quadratic-power parameter union, a general dihedral-product RH
+theorem, and a local-limit theorem for the actual `q=3/2` extremal pencils.
 
 The [source-by-source inventory](literature-status.md) lists the conjectures,
 problems, and explicit numerical predictions found in Chinen's formal-weight-
@@ -14,11 +15,11 @@ in this research pass. It also identifies inaccessible sources and questions
 attributed to Duursma or Yamagishi rather than to Chinen.
 
 The two divisible-by-three extremal RH assertions at `q=3/2` were resumed
-in the third pass. A new theorem gives a uniform partial circle count in
-all eight degree/sign families; both RH assertions remain open. The
+in the third pass. Uniform partial circle counts and the fourth-pass local
+theorem now apply to all eight degree/sign families; both RH assertions remain open. The
 quadratic-power family at the same numerical parameter is a different
-question, explicitly distinguished below. The [third-pass review](third-pass-review.md)
-records every current partial entry and the new proof-route obstructions.
+question, explicitly distinguished below. The [fourth-pass review](fourth-pass-review.md)
+records the seven current partial entries and the precise new conclusions.
 
 These notes contain complete proofs where a result is marked solved and
 precise residual gaps where it is not. The complete proofs received
@@ -52,6 +53,9 @@ available in full.
 | Asymptotic shrinkage of the quadratic-power RH parameters | Uniform concentration at one: for each `delta>0`, all sufficiently large degrees can satisfy RH only when `abs(q-1)<delta`. | [Concentration theorem](quadratic-power-thresholds.md), Section 5 |
 | Negative-sign RH at `q=6-2sqrt(5)`, C28 | Every normalized extremal in every admissible degree satisfies RH. A uniform endpoint certificate and exact finite completion exclude the last possible reciprocal pair. | [Complete proof](small-golden-rh-completion.md), [verifier](verify_small_golden_rh_completion.py), [exact data](small-golden-rh-certificates.json) |
 | Quadratic powers for every `q>1`, the upper side of C39 | RH holds exactly for `1<q<=beta_m`; above `beta_m` exactly two simple positive real zeros lie off the circle. The exact Catalan endpoints satisfy `m(beta_m-1)->3.416130626392787959...`. | [Classification and asymptotic](quadratic-power-upper-classification.md), [verifier](verify_quadratic_power_upper_classification.py) |
+| Signed Type III extremal RH, C04 | **RH in every admissible degree:** an exact positive weighted derivative of an interval-supported comparison trace removes the last possible nonreal quartet. The comparison endpoint estimate is uniform in the degree. | [Complete proof](signed-type-iii-completion.md), [verifier](verify_signed_type_iii_completion.py) |
+| General dihedral kernel products | All harmonic orders and allowed angle embeddings, all nonnegative powers, and products of `(1-c)G^ell+cF^2` with `0<=c<=1` have circle-supported coefficient transforms. For kernel exponent `m>=2`, these are the reduced zeta polynomials. | [Proof](dihedral-kernel-products.md), [verifier](verify_dihedral_kernel_products.py) |
+| Sharp union of quadratic-power RH parameters over all degrees | Some `m>=2` satisfies RH exactly for `2sqrt(5)-4<=q<=4+2sqrt(3)`, excluding `q=1`. The lower endpoint occurs only at `m=3`. Every `m>=4, 0<q<=473/1000` fails RH. | [Global union proof](quadratic-power-global-envelope.md), [verifier](verify_quadratic_power_global_envelope.py), [exact certificates](quadratic-power-lower-certificates.json) |
 
 The 2006 kernel assertions use the reduced zeta polynomial
 `Z_W=(q-1)P_(W,q)/((1-T)(1-qT))`, not the usual unreduced `P`. The
@@ -81,16 +85,11 @@ not contradict its numbered conjectures, which are separate statements.
 
 ## Partial results and the remaining open questions
 
-The inventory contains **31 solved and 8 partially solved groups**. C28 is
-the one additional complete resolution in the third pass. The proof notes
+The inventory contains **32 solved and 7 partially solved groups**. C04 is
+the one additional complete resolution in the fourth pass. The proof notes
 and logs from earlier passes retain their historical statements; the
 current statuses are given here and in [the inventory](literature-status.md).
 
-- [Signed Type III](signed-type-iii.md): the new
-  [real-zero completion](signed-type-iii-real-support.md) proves in every
-  degree class that the only possible exceptions are a single nonreal
-  reciprocal-conjugate quartet. The two forced real roots are simple.
-  The quartet has not been eliminated in unbounded degree.
 - [Three remaining small-parameter negative-sign RH families](small-parameter-rh-attempts.md):
   uniform exceptional-zero bounds of 4, 6, and 8 for dihedral orders
   8, 10, and 12. Orders 6 and 5 are now completely settled by the
@@ -100,7 +99,10 @@ current statuses are given here and in [the inventory](literature-status.md).
   identifies where a sharper Euler argument is needed. All 630 cases
   through `k=20` are certified. The third pass adds 12 selected cases at
   `k=32,64`, certifying 9,420 further circle zeros; it does not claim a
-  consecutive finite range through `k=64` or an all-degree proof.
+  consecutive finite range through `k=64` or an all-degree proof. The fourth-pass
+  [dihedral-product theorem](dihedral-kernel-products.md) proves circle support
+  for every separate summand in the residual kernel expansion; it does not
+  establish the required support of their linear combination.
 - The conjugate-parameter comparison C20 remains partial. The
   [December 6 proof](nonexistence/chinen_c17_c19.md) gives complete
   nonexistence on the large-conjugate negative side, while the corresponding
@@ -114,13 +116,20 @@ current statuses are given here and in [the inventory](literature-status.md).
   proves that RH holds exactly for `1<q<=beta_m`, with explicit strictly
   decreasing Catalan endpoints and sharp rate
   `m(beta_m-1)->3.416130626392787959...`. The below-one classification
-  and full-width monotonicity remain open.
+  and full-width monotonicity remain open. The fourth pass gives the sharp
+  [union over all degrees](quadratic-power-global-envelope.md), with lower
+  endpoint `2sqrt(5)-4` attained only in degree six (`m=3`).
 - [Both divisible-by-three RH assertions at q=3/2](../../q-3-2/open-problem.md):
   the new [all-family theorem](../../q-3-2/all-family-circle-count.md)
   proves at least `12k-4+4nu+6epsilon` circle zeros at degree
   `24k+6nu+12epsilon`, for `k>=2`. The remaining bound
   `6k+2nu+6epsilon` grows with the degree. Auxiliary root support and
-  mixed residue signs are still unproved uniformly.
+  mixed residue signs are still unproved uniformly. The new
+  [actual-pencil local limit](../../q-3-2/actual-pencil-local-limit.md) proves
+  eventual simple circle zeros in every fixed quartic scaling window and
+  in an existential growing scaled window containing unboundedly many zeros.
+  It verifies the needed coefficient hypotheses in all eight actual families;
+  the complementary zeros remain uncontrolled.
 - [General coefficient criteria](general-rh-criterion.md) close C14 as
   stated and give a finite test for the stronger positive-Weil-system
   condition. Structural classifications of invariant families and codes
@@ -132,8 +141,10 @@ The [audit record](audit.md) gives the scope of the independent checks,
 commands, and archived outputs. Each verifier is a standalone Python script
 using SymPy and the standard library, except that the new negative `q=4/3`
 and higher small-parameter verifiers use python-flint 0.9.0 for exact
-polynomials and validated Arb signs, and the order-five endpoint verifier
-uses it for exact quadratic-field polynomial arithmetic. The fixed-parameter cutoff verifier
+polynomials and validated Arb signs, as does the general dihedral-product
+verifier. The order-five endpoint verifier uses it for exact quadratic-field
+polynomial arithmetic, and the sharp-union verifier uses it for exact integer
+polynomials and Bernstein certificates. The fixed-parameter cutoff verifier
 uses primitive integer Sturm chains and does not require FLINT or numerical
 root approximations. Assertions in the original nine verifiers are essential
 and must not be disabled. The two new nonexistence verifiers use only the
@@ -147,7 +158,12 @@ verifier uses explicit checks that remain active under `python -O`.
 The third-pass proof notes, exact certificates, verifier sources, and logs
 are recorded in [their own manifest](logs/third-pass-manifest.json). The
 new verifiers use SymPy 1.14.0 and, where indicated, python-flint 0.9.0;
-their assertions must remain enabled.
+their assertions must remain enabled. The fourth-pass packages and current
+indices are recorded in [fourth-pass-manifest.json](logs/fourth-pass-manifest.json).
+All four new default verifiers passed in the root session and received
+independent internal proof checks. The sharp global parameter union uses an
+essential exact finite certificate; the C04 completion has an analytic
+all-degree proof, with no finite-degree gap to fill.
 
 The [publication plan](publication-plan.md) recommends five additional papers,
 including a standalone paper for the complete nonexistence theorem.

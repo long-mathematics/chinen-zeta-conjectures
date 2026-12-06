@@ -94,30 +94,56 @@ critical circle. The exact asymptotic is
 $m(\beta_m-1)\to3.416130626392787959\ldots$. The full parameter-set
 classification below one remains open.
 
-Signed Type III and three additional small-parameter negative-sign RH families remain
-partially solved. The [new signed Type III argument](research/further-conjectures/signed-type-iii-real-support.md)
-excludes all additional real zeros in every degree class, leaving at most
-one nonreal reciprocal-conjugate quartet. The order-eight, order-ten, and
-order-twelve families retain exceptional-zero bounds of four, six, and eight.
-The [third-pass review](research/further-conjectures/third-pass-review.md)
-records an exact obstruction to a proposed Type III shortcut and selected
-higher-degree certificates for these three families.
-The third pass resumes both divisible-by-three extremal RH assertions at
-$q=3/2$ and proves an [all-family partial circle count](q-3-2/all-family-circle-count.md),
-while retaining their unresolved status. These new research notes received internal independent
-checks and await external review; literature-priority qualifications are
-recorded explicitly. The submitted paper and source archive remain unchanged.
+The fourth pass completes **C04: every signed Type III extremal satisfies
+RH in every admissible degree**. The
+[all-degree proof](research/further-conjectures/signed-type-iii-completion.md)
+expresses its transformed trace as a positive weighted derivative of a
+comparison trace supported on the critical interval. A uniform beta-integral
+estimate supplies the needed comparison support. This eliminates the last
+possible nonreal quartet and completes **all four signed classical types**.
+The exact verifier checks the identities with indeterminate degree; no
+essential finite-degree completion is needed for this theorem.
+
+The [sharp quadratic-power parameter union](research/further-conjectures/quadratic-power-global-envelope.md)
+also proves that some power $m\ge2$ satisfies RH exactly when
+$2\sqrt5-4\le q\le4+2\sqrt3$, excluding $q=1$. The lower endpoint
+occurs only at $m=3$. Exact Bernstein certificates exclude every
+$4\le m<140$ on $0<q\le473/1000$, and uniform analytic estimates
+exclude every $m\ge140$ on the larger interval $0<q\le49/100$.
+The classification below one for each arbitrary degree and full-width
+monotonicity remain open parts of C39.
+
+The order-eight, order-ten, and order-twelve negative-sign families retain
+exceptional-zero bounds of four, six, and eight. A new
+[general dihedral kernel-product theorem](research/further-conjectures/dihedral-kernel-products.md)
+proves circle support for every separate kernel summand of their residual
+transforms, for all harmonic orders and allowed angle embeddings. Their
+required linear combinations remain uncontrolled.
+
+Both divisible-by-three extremal RH assertions at $q=3/2$ remain open.
+The [all-family partial circle count](q-3-2/all-family-circle-count.md) is
+now supplemented by an [actual-pencil local-limit theorem](q-3-2/actual-pencil-local-limit.md):
+all eight extremal families have eventual simple critical-circle zeros
+in every fixed quartic scaling window, and in an existentially growing
+scaled window containing unboundedly many zeros. The complementary zeros
+are not located by that theorem.
+
+The [fourth-pass review](research/further-conjectures/fourth-pass-review.md)
+records the complete results and the seven remaining partial groups.
+These new research notes received independent internal checks and await
+external review; literature-priority qualifications are recorded explicitly.
+The submitted paper and source archive remain unchanged.
 The [publication plan](research/further-conjectures/publication-plan.md)
 groups the completed followup results into five proposed papers.
-The inventory now has **31 solved and 8 partially solved groups**, with no
-wholly unsolved group; the eight partial groups still contain open assertions.
+The inventory now has **32 solved and 7 partially solved groups**, with no
+wholly unsolved group; the seven partial groups still contain open assertions.
 
 ## Status of the original four groups
 
 | Question | Result | Proof and verification |
 |---|---|---|
 | $q=3/2$ first-weight bounds, Chinen Conjecture 5 | Proved, including sharpness and uniqueness. | [Original note](q-3-2/chinen.pdf) |
-| $q=3/2$ invariant and anti-invariant RH | **Both remain open in unbounded degree.** Fixed-factor, positivity, and partial circle-count theorems cover all eight families. | [Remaining problem](q-3-2/open-problem.md) · [Structural progress](q-3-2/structure.pdf) · [All-family partial count](q-3-2/all-family-circle-count.md) |
+| $q=3/2$ invariant and anti-invariant RH | **Both remain open in unbounded degree.** Fixed-factor, positivity, partial circle-count, and actual local-window theorems cover all eight families. | [Remaining problem](q-3-2/open-problem.md) · [All-family partial count](q-3-2/all-family-circle-count.md) · [Actual local limit](q-3-2/actual-pencil-local-limit.md) |
 | Signed Type II RH, Chinen Problem 3.3 | Proved in every admissible degree. | [PDF](signed-classical/signed-classical.pdf) · [LaTeX](signed-classical/signed-classical.tex) · [Verifier](signed-classical/verify.py) |
 | Signed Types I and IV RH, Chinen Conjecture 3.7 | Both proved in every admissible degree. | [Same signed-classical proof](signed-classical/signed-classical.pdf) |
 | $q=4/3$ extremal invariant RH, Chinen Conjecture 4.5 | Proved in every positive even degree. | [PDF](q-4-3/chinen.pdf) · [LaTeX](q-4-3/chinen.tex) · [Verifier](q-4-3/verify.py) |
@@ -183,7 +209,15 @@ fixed scaled window, and gives an equivalent positive-semidefinite matrix
 criterion with a fixed rank-one correction. A diagonal argument also gives
 an unspecified growing window containing unboundedly many real zeros.
 The alternating sum, effective window growth, global count, and all-degree
-matrix positivity remain uncontrolled. A separate
+matrix positivity remain uncontrolled. The fourth pass proves the missing
+coefficient hypotheses for the **actual extremal pencils in all eight
+families**, so the local conclusion now applies to their actual zeta zeros.
+It gives a shrinking neighborhood of
+$T_0=\sqrt{2/3}\,e^{\pi i/12}$ containing unboundedly many simple circle
+zeros, with existential radii and degree thresholds. It does not improve
+the global exceptional-zero bound by itself.
+[Actual-pencil theorem and verifier](q-3-2/actual-pencil-local-limit.md).
+A separate
 counterexample shows that positivity of an arbitrary residual multiplier is
 insufficient; it is not a counterexample to either zeta RH assertion.
 [Block checks](q-3-2/verify_block_criterion.py)
@@ -236,15 +270,18 @@ The new results below do not close this case.
 ## 2. Sign-changing analogues of Duursma's conjecture
 
 Here the MacWilliams transform sends $W$ to $-W$. The signed-classical manuscript
-proves RH for every extremal member in all three families:
+proves RH for every extremal member of Types I, II, and IV. The fourth-pass
+[Type III completion](research/further-conjectures/signed-type-iii-completion.md)
+adds the remaining classical family:
 
 | Type | Admissible degree | First weight | Critical radius |
 |---|---|---|---|
 | I | $n=8k+4+2\nu$, $0\le\nu\le3$ | $2k+2$ | $1/\sqrt2$ |
 | II | $n=24k+12+8\nu$, $0\le\nu\le2$ | $4k+4$ | $1/\sqrt2$ |
+| III | $n=12k+6+4\nu$, $0\le\nu\le2$ | $3k+3$ | $1/\sqrt3$ |
 | IV | $n=6k+3+2\nu$, $0\le\nu\le2$ | $2k+2$ | $1/2$ |
 
-Here $k\ge0$. Coefficient transforms and a Cayley substitution reduce the proof
+Here $k\ge0$. For Types I, II, and IV, coefficient transforms and a Cayley substitution reduce the proof
 to real-zero preservation by Euler operators. Explicit residual polynomials
 and inequalities place every shift within the required decay bound. The ten
 initial cases are evaluated exactly. Both critical endpoints are forced in
@@ -252,6 +289,11 @@ the signed binary cases; in odd-degree Type IV, only $+1/2$ is forced.
 
 This resolves [Chinen's Problem 3.3](https://doi.org/10.3792/pjaa.81.168) and
 [Conjecture 3.7](https://arxiv.org/pdf/1709.03396).
+The Type III result resolves the separate unnumbered numerical assertion
+in Section 4 of the final 2005 paper. Its proof uses an exact
+weighted-derivative identity, a uniform positive beta integral, and
+Chinen's published degree transport. It is recorded separately from the
+submitted manuscript so that the original submission remains reproducible.
 The related [Duursma manuscript](https://github.com/long-mathematics/duursma-extremal-enumerators)
 treats the invariant classical families. The preservation lemmas used here
 are proved in the signed manuscript itself.

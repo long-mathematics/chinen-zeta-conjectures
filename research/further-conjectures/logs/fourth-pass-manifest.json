@@ -1,0 +1,260 @@
+{
+  "research_date": "2026-12-06 (America/New_York)",
+  "baseline_commit": "f56178b1192e250c7a522fa3baf13733044d4f36",
+  "path_base": "repository root",
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "python_flint": "0.9.0",
+  "scope": "C04 complete; general dihedral kernel-product theorem; actual q=3/2 local limits; C39 sharp global parameter union, with per-degree below-one sets still open.",
+  "counts": {
+    "solved": 32,
+    "partial": 7,
+    "wholly_unsolved": 0,
+    "partial_ids": [
+      "C20",
+      "C25",
+      "C26",
+      "C27",
+      "C31",
+      "C32",
+      "C39"
+    ]
+  },
+  "verification": {
+    "assertions_required": true,
+    "all_full_default_runs_passed": true,
+    "root_independent_reruns": true,
+    "commands": [
+      "uv run --with sympy==1.14.0 python research/further-conjectures/verify_signed_type_iii_completion.py",
+      "uv run --with sympy==1.14.0 --with python-flint==0.9.0 python research/further-conjectures/verify_dihedral_kernel_products.py",
+      "uv run --with sympy==1.14.0 python q-3-2/verify_actual_pencil_local_limit.py",
+      "uv run --with sympy==1.14.0 --with python-flint==0.9.0 python research/further-conjectures/verify_quadratic_power_global_envelope.py"
+    ]
+  },
+  "files": {
+    "README.md": {
+      "bytes": 24465,
+      "sha256": "ce52971a8869807f5fbf8d81a3de09c93450cdcc6cfd6789a6200894db81e359"
+    },
+    "q-3-2/actual-pencil-local-limit-verification.txt": {
+      "bytes": 309,
+      "sha256": "98a2fe0bff014831cc5620f7c7f60f92a246a8c021d947a360d939b2e20d8c7c"
+    },
+    "q-3-2/actual-pencil-local-limit.md": {
+      "bytes": 10252,
+      "sha256": "f64eb5e89184511091d835791dfdeceb42c7142d05622015009399dfb2452f87"
+    },
+    "q-3-2/open-problem.md": {
+      "bytes": 14237,
+      "sha256": "aec6de7847e73421e11fabbc18516dc4c371ae063337daba87bfea8466174786"
+    },
+    "q-3-2/verify_actual_pencil_local_limit.py": {
+      "bytes": 5159,
+      "sha256": "628bed4df8ba41a34abc940f2a8ca2b94ad7f774d694cc76f8e03dca11dcfa1e"
+    },
+    "research/further-conjectures/README.md": {
+      "bytes": 15030,
+      "sha256": "1bbdf5e91c2c4a7e9670d377e4bb9a4084d4419f16db527a5ff4bca081cd49bf"
+    },
+    "research/further-conjectures/audit.md": {
+      "bytes": 30850,
+      "sha256": "88dc11cb917f650788f24c9ea5aef36ca872d4a4bb10d8bd81dfc5d042084c2e"
+    },
+    "research/further-conjectures/dihedral-kernel-products.md": {
+      "bytes": 12219,
+      "sha256": "ff02d229adbd1acca49ccb2033b99b9ad409e6b6f7d195eafc765a288aa5c419"
+    },
+    "research/further-conjectures/fourth-pass-review.md": {
+      "bytes": 16306,
+      "sha256": "3ef28eebf0030c9d9ccbe212a06c5bb2c55e2247247b51d51c904a31edd512d6"
+    },
+    "research/further-conjectures/literature-status.md": {
+      "bytes": 46219,
+      "sha256": "fbb3e8c96e7f7f2c204e5f4159c710b4468563f6142daeb719efda9c714f2000"
+    },
+    "research/further-conjectures/logs/dihedral-kernel-products.txt": {
+      "bytes": 1372,
+      "sha256": "b340469657432c350a8e1df7b45a1d083623e65a4249657c911e1610fd0b8529"
+    },
+    "research/further-conjectures/logs/fourth-pass-repository-audit.txt": {
+      "bytes": 2260,
+      "sha256": "138c1452a6cfaa15f87ab9c27d324e0f964aee4eab6dfa14ba380a25abf8dab6"
+    },
+    "research/further-conjectures/logs/quadratic-power-global-envelope.txt": {
+      "bytes": 580,
+      "sha256": "67af1412d558996cef53d0534eee7f5b4f162ecc3e4e00f32476946b29d57267"
+    },
+    "research/further-conjectures/logs/signed-type-iii-completion.txt": {
+      "bytes": 512,
+      "sha256": "c60352daf339faa10b1678fa904fb5654d851f1353b537389c9cf9636b54f8a1"
+    },
+    "research/further-conjectures/publication-plan.md": {
+      "bytes": 7725,
+      "sha256": "c6a3a33b11c4e76a55501422b16ad15374d1d3143b98fe5438a9e063cda1859e"
+    },
+    "research/further-conjectures/quadratic-power-global-envelope.md": {
+      "bytes": 13737,
+      "sha256": "75f14c72506c8acfaf41626980e8c49b0f8f3b8863240b61df6d5954631a4dcb"
+    },
+    "research/further-conjectures/quadratic-power-lower-certificates.json": {
+      "bytes": 34053,
+      "sha256": "afbe680ae6995779276bd5ec18c9e06b8b33c4a84978809051688f485acae62d"
+    },
+    "research/further-conjectures/remaining-open-questions.md": {
+      "bytes": 15103,
+      "sha256": "bb917efd5f7a1258bf0e5c0b7eed22c3efe186c73f15d18ee051b4eaba00a40a"
+    },
+    "research/further-conjectures/signed-type-iii-completion.md": {
+      "bytes": 11487,
+      "sha256": "3773efc793cebad1265f9535798611987211ec206872d8066ca55b3b00b1b10b"
+    },
+    "research/further-conjectures/verify_dihedral_kernel_products.py": {
+      "bytes": 4451,
+      "sha256": "323c328d0ae7968c25cf413d5c007c5e92dd699ff8ec62bcbeca79690dd8e100"
+    },
+    "research/further-conjectures/verify_quadratic_power_global_envelope.py": {
+      "bytes": 10464,
+      "sha256": "545a6ca5ca95800689d2415e40713f144a6432a37fa982222172667ec97a4278"
+    },
+    "research/further-conjectures/verify_signed_type_iii_completion.py": {
+      "bytes": 6849,
+      "sha256": "4b7fd376dd1f2f62ed2aa1c2f4e08eba59534af4cbd4575a8478fc36f8cc7dca"
+    }
+  },
+  "unchanged_dependencies": {
+    "q-3-2/all-family-circle-count.md": {
+      "bytes": 10463,
+      "sha256": "6d50616a74ade8c9e5a1b56c188bcb3d4f5ffaf78e3008e1994b7a087d2822e4"
+    },
+    "q-3-2/chinen.tex": {
+      "bytes": 10468,
+      "sha256": "7bf2bf51046a34dcde164f1bf8c53e19c6e27758c3f4240a94fc73c2866b3398"
+    },
+    "q-3-2/endpoint-signs.md": {
+      "bytes": 18477,
+      "sha256": "dc3886f2413726c67ef1425a6c398e672983e1a69c6aa66f08ba8bca61ced2c0"
+    },
+    "q-3-2/face-count.tex": {
+      "bytes": 7894,
+      "sha256": "c8c9289dbc197cf02703b30f2dcc96174728f9743b8444666c403b662f8eee7d"
+    },
+    "q-3-2/structure.tex": {
+      "bytes": 30528,
+      "sha256": "08915035ba470770cdfadb0e615f9485bfc25e9cbe2ee534467fcaea91b3deaf"
+    },
+    "q-3-2/uniform-closure.md": {
+      "bytes": 21793,
+      "sha256": "a8beb3611b0b1b8bc38e9fc3989cde2330d6aeab52baa1f99fcc1871e1d55eb3"
+    },
+    "q-3-2/verify_endpoints.py": {
+      "bytes": 15164,
+      "sha256": "913474594c04810f10c67c05de0abffee831f131b3d184395051ba69df14e761"
+    },
+    "research/further-conjectures/dihedral-bounds.md": {
+      "bytes": 11061,
+      "sha256": "2e548c46d51263d8664f496e3a751cd4bdc2f8cdb85bafd09f8c61b6ead5de8a"
+    },
+    "research/further-conjectures/higher-small-parameter-obstruction.md": {
+      "bytes": 5488,
+      "sha256": "4f0002425d01d6fd0f2facbe093b98fec44c7baf1f1266e40b477d9c8d4edd30"
+    },
+    "research/further-conjectures/kernel-powers.md": {
+      "bytes": 20488,
+      "sha256": "4ed62c13367df47b25b72a98db27c57693ce848134fe4fefe6e276591b42dce7"
+    },
+    "research/further-conjectures/quadratic-power-small-q.md": {
+      "bytes": 12928,
+      "sha256": "e88dea0fb64079f9fa113532c29ad7572831f3d5c0bf13d7c99b01a0c8b04179"
+    },
+    "research/further-conjectures/quadratic-power-thresholds.md": {
+      "bytes": 10185,
+      "sha256": "0510e560c8d0aba00b6090bec0958f0b1bd7955c7079f1ab08ce4767760e5eff"
+    },
+    "research/further-conjectures/quadratic-power-upper-classification.md": {
+      "bytes": 13726,
+      "sha256": "40b0737666e37a144a734c733c32aa35c5396b2d1c9a8d632f0ff5053fdbdb23"
+    },
+    "research/further-conjectures/signed-type-iii-real-support.md": {
+      "bytes": 8284,
+      "sha256": "2891a92f092a12182bf92144f4973811784aea464a9442cbd57d188320600629"
+    },
+    "research/further-conjectures/signed-type-iii.md": {
+      "bytes": 14560,
+      "sha256": "3bd9b793b44c5dd56ca9d973226d0c6dcd9fe7599100479555e59dc19f36f47c"
+    },
+    "research/further-conjectures/small-parameter-rh-attempts.md": {
+      "bytes": 16505,
+      "sha256": "07dcc392af9c0defe5575e6b16d22b1d5816b1e4db05d043d209458fa4cf4235"
+    },
+    "research/further-conjectures/verify_higher_small_parameter_obstruction.py": {
+      "bytes": 12927,
+      "sha256": "604dc16e9c595e6b75346260bc1b699729d0a8e6d5b15fb27088eef232e2ed69"
+    },
+    "research/further-conjectures/verify_quadratic_power_small_q.py": {
+      "bytes": 6503,
+      "sha256": "0f611e4ee19466e98da15d1f9a39527110e062515c98ba254d82fae4c8dd8a1a"
+    },
+    "research/further-conjectures/verify_quadratic_power_thresholds.py": {
+      "bytes": 11783,
+      "sha256": "dbc3578b2d3164b849a75f3f398f8d6c3102ca4f3ec65e8516695b64f685ae98"
+    },
+    "research/further-conjectures/verify_quadratic_power_upper_classification.py": {
+      "bytes": 7995,
+      "sha256": "6ed316b5a56a7ea03f63612dacb3d4f00a9f7399bd0bb1176d3a7cad351ac42d"
+    },
+    "research/further-conjectures/verify_signed_type_iii.py": {
+      "bytes": 8365,
+      "sha256": "b90740dc2d2fd0d00b1a81f1d1a448ace1a0d7aa949f8b3313ad7083401ff672"
+    },
+    "signed-classical/signed-classical.tex": {
+      "bytes": 17854,
+      "sha256": "8e69e42fcf636e01fd12886310bebe4dbd10a33caa5ee067600f5313f3e4e76a"
+    }
+  },
+  "unchanged_submission": {
+    "paper/main.tex": {
+      "bytes": 61422,
+      "sha256": "3ed7cf7c2e9bfc5aea5743f9abc141a40d24c2f92fddf7eb7db6a67aacaa0150"
+    },
+    "paper/main.pdf": {
+      "bytes": 184039,
+      "sha256": "a0c0282bb0d793d7c9830591ef653deae278abff373f4a7b894ece39a414f2aa"
+    },
+    "paper/hexagon-source.zip": {
+      "bytes": 22874,
+      "sha256": "1ed5d6a240a89491c688bb59e8ee14e44fa4daabc0e1e7a524bb31b9bfade64b"
+    }
+  },
+  "prior_manifests": {
+    "research/further-conjectures/logs/manifest.json": {
+      "bytes": 1946,
+      "sha256": "d7263f33b686f74c965635e92cfe9e480b545ebbd4c4c8ef6f127894215f7a7c"
+    },
+    "research/further-conjectures/logs/second-pass-manifest.json": {
+      "bytes": 3842,
+      "sha256": "c454a1fb72d54e9051935503a49a62e3d724d48cf19069d4352a6e04b3c68637"
+    },
+    "research/further-conjectures/nonexistence/manifest.json": {
+      "bytes": 1328,
+      "sha256": "fcd740b41f175905a3d5eb831da9806c08da46e275d9cc801b29d3ba9242cba5"
+    },
+    "research/further-conjectures/logs/third-pass-manifest.json": {
+      "bytes": 9365,
+      "sha256": "e1f4523906fcd9684d6e3e2f52bcc3c27149d5284d856df7c4536fb26bb53036"
+    }
+  },
+  "historical_manifest_validation": {
+    "third_pass_snapshot_commit": "f56178b1192e250c7a522fa3baf13733044d4f36",
+    "snapshot_file_hashes_checked": 21,
+    "current_unchanged_package_hashes_checked": 14,
+    "current_indices_intentionally_updated": [
+      "README.md",
+      "q-3-2/open-problem.md",
+      "research/further-conjectures/README.md",
+      "research/further-conjectures/audit.md",
+      "research/further-conjectures/literature-status.md",
+      "research/further-conjectures/publication-plan.md",
+      "research/further-conjectures/remaining-open-questions.md"
+    ]
+  }
+}

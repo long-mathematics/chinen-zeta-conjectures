@@ -2,7 +2,8 @@
 
 Baseline research date: December 5, 2026 (America/New_York).
 Updated December 6, 2026 — C17–C19 integration, second-pass closures of C13,
-C14, and C24, and a third pass completing C28 and strengthening C31, C32, and C39.
+C14, and C24, the third-pass completion of C28, and the fourth-pass completion
+of C04, with stronger partial results for C25--C27, C31, C32, and C39.
 
 ## Scope and meaning of the status labels
 
@@ -33,7 +34,7 @@ novelty claim for some of the new results.
 Numbering from the 2017/2018 arXiv papers refers to the stated preprint versions,
 not to an unverified numbering in their final journal versions. The two
 divisible-by-three extremal RH assertions at `q=3/2` were excluded from the
-first two further-conjecture passes and resumed in the third pass.
+first two further-conjecture passes and resumed in the third and fourth passes.
 
 ### December 6 integration and provenance
 
@@ -54,8 +55,8 @@ assert nonexistence in the positive-sign sectors of the larger algebras.
 The second pass closes C13 by a sharp all-degree parameter obstruction, C24
 by endpoint-derivative estimates and certified finite completion, and C14 in
 its stated equivalent-condition sense by classical Hermite machinery. C14 is
-not counted as a new structural classification. Signed Type III now has at
-most one possible nonreal quartet in every degree class; it remains open.
+not counted as a new structural classification. At that stage signed Type III
+was reduced to at most one possible nonreal quartet in every degree class.
 
 The third pass closes C28 by a uniform endpoint certificate and exact finite
 completion. It classifies the entire `q>1` side of C39, including a sharp
@@ -63,9 +64,18 @@ asymptotic endpoint, and extends the partial circle count for C31 and C32
 to all eight degree/sign families. Those three grouped questions remain
 partial. See the [third-pass review](third-pass-review.md).
 
-The current tally of the 39 grouped entries is **31 SOLVED, 8 PARTIALLY SOLVED,
-and 0 UNSOLVED**. The 8 partial entries still contain unresolved assertions;
-the tally does not mean that all 39 groups have been completely resolved.
+The fourth pass closes C04 with an all-degree weighted-derivative identity
+and a uniform comparison-support theorem, completing all four signed classical
+types. It also proves the sharp union of quadratic-power RH parameters over
+all degrees, a general dihedral kernel-product theorem, and a quartic local
+limit for the actual extremal pencils in all eight `q=3/2` families. Those
+local conclusions do not establish global RH. See the
+[fourth-pass review](fourth-pass-review.md) and the source record [L26e].
+
+The current tally of the 39 grouped entries is **32 SOLVED, 7 PARTIALLY SOLVED,
+and 0 UNSOLVED**. The seven partial entries are C20, C25--C27, C31, C32, and
+C39. They still contain unresolved assertions; the tally does not mean that
+all 39 groups have been completely resolved.
 
 ## 1. Inventory of original assertions
 
@@ -81,7 +91,7 @@ assertions and should not be merged merely because the same kernels occur.
 | C01 | Extremal signed Type II enumerators satisfy RH. [C05], p. 170; repeated in [C06a] and [C06b]. | **SOLVED** in the existing repository manuscript, now submitted as [L26b]. | **SOLVED**; no new proof needed here. |
 | C02 | Extremal signed Type I enumerators satisfy RH. [C17b], Conjecture 3.7. | **SOLVED** in [L26b]. | **SOLVED**. |
 | C03 | Extremal signed Type IV enumerators satisfy RH. [C17b], Conjecture 3.7. | **SOLVED** in [L26b]. | **SOLVED**. |
-| C04 | Extremal signed Type III enumerators satisfy RH. [C05], §4, p. 172, unnumbered numerical assertion immediately after Definition 4.1; later developed in [C21a]. | **PARTIALLY SOLVED**: first-weight bounds and differential transport are published in [C21a]; these do not prove RH. | **PARTIALLY SOLVED, strengthened December 6**: [the real-zero completion](signed-type-iii-real-support.md) proves in every admissible degree that the only real zeros are the two simple forced critical-circle roots. At most four zeros can be off the circle, forming one nonreal reciprocal-conjugate quartet. Eliminating that quartet remains open. |
+| C04 | Extremal signed Type III enumerators satisfy RH. [C05], §4, p. 172, unnumbered numerical assertion immediately after Definition 4.1; later developed in [C21a]. | **PARTIALLY SOLVED**: first-weight bounds and differential transport are published in [C21a]; these do not prove RH. | **SOLVED by the fourth-pass all-degree proof**: [the weighted-derivative completion](signed-type-iii-completion.md) proves RH for every degree `12k+6+4nu`, `k>=0`, `nu=0,1,2`. An exact factorial-transform identity, a positive weighted derivative, a uniform beta-integral estimate, published transport, and two initial cases cover all degrees. No essential finite-degree completion is needed. |
 | C05 | For every `m>=2`, `f_m={xy(x^2-y^2)}^m` has all reduced-zeta zeros on radius `1/sqrt(2)`. [C06b], Conjecture 3.3, p. 237. | **UNSOLVED** in the checked literature; original numerical conjecture verified. | **SOLVED by new internally audited proof** in `kernel-powers.md`. |
 | C06 | For every `m>=2`, `g_m={xy(x^4-y^4)}^m` has all reduced-zeta zeros on radius `1/sqrt(2)`. Same conjecture. | **UNSOLVED** in the checked literature. | **SOLVED by new internally audited proof** in `kernel-powers.md`. |
 | C07 | For every `m>=2`, `h_m={y(x^3-y^3)}^m` has all reduced-zeta zeros on radius `1/sqrt(3)`. Same conjecture. | **UNSOLVED** in the checked literature. | **SOLVED by new internally audited proof** in `kernel-powers.md`. |
@@ -143,9 +153,9 @@ Chinen's notation denote determinants, not absolute values.
 | C22 | Anti-invariant first-weight bound `d<=2 floor((n-6)/12)+2` in all degrees. [C17b], remark after Example 4.3, p. 18. | **PARTIALLY SOLVED** in the preprint: some degree classes already handled; final 2020 text not fully inspected. | **SOLVED by new internal proof**, `dihedral-bounds.md`, Theorem 1 with `ell=6,j=1`. |
 | C23 | The anti-invariant extremal transport `12k+6 -> 12k+4`, with zeta multiplier `4T^2-6T+3`. [C17b], remark after Example 4.7, p. 19. | **UNSOLVED** in the checked preprint; final 2020 status not fully verified. | **SOLVED by new internal proof**, `dihedral-bounds.md`, Theorem 2. |
 | C24 | All extremal **anti-invariants** at `q=4/3` satisfy RH. [C18], unnumbered observation in §5, p. 9. | **PARTIALLY SOLVED**: primitive generator RH is known, including [KY22]. This is distinct from C21. | **SOLVED, December 6**: [the negative q=4/3 RH proof](negative-q43-rh.md) establishes RH in every degree. A new endpoint-derivative identity and uniform estimates prove the tail `k>=160`; certified finite checks cover every `k<160`, all six residue classes. |
-| C25 | All extremal anti-invariants at `q=4-2 sqrt(2)` satisfy RH. [C18], same observation. | **PARTIALLY SOLVED**: primitive generator is covered by [KY22]; no all-degree proof located. | **PARTIALLY SOLVED**: at most four off-circle zeros for every `k>=3`. The [second pass](higher-small-parameter-obstruction.md) certifies every residue through `k=20` and shows that the initial residual bound is attained; the later Euler zero-loss step remains unproved. |
-| C26 | All extremal anti-invariants at `q=2-2/sqrt(5)` satisfy RH. Same observation. | **PARTIALLY SOLVED**, for the same reason. | **PARTIALLY SOLVED**: at most six off-circle zeros for every `k>=4`. The [second pass](higher-small-parameter-obstruction.md) certifies every residue through `k=20` and gives an exact obstruction to a proposed sharper initial residual bound; full RH remains unproved. |
-| C27 | All extremal anti-invariants at `q=8-4 sqrt(3)` satisfy RH. Same observation. | **PARTIALLY SOLVED**, for the same reason. | **PARTIALLY SOLVED**: at most eight off-circle zeros for every `k>=5`. The [second pass](higher-small-parameter-obstruction.md) certifies every residue through `k=20` and gives an exact obstruction to a proposed sharper initial residual bound; full RH remains unproved. |
+| C25 | All extremal anti-invariants at `q=4-2 sqrt(2)` satisfy RH. [C18], same observation. | **PARTIALLY SOLVED**: primitive generator is covered by [KY22]; no all-degree proof located. | **PARTIALLY SOLVED**: at most four off-circle zeros for every `k>=3`. Exact certificates cover all residues through `k=20` and selected later cases. The fourth-pass [dihedral-product theorem](dihedral-kernel-products.md) proves circle support for every separate residual kernel summand; the required linear combination remains uncontrolled. |
+| C26 | All extremal anti-invariants at `q=2-2/sqrt(5)` satisfy RH. Same observation. | **PARTIALLY SOLVED**, for the same reason. | **PARTIALLY SOLVED**: at most six off-circle zeros for every `k>=4`. Exact certificates cover all residues through `k=20` and selected later cases. The fourth-pass [dihedral-product theorem](dihedral-kernel-products.md) proves circle support for every separate residual kernel summand; the required linear combination remains uncontrolled. |
+| C27 | All extremal anti-invariants at `q=8-4 sqrt(3)` satisfy RH. Same observation. | **PARTIALLY SOLVED**, for the same reason. | **PARTIALLY SOLVED**: at most eight off-circle zeros for every `k>=5`. Exact certificates cover all residues through `k=20` and selected later cases. The fourth-pass [dihedral-product theorem](dihedral-kernel-products.md) proves circle support for every separate residual kernel summand; the required linear combination remains uncontrolled. |
 | C28 | All extremal anti-invariants at `q=6-2 sqrt(5)` satisfy RH. Same observation. | **PARTIALLY SOLVED**: the primitive degree-five generator is covered by [KY22]. | **SOLVED by the third-pass all-degree proof**: [the completed endpoint argument](small-golden-rh-completion.md) excludes the last negative real reciprocal pair. A positive beta-moment bound and exact integration-by-parts certificate cover every `k>=500`; 2,490 exact endpoint signs cover `2<=k<500`, and exact Sturm counts cover the ten `k=0,1` cases. Every residue is included. |
 
 The new bounds in C24–C28 are proved in
@@ -159,7 +169,11 @@ are checked by [verify_small_parameter_reduction.py](verify_small_parameter_redu
 The third pass closes the last C28 pair in every degree. For C25--C27 it
 adds 12 selected certificates at `k=32,64`, covering 9,420 circle zeros,
 without claiming a consecutive extension through `k=64`. The
-[review](third-pass-review.md) gives the exact indices and the remaining gaps.
+[third-pass review](third-pass-review.md) gives the exact indices. The
+fourth-pass [general kernel-product theorem](dihedral-kernel-products.md)
+controls every separate transformed kernel summand for all harmonic orders
+and allowed embeddings, but does not prove the support of the complete
+linear combination in C25--C27.
 
 The sign qualification in C24–C28 is verified from the actual scanned pages of
 [C18]. Section 5 begins by defining its formal weight enumerators through
@@ -175,8 +189,8 @@ The later proof [L26c] supplies the complete negative answers to C17–C19.
 |---|---|---|---|
 | C29 | Invariant first-weight bound `d<=3 floor(n/24)+3`. [C21a], Conjecture 5(i). | **SOLVED** in the existing repository's `q-3-2/chinen.tex`, with sharpness and uniqueness. | **SOLVED**; no new work attempted. |
 | C30 | Anti-invariant bound `d<=3 floor((n-12)/24)+3`. [C21a], Conjecture 5(ii). | **SOLVED** in the same existing note. | **SOLVED**; no new work attempted. |
-| C31 | All extremal invariants satisfy RH. [C21a], unnumbered assertion immediately after Conjecture 5. | **PARTIALLY SOLVED** in the repository: verified finite degrees and all-degree partial root-count results, with full RH still open. | **PARTIALLY SOLVED, strengthened in the third pass**: the [all-family theorem](../../q-3-2/all-family-circle-count.md) gives at least `12k-4+4nu` circle zeros in every invariant residue class `n=24k+6nu`, for `k>=2`. Auxiliary support and mixed residues remain unproved uniformly. |
-| C32 | All extremal anti-invariants satisfy RH. Same assertion, second sign. | **PARTIALLY SOLVED**, with full RH still open. | **PARTIALLY SOLVED, strengthened in the third pass**: the [same theorem](../../q-3-2/all-family-circle-count.md) gives at least `12k+2+4nu` circle zeros in every negative-sign class `n=24k+6nu+12`, for `k>=2`. The growing exceptional bound does not establish RH. |
+| C31 | All extremal invariants satisfy RH. [C21a], unnumbered assertion immediately after Conjecture 5. | **PARTIALLY SOLVED** in the repository: verified finite degrees and all-degree partial root-count results, with full RH still open. | **PARTIALLY SOLVED, strengthened in the fourth pass**: the [all-family count](../../q-3-2/all-family-circle-count.md) gives at least `12k-4+4nu` circle zeros in every invariant class `n=24k+6nu`, `k>=2`. The [actual-pencil local theorem](../../q-3-2/actual-pencil-local-limit.md) proves eventual simple circle zeros in fixed and existentially growing quartic scaling windows. Auxiliary global support and mixed residues remain unproved. |
+| C32 | All extremal anti-invariants satisfy RH. Same assertion, second sign. | **PARTIALLY SOLVED**, with full RH still open. | **PARTIALLY SOLVED, strengthened in the fourth pass**: the [all-family count](../../q-3-2/all-family-circle-count.md) gives at least `12k+2+4nu` circle zeros in every negative-sign class `n=24k+6nu+12`, `k>=2`. The [actual-pencil local theorem](../../q-3-2/actual-pencil-local-limit.md) supplies the same local conclusion for this sign. The complementary zeros remain uncontrolled in unbounded degree. |
 
 ### 1.6 Chinen–Imamura quadratic powers and coefficient formulas
 
@@ -190,7 +204,7 @@ Let `W_(m,q)=(x^2+(q-1)y^2)^m`, with `m>=2`, `q>0`, `q!=1`.
 | C36 | For `m=5`, RH holds precisely on an interval whose endpoints are approximately `0.4929` and `2.0436`. [C21b], unnumbered observation, p. 72. | **PARTIALLY SOLVED**: the paper gives an equivalent quartic criterion; the complete parameter interval is conjectural numerical evidence. | **SOLVED by new internal exact root-count proof** in `quadratic-power-intervals.md`, including algebraic endpoints and their inclusion. |
 | C37 | For `m=6`, RH holds precisely between a lower endpoint in `(0.515,0.516)` and an upper endpoint approximately `1.8045`. [C21b], unnumbered observation, p. 74. | **PARTIALLY SOLVED**: the suggested quintic criterion depends in that paper on Conjecture 6.2; the interval is numerical. | **SOLVED by new internal exact root-count proof** in `quadratic-power-intervals.md`. |
 | C38 | The five remaining fixed-parameter threshold observations listed below. [C21b], numerical table, p. 73. | **UNSOLVED** as complete assertions for all `m`, apart from the separately solved `q=2` row. | **SOLVED**, with two corrections: the exact ranges are `2<=m<=8` at `q=3/2`, `2<=m<=36` at `q=11/10`, `2<=m<=70` at `q=21/20`, `2<=m<=29` at `q=4/5`, and `3<=m<=5` at `q=1/2`. The last two all-degree exclusions are proved in `quadratic-power-small-q.md`. |
-| C39 | As `m` increases, the RH range in `q` becomes smaller. [C21b], qualitative observation introducing the table, p. 73. | **PARTIALLY SOLVED**: explicit low-degree ranges and the fixed-`m` neighborhood of 1 are known. The paper does not give a precise universal monotonicity theorem. | **PARTIALLY SOLVED, with the entire upper side now complete**: for every `m>=2` and `q>1`, [RH holds exactly when `q<=beta_m`](quadratic-power-upper-classification.md), where the explicit Catalan endpoints strictly decrease to one. Beyond the endpoint there are exactly two simple positive real off-circle zeros. The sharp rate is `m(beta_m-1)->3.41613062639...`. Uniform concentration on both sides remains proved, and literal nesting of the full sets is **disproved** by `q=1/2` at `m=2,3`. The full below-one classification and monotonicity of complete widths remain unproved. |
+| C39 | As `m` increases, the RH range in `q` becomes smaller. [C21b], qualitative observation introducing the table, p. 73. | **PARTIALLY SOLVED**: explicit low-degree ranges and the fixed-`m` neighborhood of 1 are known. The paper does not give a precise universal monotonicity theorem. | **PARTIALLY SOLVED, with the entire upper side and sharp global union complete**: for every `m>=2` and `q>1`, [RH holds exactly when `q<=beta_m`](quadratic-power-upper-classification.md), with strictly decreasing Catalan endpoints and rate `m(beta_m-1)->3.41613062639...`. The fourth-pass [union theorem](quadratic-power-global-envelope.md) proves that some `m>=2` satisfies RH exactly for `2sqrt(5)-4<=q<=4+2sqrt(3)`, excluding `q=1`; only `m=3` attains the lower endpoint. Uniform concentration on both sides is proved, and literal nesting is disproved. The full below-one classification and complete-width monotonicity remain open. |
 
 The C38 table is:
 
@@ -212,6 +226,12 @@ negative cases; analytic estimates exclude every `m>=100` at `q=1/2` and every
 The same pole argument proves uniform failure for `0<q<=1-delta` in sufficiently
 large degree; the uniform endpoint recurrence above 1 supplies the other side
 of the concentration assertion in C39.
+
+The fourth pass determines the [sharp union over all degrees](quadratic-power-global-envelope.md).
+Its lower-side exclusion has 763 exact closed-interval certificates for
+`4<=m<140` and a uniform analytic tail for `m>=140`; the finite parameter
+coverage is continuous, not sampled. The only power attaining the global
+lower endpoint `2sqrt(5)-4` is the third power.
 
 These are quadratic-power questions, including its `q=3/2` specialization;
 they are not the two divisible-by-three extremal assertions C31–C32.
@@ -411,6 +431,14 @@ Uninspected items are retained to make the remaining coverage gaps visible.
   [the audit](audit.md). Developed with ChatGPT under Christopher D. Long's
   direction and independently checked internally. These are repository
   research results, not external publications, and no priority claim is made.
+- **[L26e]** Fourth-pass repository research, December 6, 2026:
+  [signed Type III completion](signed-type-iii-completion.md),
+  [general dihedral kernel products](dihedral-kernel-products.md),
+  [sharp quadratic-power parameter union](quadratic-power-global-envelope.md),
+  and [actual q=3/2 pencil local limits](../../q-3-2/actual-pencil-local-limit.md).
+  The [fourth-pass review](fourth-pass-review.md) and [audit](audit.md) record
+  exact verification and independent internal proof checks. These are
+  internally checked research results, not external review or a priority claim.
 
 ## 4. Search provenance, limits, and unresolved bibliography checks
 

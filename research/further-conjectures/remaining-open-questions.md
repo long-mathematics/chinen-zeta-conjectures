@@ -2,39 +2,43 @@
 
 This record complements the [literature inventory](literature-status.md).
 It distinguishes proved reductions, finite certificates, exploratory
-computations, and missing universal statements. The third pass includes
-both extremal `q=3/2` RH assertions.
+computations, and missing universal statements. The third and fourth passes
+include both extremal `q=3/2` RH assertions.
 
 Updated December 6, 2026: after integrating C17--C19, the second pass
 closes C13 and C24, and closes C14 in its stated equivalent-condition
 sense. The third pass completes C28, classifies the entire `q>1` side of
 C39, and proves a partial circle count in every `q=3/2` degree/sign class.
-The remaining unresolved entries are C04, C20, C25--C27, C31, C32, and C39.
+The fourth pass completes C04, proves the sharp global parameter union within
+C39, and adds general dihedral products and actual `q=3/2` local limits.
+The remaining unresolved entries are **C20, C25--C27, C31, C32, and C39**:
+seven partial groups, with 32 solved groups in the inventory.
 
-## 1. Signed Type III
+## 1. Closed on the fourth pass: signed Type III
 
-The exact reduction is in [signed-type-iii.md](signed-type-iii.md), and
-the new [real-zero completion](signed-type-iii-real-support.md) handles
-the previously missing `12k+10` class. In every admissible degree, any
-failure of RH consists of one nonreal reciprocal-conjugate quartet.
-There are no additional real zeros, and the two forced real
-critical-circle zeros are simple. Thus the bound is now four exceptions
-in all three degree classes, counted with multiplicity.
+The [complete C04 proof](signed-type-iii-completion.md) eliminates the
+possible nonreal quartet left by the [earlier reduction](signed-type-iii.md)
+and [real-zero theorem](signed-type-iii-real-support.md). Every normalized
+signed Type III extremal of degree `12k+6+4nu`, `k>=0`, `nu=0,1,2`,
+satisfies RH. Together with the submitted manuscript, this completes
+all four signed classical types.
 
-The trace input contains `(x+sqrt(3))^2+1`, whose roots are nonreal.
-The factorial coefficient transform is diagonal in a Chebyshev basis,
-but its known circle-preservation property does not eliminate these
-particular exceptions. The new kernel Mellin lemma requires real negative
-input roots and therefore does not apply to this quadratic. A Jacobian
-identity for the residual suggests an interlacing argument; such an
-argument has not been proved. Exact finite checks are evidence, not a
-resolution of that obstruction.
+The new identity writes the residual trace as
+`(x-sqrt(3))H'(x)+lambda H(x)`, with `lambda>0` and comparison trace
+`H` supported on `[-2,2]`. Positive weighted differentiation preserves
+that support, including multiple roots and an interior weight node.
+A uniform positive beta-integral estimate proves the comparison support
+for the only extra factor that is not initially circle-rooted.
+Chinen's published transport and the two initial cases cover the remaining
+degree class. The proof is analytic in unbounded degree; finite examples
+are checks, not an essential finite completion.
 
 The [third-pass review](third-pass-review.md#2-c04-an-exact-obstruction-to-the-order-two-shortcut)
 also checks the order-two construction that succeeds for quadratic powers.
 At signed Type III degree 18 its source polynomial already has four
 off-circle zeros, although the actual zeta polynomial satisfies RH. Thus
-that source does not supply a two-exception improvement for C04.
+that source does not supply a two-exception improvement for C04. The new
+weighted-derivative identity supplies a different comparison and closes C04.
 
 ## 2. Three remaining small-parameter negative-sign RH families
 
@@ -82,6 +86,16 @@ unbounded-degree step remains open. The third pass certifies 12 further
 selected extremals at `k=32,64`, with 9,420 circle zeros, but leaves the
 same universal obstruction. These are selected cases, not a consecutive
 extension through `k=64`.
+
+The fourth-pass [dihedral kernel-product theorem](dihedral-kernel-products.md)
+proves RH for a much larger class of reduced zeta transforms, in every
+harmonic order and allowed embedding. In particular, every separate
+summand in the actual residual expansion has circle-supported transform
+at its natural coefficient index. The full signed combination still
+requires a common interlacing or another global support argument. Its
+fixed off-circle factor prevents placing the whole residual in the new
+admissible product class. This is progress on the kernels, not a proof
+of C25--C27 or their negations.
 
 ## 3. Closed on December 6: the three large-conjugate existence questions
 
@@ -185,6 +199,21 @@ What remains is an explicit description below one for every arbitrary
 classification. Universal nested inclusion is false because `q=1/2`
 fails at `m=2` and succeeds at `m=3`.
 
+The fourth pass resolves the sharp union over all degrees:
+
+$$
+\{q>0:q\ne1,\ \exists m\ge2\text{ with RH}\}
+=[2\sqrt5-4,\,4+2\sqrt3]\setminus\{1\}.
+$$
+
+The [global union proof](quadratic-power-global-envelope.md) shows that
+only `m=3` attains the lower endpoint, and excludes all `m>=4` for
+`0<q<=473/1000`. There are 763 exact closed-interval Bernstein
+certificates for `4<=m<140`, with 56,894 positive coefficients, and a
+uniform analytic exclusion for `m>=140, 0<q<=49/100`. This settles the
+optimal lower parameter but does not give the below-one set separately
+in every degree or prove complete-width monotonicity. C39 remains partial.
+
 The source's qualitative phrase that the range becomes smaller can
 therefore be given a proved asymptotic meaning, while stronger finite-
 degree interpretations require separate statements and proofs.
@@ -227,6 +256,19 @@ also shows that one specific small positive Jacobi block cannot directly
 realize the full auxiliary rational quotient. The detailed
 [remaining problem](../../q-3-2/open-problem.md) and new theorem distinguish
 this limitation from a counterexample to RH.
+
+The fourth-pass [actual-pencil local-limit theorem](../../q-3-2/actual-pencil-local-limit.md)
+closes the coefficient-control gap in applying the old quartic local model
+to all eight actual extremal families. Exact positive-coefficient
+certificates prove `mu>2/5` and `gamma>686/5`, giving uniformly bounded
+normalized residual coefficients. The resulting scaled limits are
+derivatives of the previously proved real-rooted Wright function.
+Every fixed scaled window eventually contains only simple critical-circle
+zeros. A simultaneous diagonal argument gives a growing scaled window
+with unboundedly many such zeros, inside a shrinking neighborhood of
+`T=sqrt(2/3) exp(pi i/12)`. Its growth and degree thresholds are
+existential. Neither auxiliary global support nor mixed residue signs
+are proved by this local result, so both full RH assertions remain open.
 
 ## Primary sources
 

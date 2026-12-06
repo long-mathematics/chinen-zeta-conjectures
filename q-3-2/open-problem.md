@@ -32,6 +32,14 @@ $18k-4+6\nu+12\epsilon$ zeta zeros lie on the critical circle, counted
 with multiplicity. The remaining upper bound is $6k+2\nu+6\epsilon$
 off-circle zeros; it still grows with the degree and does not prove RH.
 
+The fourth-pass [actual-pencil local-limit theorem](actual-pencil-local-limit.md)
+also applies to all eight families. It verifies the coefficient hypotheses
+needed for the quartic local model and proves that all actual zeta zeros
+in every fixed scaled window are eventually simple and on the circle.
+A diagonal argument gives an existential growing scaled window containing
+unboundedly many such zeros. This remains a local theorem; the neighborhood
+in the original variable shrinks, and the complementary zeros are not controlled.
+
 The [structural progress note](structure.pdf) adds two theorems in unbounded
 degree:
 
@@ -119,8 +127,26 @@ $R_m=o(m^{3/4})$ such that the scaled disk contains unboundedly many zeros,
 all real and simple. The corresponding neighborhood in the original face
 coordinate shrinks to zero. These radii and thresholds are existential;
 there is no effective or prescribed rate and no global zero count.
-Applying the analogous local limits to the actual extremal
-residuals requires checking their coefficient hypotheses separately.
+The fourth-pass [actual-pencil theorem](actual-pencil-local-limit.md)
+now checks those coefficient hypotheses for all eight actual extremal
+residuals. Exact positive-coefficient identities in the indeterminate
+`k-2` give
+
+$$
+\mu>\frac25,\qquad \gamma>\frac{686}{5},
+$$
+
+so the normalized residual has constant coefficient one and uniformly
+bounded remaining coefficients. The actual scaled limits are the
+corresponding derivatives $f^{(\nu)}$ with the explicit constants in
+that theorem. Their simple real zeros transfer to simple critical-circle
+zeros of the actual zeta polynomials near
+$T_0=\sqrt{2/3}\,e^{\pi i/12}$. The same existential growing-window
+conclusion holds simultaneously in all eight families. No effective
+growth rate, global zero count improvement, or solution of the auxiliary
+support and mixed residue-sign hypotheses follows from this local theorem.
+[Exact verifier](verify_actual_pencil_local_limit.py) ·
+[Archived verification](actual-pencil-local-limit-verification.txt)
 
 ## An equivalent matrix target for both signs
 

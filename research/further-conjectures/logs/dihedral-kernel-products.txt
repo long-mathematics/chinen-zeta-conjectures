@@ -1,0 +1,14 @@
+PASS ell=3, angle index=1: 8 exact defining identities and exhaustive circle certificates; 104 zeros.
+PASS ell=4, angle index=1: 8 exact defining identities and exhaustive circle certificates; 144 zeros.
+PASS ell=5, angle index=1: 8 exact defining identities and exhaustive circle certificates; 184 zeros.
+PASS ell=5, angle index=2: 8 exact defining identities and exhaustive circle certificates; 184 zeros.
+PASS ell=6, angle index=1: 8 exact defining identities and exhaustive circle certificates; 224 zeros.
+PASS ell=8, angle index=1: 8 exact defining identities and exhaustive circle certificates; 304 zeros.
+PASS ell=8, angle index=3: 8 exact defining identities and exhaustive circle certificates; 304 zeros.
+PASS ell=10, angle index=1: 8 exact defining identities and exhaustive circle certificates; 384 zeros.
+PASS ell=10, angle index=3: 8 exact defining identities and exhaustive circle certificates; 384 zeros.
+PASS ell=12, angle index=1: 8 exact defining identities and exhaustive circle certificates; 464 zeros.
+PASS ell=12, angle index=5: 8 exact defining identities and exhaustive circle certificates; 464 zeros.
+PASS: ell=4,c=1/4 is exactly x^8+14x^4y^4+y^8.
+PASS: 88 exact construction/normalization checks, 3144 rigorously certified circle zeros.
+The all-degree theorem follows from the Mellin/Euler proof; C25-C27 residual combinations remain unresolved.

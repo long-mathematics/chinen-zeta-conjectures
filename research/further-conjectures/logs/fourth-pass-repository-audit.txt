@@ -1,0 +1,18 @@
+Fourth-pass repository audit — 2026-12-06 (America/New_York)
+Baseline commit: f56178b1192e250c7a522fa3baf13733044d4f36
+PASS: all 18 original verifier/log hashes, 22 second-pass hashes, and 10 nonexistence-package hashes agree.
+PASS: all 21 third-pass manifest file hashes agree with the published baseline commit; all 14 unchanged package files also agree in the current working tree.
+PASS: all 20 third-pass unchanged-dependency hashes still agree.
+PASS: the inventory contains exactly C01-C39: 32 solved, 7 partially solved, 0 wholly unsolved.
+PASS: the partial IDs are C20, C25, C26, C27, C31, C32, C39; C04 is solved.
+PASS: all 310 local Markdown file links in edited and new notes resolve; mathematical expressions and code are excluded.
+PASS: all changes are confined to the 7 current index/status documents and 16 new fourth-pass proof, verifier, certificate, review, manifest, and audit files.
+PASS: all 22 recorded proof/verifier dependencies match the baseline commit.
+PASS: the submitted manuscript, PDF, source archive, and earlier proof/certificate packages are unchanged.
+PASS: all four new complete default verifiers were run successfully in the root session.
+PASS: C04 includes indeterminate-degree and continuous quartic identities, 26 factorial/trace comparisons, 468 interior trace roots, all uniform beta inequalities, four exact integrals, 16 actual extremal/zeta comparisons, eight transports, and two initial cases.
+PASS: general dihedral products include 88 exact defining comparisons and 3144 certified circle zeros.
+PASS: actual q=3/2 local limits include eight uniform positive-coefficient scalar certificates, residual normalization, phase, center, and denominator checks.
+PASS: C39 includes 21 independent normalizations, 763 closed-interval certificates, 56894 positive Bernstein coefficients, 102 rational Gaussian points, all degrees 4..139, and the uniform m>=140 tail.
+Mathematical status: C04 complete; C39 sharp union complete but per-degree below-one classification still partial; C31 and C32 remain globally unresolved with a new actual-family local theorem; C25-C27 remain partial.
+Review status: independent internal AI-assisted mathematical audits and source checks; no external review or publication-priority claim.
