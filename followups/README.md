@@ -1,17 +1,17 @@
 # Six follow-up papers on Chinen’s conjectures
 
-Prepared December 6, 2026 for later submission to Hexagon. **No follow-up has been submitted.** Christopher D. Long is the contributor, consistent with the [first preprint](https://hexagonmath.org/2612.00543v1). Its deposited files are unchanged.
+Christopher D. Long submitted all six papers to Hexagon on December 6, 2026. The [first preprint](https://hexagonmath.org/2612.00543v1) remains at version 1. The links use the identifiers on the submission receipts. A record may be unavailable until Hexagon makes it public.
 
 Each paper studies a finite polynomial analogue of the Riemann hypothesis. Under $T=q^{-s}$ the critical line $`\mathrm{Re}\,s=1/2`$ becomes the circle $|T|=q^{-1/2}$. The kernel paper uses Chinen’s reduced zeta polynomial. The other five use the zeta polynomial of a normalized weight enumerator.
 
-| Review PDF | Pages | Source | Preparation records |
-|---|---:|---|---|
-| [The Riemann Hypothesis for Signed Type III Weight Enumerators and Sharp Extremal Bounds at q=3/2](divisible-three/main.pdf) | 8 | [TeX](divisible-three/main.tex) · [ZIP](divisible-three/hexagon-source.zip) | [Metadata](divisible-three/metadata.md) · [Audit](divisible-three/audit.md) |
-| [The Riemann Hypothesis for Binary and Ternary Hamming Symmetrizations](hamming/main.pdf) | 4 | [TeX](hamming/main.tex) · [ZIP](hamming/hexagon-source.zip) | [Metadata](hamming/metadata.md) · [Audit](hamming/audit.md) |
-| [An Analogue of the Riemann Hypothesis for Kernel Powers and Dihedral Products](kernels/main.pdf) | 6 | [TeX](kernels/main.tex) · [ZIP](kernels/hexagon-source.zip) | [Metadata](kernels/metadata.md) · [Audit](kernels/audit.md) |
-| [Sharp Parameter Bounds and Nonexistence Results for the Riemann Hypothesis of Formal Weight Enumerators](exclusion/main.pdf) | 9 | [TeX](exclusion/main.tex) · [ZIP](exclusion/hexagon-source.zip) | [Metadata](exclusion/metadata.md) · [Audit](exclusion/audit.md) |
-| [Extremality and the Riemann Hypothesis in Dihedral Modules of Formal Weight Enumerators](dihedral/main.pdf) | 13 | [TeX](dihedral/main.tex) · [ZIP](dihedral/hexagon-source.zip) | [Metadata](dihedral/metadata.md) · [Audit](dihedral/audit.md) |
-| [The Riemann Hypothesis for Quadratic-Power Weight Enumerators: Sharp Parameter Bounds and Concentration](quadratic/main.pdf) | 11 | [TeX](quadratic/main.tex) · [ZIP](quadratic/hexagon-source.zip) | [Metadata](quadratic/metadata.md) · [Audit](quadratic/audit.md) |
+| Review PDF | Pages | Source | Submission records | Hexagon |
+|---|---:|---|---|---|
+| [The Riemann Hypothesis for Signed Type III Weight Enumerators and Sharp Extremal Bounds at q=3/2](divisible-three/main.pdf) | 8 | [TeX](divisible-three/main.tex) · [ZIP](divisible-three/hexagon-source.zip) | [Receipt and metadata](divisible-three/metadata.md) · [Audit](divisible-three/audit.md) | [2612.00571v1](https://hexagonmath.org/abs/2612.00571) |
+| [The Riemann Hypothesis for Binary and Ternary Hamming Symmetrizations](hamming/main.pdf) | 4 | [TeX](hamming/main.tex) · [ZIP](hamming/hexagon-source.zip) | [Receipt and metadata](hamming/metadata.md) · [Audit](hamming/audit.md) | [2612.00572v1](https://hexagonmath.org/abs/2612.00572) |
+| [An Analogue of the Riemann Hypothesis for Kernel Powers and Dihedral Products](kernels/main.pdf) | 6 | [TeX](kernels/main.tex) · [ZIP](kernels/hexagon-source.zip) | [Receipt and metadata](kernels/metadata.md) · [Audit](kernels/audit.md) | [2612.00573v1](https://hexagonmath.org/abs/2612.00573) |
+| [Sharp Parameter Bounds and Nonexistence Results for the Riemann Hypothesis of Formal Weight Enumerators](exclusion/main.pdf) | 9 | [TeX](exclusion/main.tex) · [ZIP](exclusion/hexagon-source.zip) | [Receipt and metadata](exclusion/metadata.md) · [Audit](exclusion/audit.md) | [2612.00578v1](https://hexagonmath.org/abs/2612.00578) |
+| [Extremality and the Riemann Hypothesis in Dihedral Modules of Formal Weight Enumerators](dihedral/main.pdf) | 13 | [TeX](dihedral/main.tex) · [ZIP](dihedral/hexagon-source.zip) | [Receipt and metadata](dihedral/metadata.md) · [Audit](dihedral/audit.md) | [2612.00575v1](https://hexagonmath.org/abs/2612.00575) |
+| [The Riemann Hypothesis for Quadratic-Power Weight Enumerators: Sharp Parameter Bounds and Concentration](quadratic/main.pdf) | 11 | [TeX](quadratic/main.tex) · [ZIP](quadratic/hexagon-source.zip) | [Receipt and metadata](quadratic/metadata.md) · [Audit](quadratic/audit.md) | [2612.00576v1](https://hexagonmath.org/abs/2612.00576) |
 
 ## Why six papers
 
@@ -24,9 +24,11 @@ The [earlier plan](../research/further-conjectures/publication-plan.md) grouped 
 5. **Dihedral modules.** Sharp weights and transport feed the two endpoint arguments. The determinant is supporting material, with explicit attribution to Yamagishi.
 6. **Quadratic powers.** One parameter space includes the sharp union, decreasing upper endpoints, finite intervals and numerical corrections. This paper cites the earlier near-one and binary results and states the remaining below-one problem.
 
-## Preparing a deposit
+## Submission details
 
-Each ZIP contains only a top-level main.tex with an embedded bibliography. Select the ZIP for the intended paper. The PDF is a review copy. Verification code and data remain on GitHub. The [metadata files](divisible-three/metadata.md) follow the same layout in each directory and contain draft abstracts, classifications, comments and provenance. The [Hexagon guidance](https://hexagonmath.org/about) describes the source, contributor, license and disclosure process. The human-understanding disclosure and submission declarations must reflect the contributor’s assessment at the time of deposit.
+Each submitted ZIP contains one top-level `main.tex` with an embedded bibliography. The [submission revision](https://github.com/long-mathematics/chinen-zeta-conjectures/tree/daea309a9a776a33271a9a88ee8452a808e413ea/followups) preserves the reviewed files. The PDFs are local review copies. Each receipt summary records the identifier, time, metadata, disclosures and separate hashes for the ZIP and the Hexagon source tree.
+
+All six submissions use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and follow the [first paper’s disclosure conventions](../paper/submission-metadata.md). The text was primarily AI-generated. No human authorship or human checking and understanding was claimed.
 
 ## Reproduction
 

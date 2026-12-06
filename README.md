@@ -10,16 +10,16 @@ This inventory includes numbered conjectures, questions, numerical observations,
 
 [**Riemann hypotheses for formal weight enumerators: conjectures of Chinen and Chinen–Imamura**](https://hexagonmath.org/2612.00543v1) is public as Hexagon 2612.00543v1. It covers seven groups, C01–C03, C21 and C33–C35. The [PDF](paper/main.pdf), [source](paper/main.tex), [uploaded archive](paper/hexagon-source.zip), [receipt](paper/submission-metadata.md) and [original audit](paper/final-audit.md) are preserved.
 
-The **[six follow-up papers](followups/README.md)** cover the other 25 resolved groups. Each paper has a standalone source, review PDF, TeX-only archive and draft metadata. **None of the six has been submitted.** See the [final internal audit](followups/audit.md) for proof dependencies, exact runs and literature limitations.
+The **[six follow-up papers](followups/README.md)** cover the other 25 resolved groups. Hexagon received all six on December 6, 2026. The links use the identifiers on the submission receipts. A record may be unavailable until Hexagon makes it public. The paper titles link to the review PDFs. See the [final internal audit](followups/audit.md) for proof dependencies, exact runs and literature limitations.
 
-| Paper | Resolved groups | Additional scope |
-|---|---|---|
-| [The Riemann Hypothesis for Signed Type III Weight Enumerators and Sharp Extremal Bounds at q=3/2](followups/divisible-three/main.pdf) | C04, C29, C30 | Signed Type III RH and sharp bounds at $3/2$. Partial RH results for C31 and C32. |
-| [The Riemann Hypothesis for Binary and Ternary Hamming Symmetrizations](followups/hamming/main.pdf) | C10, C11 | All binary and ternary redundancies $r\ge3$. |
-| [An Analogue of the Riemann Hypothesis for Kernel Powers and Dihedral Products](followups/kernels/main.pdf) | C05–C09 | Both product observations and a general harmonic product theorem. |
-| [Sharp Parameter Bounds and Nonexistence Results for the Riemann Hypothesis of Formal Weight Enumerators](followups/exclusion/main.pdf) | C13, C14, C17–C19 | Equality at the sharp threshold and a classical coefficient criterion. |
-| [Extremality and the Riemann Hypothesis in Dihedral Modules of Formal Weight Enumerators](followups/dihedral/main.pdf) | C12, C15, C16, C22–C24, C28 | Two all-degree RH theorems. The determinant is an attributed appendix. |
-| [The Riemann Hypothesis for Quadratic-Power Weight Enumerators: Sharp Parameter Bounds and Concentration](followups/quadratic/main.pdf) | C36–C38 | Also settles the upper side and the union over all exponents in C39. |
+| Paper | Resolved groups | Additional scope | Hexagon |
+|---|---|---|---|
+| [The Riemann Hypothesis for Signed Type III Weight Enumerators and Sharp Extremal Bounds at q=3/2](followups/divisible-three/main.pdf) | C04, C29, C30 | Signed Type III RH and sharp bounds at $3/2$. Partial RH results for C31 and C32. | [2612.00571v1](https://hexagonmath.org/abs/2612.00571) |
+| [The Riemann Hypothesis for Binary and Ternary Hamming Symmetrizations](followups/hamming/main.pdf) | C10, C11 | All binary and ternary redundancies $r\ge3$. | [2612.00572v1](https://hexagonmath.org/abs/2612.00572) |
+| [An Analogue of the Riemann Hypothesis for Kernel Powers and Dihedral Products](followups/kernels/main.pdf) | C05–C09 | Both product observations and a general harmonic product theorem. | [2612.00573v1](https://hexagonmath.org/abs/2612.00573) |
+| [Sharp Parameter Bounds and Nonexistence Results for the Riemann Hypothesis of Formal Weight Enumerators](followups/exclusion/main.pdf) | C13, C14, C17–C19 | Equality at the sharp threshold and a classical coefficient criterion. | [2612.00578v1](https://hexagonmath.org/abs/2612.00578) |
+| [Extremality and the Riemann Hypothesis in Dihedral Modules of Formal Weight Enumerators](followups/dihedral/main.pdf) | C12, C15, C16, C22–C24, C28 | Two all-degree RH theorems. The determinant is an attributed appendix. | [2612.00575v1](https://hexagonmath.org/abs/2612.00575) |
+| [The Riemann Hypothesis for Quadratic-Power Weight Enumerators: Sharp Parameter Bounds and Concentration](followups/quadratic/main.pdf) | C36–C38 | Also settles the upper side and the union over all exponents in C39. | [2612.00576v1](https://hexagonmath.org/abs/2612.00576) |
 
 ## Conjecture inventory
 

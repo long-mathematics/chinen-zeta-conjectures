@@ -1,10 +1,10 @@
 # Final internal audit of the six follow-up papers
 
-December 6, 2026. The [paper index](README.md) links the review PDFs, upload sources, draft metadata and individual audits. All six manuscripts were rebuilt successfully. No deposit or revision was sent to Hexagon. This was an AI-assisted internal mathematical and production review. It does not establish independent human understanding, external refereeing or priority.
+December 6, 2026. The [paper index](README.md) links the review PDFs, upload sources, submission records and individual audits. All six manuscripts were rebuilt successfully. Hexagon issued receipts for all six new submissions on December 6, 2026. The first deposit was not revised. This was an AI-assisted internal mathematical and production review. It does not establish independent human understanding, external refereeing or priority.
 
 ## Scope and overlap
 
-The [public first version](https://hexagonmath.org/2612.00543v1) covers seven resolved groups. Its title, contributor, version, Theorems A–C and Sections 2–3 were checked in the [public PDF](https://hexagonmath.org/pdf/2612.00543v1). The original paper directory and deposited source ZIP are unchanged. The follow-ups cover the other 25 resolved groups exactly once as principal or supporting results. The [README](../README.md#conjecture-inventory) lists all 39 identifiers. C14 applies a classical criterion, C15 and C23 carry priority qualifications, and C38 corrects two numerical observations.
+The [public first version](https://hexagonmath.org/2612.00543v1) covers seven resolved groups. Its title, contributor, version, Theorems A–C and Sections 2–3 were checked in the [public PDF](https://hexagonmath.org/pdf/2612.00543v1). The original manuscript, PDF and deposited source ZIP are unchanged. The follow-ups cover the other 25 resolved groups exactly once as principal or supporting results. The [README](../README.md#conjecture-inventory) lists all 39 identifiers. C14 applies a classical criterion, C15 and C23 carry priority qualifications, and C38 corrects two numerical observations.
 
 The partial groups are C20, C25–C27, C31–C32 and C39. The first four require additional results on smaller conjugates. The harmonic product theorem does not prove a statement about a sum. The finite and partial counts at 3/2 do not imply global RH. The sharp union of quadratic parameters is an existence statement over exponents and does not determine every range below one.
 
@@ -12,7 +12,7 @@ The partial groups are C20, C25–C27, C31–C32 and C39. The first four require
 
 All six titles identify the family to which the Riemann hypothesis applies. The introductions explain how $T=q^{-s}$ maps the classical critical line to the circle of radius $q^{-1/2}$. In the nonexistence paper the complex variable is $u$ because $s$ already denotes $\sqrt q$. The kernel paper distinguishes a common radius in Chinen’s Definition 2.4 from the specific radii in Conjecture 3.3 and identifies the two factors removed before testing zeros.
 
-We compared the theorem statements and proofs with the [previous versions](https://github.com/long-mathematics/chinen-zeta-conjectures/tree/60dedc33c7515fcf94f4ea042262d9aee142d2af/followups). The mathematical results and inventory classifications are unchanged. We checked the printed titles and keywords against the PDF properties and draft metadata, the abstracts against the sources, and the titles and page counts in the paper index against the rebuilt documents.
+We compared the theorem statements and proofs with the [previous versions](https://github.com/long-mathematics/chinen-zeta-conjectures/tree/60dedc33c7515fcf94f4ea042262d9aee142d2af/followups). The mathematical results and inventory classifications are unchanged. We checked the printed titles and keywords against the PDF properties and submission records, the abstracts against the sources, and the titles and page counts in the paper index against the rebuilt documents.
 
 ## Proof and computational checks
 
@@ -47,4 +47,4 @@ The individual audits above map each bibliography to its sources. All 55 entries
 
 ## Production
 
-The six TeX-only archives were opened and checked byte for byte against their standalone sources. Each was compiled in a clean directory in three passes. The resulting 51 pages were rendered for visual inspection. Final logs contained no unresolved citations, cross-references, missing glyphs or bad boxes. Programs, logs, metadata and data are outside the source ZIPs. The [artifact manifest](manifest.json) records each PDF, ZIP and source hash, page count and number of bibliography entries. No account-level declarations were made on the contributor’s behalf.
+The six TeX-only archives were opened and checked byte for byte against their standalone sources. Each was compiled in a clean directory in three passes. The resulting 51 pages were rendered for visual inspection. Final logs contained no unresolved citations, cross-references, missing glyphs or bad boxes. Programs, logs, metadata and data are outside the source ZIPs. The [artifact manifest](manifest.json) records each PDF, ZIP and source hash, page count and number of bibliography entries. The contributor explicitly confirmed the declarations and authorized all six submissions. For each draft we matched the remote metadata and the hashes of the uploaded ZIP and extracted TeX against the reviewed package. Hexagon’s six previews compiled without blocking errors or warnings. Their page counts and extracted text matched the local PDFs after whitespace normalization.

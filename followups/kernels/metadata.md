@@ -1,6 +1,6 @@
-# Draft Hexagon metadata
+# Hexagon submission record
 
-Prepared December 6, 2026. No submission has been made.
+Hexagon received [2612.00573v1](https://hexagonmath.org/abs/2612.00573) on 2026-12-06 15:19:38 UTC. The identifier is from the submission receipt.
 
 ## Title
 
@@ -14,21 +14,32 @@ Christopher D. Long
 
 We prove Chinen's reduced form of Duursma's Riemann hypothesis analogue for the three kernel powers in Conjecture 3.3, with exponent at least two. Every zero of the reduced zeta polynomial lies on $|T|=q^{-1/2}$. We also prove both of Chinen's product observations for all nonnegative exponents of the additional factors. The binary products belong to a larger family of dihedral forms of arbitrary harmonic order. The zeros of an associated Mellin polynomial are simple, negative and more than one unit apart. Their spacing lets us factor the transform into Euler operators that preserve real-rootedness.
 
-## Suggested classification
+## Classification
 
 - Primary subject — math.IT (Information Theory)
-- Cross-list — math.CO (Combinatorics)
+- Cross-lists — math.CO (Combinatorics) and math.NT (Number Theory)
+- MSC — 11T71, 13A50, 12D10
 - Keywords — Riemann hypothesis analogue, zeta polynomials, kernel powers, dihedral products, Mellin transform, Euler operators
 
-## Author comments
+## Contributor comments
 
-6 pages. The zeta assertions use the reduced normalization and kernel exponent at least two. Verification material is available at https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4.
+6 pages. The zeta assertions use the reduced normalization and kernel exponent at least two.
 
-## Draft provenance
+[Verification code, archived runs and final audit](https://github.com/long-mathematics/chinen-zeta-conjectures/tree/daea309a9a776a33271a9a88ee8452a808e413ea/followups)
+
+## Provenance and disclosures
 
 Under Christopher D. Long’s direction, OpenAI ChatGPT and Codex were used in developing the arguments, preparing the text and verification programs, and auditing the mathematics, computations and sources. The proofs are analytic. Python, SymPy and python-flint with Arb were used for supporting algebra and finite tests. The review was internal.
 
-The text was primarily AI-generated. The contributor must give the current human-understanding disclosure and select a license at submission. No consent, responsibility declaration, license selection or submission of terms for this paper is inferred from the earlier deposit.
+- Text primarily AI-generated, with no human authorship claimed
+- Human checking and understanding — none
+- Systems and tools — ChatGPT, Codex, Python 3.12.16, SymPy 1.14.0, python-flint with Arb 0.9.0
+- License — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+## Receipt checksums
+
+- Uploaded ZIP — `7c4ededf0826ef42fe49a0e33d6552242c6843b67d8077387a88502e209b16fc`
+- Hexagon source tree — `41c8d8b29abd56569418f86b56d60437df83b373e1f96adf1783d9a0c69e2dd6`
 
 ## Files
 
