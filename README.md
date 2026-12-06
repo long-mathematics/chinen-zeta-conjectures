@@ -1,4 +1,4 @@
-# Chinen’s zeta conjectures for weight enumerators
+# Chinen’s Zeta Conjectures and Duursma’s Analogue of the Riemann Hypothesis
 
 **December 6, 2026 · 39 assertion groups · 32 resolved · 7 partial**
 
