@@ -136,7 +136,7 @@ $L=4(a+b)+6\delta$. Then
 \boxed{\begin{aligned}
 U_L[G^\delta F^aH^b]
 ={}&-24a(2a+4b+1+6\delta)
- G^\delta F^{a-1}H^{b+1}\\
+ G^\delta F^{a-1}H^{b+1}\\[0pt]
 &+48b(b-1)G^\delta F^{a+2}H^{b-2},
 \end{aligned}}\tag{5}
 ```
@@ -147,7 +147,7 @@ and
 \boxed{\begin{aligned}
 V_L[G^\delta F^aH^b]
 ={}&-24b(2b+4a+1+6\delta)
- G^\delta F^{a+1}H^{b-1}\\
+ G^\delta F^{a+1}H^{b-1}\\[0pt]
 &+48a(a-1)G^\delta F^{a-2}H^{b+2}.
 \end{aligned}}\tag{6}
 ```

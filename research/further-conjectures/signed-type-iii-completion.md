@@ -114,8 +114,8 @@ Dividing the coefficient of the braces in (3) by $`v_j`$ gives
 
 ```math
 \begin{aligned}
-&(j-K_0/2)(r+j)(r+j-1)f_j\\
-&\quad-a(j-1-g)(r+j-1)(r+M-j+1)f_{j-1}\\
+&(j-K_0/2)(r+j)(r+j-1)f_j\\[0pt]
+&\quad-a(j-1-g)(r+j-1)(r+M-j+1)f_{j-1}\\[0pt]
 &\quad+(j-2-g+\lambda)(r+M-j+2)(r+M-j+1)f_{j-2}.
 \end{aligned} \tag{4}
 ```
@@ -125,8 +125,8 @@ the polynomial represented by (4) is $`\mathscr L f`$, where
 
 ```math
 \begin{aligned}
-\mathscr L={}&(E-K_0/2)(E+r)(E+r-1)\\
-&-az(E-g)(E+r)(r+M-E)\\
+\mathscr L={}&(E-K_0/2)(E+r)(E+r-1)\\[0pt]
+&-az(E-g)(E+r)(r+M-E)\\[0pt]
 &+z^2(E-g+\lambda)(r+M-E)(r+M-1-E).
 \end{aligned} \tag{5}
 ```

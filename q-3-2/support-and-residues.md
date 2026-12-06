@@ -64,7 +64,7 @@ For real $`\ell<r`$, put
 ```math
 \begin{aligned}
 B_\ell&=\mathrm{Bez}\left(A_0,
-  \mathrm{rem}_{A_0}[(Y-\ell)R_0]\right),\\
+  \mathrm{rem}_{A_0}[(Y-\ell)R_0]\right),\\[0pt]
 B_r&=\mathrm{Bez}\left(A_0,
   \mathrm{rem}_{A_0}[(r-Y)R_0]\right).
 \end{aligned}

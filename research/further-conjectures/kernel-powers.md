@@ -67,9 +67,9 @@ Write
 
 ```math
 \begin{aligned}
- A(x,y)&=xy(x^2-y^2),&\quad \Phi(x,y)&=x^2+y^2,\\
+ A(x,y)&=xy(x^2-y^2),&\quad \Phi(x,y)&=x^2+y^2,\\[0pt]
  \Psi(x,y)&=x^8+14x^4y^4+y^8,&
- C(x,y)&=y(x^3-y^3),\\
+ C(x,y)&=y(x^3-y^3),\\[0pt]
  U_0(x,y)&=y(x-y),&\quad \Phi_q(x,y)&=x^2+(q-1)y^2.
 \end{aligned}
 ```
@@ -272,12 +272,12 @@ Put
 
 ```math
 \begin{aligned}
- U(z)&=1+3z/\sqrt2+z^2,\\
- V(z)&=1+\sqrt2z+z^2,\\
+ U(z)&=1+3z/\sqrt2+z^2,\\[0pt]
+ V(z)&=1+\sqrt2z+z^2,\\[0pt]
  B(z)&=(1+z/\sqrt2)^8
-       +14(1+z/\sqrt2)^4(z/\sqrt2)^4+(z/\sqrt2)^8,\\
- F(z)&=U(z)^mV(z)^vB(z)^w,\\
- N&=2m+2v+8w,\qquad L=2m+N=4m+2v+8w,\\
+       +14(1+z/\sqrt2)^4(z/\sqrt2)^4+(z/\sqrt2)^8,\\[0pt]
+ F(z)&=U(z)^mV(z)^vB(z)^w,\\[0pt]
+ N&=2m+2v+8w,\qquad L=2m+N=4m+2v+8w,\\[0pt]
  R(z)&=\mathcal D_{m,N}F(z),\qquad K=m+N+1.
 \end{aligned}
  \tag{8}
@@ -301,8 +301,8 @@ $`u=L_+(r)/L_-(r)`$. Direct identities are
 
 ```math
 \begin{aligned}
- L_+^4-L_-^4&=4i\sqrt2\,rU(r),\\
- L_+L_-&=V(r),\\
+ L_+^4-L_-^4&=4i\sqrt2\,rU(r),\\[0pt]
+ L_+L_-&=V(r),\\[0pt]
  L_+^8+14L_+^4L_-^4+L_-^8&=16B(r).
 \end{aligned}
  \tag{10}
@@ -360,7 +360,7 @@ the real projective line bijectively onto the unit circle. More precisely,
 ```
 
 Here $`(\eta-x)(1-\eta x)=\eta D(x)`$ and
-$2K-(L+2)=N$. The right side is the degree-$N$ homogenization of
+$2K-(L+2)=N$. The right side is the homogenization to degree $N$ of
 $R$. At $`x=\eta`$ it is nonzero because $`R(0)\ne0`$; at
 $`x=\bar\eta`$ it is nonzero because the leading coefficient of $R$
 is nonzero. The projective point $`x=\infty`$ corresponds to

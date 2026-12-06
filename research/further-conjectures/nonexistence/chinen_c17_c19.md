@@ -37,7 +37,7 @@ W\!\left(\frac{x+ay}{\sqrt q},\frac{x-y}{\sqrt q}\right)
 =-W(x,y).
 ```
 
-The harmonic expressions agree with Chinen's generators; see [2, Proposition 2.1]. A basis of the degree-$n$ negative component is
+The harmonic expressions agree with Chinen's generators; see [2, Proposition 2.1]. A basis of the negative component in degree $n$ is
 
 ```math
 H_\ell=G^{(n-\ell)/2}\Phi_\ell,\qquad
@@ -416,7 +416,7 @@ For $`|T|=\rho`$, RH and the arithmetic-geometric mean inequality give
 ```math
 \begin{aligned}
 \prod_j|1-T/\alpha_j|^2
-&\le\left(1+q\rho^2+\frac{2\rho(q-2)}{D}\right)^D,\\
+&\le\left(1+q\rho^2+\frac{2\rho(q-2)}{D}\right)^D,\\[0pt]
 |P(T)|
 &\le |p_0|(1+q\rho^2)^{D/2}
 \exp\!\left(\frac{\rho(q-2)}{1+q\rho^2}\right).

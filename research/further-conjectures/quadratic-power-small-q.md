@@ -8,7 +8,7 @@ finite affirmative certificates, the corrected classifications are
 ```math
  \begin{array}{c|c}
  q&\text{RH holds for }m\ge2\text{ exactly when}\\\hline
- 1/2&3\le m\le5,\\
+ 1/2&3\le m\le5,\\[0pt]
  4/5&2\le m\le29.
  \end{array}
 ```

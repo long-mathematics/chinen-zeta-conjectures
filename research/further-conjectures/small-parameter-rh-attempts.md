@@ -337,7 +337,7 @@ Therefore `R` has at most `4s` off-circle zeros. Removing the fixed factor
 \#\{\text{off-circle zeros of }P\}
 \le 4s-e_{\mathrm{off}}
 =\begin{cases}
-\ell-4,&\ell\text{ even},\\
+\ell-4,&\ell\text{ even},\\[0pt]
 \ell-3,&\ell\text{ odd}.
 \end{cases} \tag{16}
 ```

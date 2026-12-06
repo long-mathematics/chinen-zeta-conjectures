@@ -626,7 +626,7 @@ reversal followed by radial integration gives the exact phase identity
 ```math
 \begin{aligned}
 \int_1^i p(u)u^{-L-2-\delta}\,du
- &=-\int_1^{-i}v^\delta\check p(v)\,dv\\
+ &=-\int_1^{-i}v^\delta\check p(v)\,dv\\[0pt]
  &=\bigl(1-(-i)^{\nu+\delta+1}\bigr)
        \int_0^1v^\delta\check p(v)\,dv.
 \end{aligned}
@@ -642,7 +642,7 @@ expand it at infinity:
 ```math
 \begin{aligned}
 S_p(X)
-&=\int_1^i\frac{p(u)}{(1-\bar\eta Xu)^{L+2}}\,du\\
+&=\int_1^i\frac{p(u)}{(1-\bar\eta Xu)^{L+2}}\,du\\[0pt]
 &=(-\bar\eta X)^{-L-2}
  \sum_{\delta\ge0}\binom{L+1+\delta}{\delta}
        (\bar\eta X)^{-\delta}

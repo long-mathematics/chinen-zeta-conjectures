@@ -8,12 +8,12 @@
     "sha256": "a40f1c7f7355111666a4964a91f73e88c60bb1aa17a75e01c8121338bbdfe1f3"
   },
   "certificate_supports.md": {
-    "bytes": 4468,
-    "sha256": "a941caf20d6dbff78e6df0fa9bcb7369697d961bd92db13bb087eb2171e01136"
+    "bytes": 4474,
+    "sha256": "ce5e341b23ce318db1ad4453956d8da95f2abf953fe00148179b5d23fd133274"
   },
   "chinen_c17_c19.md": {
-    "bytes": 17980,
-    "sha256": "ea640e310c1365c3e66def2a35e2dff7a802b26297f22cabce3101188a15e94e"
+    "bytes": 17988,
+    "sha256": "85ae15e5c7a3f66d7c3a456e05d348ecf58e8e2c2d51a4dd60b2cc7b3f6845ef"
   },
   "integration.md": {
     "bytes": 1985,

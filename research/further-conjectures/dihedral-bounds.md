@@ -124,7 +124,7 @@ For `epsilon=1`, formal residue substitution cancels `F` exactly:
 \begin{aligned}
 c_j
  &=\mathrm{Res}_{t=0}\,
- \frac1{F(t)G(t)^N}\,z(t)^{-j-1}z'(t)\,dt\\
+ \frac1{F(t)G(t)^N}\,z(t)^{-j-1}z'(t)\,dt\\[0pt]
  &=[t^j]\,G(t)^{\ell j-N-1}B(t)^{-2j-1}.
 \end{aligned} \tag{7}
 ```

@@ -130,7 +130,7 @@ $(1+z)^m$: its homogeneous specialization is $(1-2t)^m$, with $m$ odd.
 In both cases the full homogeneous integrand is antisymmetric under
 $`t\mapsto1-t`$. The beta integral and Euler's homogeneous identity,
 followed by integration by parts exactly as in
-[the negative $q=4/3$ proof](negative-q43-rh.md#2-the-endpoint-derivative-identity),
+[the negative-sector proof](negative-q43-rh.md#2-the-endpoint-derivative-identity) at $q=4/3$,
 give
 
 ```math

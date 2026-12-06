@@ -292,8 +292,8 @@ imply
 
 ```math
 \begin{aligned}
-u\le23/100&\Longrightarrow b_+(u)<1/4,\\
-u\ge23/100&\Longrightarrow18b_+(u)^2>1,\\
+u\le23/100&\Longrightarrow b_+(u)<1/4,\\[0pt]
+u\ge23/100&\Longrightarrow18b_+(u)^2>1,\\[0pt]
 u\ge6/25&\Longrightarrow b_+(u)>129/500,
 \quad18b_+(u)^2-1>1/10.
 \end{aligned}

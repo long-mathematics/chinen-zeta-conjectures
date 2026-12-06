@@ -364,7 +364,7 @@ and differentiation with respect to $Z$ gives
 
 ```math
 \begin{aligned}
-(Z-2D)J_m={}&2m(q-1)D^2J_{m-1}\\
+(Z-2D)J_m={}&2m(q-1)D^2J_{m-1}\\[0pt]
 &+(2m-3)!!(\widetilde C_m'-qD\widetilde C_{m-1}')-K_m.
 \end{aligned} \tag{22}
 ```

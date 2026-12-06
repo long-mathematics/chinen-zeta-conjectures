@@ -17,7 +17,7 @@ and
 \phi_\ell(x,y)=\sum_h(-1)^h\binom\ell{2h}a^h x^{\ell-2h}y^{2h}.
 ```
 
-The degree-$n$ negative eigenspace has the harmonic basis
+The negative eigenspace in degree $n$ has the harmonic basis
 
 ```math
 H_\ell=G^{(n-\ell)/2}\phi_\ell,
@@ -38,7 +38,7 @@ For every degree in the table, the accompanying exact data specify strictly posi
 \sum_{r\in S_n}\lambda_rD_r(H_\ell)=-p_0(H_\ell)
 ```
 
-for every harmonic basis element. By linearity the identity holds throughout the degree-$n$ negative eigenspace.
+for every harmonic basis element. By linearity the identity holds throughout the negative eigenspace in degree $n$.
 
 Under RH with actual first weight two,
 

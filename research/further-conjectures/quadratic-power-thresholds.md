@@ -38,7 +38,7 @@ its first weight is two and its degree is `2m-2`. The functional equation is
 ```math
 \begin{aligned}
  (2m-1)(1-2T+qT^2)P_{m,q}(T)
- ={}&2m(q-1)T^2P_{m-1,q}(T)\\
+ ={}&2m(q-1)T^2P_{m-1,q}(T)\\[0pt]
  &+1-qT-q^mT^{2m-1}+q^mT^{2m}.
 \end{aligned} \tag{2}
 ```

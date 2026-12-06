@@ -205,7 +205,7 @@ and `N+1=2m-1` turn (5) into the especially simple formula
 ```math
 \begin{aligned}
 P_{m,q}(z/s)=\int_0^1
-&\{(1-t)^2+2cz t(1-t)+z^2t^2\}^{m-2}\\
+&\{(1-t)^2+2cz t(1-t)+z^2t^2\}^{m-2}\\[0pt]
 &\cdot\{(1-t)^2+Bz t(1-t)+z^2t^2\}\,dt.
 \end{aligned} \tag{8}
 ```
@@ -322,7 +322,7 @@ For any fixed `a>=0`, set `t=(1+a/m)/4`. Using `sum_(j>=0)c_j=2`,
 \begin{aligned}
 2\sqrt m\{H_m(t)-1\}
 ={}&\sqrt m\sum_{j=0}^{m-1}c_j
-       \{(1+a/m)^{j+1}-1\}\\
+       \{(1+a/m)^{j+1}-1\}\\[0pt]
 &-\sqrt m\sum_{j=m}^{\infty}c_j.
 \end{aligned} \tag{16}
 ```

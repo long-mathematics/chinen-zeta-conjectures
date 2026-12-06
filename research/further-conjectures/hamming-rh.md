@@ -156,8 +156,8 @@ The denominator in (6) is at least `m(m-1)`. Using `u_i<=1` gives
  \sum_{i=1}^{m+2}|e_i|
  &\le\frac{1}{m(m-1)}\left\{
  6(m+1)\sum_{i\ge2}(i-1)c^i+
- \sum_{i\ge2}(i^3-i)c^i\right\}\\
- &=\frac{6(m+1)c^2/(1-c)^2+6c^2/(1-c)^4}{m(m-1)}\\
+ \sum_{i\ge2}(i^3-i)c^i\right\}\\[0pt]
+ &=\frac{6(m+1)c^2/(1-c)^2+6c^2/(1-c)^4}{m(m-1)}\\[0pt]
  &<\frac{300m+3975}{8m(m-1)}.
 \end{aligned} \tag{9}
 ```
@@ -189,7 +189,7 @@ Equations (5)–(7) therefore give
 \begin{aligned}
  \sum_{i=1}^{m+2}|e_i|
  &\le \frac{2c}{3m+1}
- +\frac{m(18S_1+12S_0)+4S_3+22S_1+12S_0}{2m(2m+1)}\\
+ +\frac{m(18S_1+12S_0)+4S_3+22S_1+12S_0}{2m(2m+1)}\\[0pt]
  &<\frac{6}{5(3m+1)}+
  \frac{675m+4302}{20m(2m+1)}.
 \end{aligned} \tag{10}

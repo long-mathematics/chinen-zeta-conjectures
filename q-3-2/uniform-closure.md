@@ -169,7 +169,7 @@ their ordered list. Since $e$ is positive, condition 3 gives
 ```math
  \mathrm{sgn}\,P_0(\alpha_i)
  =\begin{cases}
-   (-1)^{d-i+1},&\alpha_i<\rho,\\
+   (-1)^{d-i+1},&\alpha_i<\rho,\\[0pt]
    (-1)^{d-i},&\alpha_i>\rho.
   \end{cases}
 ```
@@ -269,9 +269,9 @@ $`u_j>0`$ and $`\epsilon_j\in \{1,-1\}`$. The real arrowhead matrix
 
 ```math
  M=\begin{pmatrix}
- -b/a&u_1&\cdots&u_N\\
- \epsilon_1u_1&t_1&&0\\
- \vdots&&\ddots&\\
+ -b/a&u_1&\cdots&u_N\\[0pt]
+ \epsilon_1u_1&t_1&&0\\[0pt]
+ \vdots&&\ddots&\\[0pt]
  \epsilon_Nu_N&0&&t_N
  \end{pmatrix}
 ```
@@ -332,7 +332,7 @@ Then one explicit formula for the other coefficient is
 ```math
 \begin{aligned}
  b_0={}&-\frac78\sum_{j=0}^4(-1)^j\binom4j
- 4_{[4-j]}4_{[j]}(L-M)_{[j]}M_{[4-j]}\\
+ 4_{[4-j]}4_{[j]}(L-M)_{[j]}M_{[4-j]}\\[0pt]
  &+840c_1(M+3)_{[3]}(2M-L+3)
        -a_0(c_1+101/8).
 \end{aligned}
@@ -380,7 +380,7 @@ write $\partial=d/dx$. The fourth-transvectant operator in affine coordinates is
 ```math
 \begin{aligned}
  \mathcal J_{n,a}={}&1680a\partial^4-840(n-3)a'\partial^3
- +180(n-2)(n-3)a''\partial^2\\
+ +180(n-2)(n-3)a''\partial^2\\[0pt]
  &-20(n-1)(n-2)(n-3)a'''\partial
  +n(n-1)(n-2)(n-3)a''''.
 \end{aligned}

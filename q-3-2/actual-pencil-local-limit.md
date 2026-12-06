@@ -113,9 +113,9 @@ where, with `d=3k+3`,
 
 ```math
 \begin{aligned}
-V&=\frac{(d+1)(d+2)(d+3)}{(n-d)(n-d-1)(n-d-2)},\\
+V&=\frac{(d+1)(d+2)(d+3)}{(n-d)(n-d-1)(n-d-2)},\\[0pt]
 b_1&=-\frac{21}{8}k-\frac{101}{8}
-       +\frac52\nu-11\epsilon,\\
+       +\frac52\nu-11\epsilon,\\[0pt]
 U&=\frac78+
 R\left(\frac78(d-7)-\frac52(\nu+4)+11\epsilon\right)+Vb_1.
 \end{aligned}
@@ -181,11 +181,11 @@ have constant term one:
 ```math
 \begin{aligned}
 Q_m(v)={}&(1+hv)^\nu
-\bigl((1-hv)(1+34hv+\lambda v^2)\bigr)^\epsilon\\
+\bigl((1-hv)(1+34hv+\lambda v^2)\bigr)^\epsilon\\[0pt]
 &\times\left\{
 (1-v)^3(1-\lambda v)^3+
 \frac{v(1+hv)^4}{(1+h)^4\gamma c_3}
-\right\},\\
+\right\},\\[0pt]
 c_3={}&-\frac1{192\sqrt3(1-\lambda)^3}.
 \end{aligned}
 \tag{10}

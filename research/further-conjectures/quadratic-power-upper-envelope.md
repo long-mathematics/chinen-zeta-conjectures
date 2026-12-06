@@ -46,23 +46,24 @@ $`t_m\in(1/4,1/2)`$. Put
 
 Then the following statements hold.
 
-1. For every $`q>1`$,
+**1.** For every $`q>1`$,
 
-   ```math
-   P_{m,q}(q^{-1/2})\ge0
-   \quad\Longleftrightarrow\quad 1<q\le\beta_m. \tag{2}
-   ```
+```math
+P_{m,q}(q^{-1/2})\ge0
+\quad\Longleftrightarrow\quad 1<q\le\beta_m. \tag{2}
+```
 
-2. RH implies $`1<q\le\beta_m`$. If $`q>\beta_m`$, the zeta polynomial
-   has a positive real reciprocal pair strictly off its critical circle.
-3. The bounds strictly decrease:
+**2.** RH implies $`1<q\le\beta_m`$. If $`q>\beta_m`$, the zeta polynomial
+has a positive real reciprocal pair strictly off its critical circle.
 
-   ```math
-   \beta_{m+1}<\beta_m,\qquad
-   \lim_{m\to\infty}\beta_m=1. \tag{3}
-   ```
+**3.** The bounds strictly decrease.
 
-   In particular $`\beta_2=4+2\sqrt3`$.
+```math
+\beta_{m+1}<\beta_m,\qquad
+\lim_{m\to\infty}\beta_m=1. \tag{3}
+```
+
+In particular $`\beta_2=4+2\sqrt3`$.
 
 Thus $`(1,\beta_m]`$ is exactly the set above one permitted by the
 positive-endpoint test. It is a proved upper bound on the RH set, not

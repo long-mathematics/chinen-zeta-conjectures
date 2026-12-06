@@ -274,9 +274,9 @@ divisor of `j` is at most `j/2`, so
 \begin{aligned}
  jB_j
  &\ge q^j-2gq^{j/2}
-       -\sum_{1\le d\le j/2}(q^d+2gq^{d/2})\\
+       -\sum_{1\le d\le j/2}(q^d+2gq^{d/2})\\[0pt]
  &\ge q^j-\left(2g+\frac q{q-1}\right)q^{j/2}
-       -\frac{2g\sqrt q}{\sqrt q-1}q^{j/4}\\
+       -\frac{2g\sqrt q}{\sqrt q-1}q^{j/4}\\[0pt]
  &\ge x^4-(2g+2)x^2-7gx,\qquad x=q^{j/4}.
 \end{aligned} \tag{3}
 ```

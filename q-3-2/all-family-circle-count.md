@@ -143,7 +143,7 @@ where the real polynomial
 ```math
 \begin{aligned}
 V(t)={}&(1-\lambda t)^m
-\left(\frac{1+ht}{1+h}\right)^\nu\mathcal B(t)^\epsilon\\
+\left(\frac{1+ht}{1+h}\right)^\nu\mathcal B(t)^\epsilon\\[0pt]
 &\times\left\{
 \frac{t(1+ht)^4}{(1+h)^4}
  +\gamma c^3(1-t)^3(1-\lambda t)^3\right\}

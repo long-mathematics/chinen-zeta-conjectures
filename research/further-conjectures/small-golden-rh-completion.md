@@ -237,10 +237,10 @@ The five determinants $`a_rd_r-b_rc_r`$ are respectively
 
 ```math
 \begin{aligned}
-&400(5k+2)(5k+3)(5k+4)(10k+3),\\
-&500(2k+1)(5k+3)(5k+4)(10k+7),\\
-&200(10k+7)(10k+9),\\
-&250(k+1)(10k+11),\\
+&400(5k+2)(5k+3)(5k+4)(10k+3),\\[0pt]
+&500(2k+1)(5k+3)(5k+4)(10k+7),\\[0pt]
+&200(10k+7)(10k+9),\\[0pt]
+&250(k+1)(10k+11),\\[0pt]
 &100(5k+6)(10k+13).
 \end{aligned}
 ```
@@ -349,7 +349,7 @@ The quotient $`B_0/(u-u_0)`$ is a polynomial. Therefore
 
 ```math
 \begin{aligned}
-\mathcal P_r(u)={}&-2UJ_rD_1-b(1-4u)(J_r'D_1+J_r)+2bJ_rD_1\\
+\mathcal P_r(u)={}&-2UJ_rD_1-b(1-4u)(J_r'D_1+J_r)+2bJ_rD_1\\[0pt]
 &-\kappa e_r\mathcal Fcv^rD_1^2
 +498\cdot20\alpha\tau_r(u-u_0)^2D_1^2-\frac{D_1^2}{10000}
 \end{aligned} \tag{15}
@@ -364,8 +364,8 @@ JSON; the verifier constructs (15) independently and checks every sign.
 The same exact arithmetic verifies $`J_r(3/20)>0`$.
 
 For clarity, the conversion being certified is elementary. If
-$`\mathcal P_r(l+(h-l)t)=\sum_{j=0}^n a_jt^j`$, its degree-$n$ Bernstein
-coefficients are
+$`\mathcal P_r(l+(h-l)t)=\sum_{j=0}^n a_jt^j`$, its Bernstein coefficients
+in degree $n$ are
 
 ```math
 B_i=\sum_{j=0}^i a_j\frac{\binom ij}{\binom nj},\qquad 0\le i\le n.
