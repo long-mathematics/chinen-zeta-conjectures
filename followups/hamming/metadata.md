@@ -4,7 +4,7 @@ Prepared December 6, 2026. No submission has been made.
 
 ## Title
 
-Simple zeta zeros for binary and ternary Hamming symmetrizations
+The Riemann Hypothesis for Binary and Ternary Hamming Symmetrizations
 
 ## Contributor
 
@@ -12,17 +12,17 @@ Christopher D. Long
 
 ## Abstract
 
-For every binary or ternary Hamming code of redundancy at least three, the zeta polynomial of its MacWilliams-invariant symmetrization has only simple zeros on the critical circle. This settles the two field sizes left by Chinen's general Hamming theorem. A second difference of the reversed simplex polynomial gives a uniform zero-free estimate in the closed disk. The argument of a finite Blaschke product then counts the zeros of the symmetrization.
+We prove Duursma's analogue of the Riemann hypothesis for the MacWilliams-invariant symmetrizations of binary and ternary Hamming codes of redundancy at least three. For both field sizes $q=2,3$, all zeta zeros are simple and lie on $|T|=q^{-1/2}$. This completes Chinen's Hamming theorem. Apart from the binary case of redundancy three, which factors explicitly, a second difference shows that the reversed simplex polynomial has no zeros in the closed unit disk. A finite Blaschke product then gives simplicity.
 
 ## Suggested classification
 
 - Primary subject — math.IT (Information Theory)
 - Cross-list — math.CO (Combinatorics)
-- Keywords — Hamming codes, simplex codes, zeta polynomials, Blaschke products, simple zeros
+- Keywords — Riemann hypothesis analogue, zeta polynomials, Hamming codes, simplex codes, Blaschke products, simple zeros
 
 ## Author comments
 
-3 pages. Binary and ternary invariant symmetrizations in every redundancy at least three. Verification material is available at https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4.
+4 pages. Binary and ternary invariant symmetrizations in every redundancy at least three. Verification material is available at https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4.
 
 ## Draft provenance
 

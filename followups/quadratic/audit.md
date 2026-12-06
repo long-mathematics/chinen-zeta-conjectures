@@ -34,7 +34,8 @@ For a degree-$n$ witness $p$ on $[l,r]$, the checker forms $(1+t)^n p((l+rt)/(1+
 | 7 | Checked the exact Git tree, six scripts, certificate file and archived calculations described above. |
 | 8 | [SymPy citation instructions](https://docs.sympy.org/latest/citing.html) confirm the article and DOI. |
 | 9 | [Versioned python-flint release](https://pypi.org/project/python-flint/0.9.0/) confirms the package version and year. |
+| 10 | Checked [Duursma’s chapter](https://doi.org/10.1090/dimacs/056/09) and [Definition 4.1 in the author’s text](https://web.archive.org/web/20030512013241id_/http://www.math.uiuc.edu/~duursma/pub/dimacs.ps). The reciprocal roots have modulus $\sqrt q$ exactly when the zeros have modulus $1/\sqrt q$. |
 
 ## Typesetting
 
-The standalone source compiled with pdfLaTeX in three passes. All nine bibliography entries were cited and resolved. The final build had no overfull boxes or undefined references. All eleven rendered pages were visually checked, including the three-column tail bounds, rational event intervals and command-line option.
+The standalone source compiled with pdfLaTeX in three passes. All ten bibliography entries were cited and resolved. The final build had no overfull boxes or undefined references. All eleven rendered pages were visually checked, including the three-column tail bounds, rational event intervals and command-line option.

@@ -3,7 +3,9 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={Sharp weights and critical-circle zeros in dihedral modules of formal weight enumerators},pdfauthor={Christopher D. Long}}
+\hypersetup{pdfauthor={Christopher D. Long},
+  pdftitle={Extremality and the Riemann Hypothesis in Dihedral Modules of Formal Weight Enumerators},
+  pdfkeywords={Riemann hypothesis analogue, zeta polynomials, dihedral invariants, formal weight enumerators, real-rootedness, validated computation}}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -21,23 +23,28 @@
 \allowdisplaybreaks[1]
 \setlength{\emergencystretch}{1.5em}
 \raggedbottom
-\title{Sharp weights and critical-circle zeros in dihedral modules of formal weight enumerators}
+\title{Extremality and the Riemann Hypothesis\\
+in Dihedral Modules of Formal Weight Enumerators}
 \author{Christopher D. Long}
 \date{December 6, 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We prove the Riemann hypothesis for all extremal MacWilliams
-anti-invariants in the dihedral families at $q=4/3$ and $q=6-2\sqrt5$.
-An inverse-binomial transform and a count of nonreal zeros leave at most
-one real reciprocal pair to exclude. Endpoint derivatives determine whether
-that pair occurs. At $6-2\sqrt5$ the leading endpoint estimate is degenerate,
-and we use a beta-moment bound and a polynomial certificate for integration
-by parts. Exact and validated finite calculations complete both proofs.
-For dihedral modules of arbitrary harmonic order we also determine the
-sharp first weight, its coefficient sign, and the unique extremal, and
-derive a degree-lowering identity and a Chebyshev determinant formula.
+We prove Duursma's analogue of the Riemann hypothesis for every
+extremal MacWilliams anti-invariant in the dihedral families of
+orders six and five at $q=4/3$ and $q=6-2\sqrt5$, respectively.
+All zeta zeros lie on $|T|=q^{-1/2}$,
+as suggested by Chinen's numerical observations.
+An inverse-binomial transform leaves at most one real reciprocal
+pair to exclude. Endpoint derivatives rule out this pair. At
+$q=6-2\sqrt5$ the leading estimate degenerates,
+and we use a beta-moment bound and an integration-by-parts certificate.
+Rigorous finite calculations complete both proofs. For arbitrary
+harmonic order we determine the sharp first weight, its coefficient
+sign and the unique extremal, and derive a degree-lowering identity
+and a Chebyshev determinant formula.
 \end{abstract}
+{\small\noindent\textbf{Keywords.} Riemann hypothesis analogue, zeta polynomials, dihedral invariants, formal weight enumerators, real-rootedness, validated computation.\par}
 
 \section{The two circle theorems}
 Write $q=1+a$ with $a>0$ and let
@@ -74,8 +81,14 @@ $\delta=\pm1$, the degree is $M=n+2-2d$ and, writing $Q(z)=P(z/\sqrt q)$,
  Q(z)=\delta z^M Q(1/z),\qquad Q(0)=A_d\big/\left(a\binom nd\right).
 \end{equation}
 See Duursma \cite{duursma} and the signed formulation
-in \cite[p.~445, (2.1)]{ky}. The Riemann hypothesis (RH) means that
-every zero of $Q$ has modulus one.
+in \cite[p.~445, (2.1)]{ky}. Duursma's analogue of the Riemann
+hypothesis for self-dual codes \cite[Definition~4.1]{duRH} asks for all zeros of $P$
+to lie on $|T|=q^{-1/2}$. Under $T=q^{-s}$ this circle corresponds
+to the line $\operatorname{Re}s=1/2$ on which the classical Riemann
+hypothesis places the nontrivial zeros of $\zeta(s)$. In the signed setting
+we use the same condition (RH). Equivalently, every zero of $Q$ has
+modulus one. Equation~\eqref{fe} pairs reciprocal zeros but does not
+by itself force them onto the unit circle.
 
 \begin{theorem}\label{main}
 Let $\ell=5$ or $6$, and put $q=\sec^2(\pi/\ell)$, respectively
@@ -867,5 +880,11 @@ The python-flint developers, \emph{python-flint}, version 0.9.0 (2026).
 M. Yamagishi, \emph{Formal weight enumerators and Chebyshev polynomials},
 Appl. Algebra Engrg. Comm. Comput. \textbf{33} (2022), no.~5, 551--568.
 \doi{10.1007/s00200-020-00469-1}.
+
+\bibitem{duRH}
+I. Duursma, \emph{A Riemann hypothesis analogue for self-dual codes},
+in \emph{Codes and Association Schemes}, DIMACS Ser. Discrete Math.
+Theoret. Comput. Sci. \textbf{56}, Amer. Math. Soc., 2001, 115--124.
+\href{https://doi.org/10.1090/dimacs/056/09}{doi:10.1090/dimacs/056/09}.
 \end{thebibliography}
 \end{document}

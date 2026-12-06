@@ -2,7 +2,9 @@
 
 **December 6, 2026 · 39 assertion groups · 32 resolved · 7 partial**
 
-For a normalized weight enumerator the Riemann hypothesis (RH) asks whether every zero of Duursma's zeta polynomial has modulus $1/\sqrt q$. The 2006 kernel questions use a reduced polynomial. This inventory includes numbered conjectures, questions, numerical observations, corrections and applications of known results. The labels track proofs in this project and in the literature. They do not establish publication priority or external refereeing.
+These papers study [Duursma’s analogue of the Riemann hypothesis](https://doi.org/10.1090/dimacs/056/09) for weight enumerators. The classical hypothesis places the nontrivial zeros of the Riemann zeta function on the line $\operatorname{Re}s=1/2$. Under $T=q^{-s}$ this line maps to the circle $|T|=1/\sqrt q$. Here **RH** asks whether every zero of the associated zeta polynomial lies on that circle. The kernel questions use [Chinen’s reduced polynomial](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1476-30.pdf#page=4), which removes the factors $(1-T)(1-qT)$.
+
+This inventory includes numbered conjectures, questions, numerical observations, corrections and applications of known results. The labels track proofs in this project and in the literature. They do not establish publication priority or external refereeing.
 
 ## Papers
 
@@ -12,12 +14,12 @@ The **[six follow-up papers](followups/README.md)** cover the other 25 resolved 
 
 | Paper | Resolved groups | Additional scope |
 |---|---|---|
-| [Extremal weight enumerators divisible by three](followups/divisible-three/main.pdf) | C04, C29, C30 | Signed Type III RH and sharp bounds at $3/2$. Partial RH results for C31 and C32. |
-| [Simple zeta zeros for Hamming symmetrizations](followups/hamming/main.pdf) | C10, C11 | All binary and ternary redundancies $r\ge3$. |
-| [Kernel powers and dihedral products](followups/kernels/main.pdf) | C05–C09 | Both product observations and a general harmonic product theorem. |
-| [A sharp parameter bound and four existence questions](followups/exclusion/main.pdf) | C13, C14, C17–C19 | Equality at the sharp threshold and a classical coefficient criterion. |
-| [Sharp weights and critical-circle zeros in dihedral modules](followups/dihedral/main.pdf) | C12, C15, C16, C22–C24, C28 | Two all-degree RH theorems. The determinant is an attributed appendix. |
-| [Zeta polynomials of quadratic powers](followups/quadratic/main.pdf) | C36–C38 | Also settles the upper side and the union over all exponents in C39. |
+| [The Riemann Hypothesis for Signed Type III Weight Enumerators and Sharp Extremal Bounds at q=3/2](followups/divisible-three/main.pdf) | C04, C29, C30 | Signed Type III RH and sharp bounds at $3/2$. Partial RH results for C31 and C32. |
+| [The Riemann Hypothesis for Binary and Ternary Hamming Symmetrizations](followups/hamming/main.pdf) | C10, C11 | All binary and ternary redundancies $r\ge3$. |
+| [An Analogue of the Riemann Hypothesis for Kernel Powers and Dihedral Products](followups/kernels/main.pdf) | C05–C09 | Both product observations and a general harmonic product theorem. |
+| [Sharp Parameter Bounds and Nonexistence Results for the Riemann Hypothesis of Formal Weight Enumerators](followups/exclusion/main.pdf) | C13, C14, C17–C19 | Equality at the sharp threshold and a classical coefficient criterion. |
+| [Extremality and the Riemann Hypothesis in Dihedral Modules of Formal Weight Enumerators](followups/dihedral/main.pdf) | C12, C15, C16, C22–C24, C28 | Two all-degree RH theorems. The determinant is an attributed appendix. |
+| [The Riemann Hypothesis for Quadratic-Power Weight Enumerators: Sharp Parameter Bounds and Concentration](followups/quadratic/main.pdf) | C36–C38 | Also settles the upper side and the union over all exponents in C39. |
 
 ## Conjecture inventory
 

@@ -3,7 +3,9 @@
 \usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
 \usepackage[margin=1in]{geometry}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdfauthor={Christopher D. Long},pdftitle={Extremal weight enumerators divisible by three at parameters 3 and 3/2}}
+\hypersetup{pdfauthor={Christopher D. Long},
+  pdftitle={The Riemann Hypothesis for Signed Type III Weight Enumerators and Sharp Extremal Bounds at q=3/2},
+  pdfkeywords={Riemann hypothesis analogue, zeta polynomials, formal weight enumerators, Type III, MacWilliams transform, extremal bounds}}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -15,23 +17,27 @@
 \newcommand{\prop}{\mathrel{\propto}}
 \setlength{\emergencystretch}{2em}
 \raggedbottom
-\title{Extremal weight enumerators divisible by three\\at parameters $3$ and $3/2$}
+\title{The Riemann Hypothesis for\\
+Signed Type III Weight Enumerators\\
+and Sharp Extremal Bounds at $q=3/2$}
 \author{Christopher D. Long}
 \date{December 6, 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We prove that every extremal ternary formal weight enumerator of negative
-MacWilliams sign satisfies the Riemann hypothesis. An identity for a
-factorial coefficient transform expresses its trace through a weighted
-derivative with positive residues. At $q=3/2$ we prove both parts of
-Chinen's Conjecture 5, with uniqueness and the sign of the first
-surviving coefficient. In all eight degree and sign classes we give a
-lower bound for the number of critical-circle zeros whose ratio to the
-zeta degree tends to two thirds. Rigorous sign counts establish simplicity
-and circle support through degree 2400 at this parameter. The two
-all-degree circle assertions at $q=3/2$ remain open.
+We prove Duursma's analogue of the Riemann hypothesis for every
+extremal signed Type III weight enumerator. All its zeta zeros lie on
+$|T|=1/\sqrt3$. A weighted derivative identity transfers the zero
+location from a comparison polynomial to the signed family.
+At $q=3/2$ we prove both first-weight bounds in Chinen's Conjecture 5.
+For each admissible degree and MacWilliams sign we determine
+the unique extremal and the sign of its first nonzero weight coefficient.
+In all eight families our lower bound for the fraction of zeta zeros on
+$|T|=\sqrt{2/3}$ tends to two thirds. Rigorous sign counts place all
+zeros on this circle and prove simplicity through degree 2400.
+The two all-degree Riemann hypotheses at $q=3/2$ remain open.
 \end{abstract}
+{\small\noindent\textbf{Keywords.} Riemann hypothesis analogue, zeta polynomials, formal weight enumerators, Type III, MacWilliams transform, extremal bounds.\par}
 
 \section{Two questions about divisibility by three}
 Let $\sigma_q(x,y)=(x+(q-1)y,x-y)/\sqrt q$. We consider homogeneous
@@ -45,16 +51,21 @@ $n-d$ is defined by
  [T^{n-d}]\frac{P(T)}{(1-T)(1-qT)}
  (xT+y(1-T))^n=\frac{W(x,y)-x^n}{q-1}.
 \end{equation}
-RH means that all its zeros lie on $|T|=1/\sqrt q$.
 In particular $P(0)=A_d/((q-1)\binom nd)\ne0$.
+Duursma formulated a Riemann hypothesis analogue for self-dual codes
+\cite[Definition~4.1]{duRH}. The classical hypothesis places the nontrivial
+zeros of $\zeta(s)$ on $\operatorname{Re}s=1/2$. The substitution
+$T=q^{-s}$ maps this line to $|T|=q^{-1/2}$. We say that $W$
+satisfies RH if every zero of $P$ lies on this circle.
 
-Chinen reported numerical evidence and asked the ternary question in \cite[Section 4, p.~172]{early}.
-He subsequently treated the first weight and a differential identity
-at $q=3$ and introduced the families at $q=3/2$ in the same paper
-\cite{three}. We state the results together because the same
-differentiation of \eqref{zeta} gives two quite different residual
-polynomials. At $q=3$ the trace of a comparison polynomial suffices.
-At $q=3/2$ a residual factor of growing degree limits the count.
+Chinen asked whether every extremal ternary formal weight enumerator
+of negative sign satisfies RH \cite[Section 4, p.~172]{early}.
+His later paper \cite{three} proves a first-weight bound and a degree
+transport at $q=3$, then raises separate questions about extremality
+and RH at $q=3/2$. Differentiating \eqref{zeta} explains the difference
+between our conclusions. At $q=3$ a comparison polynomial controls
+the entire trace. At $q=3/2$ a residual factor of growing degree limits
+the number of zeros we can locate.
 
 \begin{theorem}\label{tern}
 At $q=3$ put $G_4=x^4+8xy^3$, $C_6=x^6-20x^3y^3-8y^6$.
@@ -514,5 +525,11 @@ conjectures of Chinen and Chinen--Imamura},
 \bibitem{code}
 C. D. Long, \emph{Chinen's zeta conjectures for weight enumerators},
 \href{https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4}{GitHub repository, revision \texttt{e1e09bd}} (2026).
+
+\bibitem{duRH}
+I. Duursma, \emph{A Riemann hypothesis analogue for self-dual codes},
+in \emph{Codes and Association Schemes}, DIMACS Ser. Discrete Math.
+Theoret. Comput. Sci. \textbf{56}, Amer. Math. Soc., 2001, 115--124.
+\href{https://doi.org/10.1090/dimacs/056/09}{doi:10.1090/dimacs/056/09}.
 \end{thebibliography}
 \end{document}

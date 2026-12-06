@@ -12,3 +12,4 @@ Checked the simplex weight, vanishing last coefficient, relative scalar in the r
 2. Checked title, author, year, volume, pages and the discussion following Theorem 4.1 in the [Kyoto proceedings](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1665-03.pdf).
 3. Checked Duursma's [publication record](https://api.crossref.org/works/10.1016/S0166-218X(00)00344-9) and the definition as used by Chinen.
 4. Checked the [archived program](https://github.com/long-mathematics/chinen-zeta-conjectures/blob/e1e09bd704b4df31d8a007b358d588b48287a9a4/research/further-conjectures/verify_hamming_rh.py) at the cited revision.
+5. Checked [Duursma’s chapter](https://doi.org/10.1090/dimacs/056/09) and [Definition 4.1 in the author’s text](https://web.archive.org/web/20030512013241id_/http://www.math.uiuc.edu/~duursma/pub/dimacs.ps). The reciprocal roots have modulus $\sqrt q$ exactly when the zeros have modulus $1/\sqrt q$.

@@ -19,3 +19,4 @@ The [paper](main.pdf) proves all-degree signed Type III RH and both parts of the
 6. Checked the [classical preprint](https://hexagonmath.org/pdf/2612.00495v1), Sections 2 and 5, for the insertion count and ternary comparison.
 7. Checked [2612.00543v1](https://hexagonmath.org/pdf/2612.00543v1), Theorem A and Lemmas 3.1 and 3.3. Its result covers the other three signed types.
 8. Verified the three named programs at the [fixed Git revision](https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4).
+9. Checked [Duursma’s chapter](https://doi.org/10.1090/dimacs/056/09) and [Definition 4.1 in the author’s text](https://web.archive.org/web/20030512013241id_/http://www.math.uiuc.edu/~duursma/pub/dimacs.ps). The reciprocal roots have modulus $\sqrt q$ exactly when the zeros have modulus $1/\sqrt q$.

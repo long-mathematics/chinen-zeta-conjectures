@@ -4,7 +4,7 @@ Prepared December 6, 2026. No submission has been made.
 
 ## Title
 
-Extremal weight enumerators divisible by three at parameters 3 and 3/2
+The Riemann Hypothesis for Signed Type III Weight Enumerators and Sharp Extremal Bounds at q=3/2
 
 ## Contributor
 
@@ -12,13 +12,13 @@ Christopher D. Long
 
 ## Abstract
 
-We prove that every extremal ternary formal weight enumerator of negative MacWilliams sign satisfies the Riemann hypothesis. An identity for a factorial coefficient transform expresses its trace through a weighted derivative with positive residues. At $q=3/2$ we prove both parts of Chinen's Conjecture 5, with uniqueness and the sign of the first surviving coefficient. In all eight degree and sign classes we give a lower bound for the number of critical-circle zeros whose ratio to the zeta degree tends to two thirds. Rigorous sign counts establish simplicity and circle support through degree 2400 at this parameter. The two all-degree circle assertions at $q=3/2$ remain open.
+We prove Duursma's analogue of the Riemann hypothesis for every extremal signed Type III weight enumerator. All its zeta zeros lie on $|T|=1/\sqrt3$. A weighted derivative identity transfers the zero location from a comparison polynomial to the signed family. At $q=3/2$ we prove both first-weight bounds in Chinen's Conjecture 5. For each admissible degree and MacWilliams sign we determine the unique extremal and the sign of its first nonzero weight coefficient. In all eight families our lower bound for the fraction of zeta zeros on $|T|=\sqrt{2/3}$ tends to two thirds. Rigorous sign counts place all zeros on this circle and prove simplicity through degree 2400. The two all-degree Riemann hypotheses at $q=3/2$ remain open.
 
 ## Suggested classification
 
 - Primary subject — math.IT (Information Theory)
 - Cross-list — math.CO (Combinatorics)
-- Keywords — formal weight enumerators, Type III, MacWilliams transform, zeta polynomials, real-rootedness
+- Keywords — Riemann hypothesis analogue, zeta polynomials, formal weight enumerators, Type III, MacWilliams transform, extremal bounds
 
 ## Author comments
 

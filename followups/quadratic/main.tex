@@ -3,7 +3,9 @@
 \usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
 \usepackage[margin=1in]{geometry}
 \usepackage[colorlinks=true,urlcolor=blue,linkcolor=black,citecolor=blue]{hyperref}
-\hypersetup{pdftitle={Zeta polynomials of quadratic powers: sharp parameter bounds and concentration},pdfauthor={Christopher D. Long}}
+\hypersetup{pdfauthor={Christopher D. Long},
+  pdftitle={The Riemann Hypothesis for Quadratic-Power Weight Enumerators: Sharp Parameter Bounds and Concentration},
+  pdfkeywords={Riemann hypothesis analogue, zeta polynomials, weight enumerators, Catalan numbers, real-rootedness, Bernstein coefficients}}
 \newtheorem{mainthm}{Theorem}
 \renewcommand{\themainthm}{\Alph{mainthm}}
 \newtheorem{lemma}{Lemma}[section]
@@ -14,27 +16,28 @@
 \newcommand{\cat}{\mathrm{Cat}}
 \setlength{\emergencystretch}{1.5em}
 \raggedbottom
-\title{Zeta polynomials of quadratic powers\\[2pt]
-\large Sharp parameter bounds and concentration}
+\title{The Riemann Hypothesis for\\
+Quadratic-Power Weight Enumerators:\\
+Sharp Parameter Bounds and Concentration}
 \author{Christopher D. Long}
 \date{December 6, 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-For the weight enumerator $(x^2+(q-1)y^2)^m$, we determine exactly when
-all zeta zeros lie on the critical circle for real $q>1$. The admissible
-parameters form an interval $(1,\beta_m]$ whose endpoint is determined
-by a partial sum of the Catalan series. The endpoints decrease strictly,
-and $m(\beta_m-1)$ tends to an explicit constant. Beyond the endpoint
-exactly two zeros leave the circle. Over all $m\ge2$ the admissible real
-parameters are precisely $[2\sqrt5-4,4+2\sqrt3]\setminus\{1\}$.
-The proof of the lower bound combines a generating function with exact
-Bernstein certificates. We also prove uniform concentration at one,
-determine the complete intervals for the fifth and sixth powers, and
-correct two entries in a numerical table of Chinen and Imamura.
+We study Duursma's analogue of the Riemann hypothesis for
+$(x^2+(q-1)y^2)^m$, with $m\ge2$ and real $q>0$, $q\ne1$.
+For $q>1$ all zeta zeros lie on $|T|=q^{-1/2}$ exactly when
+$q\le\beta_m$. A partial sum of the Catalan series determines
+$\beta_m$. These endpoints decrease strictly to one, and
+$m(\beta_m-1)$ tends to an explicit constant. Above $\beta_m$
+exactly two zeros leave the circle. The union of admissible parameters
+over all exponents is $[2\sqrt5-4,4+2\sqrt3]\setminus\{1\}$.
+A generating function and exact Bernstein certificates give the
+lower bound. We prove uniform concentration at one, determine the
+complete ranges for the fifth and sixth powers, and correct two
+entries in Chinen and Imamura's numerical table.
 \end{abstract}
-\noindent\textbf{Keywords.} Weight enumerators, zeta polynomials, Catalan
-numbers, real-rootedness, Bernstein coefficients.
+{\small\noindent\textbf{Keywords.} Riemann hypothesis analogue, zeta polynomials, weight enumerators, Catalan numbers, real-rootedness, Bernstein coefficients.\par}
 
 \section{The parameter problem}
 Let $m\ge2$ be an integer and let $q>0$, $q\ne1$. The polynomial
@@ -50,9 +53,15 @@ $P_{m,q}$ have degree at most $2m-2$ and satisfy
  =\frac{W_{m,q}(x,y)-x^{2m}}{q-1}.
 \end{equation}
 Equating coefficients of $x^{2m-2-j}y^{2+j}$ in order of increasing $j$
-gives a triangular system with nonzero diagonal. Write $\R_m$ for the set of
-parameters for which every zero of $P_{m,q}$ has modulus $1/\sqrt q$.
-We call this condition RH and count zeros with multiplicity.
+gives a triangular system with nonzero diagonal.
+Duursma formulated a Riemann hypothesis analogue for self-dual codes
+\cite[Definition~4.1]{duRH}. The classical hypothesis places the nontrivial
+zeros of $\zeta(s)$ on $\operatorname{Re}s=1/2$. Under $T=q^{-s}$
+this line corresponds to $|T|=q^{-1/2}$, since
+$|q^{-s}|=q^{-\operatorname{Re}s}$. This equivalence holds on both
+sides of $q=1$. Let $\R_m$ consist of the parameters for which
+every zero of $P_{m,q}$ lies on this circle. We call this condition
+RH and count zeros with multiplicity.
 
 Chinen and Imamura \cite[(1.7), \S\S5--6]{ci} studied how $\R_m$
 varies with $m$. They gave low-degree criteria, suggested intervals for
@@ -693,7 +702,7 @@ D. Long to develop arguments, prepare the manuscript and verification
 programs, and check the mathematics, computations and references.
 
 \clearpage
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \bibitem{chinen}
 K. Chinen, \emph{On some families of divisible formal weight enumerators
 and their zeta functions}, \href{https://arxiv.org/abs/1709.03396v1}
@@ -733,5 +742,11 @@ Comput. Sci. \textbf{3} (2017), e103.
 \bibitem{flint}
 The python-flint developers, \emph{python-flint}, version 0.9.0 (2026).
 \href{https://pypi.org/project/python-flint/0.9.0/}{Official package record}.
+
+\bibitem{duRH}
+I. Duursma, \emph{A Riemann hypothesis analogue for self-dual codes},
+in \emph{Codes and Association Schemes}, DIMACS Ser. Discrete Math.
+Theoret. Comput. Sci. \textbf{56}, Amer. Math. Soc., 2001, 115--124.
+\href{https://doi.org/10.1090/dimacs/056/09}{doi:10.1090/dimacs/056/09}.
 \end{thebibliography}
 \end{document}

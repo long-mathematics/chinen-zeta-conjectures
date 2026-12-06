@@ -4,7 +4,7 @@ Prepared December 6, 2026. No submission has been made.
 
 ## Title
 
-Zeta polynomials of quadratic powers: sharp parameter bounds and concentration
+The Riemann Hypothesis for Quadratic-Power Weight Enumerators: Sharp Parameter Bounds and Concentration
 
 ## Contributor
 
@@ -12,13 +12,13 @@ Christopher D. Long
 
 ## Abstract
 
-For the weight enumerator $(x^2+(q-1)y^2)^m$, we determine exactly when all zeta zeros lie on the critical circle for real $q>1$. The admissible parameters form an interval $(1,\beta_m]$ whose endpoint is determined by a partial sum of the Catalan series. The endpoints decrease strictly, and $m(\beta_m-1)$ tends to an explicit constant. Beyond the endpoint exactly two zeros leave the circle. Over all $m\ge2$ the admissible real parameters are precisely $[2\sqrt5-4,4+2\sqrt3]\setminus\{1\}$. The proof of the lower bound combines a generating function with exact Bernstein certificates. We also prove uniform concentration at one, determine the complete intervals for the fifth and sixth powers, and correct two entries in a numerical table of Chinen and Imamura.
+We study Duursma's analogue of the Riemann hypothesis for $(x^2+(q-1)y^2)^m$, with $m\ge2$ and real $q>0$, $q\ne1$. For $q>1$ all zeta zeros lie on $|T|=q^{-1/2}$ exactly when $q\le\beta_m$. A partial sum of the Catalan series determines $\beta_m$. These endpoints decrease strictly to one, and $m(\beta_m-1)$ tends to an explicit constant. Above $\beta_m$ exactly two zeros leave the circle. The union of admissible parameters over all exponents is $[2\sqrt5-4,4+2\sqrt3]\setminus\{1\}$. A generating function and exact Bernstein certificates give the lower bound. We prove uniform concentration at one, determine the complete ranges for the fifth and sixth powers, and correct two entries in Chinen and Imamura's numerical table.
 
 ## Suggested classification
 
 - Primary subject — math.IT (Information Theory)
 - Cross-list — math.CO (Combinatorics)
-- Keywords — weight enumerators, zeta polynomials, Catalan numbers, real-rootedness, Bernstein coefficients
+- Keywords — Riemann hypothesis analogue, zeta polynomials, weight enumerators, Catalan numbers, real-rootedness, Bernstein coefficients
 
 ## Author comments
 

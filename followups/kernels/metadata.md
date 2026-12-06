@@ -4,7 +4,7 @@ Prepared December 6, 2026. No submission has been made.
 
 ## Title
 
-Critical-circle zeros for kernel powers and dihedral products
+An Analogue of the Riemann Hypothesis for Kernel Powers and Dihedral Products
 
 ## Contributor
 
@@ -12,17 +12,17 @@ Christopher D. Long
 
 ## Abstract
 
-We prove Chinen's reduced-zeta conjecture for three families of kernel powers and prove both of his product observations with unrestricted exponents. The binary products belong to a larger family associated with harmonic forms of any order and any allowed angle. Its proof uses a Mellin polynomial whose zeros are simple, negative and separated by more than one. This spacing converts an arbitrary number of product factors into real-root-preserving Euler operators.
+We prove Chinen's reduced form of Duursma's Riemann hypothesis analogue for the three kernel powers in Conjecture 3.3, with exponent at least two. Every zero of the reduced zeta polynomial lies on $|T|=q^{-1/2}$. We also prove both of Chinen's product observations for all nonnegative exponents of the additional factors. The binary products belong to a larger family of dihedral forms of arbitrary harmonic order. The zeros of an associated Mellin polynomial are simple, negative and more than one unit apart. Their spacing lets us factor the transform into Euler operators that preserve real-rootedness.
 
 ## Suggested classification
 
 - Primary subject — math.IT (Information Theory)
 - Cross-list — math.CO (Combinatorics)
-- Keywords — reduced zeta polynomials, harmonic forms, Mellin transform, Euler operators, real-rootedness
+- Keywords — Riemann hypothesis analogue, zeta polynomials, kernel powers, dihedral products, Mellin transform, Euler operators
 
 ## Author comments
 
-5 pages. The zeta assertions use the reduced normalization and kernel exponent at least two. Verification material is available at https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4.
+6 pages. The zeta assertions use the reduced normalization and kernel exponent at least two. Verification material is available at https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4.
 
 ## Draft provenance
 

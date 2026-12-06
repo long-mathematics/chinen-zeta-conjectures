@@ -16,3 +16,4 @@ The [extended run](../checks/verify_kernel_powers-extra.txt) passed 51 original-
 4. Checked the [classical preprint](https://hexagonmath.org/pdf/2612.00495v1), Sections 2–4.
 5. Checked the [earlier Chinen preprint](https://hexagonmath.org/pdf/2612.00543v1), Section 3, especially Lemmas 3.1 and 3.3.
 6. Confirmed both programs at the [fixed Git revision](https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4/research/further-conjectures).
+7. Checked [Duursma’s chapter](https://doi.org/10.1090/dimacs/056/09) and [Definition 4.1 in the author’s text](https://web.archive.org/web/20030512013241id_/http://www.math.uiuc.edu/~duursma/pub/dimacs.ps). The reciprocal roots have modulus $\sqrt q$ exactly when the zeros have modulus $1/\sqrt q$.

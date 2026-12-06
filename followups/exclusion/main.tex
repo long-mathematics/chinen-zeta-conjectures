@@ -4,7 +4,9 @@
 \usepackage[margin=1in]{geometry}
 \definecolor{ink}{RGB}{12,66,109}
 \usepackage[colorlinks=true,urlcolor=ink,citecolor=ink,linkcolor=ink]{hyperref}
-\hypersetup{pdftitle={A sharp parameter bound and four existence questions for zeta polynomials of weight enumerators},pdfauthor={Christopher D. Long}}
+\hypersetup{pdfauthor={Christopher D. Long},
+  pdftitle={Sharp Parameter Bounds and Nonexistence Results for the Riemann Hypothesis of Formal Weight Enumerators},
+  pdfkeywords={Riemann hypothesis analogue, zeta polynomials, formal weight enumerators, MacWilliams transform, nonexistence, exact certificates}}
 \newtheorem{mainthm}{Theorem}
 \renewcommand{\themainthm}{\Alph{mainthm}}
 \newtheorem{lemma}{Lemma}[section]
@@ -17,27 +19,31 @@
 \setlength{\emergencystretch}{1em}
 \widowpenalty=10000
 \clubpenalty=10000
-\title{A sharp parameter bound and four existence questions\\
-for zeta polynomials of weight enumerators}
+\title{Sharp Parameter Bounds and Nonexistence\\
+Results for the Riemann Hypothesis\\
+of Formal Weight Enumerators}
 \author{Christopher D. Long}
 \date{December 6, 2026}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-For normalized MacWilliams eigenpolynomials even in the second variable,
-we prove that a nonconstant zeta polynomial can satisfy the Riemann
-hypothesis only if $q\le 4+2\sqrt3$. At equality the unique such enumerator
-is $(x^2+(q-1)y^2)^2$. In Chinen's invariant ring at $q=6+2\sqrt5$
-only the quadratic generator satisfies the hypothesis, with constant
-zeta polynomial. We also exclude every normalized anti-invariant in the
-three rings at $4+2\sqrt2$, $2+2/\sqrt5$ and $8+4\sqrt3$.
-The proof uses differential descent and odd moments of translated
-reciprocal roots. At the middle parameter we combine an analytic estimate
-in all degrees at least $100$ with exact certificates in the $45$ smaller
-admissible degrees. An appendix gives a coefficient test for either
-MacWilliams sign by applying the Hermite--Sylvester criterion.
+We prove a sharp upper bound on the parameter in Duursma's analogue
+of the Riemann hypothesis for normalized MacWilliams eigenpolynomials
+even in the second variable. If the zeta polynomial is nonconstant
+and all its zeros lie on $|T|=q^{-1/2}$, then $q\le4+2\sqrt3$.
+At equality the unique such enumerator is $(x^2+(q-1)y^2)^2$.
+We answer four existence questions of Chinen. At $6+2\sqrt5$
+only the quadratic generator satisfies the hypothesis, vacuously.
+At $4+2\sqrt2$, $2+2/\sqrt5$ and $8+4\sqrt3$ no normalized
+anti-invariant in the specified rings satisfies it.
+We use differential descent and odd moments of translated reciprocal
+roots. At $2+2/\sqrt5$ we descend to first weight two. An analytic
+estimate then covers degrees at least $100$, and exact certificates
+cover the $45$ smaller admissible degrees. An appendix gives a
+coefficient test for either sign.
 \end{abstract}
+{\small\noindent\textbf{Keywords.} Riemann hypothesis analogue, zeta polynomials, formal weight enumerators, MacWilliams transform, nonexistence, exact certificates.\par}
 
 \section{Four existence questions}
 
@@ -55,8 +61,13 @@ $P=P_W$ has degree at most $n-d$ and is determined by
 \begin{equation}\label{eq:def}
  \frac{W(x,y)-x^n}{a}=[T^{n-d}]\frac{P(T)(y(1-T)+xT)^n}{(1-T)(1-qT)}.
 \end{equation}
-The Riemann hypothesis (RH) for $W$ means that every zero of $P$ lies on
-$|T|=1/s$. We allow a nonzero constant $P$, which satisfies RH vacuously.
+The classical Riemann hypothesis places the nontrivial zeros of
+$\zeta(u)$ on $\operatorname{Re}u=1/2$. Under $T=q^{-u}$ this line
+maps to $|T|=1/s$. In Duursma's analogue for self-dual codes
+\cite[Definition~4.1]{duRH} this circle is the proposed locus of the zeta zeros.
+We say that $W$ satisfies RH if every zero of $P$ lies there.
+A nonzero constant $P$ satisfies RH vacuously. This distinction
+affects the answer to Chinen's first existence question.
 For the main results $W$ is divisible by two, meaning $W(x,-y)=W(x,y)$.
 We impose neither extremality nor coefficient positivity.
 
@@ -566,7 +577,7 @@ AI tools, including OpenAI ChatGPT, were used in developing the arguments,
 preparing the manuscript, and auditing the algebra, computations, and
 references, under the direction of Christopher D. Long.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \bibitem{C1}
 K. Chinen, \emph{Extremal invariant polynomials not satisfying the
 Riemann hypothesis}, Appl. Algebra Engrg. Comm. Comput. \textbf{30}
@@ -604,5 +615,11 @@ existence questions}, proof, programs and certificates (2026).
 M. B. Nathanson, \emph{The Hermite--Sylvester criterion for real-rooted
 polynomials}, Math. Gaz. \textbf{105} (2021), no.~562, 122--125.
 \doi{10.1017/mag.2021.19}.
+
+\bibitem{duRH}
+I. Duursma, \emph{A Riemann hypothesis analogue for self-dual codes},
+in \emph{Codes and Association Schemes}, DIMACS Ser. Discrete Math.
+Theoret. Comput. Sci. \textbf{56}, Amer. Math. Soc., 2001, 115--124.
+\href{https://doi.org/10.1090/dimacs/056/09}{doi:10.1090/dimacs/056/09}.
 \end{thebibliography}
 \end{document}

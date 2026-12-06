@@ -4,7 +4,7 @@ Prepared December 6, 2026. No submission has been made.
 
 ## Title
 
-A sharp parameter bound and four existence questions for zeta polynomials of weight enumerators
+Sharp Parameter Bounds and Nonexistence Results for the Riemann Hypothesis of Formal Weight Enumerators
 
 ## Contributor
 
@@ -12,13 +12,13 @@ Christopher D. Long
 
 ## Abstract
 
-For normalized MacWilliams eigenpolynomials even in the second variable, we prove that a nonconstant zeta polynomial can satisfy the Riemann hypothesis only if $q\le 4+2\sqrt3$. At equality the unique such enumerator is $(x^2+(q-1)y^2)^2$. In Chinen's invariant ring at $q=6+2\sqrt5$ only the quadratic generator satisfies the hypothesis, with constant zeta polynomial. We also exclude every normalized anti-invariant in the three rings at $4+2\sqrt2$, $2+2/\sqrt5$ and $8+4\sqrt3$. The proof uses differential descent and odd moments of translated reciprocal roots. At the middle parameter we combine an analytic estimate in all degrees at least $100$ with exact certificates in the $45$ smaller admissible degrees. An appendix gives a coefficient test for either MacWilliams sign by applying the Hermite--Sylvester criterion.
+We prove a sharp upper bound on the parameter in Duursma's analogue of the Riemann hypothesis for normalized MacWilliams eigenpolynomials even in the second variable. If the zeta polynomial is nonconstant and all its zeros lie on $|T|=q^{-1/2}$, then $q\le4+2\sqrt3$. At equality the unique such enumerator is $(x^2+(q-1)y^2)^2$. We answer four existence questions of Chinen. At $6+2\sqrt5$ only the quadratic generator satisfies the hypothesis, vacuously. At $4+2\sqrt2$, $2+2/\sqrt5$ and $8+4\sqrt3$ no normalized anti-invariant in the specified rings satisfies it. We use differential descent and odd moments of translated reciprocal roots. At $2+2/\sqrt5$ we descend to first weight two. An analytic estimate then covers degrees at least $100$, and exact certificates cover the $45$ smaller admissible degrees. An appendix gives a coefficient test for either sign.
 
 ## Suggested classification
 
 - Primary subject — math.IT (Information Theory)
 - Cross-list — math.CO (Combinatorics)
-- Keywords — formal weight enumerators, zeta polynomials, nonexistence, Chebyshev polynomials, exact certificates
+- Keywords — Riemann hypothesis analogue, zeta polynomials, formal weight enumerators, MacWilliams transform, nonexistence, exact certificates
 
 ## Author comments
 

@@ -4,7 +4,7 @@ Prepared December 6, 2026. No submission has been made.
 
 ## Title
 
-Sharp weights and critical-circle zeros in dihedral modules of formal weight enumerators
+Extremality and the Riemann Hypothesis in Dihedral Modules of Formal Weight Enumerators
 
 ## Contributor
 
@@ -12,13 +12,13 @@ Christopher D. Long
 
 ## Abstract
 
-We prove the Riemann hypothesis for all extremal MacWilliams anti-invariants in the dihedral families at $q=4/3$ and $q=6-2\sqrt5$. An inverse-binomial transform and a count of nonreal zeros leave at most one real reciprocal pair to exclude. Endpoint derivatives determine whether that pair occurs. At $6-2\sqrt5$ the leading endpoint estimate is degenerate, and we use a beta-moment bound and a polynomial certificate for integration by parts. Exact and validated finite calculations complete both proofs. For dihedral modules of arbitrary harmonic order we also determine the sharp first weight, its coefficient sign, and the unique extremal, and derive a degree-lowering identity and a Chebyshev determinant formula.
+We prove Duursma's analogue of the Riemann hypothesis for every extremal MacWilliams anti-invariant in the dihedral families of orders six and five at $q=4/3$ and $q=6-2\sqrt5$, respectively. All zeta zeros lie on $|T|=q^{-1/2}$, as suggested by Chinen's numerical observations. An inverse-binomial transform leaves at most one real reciprocal pair to exclude. Endpoint derivatives rule out this pair. At $q=6-2\sqrt5$ the leading estimate degenerates, and we use a beta-moment bound and an integration-by-parts certificate. Rigorous finite calculations complete both proofs. For arbitrary harmonic order we determine the sharp first weight, its coefficient sign and the unique extremal, and derive a degree-lowering identity and a Chebyshev determinant formula.
 
 ## Suggested classification
 
 - Primary subject — math.IT (Information Theory)
 - Cross-list — math.CO (Combinatorics)
-- Keywords — dihedral invariants, formal weight enumerators, zeta polynomials, real-rootedness, validated computation
+- Keywords — Riemann hypothesis analogue, zeta polynomials, dihedral invariants, formal weight enumerators, real-rootedness, validated computation
 
 ## Author comments
 

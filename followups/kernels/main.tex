@@ -3,7 +3,9 @@
 \usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
 \usepackage[margin=1in]{geometry}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdfauthor={Christopher D. Long},pdftitle={Critical-circle zeros for kernel powers and dihedral products}}
+\hypersetup{pdfauthor={Christopher D. Long},
+  pdftitle={An Analogue of the Riemann Hypothesis for Kernel Powers and Dihedral Products},
+  pdfkeywords={Riemann hypothesis analogue, zeta polynomials, kernel powers, dihedral products, Mellin transform, Euler operators}}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -15,24 +17,34 @@
 \newcommand{\prop}{\mathrel{\propto}}
 \setlength{\emergencystretch}{2em}
 \raggedbottom
-\title{Critical-circle zeros for kernel powers and dihedral products}
+\title{An Analogue of the Riemann Hypothesis\\
+for Kernel Powers and Dihedral Products}
 \author{Christopher D. Long}
 \date{December 6, 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We prove Chinen's reduced-zeta conjecture for three families of
-kernel powers and prove both of his product observations with unrestricted
-exponents. The binary products belong to a larger family associated
-with harmonic forms of any order and any allowed angle. Its proof uses
-a Mellin polynomial whose zeros are simple, negative and separated by
-more than one. This spacing converts an arbitrary number of product
-factors into real-root-preserving Euler operators.
+We prove Chinen's reduced form of Duursma's Riemann hypothesis
+analogue for the three kernel powers in Conjecture 3.3, with exponent
+at least two. Every zero of the reduced zeta polynomial lies on
+$|T|=q^{-1/2}$. We also prove both of Chinen's product observations
+for all nonnegative exponents of the additional factors. The binary products
+belong to a larger family of dihedral forms of arbitrary harmonic order.
+The zeros of an associated Mellin polynomial are simple, negative and
+more than one unit apart. Their spacing lets us factor the transform
+into Euler operators that preserve real-rootedness.
 \end{abstract}
+{\small\noindent\textbf{Keywords.} Riemann hypothesis analogue, zeta polynomials, kernel powers, dihedral products, Mellin transform, Euler operators.\par}
 
 \section{The polynomial and the assertions}
+For self-dual codes, Duursma's analogue of the Riemann hypothesis
+\cite[Definition~4.1]{duRH} asks whether the zeta zeros lie on $|T|=q^{-1/2}$.
+Under $T=q^{-s}$ this circle corresponds to the line
+$\operatorname{Re}s=1/2$ on which the classical Riemann hypothesis
+places the nontrivial zeros of $\zeta(s)$.
 Chinen \cite[pp.~236--238]{chinen} adapted the theory of code zeta
 functions \cite{du} to forms with zero coefficient of $x^n$.
+In that setting the choice of polynomial matters.
 For a homogeneous polynomial $W$ of degree $n$ with exact $y$-order
 $m\ge2$ and a real parameter $q>1$, define $P_{W,q}$ of degree at most
 $n-m$ by
@@ -44,9 +56,11 @@ Our circle statement concerns the \emph{reduced} polynomial
 \[
  Z_W(T)=(q-1)\frac{P_{W,q}(T)}{(1-T)(1-qT)}.
 \]
-The two removed factors would otherwise give zeros away from the
-critical circle. The definition extends the integer parameter in
-\cite{chinen} to real $q>1$ for the forms used here.
+The removed factors have zeros at $1$ and $1/q$, off the critical
+circle. Chinen's Definition~2.4 asks for a common radius, and
+Conjecture~3.3 specifies the radius for each of the three powers.
+For the last family below we extend the integer parameter of
+\cite{chinen} to real $q>1$.
 
 \begin{theorem}\label{main}
 For integers $m\ge2$ and $v,w\ge0$, all zeros of $Z_W$ lie on
@@ -318,6 +332,7 @@ Under the direction of Christopher D. Long, OpenAI ChatGPT and Codex
 assisted in developing the arguments, writing the manuscript and verification
 programs, and checking the mathematics, computations and references.
 
+\clearpage
 \begin{thebibliography}{99}
 \bibitem{chinen}
 K. Chinen, \emph{Zeta functions of formal weight enumerators and their
@@ -342,5 +357,11 @@ conjectures of Chinen and Chinen--Imamura},
 \bibitem{code}
 C. D. Long, \emph{Chinen's zeta conjectures for weight enumerators},
 \href{https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4}{GitHub repository, revision \texttt{e1e09bd}} (2026).
+
+\bibitem{duRH}
+I. Duursma, \emph{A Riemann hypothesis analogue for self-dual codes},
+in \emph{Codes and Association Schemes}, DIMACS Ser. Discrete Math.
+Theoret. Comput. Sci. \textbf{56}, Amer. Math. Soc., 2001, 115--124.
+\href{https://doi.org/10.1090/dimacs/056/09}{doi:10.1090/dimacs/056/09}.
 \end{thebibliography}
 \end{document}

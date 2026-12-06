@@ -22,7 +22,7 @@ The new [independent checker](verify_determinants.py) reconstructs the zeta coef
 
 ## References
 
-All six journal records were checked for author, title, journal, year, volume, issue, pages or article identifier and DOI against publisher or DOI metadata. The seventh reference is the proof and certificate directory at the pinned Git revision. Citation numbering in the Chinen papers follows the specified public versions.
+All six journal records were checked for author, title, journal, year, volume, issue, pages or article identifier and DOI against publisher or DOI metadata. Entry 6 gives the proof and certificate directory at the pinned Git revision. Entry 8 is a book chapter. Citation numbering in the Chinen papers follows the specified public versions.
 
 1. [Chinen, arXiv:1709.03389v1](https://arxiv.org/pdf/1709.03389v1). Checked Definition 1.1, Theorem 2.2, Problem 4.3 on p. 8 and Problem 4.4 on p. 9. The [author's university record](https://www.kindai.ac.jp/science-engineering/english/education/teachers/detail/01_chinen_koji.html) and [Crossref](https://api.crossref.org/works/10.1007/s00200-018-0372-0) verify the publication particulars.
 2. [Chinen, arXiv:1709.03380v2](https://arxiv.org/pdf/1709.03380v2). Definition 1.2 imposes the negative sign. Problem 6.2(ii) on p. 16 lists exactly the three parameters. The [published title](https://www.sciencedirect.com/science/article/pii/S0012365X19302638) differs from the preprint title.
@@ -31,7 +31,8 @@ All six journal records were checked for author, title, journal, year, volume, i
 5. [Kaneko and Yamagishi](https://www.jstage.jst.go.jp/article/kyushujm/76/2/76_441/_pdf/-char/en). Checked Table 1, Theorem 1.1, Propositions 2.1 and 2.2, and (2.1), pp. 442–445. The generator result is distinguished from the module statement.
 6. [Long, exact verification archive](https://github.com/long-mathematics/chinen-zeta-conjectures/tree/e1e09bd704b4df31d8a007b358d588b48287a9a4/research/further-conjectures/nonexistence). Checked the revision, relative targets, proof title, programs and data locally from git.
 7. [Nathanson](https://doi.org/10.1017/mag.2021.19). Checked the classical criterion and interpolation argument in [arXiv:1911.01745v2](https://arxiv.org/pdf/1911.01745v2) and the [Cambridge record](https://www.cambridge.org/core/journals/mathematical-gazette/article/abs/10506-the-hermitesylvester-criterion-for-realrooted-polynomials/7F5C5395F235F18A21A6816C0A78799C).
+8. Checked [Duursma’s chapter](https://doi.org/10.1090/dimacs/056/09) and [Definition 4.1 in the author’s text](https://web.archive.org/web/20030512013241id_/http://www.math.uiuc.edu/~duursma/pub/dimacs.ps). The reciprocal roots have modulus $\sqrt q$ exactly when the zeros have modulus $1/\sqrt q$.
 
 ## Build and visual review
 
-Three pdfLaTeX passes completed with no warnings, unresolved references or bad boxes. All nine pages were rendered with Poppler and inspected. The PDF contains the six DOI links, both versioned preprints and the pinned GitHub link. The bibliography is embedded and no external input is required to compile the TeX.
+Three pdfLaTeX passes completed with no warnings, unresolved references or bad boxes. All nine pages were rendered with Poppler and inspected. The PDF contains seven DOI links, both versioned preprints and the pinned GitHub link. The bibliography is embedded and no external input is required to compile the TeX.
