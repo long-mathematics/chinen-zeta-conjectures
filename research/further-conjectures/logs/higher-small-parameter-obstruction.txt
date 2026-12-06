@@ -1,0 +1,22 @@
+PASS ell=8, k=3, r=0: full differential identity; uncancelled numerator degree 8; V(-infinity)=4, V(+infinity)=4; no real zeros.
+PASS ell=10, k=4, r=0: full differential identity; uncancelled numerator degree 12; V(-infinity)=6, V(+infinity)=6; no real zeros.
+PASS ell=12, k=5, r=0: full differential identity; uncancelled numerator degree 16; V(-infinity)=8, V(+infinity)=8; no real zeros.
+Certified ell=8 through k=0: 8 extremals, 104 circle zeros.
+Certified ell=8 through k=5: 48 extremals, 2064 circle zeros.
+Certified ell=8 through k=10: 88 extremals, 6424 circle zeros.
+Certified ell=8 through k=15: 128 extremals, 13184 circle zeros.
+Certified ell=8 through k=20: 168 extremals, 22344 circle zeros.
+PASS ell=8: 168 extremals, 22344 circle zeros; maximum degree 342.
+Certified ell=10 through k=0: 10 extremals, 170 circle zeros.
+Certified ell=10 through k=5: 60 extremals, 3420 circle zeros.
+Certified ell=10 through k=10: 110 extremals, 10670 circle zeros.
+Certified ell=10 through k=15: 160 extremals, 21920 circle zeros.
+Certified ell=10 through k=20: 210 extremals, 37170 circle zeros.
+PASS ell=10: 210 extremals, 37170 circle zeros; maximum degree 428.
+Certified ell=12 through k=0: 12 extremals, 252 circle zeros.
+Certified ell=12 through k=5: 72 extremals, 5112 circle zeros.
+Certified ell=12 through k=10: 132 extremals, 15972 circle zeros.
+Certified ell=12 through k=15: 192 extremals, 32832 circle zeros.
+Certified ell=12 through k=20: 252 extremals, 55692 circle zeros.
+PASS ell=12: 252 extremals, 55692 circle zeros; maximum degree 514.
+PASS: 630 finite extremals, 115206 circle zeros. The three all-degree RH assertions remain open.

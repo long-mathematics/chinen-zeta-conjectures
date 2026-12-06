@@ -318,6 +318,9 @@ belongs to the odd-power module. This proves the stated corollary. QED.
 
 This does not decide Chinen's existence Problem 4.3 for arbitrary
 nonextremal polynomials, or for all even-degree polynomials.
+That broader question is now settled separately by
+[the sharp parameter obstruction](golden-invariant-nonexistence.md): the
+quadratic generator is the only normalized RH member at this parameter.
 
 ## Primary source locations
 

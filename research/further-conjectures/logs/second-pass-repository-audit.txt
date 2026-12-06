@@ -1,0 +1,10 @@
+Second-pass repository audit — 2026-12-06 (America/New_York)
+Baseline commit: 3ccafb2b393675a7aa29113bcd8722dbc2558e8e
+PASS: all 21 proof, verifier, and run-log checksums in the second-pass manifest agree.
+PASS: all original verifier/log hashes and the complete C17-C19 package hashes are unchanged.
+PASS: the inventory contains exactly C01-C39; current counts are 30 solved, 9 partially solved, 0 wholly unsolved.
+PASS: all local Markdown links in changed and new notes resolve (code and mathematical expressions excluded).
+PASS: all changes are confined to research/further-conjectures/ and the root README.
+PASS: submitted manuscript, source archive, prior proof packages, and both excluded q=3/2 directories are untouched.
+All seven second-pass verifiers were rerun successfully in the root session; full default runs included both finite completion packages.
+Mathematical status: C13 and C24 complete; C14 complete equivalent-condition application of classical theory; all other entries retain explicitly bounded partial status.

@@ -3,6 +3,9 @@
 Research date: December 5, 2026 (America/New_York).
 Integration update: December 6, 2026, for the independently developed C17--C19
 nonexistence proof and its exact certificate package.
+Second-pass update: December 6, 2026, for C13, C14, C24, the improved
+signed Type III and order-five endpoint results, the higher small-parameter
+obstruction, and the exact quadratic-power endpoint bounds.
 
 This audit concerns the additive `research/further-conjectures/` notes.
 The submitted paper, its source archive, and the original proof packages
@@ -24,8 +27,14 @@ or independent external validation.
 | Uniform concentration of all quadratic-power RH parameters | Uniform below-one estimates; exact large-parameter obstruction at `4+2sqrt(3)`; continuity, finite open subcover and persistence on the compact remaining upper interval; all quantifiers and fixed-degree near-one nonemptiness. | Complete asymptotic theorem independently reviewed. No nestedness or width monotonicity is inferred. |
 | Complete negative answers to C17--C19 | The original separate-context audit checked the moment obstruction, differential descent, C18 tail inequalities, and finite-certificate logic. The integration pass read the full proof, independently rechecked the negative module, complex-to-real reduction, all first weights, and all-degree coverage, and reran both exact verifiers. | Complete nonexistence for every normalized anti-invariant. C18 is computer-assisted; C17 and C19 have elementary all-degree proofs. No external review is claimed. |
 | Signed Type III partial theorem | Exact transformed residual; circle insertion count; reciprocal beta pairing; exclusion of other real roots and simplicity of forced endpoints; published degree transport. | Partial theorem reviewed. Elimination of a possible nonreal quartet remains unproved. |
-| Five small-parameter negative-sign families | Differential divisibility and all degree counts; fixed extra factor and its circle roots; Mellin symmetry and central shift; ordered Euler preservation; projective exceptional-zero count; explicit cubic and long coefficient formula. | Partial theorem reviewed. Required endpoint/interlacing signs remain unproved. |
-| General RH and positive-Weil criteria | Repeated-root interpolation argument; positive semidefinite rather than merely leading-principal-minor conditions; reciprocal-root integrality; even real-root multiplicities; Möbius inversion for Euler exponents; uniform positive tail. | Effective finite criteria reviewed. No structural classification is claimed. |
+| Five small-parameter negative-sign reductions | Differential divisibility and all degree counts; fixed extra factor and its circle roots; Mellin symmetry and central shift; ordered Euler preservation; projective exceptional-zero count; explicit cubic and long coefficient formula. | Reduction reviewed. The order-six endpoint gap is now closed by the new C24 proof; the other four families remain partial. |
+| General RH and positive-Weil criteria | Repeated-root interpolation argument; positive semidefinite rather than merely leading-principal-minor conditions; reciprocal-root integrality; even real-root multiplicities; Möbius inversion for Euler exponents; uniform positive tail. The second pass additionally checks full coefficient inversion, initially complex input, `0<q<1`, both signs, and both degree parities. | C14 is answered as the equivalent-condition problem actually stated. The classical ingredients and absence of a structural classification are explicit. |
+| Sharp parameter obstruction and C13 | Odd logarithmic moments through the terminal odd-degree index; both MacWilliams signs; invariant Laplacian transport; `n-d+2>=d>=4` prevents descent to the quadratic exception; all-degree elementary induction; degrees three and four; sharp boundary example. | Complete theorem independently reviewed. The quadratic generator is the sole normalized RH member at `q=6+2sqrt(5)`; no nonconstant-zeta exception is left. |
+| Negative `q=4/3` extremal RH, C24 | Negative proportionality scalar and positive leading coefficient; both harmonic endpoint identities; Euler identity and integration by parts; all uniform coefficient-ratio and tail inequalities; two-exception dependency; rational endpoint tests and exhaustive validated low-degree circle counts. | Complete all-degree proof reviewed independently in complementary parts. Full default verification also rerun independently; no uncovered degree or residue class. |
+| Signed Type III real-zero completion | Reciprocal beta pairing; monotonicity of the paired-kernel ratio; exact one-sign-change argument; rational positive/negative integral bounds in every degree; endpoint simplicity; transport and quartet multiplicity count. | Stronger partial theorem reviewed. All three classes now have at most one nonreal quartet, with no additional real zeros. |
+| Quadratic-power endpoint bounds | Telescoping the endpoint recurrence; exact Catalan expression; unique simple threshold; strict ordering and convergence to one; distinction between endpoint necessity and RH sufficiency. | Complete necessary-bound theorem reviewed. C39 remains partial. |
+| Order-five small-golden endpoint, C28 | Full differential residual and its coefficient formula; odd harmonic degree and endpoint signs; uniform residual bound and positive-endpoint estimate; exact finite completion; four monotone inverse branches, their orientations, and the strictly positive paired weight. | Stronger partial theorem reviewed. Positive off-circle pairs are excluded in all degrees; a negative pair and the stated moment comparison remain unresolved. |
+| Three higher small-parameter attempts | Exact quadratic-field arithmetic and signs; full differential identity; Mellin polynomial and Euler numerator construction; absence of pole cancellation; Sturm normalization; exhaustive validated finite circle counts. | The initial-residual shortcut is ruled out by exact examples. All 630 cases through `k=20` satisfy RH, but C25--C27 remain partial. |
 
 ## 2. Archived exact runs
 
@@ -46,7 +55,7 @@ the Python standard library suffice for all commands in this table.
 | `python research/further-conjectures/nonexistence/verify_c18_finite.py` | All 45 even degrees 10--98; 125 exact field identities on complete harmonic bases and 125 positive multiplier certificates; independent constant-coefficient comparisons. | [verification_finite.txt](nonexistence/verification_finite.txt) |
 | `python research/further-conjectures/nonexistence/verify_c18_tail.py` | Exact rational certification of the logarithmic root-circle inequality and all constants excluding every first-weight-two C18 candidate in degree at least 100. | [verification_tail.txt](nonexistence/verification_tail.txt) |
 
-All eleven archived commands exited successfully. The original nine were
+All eleven baseline/integration commands exited successfully. The original nine were
 run on December 5; both imported nonexistence verifiers were independently
 rerun successfully during the December 6 integration. The proof notes, rather
 than the finite examples, supply the unbounded quantifiers in the complete
@@ -54,6 +63,37 @@ algebraic theorems. The finite certificates are essential parts of the
 fixed-parameter classifications and the exact interval decompositions.
 The Hamming proof uses five finite rational inequalities together with
 uniform estimates, not a finite scan presented as an infinite theorem.
+
+### December 6 second-pass runs
+
+The following new commands also exited successfully. The negative
+`q=4/3` and higher small-parameter verifiers use python-flint 0.9.0 for
+exact polynomial arithmetic and rigorous Arb interval signs. The
+order-five verifier uses it for exact quadratic-field polynomial arithmetic.
+The other commands use SymPy and the standard library. Assertions must remain enabled, except
+that `verify_general_rh_criterion.py` uses explicit checks that also run
+under `python -O`.
+
+| Command | Result and scope | Archived output |
+|---|---|---|
+| `python research/further-conjectures/verify_golden_invariant_nonexistence.py` | 41 homogeneous basis elements; 290 independently computed odd-moment identities, including 17 terminal odd-degree moments; six Laplacian transports; exact low-degree and sharp-boundary checks. The analytic proof supplies all degrees. | [golden-invariant-nonexistence.txt](logs/golden-invariant-nonexistence.txt) |
+| `python research/further-conjectures/verify_general_rh_criterion.py` | 90 independent coefficient-inversion comparisons; 56 exact matrix examples covering signs, parities, both `q` ranges, and repeated roots; two complex invariant examples. | [general-rh-criterion.txt](logs/general-rh-criterion.txt) |
+| `uv run --with python-flint==0.9.0 research/further-conjectures/verify_negative_q43_rh.py` | Every uniform inequality; 18 independent differential/zeta comparisons; all 156 roots of 12 low-`k` polynomials; all 948 exact endpoint-sign pairs for `2<=k<=159`. The 960 finite extremals and the analytic tail cover every degree. | [negative-q43-rh.txt](logs/negative-q43-rh.txt) |
+| `python research/further-conjectures/verify_signed_type_iii_real_support.py` | Symbolic kernel and residual substitutions; every rational region bound; the strictly positive all-degree integral constant. | [signed-type-iii-real-support.txt](logs/signed-type-iii-real-support.txt) |
+| `python research/further-conjectures/verify_quadratic_power_upper_envelope.py` | Symbolic factorial/Catalan identity; exact recurrence comparisons for `m=2,...,12`; endpoint normalization and the first threshold. | [quadratic-power-upper-envelope.txt](logs/quadratic-power-upper-envelope.txt) |
+| `uv run --with python-flint==0.9.0 research/further-conjectures/verify_small_golden_endpoint.py` | Exact harmonic/Jacobian/norm identities; ten full differential and zeta-transform checks; all 100 zeros in ten low-degree cases by quadratic-field Sturm counts; 90 exact positive-endpoint signs; every uniform tail comparison. | [small-golden-endpoint.txt](logs/small-golden-endpoint.txt) |
+| `uv run --with python-flint==0.9.0 research/further-conjectures/verify_higher_small_parameter_obstruction.py` | Three exact quadratic-field Sturm obstructions with full differential identities and no pole cancellation; 630 extremals and all 115,206 zeta zeros certified through `k=20`. This is a finite result for three open assertions. | [higher-small-parameter-obstruction.txt](logs/higher-small-parameter-obstruction.txt) |
+
+For C24, two additional independent reviews checked the derivative identity
+and its normalizations, and the Euler-count dependency and finite
+certificate logic, respectively. The derivative identity was also compared
+with exact polynomial integration in eight independently constructed cases.
+The low-degree Arb computation counts only certified strict signs; ambiguous
+intervals are skipped. Its number of distinct circle zeros exhausts the
+polynomial degree. The remaining 948 cases use only rational inequalities.
+The root agent reran the complete default certificate and checked every
+analytic-tail estimate; it did not infer the infinite tail from those
+finite results.
 
 The exploratory scripts in `probes/` are **not** verification scripts.
 They require mpmath and NumPy and use floating-point root estimates.
@@ -81,6 +121,13 @@ Their failure to find candidates is not a nonexistence certificate.
 7. The printed inclusion of `q=1/2,m=2` is false by the exact factorization
    `(T+1)(T+2)/6`. Literal nesting of all successive parameter sets is also
    false, because `q=1/2` satisfies RH at `m=3`.
+8. C14 had been kept partial by attaching a structural-classification
+   requirement absent from the original Problem 4.4. Rechecking the source,
+   extending the coefficient criterion to its full domain, and retaining
+   its classical provenance permits closure of the stated question.
+9. C13 requires care with the constant-zeta case. The descent inequality
+   prevents a higher-first-weight RH polynomial from reaching the sole
+   quadratic exception; this closes the nonconstant interpretation as well.
 
 ## 4. Literature and scope limitations
 
@@ -101,3 +148,11 @@ its own [manifest](nonexistence/manifest.json) and
 [integration provenance](nonexistence/integration.md), including the original
 source manifest. Its C18 finite checks certify entire homogeneous spaces,
 not a finite collection of selected enumerators.
+
+The second-pass proof notes, verifier sources, and archived outputs are
+hashed separately in [second-pass-manifest.json](logs/second-pass-manifest.json).
+The [repository consistency audit](logs/second-pass-repository-audit.txt)
+checks the status tally, relative links, retained package hashes, and file scope.
+The existing submitted manuscript, source archive, and original certificate
+packages are preserved. The new conclusions are internal research results
+awaiting external review, not newly identified publications.

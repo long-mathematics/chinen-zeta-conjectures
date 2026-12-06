@@ -4,15 +4,16 @@ Research date: December 5, 2026 (America/New_York).
 
 ## Outcome and exact scope
 
-The five all-degree RH observations remain unproved here. This note establishes
-a uniform bound on their possible exceptional zeros and an exact, fixed-degree
-Mellin reduction. The exceptional-zero bound depends on the ring, but **does not
-grow with the degree of the extremal enumerator**.
+This note establishes a uniform bound on possible exceptional zeros and an
+exact, fixed-degree Mellin reduction. The exceptional-zero bound depends on
+the ring, but **does not grow with the degree of the extremal enumerator**.
+On December 6 the [negative q=4/3 completion](negative-q43-rh.md) closed the
+order-six case in all degrees. The other four RH observations remain open.
 
 | `ell` | `q=sec^2(pi/ell)` | Range of the new argument | Maximum number of off-circle zeta zeros, with multiplicity |
 |---:|---|---|---:|
 | 5 | `6-2 sqrt(5)` | `k>=2` | 2 |
-| 6 | `4/3` | `k>=2` | 2 |
+| 6 | `4/3` | `k>=2` in this reduction; all `k>=0` in the completion | 2 from the reduction; **0 in the completed RH theorem** |
 | 8 | `4-2 sqrt(2)` | `k>=3` | 4 |
 | 10 | `2-2/sqrt(5)` | `k>=4` | 6 |
 | 12 | `8-4 sqrt(3)` | `k>=5` | 8 |
@@ -411,7 +412,7 @@ $$
 Equations (17)–(18) are exact in every applicable degree. No numerical
 root-location hypothesis is used in obtaining them.
 
-## 6. What still prevents a full RH proof
+## 6. Endpoint conditions and remaining gaps
 
 For `ell=6`, the zeta polynomial in `z=sqrt(q)T` is real and
 anti-reciprocal of even degree, with negative constant coefficient.
@@ -427,10 +428,11 @@ $$
 \tag{19}
 $$
 
-would exclude the remaining pair and prove RH in this range. These signs
-are not established here. The positive-sign `q=4/3` proof controls values
-at the endpoints; its inequalities do not automatically imply the
-derivative signs required in (19).
+exclude the remaining pair and prove RH in this range. They are now
+established for every degree in [negative-q43-rh.md](negative-q43-rh.md),
+using a new derivative beta identity, an analytic tail, and certified
+finite completion. The positive-sign `q=4/3` endpoint-value inequalities
+alone would not imply the derivative signs in (19).
 
 For `ell=5`, the odd-degree anti-reciprocal zeta polynomial has the
 forced zero `z=1`. Bound (16) again leaves at most one real reciprocal
@@ -441,19 +443,32 @@ $$
 \qquad P(-1/\sqrt q)<0.
 $$
 
-These are likewise unproved in all degrees. For `ell=8,10,12`, the
+The first sign is now proved in every degree by
+[small-golden-endpoint.md](small-golden-endpoint.md), including its finite
+prefix. Thus only a negative real reciprocal pair could fail RH; the
+second sign is reduced there to an unproved positive-measure moment
+comparison. For `ell=8,10,12`, the
 uniform bounds permit several reciprocal pairs and, in particular, may
 permit nonreal quartets. Endpoint signs alone would then be insufficient;
 one needs a stronger real-root count or an interlacing/positivity argument
 for the remaining residual factor.
 
-The finitely many low `k` below the table's thresholds also need separate
-treatment in any complete proof. Kaneko–Yamagishi covers the primitive
-generator `k=r=0`; that theorem should not be extended to every such
-low-degree product without proof.
+The [second pass on these three orders](higher-small-parameter-obstruction.md)
+gives exact examples attaining the initial residual's full nonreal-zero
+bound and certifies RH in every residue class through `k=20`. It identifies
+the need for strict zero loss during the later Euler operations; those
+finite examples do not settle the required all-degree statement.
 
-The achieved result is therefore a rigorous uniform reduction and
-exceptional-zero count. Neither a successful finite computation nor the
+All finite initial cases below the table's thresholds are now covered
+by the [order-five Sturm certificates](small-golden-endpoint.md) and
+[higher-order finite certificates](higher-small-parameter-obstruction.md).
+Kaneko–Yamagishi covers the primitive generator `k=r=0`; the additional
+low-degree products use these separate certificates. The remaining gaps
+are the stated unbounded-degree endpoint or Euler-count arguments.
+
+The achieved result of this note is a rigorous uniform reduction and
+exceptional-zero count; the separate order-six note completes C24.
+Neither a successful finite computation nor the
 sharp first-weight bounds are being substituted for the missing
 all-degree endpoint and interlacing arguments.
 
@@ -479,4 +494,6 @@ provides three complementary exact algebraic checks:
 
 The script completed successfully using exact rational and quadratic-field
 arithmetic. These finite checks support the symbolic derivation; they do not
-establish the still-missing signs in (19) or constitute an all-degree RH proof.
+establish the signs in (19) or constitute an all-degree RH proof by themselves.
+The new completion and its verifier supply those signs, all finite base
+cases, and the infinite tail for C24.

@@ -1,7 +1,8 @@
 # Proposed followup papers
 
-Updated December 6, 2026 after integration of the complete negative answers
-to C17--C19. This is a publication plan, not a record of submissions.
+Updated December 6, 2026 after integration of C17--C19 and the second-pass
+closures of C13, C14, and C24. This is a publication plan, not a record
+of submissions.
 
 The completed followup results naturally form **five additional papers**
 beyond the existing Hexagon manuscript 2612.00543. The previous four-paper
@@ -12,8 +13,8 @@ recommendation was made before the nonexistence proof was available.
 | The Riemann hypothesis for binary and ternary Hamming symmetrizations | C10--C11; [proof](hamming-rh.md) | Both complete families, simplicity, and completion of Chinen's Hamming construction when combined with his published cases. |
 | Critical-circle zeros for Chinen's kernel powers and their products | C05--C09; [proof](kernel-powers.md) | Three kernel assertions, both unrestricted products, and a Mellin root-spacing theorem. |
 | Zeta polynomials of quadratic powers: exact RH ranges and parameter concentration | C36--C38 and the precise theorem associated with C39; [cutoffs](quadratic-power-thresholds.md), [below-one proof](quadratic-power-small-q.md), [intervals](quadratic-power-intervals.md) | Uniform concentration at one, exact fixed-parameter classifications, exact fifth- and sixth-power intervals, and two corrected numerical observations. |
-| Nonexistence of RH formal weight enumerators at three irrational parameters | C17--C19; [proof and certificates](nonexistence/README.md) | Complete exclusion of every normalized anti-invariant, including all nonextremals, coefficients, first weights, and degrees, at the three large-conjugate parameters. |
-| Sharp weight bounds and zeta obstructions in dihedral invariant modules | C12, C16, C22--C23 and the odd-degree obstruction relevant to C13; [bounds](dihedral-bounds.md), [determinant](determinant-chebyshev.md) | General sharp extremality, uniqueness, coefficient signs, differential transport, and structural identities. |
+| Sharp parameter obstructions and four RH existence questions | C13 and C17--C19; [sharp obstruction](golden-invariant-nonexistence.md), [three negative-sector proofs](nonexistence/README.md) | The sharp universal obstruction `q>4+2sqrt(3)`, the quadratic-only classification in the golden invariant ring, and complete nonexistence in the three large-conjugate negative modules. |
+| Extremality and RH in dihedral invariant modules | C12, C16, C22--C24; [bounds](dihedral-bounds.md), [negative q=4/3 RH](negative-q43-rh.md), [determinant](determinant-chebyshev.md) | Sharp extremality, uniqueness and coefficient signs, followed by all-degree RH in the negative `q=4/3` module. The determinant identity may be supporting material after the priority comparison. |
 
 ## Why the nonexistence theorem is a separate paper
 
@@ -30,6 +31,13 @@ cases of Chinen's Problem 6.2(ii). The statement concerns the negative
 homogeneous components, not every member of the larger generated rings.
 C18 has an essential exact computer-assisted finite component; C17 and
 C19 have elementary all-degree moment arguments.
+
+The new C13 theorem belongs in this same paper: it extends the moment
+method to odd degree and both signs, and gives the sharp universal
+parameter threshold. Its statement must retain the constant-zeta
+quadratic exception. Thus the combined paper answers four existence
+questions, with three complete negative-sector exclusions and one
+quadratic-only classification.
 
 The nonexistence paper deserves an early place in the preparation order,
 alongside Hamming, kernels, and quadratic concentration. It has no
@@ -49,15 +57,24 @@ dependency on the unresolved determinant-priority comparison.
   The determinant can be a supporting alternative proof if it is already known.
 - C20 remains partial: the large-conjugate nonexistence side is now complete,
   while the corresponding small-conjugate all-degree RH statements remain open.
-- C13 at `q=6+2sqrt(5)` and both excluded extremal `q=3/2` RH assertions are
-  not settled by the nonexistence theorem.
+- The negative `q=4/3` RH theorem is now complete and should be a main
+  result of the dihedral paper, with its new derivative identity and
+  certified finite completion made explicit. The positive-sign theorem
+  in the submitted manuscript is prior related work, not a new claim here.
+- C14 is answered by a full-scope application of the classical
+  Hermite–Sylvester criterion. It is suitable as an effective-criteria
+  section or appendix, not as a separate paper or a new classification
+  theorem.
+- Both excluded extremal `q=3/2` RH assertions remain open.
 
-The bounded-exception theorems for signed Type III and the five small
+The bounded-exception theorems for signed Type III and the four remaining small
 negative-sign families could support a later **sixth** paper, centered on
-uniform exceptional-zero bounds. The full RH assertions remain open.
+uniform exceptional-zero bounds. Signed Type III now has at most one
+possible nonreal quartet in every degree class. These full RH assertions
+remain open.
 
-The inventory now contains 27 solved and 12 partially solved assertion
+The inventory now contains 30 solved and 9 partially solved assertion
 groups, with no wholly unsolved group. These are bookkeeping groups, not
-a count of 27 new conjectures, and the partial groups still contain open
+a count of 30 new conjectures, and the partial groups still contain open
 mathematical assertions. The proof notes record internal audit rather than
 external review. No new manuscript has been submitted under this plan.

@@ -54,6 +54,21 @@ cover arbitrary complex coefficients, all first weights, and nonextremal
 forms. C18 combines a complete exact finite certificate with an analytic
 tail; C17 and C19 have elementary all-degree moment obstructions.
 
+A second pass closes two more substantive questions. The
+[sharp parameter obstruction](research/further-conjectures/golden-invariant-nonexistence.md)
+proves that at $q=6+2\sqrt5$ the only normalized RH member is the quadratic
+generator with constant zeta polynomial; no nonconstant-zeta example exists
+(C13). More generally, this holds for every even-in-$y$ MacWilliams
+eigenpolynomial when $q>4+2\sqrt3$, with a sharp threshold. The
+[negative-sign $q=4/3$ theorem](research/further-conjectures/negative-q43-rh.md)
+proves RH for every extremal in that module (C24), by new endpoint-derivative
+estimates and a certified finite completion.
+
+The [general coefficient criterion](research/further-conjectures/general-rh-criterion.md)
+also answers C14 in its stated equivalent-condition sense for all degrees
+and all $q>0$, $q\ne1$. This is an application of classical Hermite theory,
+with its full scope made explicit; it is not a new structural classification.
+
 Two numerical entries in Chinen–Imamura's 2021 table are corrected:
 at $q=21/20$ the exact quadratic-power cutoff is **$m=70$, not 71**;
 at $q=1/2,m=2$, the polynomial $(T+1)(T+2)/6$ fails RH, and the complete
@@ -63,8 +78,15 @@ also concentrate uniformly at $q=1$ as the degree grows.
 The [cutoff proof](research/further-conjectures/quadratic-power-thresholds.md)
 contains the exact counterexamples and infinite-tail argument.
 
-Signed Type III and five additional negative-sign RH families remain
-partially solved, with new degree-independent exceptional-zero bounds.
+Signed Type III and four additional negative-sign RH families remain
+partially solved. The [new signed Type III argument](research/further-conjectures/signed-type-iii-real-support.md)
+excludes all additional real zeros in every degree class, leaving at most
+one nonreal reciprocal-conjugate quartet. The four small-parameter families
+retain their degree-independent exceptional-zero bounds; at $q=6-2\sqrt5$
+the [new endpoint argument](research/further-conjectures/small-golden-endpoint.md)
+further excludes the positive pair in every degree, leaving only a possible
+negative real pair. The quadratic-power [Catalan endpoint bounds](research/further-conjectures/quadratic-power-upper-envelope.md)
+give another precise partial result, with RH sufficiency left open.
 The two divisible-by-three extremal RH assertions at $q=3/2$ were excluded
 from this followup. These new research notes received internal independent
 checks and await external review; literature-priority qualifications are

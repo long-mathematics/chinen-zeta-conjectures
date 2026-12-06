@@ -6,6 +6,12 @@ proves an all-degree bound on the number and type of possible exceptions.
 The accompanying rational-arithmetic verifier certifies the finite initial
 range stated below. No counterexample has been found in that range.
 
+**December 6 update:** the [real-zero completion](signed-type-iii-real-support.md)
+now excludes every additional real zero in the remaining degree class as
+well. In every class the forced real roots are simple and at most four
+off-circle zeros can remain, forming a single nonreal quartet. The
+all-degree RH assertion is still open.
+
 ## 1. The question and its published prerequisites
 
 Write
@@ -165,13 +171,19 @@ Setting $w=z/\sqrt3$ proves (2.1).
 
 ## 3. An all-degree exceptional-zero bound
 
-**Proposition.** The extremal signed Type III zeta polynomial has at most
-four zeros off its critical circle when $n\equiv6$ or $2\pmod{12}$,
-and at most six when $n\equiv10\pmod{12}$, counted with multiplicity.
-For the classes $n\equiv6,2\pmod{12}$, all possible off-circle zeros
-are nonreal. Thus in either of these two classes a failure of RH would
-consist of exactly one nonreal reciprocal-conjugate quartet. The forced
-roots $T=\pm1/\sqrt3$ are simple in these two classes.
+**Proposition (with the December 6 completion).** In every admissible
+degree, the extremal signed Type III zeta polynomial has at most four
+zeros off its critical circle, counted with multiplicity. They must be
+nonreal, so a failure of RH consists of exactly one nonreal
+reciprocal-conjugate quartet. The forced real roots $T=\pm1/\sqrt3$
+are simple.
+
+The direct circle count below first gives four exceptions in the
+$6,2\pmod{12}$ classes and six in the $10\pmod{12}$ class. The real-zero
+argument here handles the first two classes. The
+[new kernel-ratio proof](signed-type-iii-real-support.md) handles the third;
+its exclusion of real exceptions reduces six to four, since any nonreal
+off-circle root requires a quartet.
 
 ### Circle count
 
@@ -394,9 +406,11 @@ alone supplies no root-location theorem. It is recorded as a possible
 route, not a proved missing lemma.
 
 **What remains unproved:** elimination of the possible nonreal quartet
-in degrees $12k+6$, and elimination of the at most six exceptions in
-degrees $12k+10$. A proof of those two statements would, by (4.1),
-settle the entire signed Type III assertion. Neither the submitted
+in degrees $12k+6$ and $12k+10$. The new
+[real-zero argument](signed-type-iii-real-support.md) has removed the
+additional real-pair possibility in the latter class. Eliminating the
+quartet in both classes would, by (4.1), settle the entire signed Type III
+assertion. Neither the submitted
 Types I/II/IV theorem nor the invariant ternary theorem automatically
 does this.
 

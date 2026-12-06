@@ -2,7 +2,8 @@
 
 Research date: December 5, 2026 (America/New_York).
 Updated December 6, 2026 to integrate the complete C17--C19 nonexistence proof
-developed in a separate research context.
+and a second pass closing C13, C14, and C24, with stronger partial results
+for signed Type III.
 
 The [source-by-source inventory](literature-status.md) lists the conjectures,
 problems, and explicit numerical predictions found in Chinen's formal-weight-
@@ -36,7 +37,10 @@ available in full.
 | Six irrational-parameter first-weight bounds, Problem 6.2(i) | Sharp bounds, uniqueness, and first-coefficient signs in every admissible degree. | [Dihedral proof](dihedral-bounds.md), [verifier](verify_dihedral_bounds.py) |
 | Odd-degree bound at `q=6+2sqrt(5)`, Problem 4.2 | Sharp bound and uniqueness; additionally every odd-degree extremal fails RH with a positive real reciprocal pair. | [Same proof](dihedral-bounds.md) |
 | Existence at `q=4+2sqrt(2), 2+2/sqrt(5), 8+4sqrt(3)`, Problem 6.2(ii), C17--C19 | **All three questions answered negatively:** no normalized negative-sign member satisfies RH, in any admissible degree, for any first weight or complex coefficients. | [Complete proof and certificates](nonexistence/README.md) |
+| Nonconstant-zeta existence at `q=6+2sqrt(5)`, Problem 4.3, C13 | **Complete negative answer:** the quadratic generator with constant zeta polynomial is the only normalized RH member. A stronger theorem gives the sharp universal obstruction `q>4+2sqrt(3)`. | [Proof](golden-invariant-nonexistence.md), [verifier](verify_golden_invariant_nonexistence.py) |
 | Negative-sign `q=4/3` full bound and differential transport | Both proved in all indicated degrees; the transport multiplier is `4T^2-6T+3`. | [Same proof](dihedral-bounds.md) |
+| Negative-sign `q=4/3` extremal RH, C24 | **RH in every degree:** a new endpoint-derivative beta identity, uniform tail estimates, and a certified finite completion cover every residue class. | [Proof](negative-q43-rh.md), [verifier](verify_negative_q43_rh.py) |
+| General equivalent RH condition, Problem 4.4, C14 | Complete coefficient criterion for all `q>0`, `q!=1`, including complex input and repeated roots. An application of classical Hermite–Sylvester theory, with no claim of a new structural classification. | [Criterion](general-rh-criterion.md), [verifier](verify_general_rh_criterion.py) |
 | Exact RH intervals for fifth and sixth quadratic powers | Both numerical interval predictions proved, with algebraic endpoints and exact inclusion of their boundaries. | [Interval proof](quadratic-power-intervals.md), [verifier](verify_quadratic_power_intervals.py) |
 | Quadratic-power cutoffs at `q=3/2` and `q=11/10` | RH holds exactly for `2<=m<=8` and `2<=m<=36`, respectively. | [Recurrence and cutoff proof](quadratic-power-thresholds.md), [verifier](verify_quadratic_power_thresholds.py) |
 | Quadratic-power cutoff at `q=21/20` | **The published numerical upper limit 71 is false. The exact limit is 70.** Every `m>=71` fails RH. | [Same proof](quadratic-power-thresholds.md) |
@@ -72,43 +76,56 @@ not contradict its numbered conjectures, which are separate statements.
 
 ## Partial results and the remaining open questions
 
-- [Signed Type III](signed-type-iii.md): an exact transform leaves at most
-  four exceptional zeros in two degree classes and at most six in the
-  third. In the first two classes no exceptional zero can be real, so the
-  sole remaining possibility is one nonreal reciprocal-conjugate quartet.
-  The [verifier](verify_signed_type_iii.py) supplies a finite initial
-  certificate; the quartet has not been eliminated in unbounded degree.
-- [Five small-parameter negative-sign RH families](small-parameter-rh-attempts.md):
-  uniform exceptional-zero bounds of 2, 2, 4, 6, and 8 for the respective
-  dihedral orders 5, 6, 8, 10, and 12. The missing endpoint or interlacing
-  arguments are explicit. These are not all-degree RH proofs.
+- [Signed Type III](signed-type-iii.md): the new
+  [real-zero completion](signed-type-iii-real-support.md) proves in every
+  degree class that the only possible exceptions are a single nonreal
+  reciprocal-conjugate quartet. The two forced real roots are simple.
+  The quartet has not been eliminated in unbounded degree.
+- [Four remaining small-parameter negative-sign RH families](small-parameter-rh-attempts.md):
+  uniform exceptional-zero bounds of 2, 4, 6, and 8 for dihedral orders
+  5, 8, 10, and 12. Order 6 is now completely settled by the
+  [negative q=4/3 proof](negative-q43-rh.md). The new
+  [order-five endpoint proof](small-golden-endpoint.md) excludes the
+  positive real pair in every degree, leaving only a possible negative
+  real pair and an explicit positive-measure moment comparison. For the
+  three larger orders, an [exact obstruction to an attempted shortcut](higher-small-parameter-obstruction.md)
+  identifies where a sharper Euler argument is needed. All 630 cases
+  through `k=20` are certified, without an all-degree conclusion.
 - The conjugate-parameter comparison C20 remains partial. The
   [December 6 proof](nonexistence/chinen_c17_c19.md) gives complete
   nonexistence on the large-conjugate negative side, while the corresponding
   small-conjugate all-degree RH assertions remain open. Positive-sign
   elements of the larger rings are outside the nonexistence theorem.
-- The intended nonconstant-zeta existence question at `q=6+2sqrt(5)`
-  remains open here. The new odd-degree extremal obstruction excludes an
-  entire subfamily, without deciding all nonextremals or all even degrees.
 - A complete description of the quadratic-power RH parameter set for each
   arbitrary `m` remains open here. The fixed-parameter cutoffs in Chinen–Imamura's
   numerical table are now all resolved, with two corrections. Uniform
-  concentration at one is proved, while literal nesting is false.
-- [General coefficient criteria](general-rh-criterion.md) give finite
-  tests for RH and for the stronger positive-Weil-system condition.
-  Structural classifications of invariant families and codes remain
-  broader questions.
+  concentration at one is proved, while literal nesting is false. The new
+  [Catalan endpoint theorem](quadratic-power-upper-envelope.md) gives exact,
+  strictly decreasing necessary upper bounds above one; their sufficiency
+  for RH is not claimed.
+- [General coefficient criteria](general-rh-criterion.md) close C14 as
+  stated and give a finite test for the stronger positive-Weil-system
+  condition. Structural classifications of invariant families and codes
+  remain separate, broader questions.
 
 ## Verification and provenance
 
 The [audit record](audit.md) gives the scope of the independent checks,
 commands, and archived outputs. Each verifier is a standalone Python script
-using SymPy and the standard library; the fixed-parameter cutoff verifier
+using SymPy and the standard library, except that the new negative `q=4/3`
+and higher small-parameter verifiers use python-flint 0.9.0 for exact
+polynomials and validated Arb signs, and the order-five endpoint verifier
+uses it for exact quadratic-field polynomial arithmetic. The fixed-parameter cutoff verifier
 uses primitive integer Sturm chains and does not require FLINT or numerical
 root approximations. Assertions in the original nine verifiers are essential
 and must not be disabled. The two new nonexistence verifiers use only the
 standard library and explicit checks that remain active under `python -O`.
 Their proof, data, logs, and separate manifest are in [nonexistence/](nonexistence/README.md).
+The seven second-pass proof and partial-result packages have a separate
+[manifest](logs/second-pass-manifest.json). The new golden, signed Type III,
+negative `q=4/3`, small-parameter, and quadratic endpoint verifiers require
+assertions; the general-criterion
+verifier uses explicit checks that remain active under `python -O`.
 
 The [publication plan](publication-plan.md) recommends five additional papers,
 including a standalone paper for the complete nonexistence theorem.

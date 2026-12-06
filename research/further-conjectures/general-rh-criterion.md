@@ -1,23 +1,109 @@
-# A finite coefficient criterion for the general RH question
+# An all-degree equivalent coefficient condition for RH
 
-Chinen's Problem 4.4 in arXiv:1709.03389 asks for an equivalent condition
-for RH for MacWilliams-invariant polynomials. This is a broad problem:
-an effective coefficient test is available from classical real algebra,
-while a structural classification of all invariant families is a stronger
-question. We do not count the following reformulation as a new solution
-of that stronger classification problem.
+Updated December 6, 2026, after rechecking the exact scope of C14.
 
-The criterion below is included to make the scope explicit and to supply
-a uniform exact test, valid with repeated roots and in every degree.
-It is the Hermite–Sylvester criterion with a second form imposing the
-interval constraint. The general real-rootedness theorem is classical;
-see M. B. Nathanson, *The Hermite-Sylvester criterion for real-rooted
-polynomials*, arXiv:1911.01745 (2019), for a proof by interpolation.
+Chinen's Problem 4.4 in arXiv:1709.03389, p. 9, asks for an equivalent
+condition for a MacWilliams-invariant polynomial to satisfy RH. It does
+not impose an additional requirement to classify invariant rings or
+infinite extremal families. The finite coefficient criterion below answers
+that stated question, in every degree, for all real `q>0`, `q!=1`,
+including initially complex coefficients. It also works with negative
+MacWilliams sign, odd zeta degree, and repeated roots.
+
+This is an application of classical real algebra, rather than a new
+real-rootedness theorem. The Hermite–Sylvester criterion supplies the
+first matrix, and an elementary weighted version imposes the interval
+constraint. See M. B. Nathanson, *The Hermite-Sylvester criterion for
+real-rooted polynomials*, Math. Gazette **105** (2021), 122–125,
+[arXiv:1911.01745v2](https://arxiv.org/abs/1911.01745v2), for the classical
+criterion and its interpolation proof. No claim of priority for this
+application is made.
+
+The earlier version of this note treated only real input and `q>1`,
+and retained C14 as partial because it attached a stronger structural
+classification requirement. The present version supplies the full
+parameter and coefficient scope and separates that additional research
+objective from the original equivalent-condition problem.
+
+## Domain, normalization, and coefficient inversion
+
+Let
+
+$$
+ W(x,y)=x^n+\sum_{i=d}^n A_i x^{n-i}y^i,
+ \qquad A_d\ne0,\quad d\ge2,
+ \qquad W^{\sigma_q}=\epsilon W,
+ \quad \epsilon\in\{1,-1\}.
+$$
+
+Assume `q>0`, `q!=1`; the coefficients may initially be complex. Its
+zeta polynomial has nonzero constant term and satisfies
+
+$$
+ P(T)=\epsilon q^{M/2}T^M P(1/(qT)),
+ \qquad M=n+2-2d=\deg P\ge0.
+ \tag{A}
+$$
+
+The usual zeta coefficient identity gives, for `0<=k<=n-d`,
+
+$$
+ p_k=\frac1{q-1}\sum_{i=d}^{\min(n,d+k)}
+ \frac{A_i}{\binom ni}
+ \left\{\binom{k+d-1}{i-1}
+       -q\binom{k+d-2}{i-1}\right\}.
+ \tag{B}
+$$
+
+Here `p_k=[T^k]P`, and a binomial coefficient is zero when its lower
+index exceeds its nonnegative upper index. In particular,
+`p_0=A_d/((q-1) binom(n,d))!=0`; coefficients with `k>M` vanish.
+One derivation is to put
+
+$$
+ b_i=\frac{A_i}{(q-1)\binom ni},\qquad
+ E(v)=\sum_{j=0}^{n-d}b_{d+j}v^j.
+$$
+
+The coefficient identity and the substitution `T=v/(1+v)` give
+
+$$
+ E(v)\equiv
+ \frac{P(v/(1+v))}{(1+v)^{d-1}(1-(q-1)v)}
+ \pmod{v^{n-d+1}}.
+$$
+
+Substituting back and expanding
+`P(T)=(1-qT) sum_i b_i T^(i-d)/(1-T)^i`
+to degree `n-d` proves (B). Thus every matrix below is explicitly
+computable from the weight coefficients without finding any roots.
+
+We also have `P(1)=1`. Indeed, evaluating the zeta identity at `x=y=1`
+and using (A) gives
+
+$$
+ \epsilon q^{n/2}-1
+ =q^{n-d+1}P(1/q)-P(1)
+ =(\epsilon q^{n/2}-1)P(1).
+$$
+
+The common factor is nonzero because `q!=1` and `n>=2`.
+
+**Reality lemma.** If `W` satisfies RH, every `A_i` is real.
+Under RH the reciprocal map `alpha -> 1/(q alpha)` on the zeta roots
+equals complex conjugation. Equation (A) therefore makes the root
+multiset conjugation invariant. The monic polynomial with those roots
+is real, and `P(1)=1` fixes a real scalar multiple of it. The defining
+coefficient identity then makes `W` real. This argument works on both
+sides of `q=1`, and also when `P` is constant.
+
+Consequently nonreal weight coefficients are an immediate negative
+answer; otherwise one applies the following two real matrix tests.
 
 ## The criterion
 
-Let `P` be a nonzero real zeta polynomial for a normalized real
-MacWilliams eigenpolynomial at `q>1`. Put `Q(z)=P(z/sqrt(q))` and suppose
+Let `P` be the real zeta polynomial obtained above. Put
+`Q(z)=P(z/sqrt(q))`. By (A),
 
 $$
  Q(z)=\epsilon z^M Q(1/z),\qquad \epsilon\in\{1,-1\},
@@ -48,16 +134,17 @@ $$
  H=(s_{i+j}),\qquad K=(4s_{i+j}-s_{i+j+2}).
 $$
 
-**Proposition.** Every zero of `P` lies on `|T|=q^(-1/2)` if and only if
+**Theorem (complete coefficient criterion).** A normalized MacWilliams
+eigenpolynomial in the stated domain satisfies RH if and only if its
+weight coefficients are real and, when `g>0`,
 
 $$
  H\succeq0\quad\hbox{and}\quad K\succeq0. \tag{1}
 $$
 
-Together with the coefficient inversion already established in the main
-paper, this is a finite necessary-and-sufficient condition in the weight
-coefficients. For rational or real algebraic data it is an exact
-decision procedure. Checking positive semidefiniteness requires all
+Together with (B), this is a finite necessary-and-sufficient condition
+in the weight coefficients. For rational or real algebraic data it is
+an exact decision procedure. Checking positive semidefiniteness requires all
 principal minors, or an equivalent exact procedure; leading principal
 minors alone are insufficient in the semidefinite case.
 
@@ -93,19 +180,33 @@ roots, and their multiplicities are positive weights in both forms.
 Additional copies of `z=+-1` may remain in `R`; they correspond to
 trace roots `+-2` and are correctly allowed by semidefiniteness.
 
-## Status interpretation
+## Status interpretation and limits
 
-- An effective all-degree coefficient criterion is therefore available
-  through existing classical machinery.
-- The low-genus classifications of Nishimura and Chinen–Imamura make
-  this type of condition particularly explicit in small genera.
-- This does not by itself characterize which infinite invariant rings
-  or extremal families satisfy RH, and it proves no unbounded-degree
-  positivity for the matrices attached to a specific unresolved family.
+C14 is **solved as the equivalent-condition problem actually stated**:
+the reality test, formula (B), forced-endpoint removal, and the two
+positive-semidefinite conditions form a uniform finite criterion in every
+degree. This conclusion uses a classical theorem; it should not be counted
+as a new structural classification or a new theorem of comparable novelty
+to the nonexistence results.
 
-Accordingly, the survey labels the broader structural problem
-**partially solved**, rather than treating the existence of this general
-test as a new resolution of the entire research question.
+The low-genus classifications of Nishimura and Chinen–Imamura make this
+type of condition especially explicit in small genera. The criterion here
+does not prove that its matrices are positive semidefinite in an arbitrary
+infinite extremal family. Such family-specific RH theorems, and a structural
+classification of code families, remain separate questions. No assertion
+about either excluded `q=3/2` extremal family follows from this test alone.
+
+### Verification
+
+The [exact verifier](verify_general_rh_criterion.py) independently solves
+the defining triangular equations and compares them with (B) in 90
+cases. It also checks 56 matrix examples with known root locations,
+covering both signs, both zeta-degree parities, both ranges of `q`,
+repeated roots, and extra endpoint multiplicities. Two explicitly
+constructed complex invariant examples test the reality condition.
+All checks use exact arithmetic and remain active under `python -O`.
+The [successful output](logs/general-rh-criterion.txt) audits these
+identities and edge cases; the proof above supplies the all-degree result.
 
 ## An effective version of the positive-Weil-system question
 
@@ -199,7 +300,8 @@ question in the survey.
   hypothesis*, arXiv:1709.03389, Problem 4.4:
   <https://arxiv.org/pdf/1709.03389>.
 - M. B. Nathanson, *The Hermite-Sylvester criterion for real-rooted
-  polynomials*, arXiv:1911.01745:
+  polynomials*, Math. Gazette **105** (2021), 122–125;
+  arXiv:1911.01745v2:
   <https://arxiv.org/abs/1911.01745>.
 - K. Chinen and Y. Imamura, *On the Riemann hypothesis for self-dual
   weight enumerators of genera three and four*, SUT J. Math. 57 (2021),

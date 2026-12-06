@@ -1,0 +1,4 @@
+PASS: symbolic factorial/Catalan identity
+PASS: exact polynomial recurrence and Catalan formula for m=2,...,12
+PASS: endpoint normalizations and first bound beta_2=4+2sqrt(3)
+Scope: strictly decreasing necessary endpoint bounds; RH sufficiency remains open.

@@ -2,6 +2,12 @@
 
 Research date: December 5, 2026 (America/New_York).
 
+December 6 followup: [the Catalan endpoint theorem](quadratic-power-upper-envelope.md)
+now gives an exact strictly decreasing algebraic upper bound for the RH
+parameters above one in every degree. It strengthens the necessary
+endpoint analysis below without asserting that this condition suffices
+for RH in all degrees.
+
 This note treats the numerical observations on p. 73 of Chinen and Imamura,
 *On the Riemann hypothesis for self-dual weight enumerators of genera three
 and four*, SUT J. Math. **57** (2021), 55–75,

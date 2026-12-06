@@ -1,0 +1,98 @@
+{
+  "research_date": "2026-12-06 (America/New_York)",
+  "baseline_commit": "3ccafb2b393675a7aa29113bcd8722dbc2558e8e",
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "python_flint": "0.9.0 (pinned in the three applicable verifier commands)",
+  "scope": "C13 and C24 complete; C14 equivalent-condition closure using classical theory; C04, C28, C39 strengthened partial results; C25-C27 exact proof-route obstruction and finite certificates.",
+  "files": {
+    "golden-invariant-nonexistence.md": {
+      "bytes": 9630,
+      "sha256": "73dd21af14309c26d922694f4189d581fd7b1e5e09f0308b5cecaaa897187f54"
+    },
+    "verify_golden_invariant_nonexistence.py": {
+      "bytes": 7043,
+      "sha256": "85e62b0b923c1ce702bfd3fa31971b4e6cbcebd47205ee14241306dd0e31acc6"
+    },
+    "logs/golden-invariant-nonexistence.txt": {
+      "bytes": 628,
+      "sha256": "519eb32afd65778772a8787a8f258b100ba305506844b0bf8d197f272059257c"
+    },
+    "general-rh-criterion.md": {
+      "bytes": 12029,
+      "sha256": "5f9a601572738b43438005055249e9a98666e7caa02c0ac04464117b9e90241e"
+    },
+    "verify_general_rh_criterion.py": {
+      "bytes": 7040,
+      "sha256": "1416e7663165885fb2bf263386167eb508c13bb82a55854a19f0cf38181b43c3"
+    },
+    "logs/general-rh-criterion.txt": {
+      "bytes": 370,
+      "sha256": "827f72f4a40054f75f3124e48b6a8f154e49816da16a44d9fef8b69e99a54286"
+    },
+    "negative-q43-rh.md": {
+      "bytes": 15089,
+      "sha256": "05d6d105b416a77d2a552e4027e951fe2d4c6d9c6b3b4fd0549f38d3765b96ed"
+    },
+    "verify_negative_q43_rh.py": {
+      "bytes": 10522,
+      "sha256": "acaf51bc57bae01eb681d9a53908580f1402262270c57295619fe62896217da3"
+    },
+    "logs/negative-q43-rh.txt": {
+      "bytes": 765,
+      "sha256": "1a89bb2332eb55e7f28b1acf1c2496a6cf2fe90386d3afca775c6c08eacffe85"
+    },
+    "signed-type-iii-real-support.md": {
+      "bytes": 8284,
+      "sha256": "2891a92f092a12182bf92144f4973811784aea464a9442cbd57d188320600629"
+    },
+    "verify_signed_type_iii_real_support.py": {
+      "bytes": 3376,
+      "sha256": "081103b3f6db344ad79ee40c8b2239d1a7a1074ec532a5f5bc4d4c295e5bdd8b"
+    },
+    "logs/signed-type-iii-real-support.txt": {
+      "bytes": 312,
+      "sha256": "c446e8c6b98e7ec74aab309e081c630821d7f5ed519f7491bdbe3d027c2fe866"
+    },
+    "quadratic-power-upper-envelope.md": {
+      "bytes": 6299,
+      "sha256": "059c2543984d6f9e60fc1969fdce97aeb8c3fbc8b1ec1c832f1e5e7c3d08a914"
+    },
+    "verify_quadratic_power_upper_envelope.py": {
+      "bytes": 2071,
+      "sha256": "c93937666d488961ffa6dfcbfce0d35e59b95a560a760fc8c696b506a14a2e34"
+    },
+    "logs/quadratic-power-upper-envelope.txt": {
+      "bytes": 258,
+      "sha256": "f440e21acbfc97a1ec6ae9036fd8ea23bf450c4ec4b522a66562f2508ae8b7d9"
+    },
+    "small-golden-endpoint.md": {
+      "bytes": 9919,
+      "sha256": "6bb3f89a5aa459dcae922057617832be91bff62f493d8a28b097126928701062"
+    },
+    "verify_small_golden_endpoint.py": {
+      "bytes": 10520,
+      "sha256": "2401d5c3ab00fa716dd19582b0f780e6627c3277e6546658cd34139ca89483b4"
+    },
+    "logs/small-golden-endpoint.txt": {
+      "bytes": 506,
+      "sha256": "ab4d296f3aaf8276c12ce135f927b870caadec632a4a14ec2b088a85a2279fcb"
+    },
+    "higher-small-parameter-obstruction.md": {
+      "bytes": 5488,
+      "sha256": "4f0002425d01d6fd0f2facbe093b98fec44c7baf1f1266e40b477d9c8d4edd30"
+    },
+    "verify_higher_small_parameter_obstruction.py": {
+      "bytes": 12927,
+      "sha256": "604dc16e9c595e6b75346260bc1b699729d0a8e6d5b15fb27088eef232e2ed69"
+    },
+    "logs/higher-small-parameter-obstruction.txt": {
+      "bytes": 1652,
+      "sha256": "eaf4eb38abf8c7232f88ee5ea60ebcaa98fc85d27abf282fbae0303fcfe1a9ef"
+    },
+    "logs/second-pass-repository-audit.txt": {
+      "bytes": 1036,
+      "sha256": "9b3965023ce31ceff92cb706e45aeb7674f199dcd29d37b69bd9afc78086eb0d"
+    }
+  }
+}

@@ -5,18 +5,20 @@ It distinguishes proved reductions, finite certificates, exploratory
 computations, and missing universal statements. The two extremal `q=3/2`
 RH assertions are outside the new attempts.
 
-Updated December 6, 2026: C17--C19 have now been resolved negatively in
-a separate research context. Section 3 records that closure; the other
-remaining gaps retain their stated status.
+Updated December 6, 2026: after integrating C17--C19, the second pass
+closes C13 and C24, and closes C14 in its stated equivalent-condition
+sense. Signed Type III has a stronger partial result. The remaining
+unresolved assertions are identified below.
 
 ## 1. Signed Type III
 
-The exact reduction and all-degree partial results are in
-[signed-type-iii.md](signed-type-iii.md). For degrees `12k+6` and `12k+2`,
-every possible failure of RH has been reduced to one nonreal
-reciprocal-conjugate quartet. There are no additional real zeros, and
-the two forced real critical-circle zeros are simple. In degrees
-`12k+10`, the proved bound allows at most six exceptional zeros.
+The exact reduction is in [signed-type-iii.md](signed-type-iii.md), and
+the new [real-zero completion](signed-type-iii-real-support.md) handles
+the previously missing `12k+10` class. In every admissible degree, any
+failure of RH consists of one nonreal reciprocal-conjugate quartet.
+There are no additional real zeros, and the two forced real
+critical-circle zeros are simple. Thus the bound is now four exceptions
+in all three degree classes, counted with multiplicity.
 
 The trace input contains `(x+sqrt(3))^2+1`, whose roots are nonreal.
 The factorial coefficient transform is diagonal in a Chebyshev basis,
@@ -27,7 +29,7 @@ identity for the residual suggests an interlacing argument; such an
 argument has not been proved. Exact finite checks are evidence, not a
 resolution of that obstruction.
 
-## 2. Five small-parameter negative-sign RH families
+## 2. Four remaining small-parameter negative-sign RH families
 
 The [small-parameter note](small-parameter-rh-attempts.md) proves a uniform
 reduction for `q=sec^2(pi/ell)` in the negative module `F C[G,A^2]`.
@@ -37,8 +39,9 @@ admissible Euler shift. This proves exceptional-zero bounds of
 2, 2, 4, 6, and 8 for `ell=5,6,8,10,12`, respectively, after the stated
 finite initial degree ranges.
 
-For `ell=5,6`, only a real reciprocal pair could remain off the circle.
-For `ell=6`, sufficient missing inequalities are
+For `ell=5,6`, the reduction leaves only a possible real reciprocal pair.
+The order-six case C24 is now completely proved in
+[negative-q43-rh.md](negative-q43-rh.md). The missing inequalities were
 
 $$
  \left.\frac d{dz}P(z/\sqrt q)\right|_{z=1}>0,
@@ -46,12 +49,28 @@ $$
  \left.\frac d{dz}P(z/\sqrt q)\right|_{z=-1}<0.
 $$
 
-These are derivative signs because the negative-sign functional equation
-already forces zeros at the endpoints. The previously submitted
-positive-sign `q=4/3` theorem controls endpoint values instead. Its
-estimates cannot be substituted for the missing derivative inequalities.
-For the larger three orders, multiple real pairs or nonreal quartets
-may remain, so endpoint signs alone would not suffice.
+The new endpoint-derivative beta identity proves them analytically for
+every `k>=160`. Exact rational signs cover all 948 cases with
+`2<=k<=159`, and validated circle counts cover the 12 cases `k=0,1`.
+This closes every degree and residue class. The positive-sign theorem
+in the submitted paper is distinct.
+
+The new [order-five endpoint argument](small-golden-endpoint.md) proves
+the positive derivative sign in every degree of C28, including an exact
+finite completion. A failure of RH could therefore only be one negative
+real reciprocal pair. The remaining negative-endpoint sign is reduced
+to an explicit ratio of moments of a strictly positive measure; the
+needed uniform comparison is unproved.
+
+For the three larger orders C25--C27, multiple real pairs or nonreal
+quartets may remain, so endpoint signs alone would not suffice. An
+[exact second-pass obstruction](higher-small-parameter-obstruction.md)
+shows that the initial residual numerator can attain the full nonreal-zero
+bound: degrees 8, 12, and 16 with no real roots occur in the three respective
+families. Any improvement in those cases must come during the later Euler
+operations. This is a limitation of that proof route, not a counterexample
+to RH. All 630 extremals with `0<=k<=20` have certified RH, but the
+unbounded-degree step remains open.
 
 ## 3. Closed on December 6: the three large-conjugate existence questions
 
@@ -95,8 +114,8 @@ finite certificate data, successful logs, and provenance.
 
 These are negative answers to existence questions. They concern the
 anti-invariant component, not positive-sign elements of the larger ring.
-The separate positive-sign existence problem at `q=6+2sqrt(5)` below
-does not follow. C20 also remains partial because the all-degree RH
+The separate positive-sign existence problem at `q=6+2sqrt(5)` is now
+settled by the additional sharp theorem below. C20 remains partial because the all-degree RH
 assertions for the small conjugate parameters remain open.
 
 The earlier scripts in `probes/` are retained as historical exploratory
@@ -104,27 +123,23 @@ work. Their finite floating-point scans are not premises of the complete
 nonexistence proof. The new theorem is independent of the sharp extremal
 bound and of the determinant identity.
 
-## 4. Nonconstant-zeta existence at `q=6+2sqrt(5)`
+## 4. Closed on the second pass: existence at `q=6+2sqrt(5)`
 
-Here the ring is `C[G,F_5]`, with the primitive harmonic generator invariant
-rather than anti-invariant. The [new odd-degree theorem](dihedral-bounds.md)
-proves the sharp first-weight bound, and its corollary proves that every
-odd-degree extremal fails RH. The proof uses `A_d<0`, the positive
-MacWilliams sign, and `P(1)=1` to force a positive real reciprocal pair
-strictly off the critical circle.
+Here the ring is `C[G,F_5]`, with the primitive harmonic generator invariant.
+The [new sharp parameter obstruction](golden-invariant-nonexistence.md)
+proves that **the quadratic generator `G` is the only normalized
+positive-degree member satisfying RH**. Its zeta polynomial is 1.
+The nonconstant-zeta existence question therefore has a negative answer
+with no restriction to extremality, real coefficients, parity, or first weight.
 
-This rules out the full odd-degree extremal subfamily. It does not rule
-out every nonextremal odd-degree polynomial or every even-degree member.
-The same finite-dimensional parameterization and feasibility approach
-applies to those remaining sectors. The exploratory scans included the
-first one-parameter pencils in both parities, with no candidate found;
-again that is not a nonexistence certificate.
+More generally, for every `q>4+2sqrt(3)`, the same classification holds
+for all normalized even-in-`y` MacWilliams eigenpolynomials, of either
+sign. Odd logarithmic moments now include the terminal odd-degree
+moment, and Laplacian descent cannot reach the quadratic exception from
+a higher first weight. At the boundary `q=4+2sqrt(3)`, `G^2` has zeta
+polynomial `(sqrt(q)T-1)^2/3`, proving sharpness of the threshold.
 
-There is a literal edge case in the original question: the quadratic
-generator `G` has constant zeta polynomial 1, and hence vacuous RH. The
-mathematically substantive interpretation asks for nonconstant zeta
-polynomials. We record this distinction rather than claiming that the
-constant example answers the intended research question.
+This is a complete proof; the earlier exploratory scans are not its premises.
 
 ## 5. A general description of the quadratic-power parameter sets
 
@@ -149,23 +164,36 @@ is an interval or give all its algebraic endpoints. Monotonicity of the
 widths of those sets is not proved. Universal nested inclusion is false
 because `q=1/2` fails at `m=2` and succeeds at `m=3`.
 
+The second pass adds [exact strictly decreasing endpoint bounds](quadratic-power-upper-envelope.md):
+if `t_m` is the unique root in `(1/4,1/2)` of
+`2t sum_(j=0)^(m-1) Catalan_j t^j=1`, then the necessary endpoint condition
+above one holds exactly for `1<q<=beta_m`, where
+`beta_m=(1/(2t_m)-1)^(-2)`. These algebraic bounds strictly decrease to
+one. Their sufficiency for RH remains unproved, so they do not supply the
+missing complete parameter-set classification.
+
 The source's qualitative phrase that the range becomes smaller can
 therefore be given a proved asymptotic meaning, while stronger finite-
 degree interpretations require separate statements and proofs.
 
-## 6. General structural characterizations
+## 6. Equivalent conditions and broader structural questions
 
-The general trace/Hermite test decides RH from finitely many exact
-coefficient conditions, including repeated roots. For a candidate
+The [general trace/Hermite test](general-rh-criterion.md) now covers
+the full scope of C14: all degrees, `q>0` with `q!=1`, initially complex
+coefficients, and repeated roots. Thus it answers Chinen's stated request
+for an equivalent RH condition. The previous inventory unnecessarily
+attached a stronger structural-classification requirement. This closure
+uses classical real algebra and is not a new classification theorem.
+
+For a candidate
 positive Weil system, algebraic integrality, the parity of real root
 multiplicities, and a finite list of Euler-product inequalities suffice;
 an explicit bound proves all later inequalities automatically.
 
-These effective tests are established in
-[general-rh-criterion.md](general-rh-criterion.md). They do not identify,
-in code-theoretic or invariant-theoretic terms, every family that passes.
-Accordingly the broad characterization problems remain partially solved
-in the inventory. No unrelated claimed proof of the classical Riemann
+The effective tests do not identify, in code-theoretic or
+invariant-theoretic terms, every family that passes. Those broader
+structural questions remain open, but are not additional conditions in
+C14. No unrelated claimed proof of the classical Riemann
 hypothesis is used as a premise anywhere in this research.
 
 ## Primary sources

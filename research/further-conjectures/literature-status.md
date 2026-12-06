@@ -1,7 +1,7 @@
 # Chinen's zeta and formal-weight-enumerator questions: literature inventory
 
 Baseline research date: December 5, 2026 (America/New_York).
-Integration update: December 6, 2026 — complete negative resolutions of C17–C19.
+Updated December 6, 2026 — C17–C19 integration and a second pass closing C13, C14, and C24.
 
 ## Scope and meaning of the status labels
 
@@ -50,8 +50,14 @@ of the three rings, including nonextremal forms, every possible first weight,
 all admissible even degrees, and arbitrary complex coefficients. It does not
 assert nonexistence in the positive-sign sectors of the larger algebras.
 
-The current tally of the 39 grouped entries is **27 SOLVED, 12 PARTIALLY SOLVED,
-and 0 UNSOLVED**. The 12 partial entries still contain unresolved assertions;
+The second pass closes C13 by a sharp all-degree parameter obstruction, C24
+by endpoint-derivative estimates and certified finite completion, and C14 in
+its stated equivalent-condition sense by classical Hermite machinery. C14 is
+not counted as a new structural classification. Signed Type III now has at
+most one possible nonreal quartet in every degree class; it remains open.
+
+The current tally of the 39 grouped entries is **30 SOLVED, 9 PARTIALLY SOLVED,
+and 0 UNSOLVED**. The 9 partial entries still contain unresolved assertions;
 the tally does not mean that all 39 groups have been completely resolved.
 
 ## 1. Inventory of original assertions
@@ -68,7 +74,7 @@ assertions and should not be merged merely because the same kernels occur.
 | C01 | Extremal signed Type II enumerators satisfy RH. [C05], p. 170; repeated in [C06a] and [C06b]. | **SOLVED** in the existing repository manuscript, now submitted as [L26b]. | **SOLVED**; no new proof needed here. |
 | C02 | Extremal signed Type I enumerators satisfy RH. [C17b], Conjecture 3.7. | **SOLVED** in [L26b]. | **SOLVED**. |
 | C03 | Extremal signed Type IV enumerators satisfy RH. [C17b], Conjecture 3.7. | **SOLVED** in [L26b]. | **SOLVED**. |
-| C04 | Extremal signed Type III enumerators satisfy RH. [C05], §4, p. 172, unnumbered numerical assertion immediately after Definition 4.1; later developed in [C21a]. | **PARTIALLY SOLVED**: first-weight bounds and differential transport are published in [C21a]; these do not prove RH. | **PARTIALLY SOLVED**: `signed-type-iii.md` proves at most four off-circle zeros when `n=6,2 mod 12` and at most six when `n=10 mod 12`, in all degrees. The former classes have no additional real zeros. Full RH remains unproved and is not covered by [L26b]. |
+| C04 | Extremal signed Type III enumerators satisfy RH. [C05], §4, p. 172, unnumbered numerical assertion immediately after Definition 4.1; later developed in [C21a]. | **PARTIALLY SOLVED**: first-weight bounds and differential transport are published in [C21a]; these do not prove RH. | **PARTIALLY SOLVED, strengthened December 6**: [the real-zero completion](signed-type-iii-real-support.md) proves in every admissible degree that the only real zeros are the two simple forced critical-circle roots. At most four zeros can be off the circle, forming one nonreal reciprocal-conjugate quartet. Eliminating that quartet remains open. |
 | C05 | For every `m>=2`, `f_m={xy(x^2-y^2)}^m` has all reduced-zeta zeros on radius `1/sqrt(2)`. [C06b], Conjecture 3.3, p. 237. | **UNSOLVED** in the checked literature; original numerical conjecture verified. | **SOLVED by new internally audited proof** in `kernel-powers.md`. |
 | C06 | For every `m>=2`, `g_m={xy(x^4-y^4)}^m` has all reduced-zeta zeros on radius `1/sqrt(2)`. Same conjecture. | **UNSOLVED** in the checked literature. | **SOLVED by new internally audited proof** in `kernel-powers.md`. |
 | C07 | For every `m>=2`, `h_m={y(x^3-y^3)}^m` has all reduced-zeta zeros on radius `1/sqrt(3)`. Same conjecture. | **UNSOLVED** in the checked literature. | **SOLVED by new internally audited proof** in `kernel-powers.md`. |
@@ -103,8 +109,8 @@ is a formal-weight-enumerator family in the terminology of [C17a].
 | ID | Original assertion and primary location | Status before this turn | Status after present work / evidence |
 |---|---|---|---|
 | C12 | Odd-degree first-weight bound `d<=2 floor((n-5)/10)+2` in the invariant ring at `q=6+2 sqrt(5)`. [C17c], Problem 4.2; repeated in [C18], p. 7. | **UNSOLVED** in the checked source; the even-degree analogue is already Theorem 2.4 of [C17c]. Later full-text coverage is incomplete. | **SOLVED by new internal proof**, `dihedral-bounds.md`, Theorem 1, `ell=5,j=2`; sharpness and uniqueness included. |
-| C13 | Is there a normalized polynomial satisfying RH in that `q=6+2 sqrt(5)` invariant ring? [C17c], Problem 4.3. | **PARTIALLY SOLVED as literally phrased**: the quadratic generator has constant zeta polynomial, hence vacuous RH. The meaningful positive-genus/nonconstant-zeta version was not resolved by the checked sources. | **PARTIALLY SOLVED**. The new odd-degree extremal obstruction in `dihedral-bounds.md` does not decide existence among nonextremals or all even degrees. Do not advertise the constant example as resolution of the intended question. |
-| C14 | Find an equivalent condition for a `sigma_q`-invariant polynomial to satisfy RH. [C17c], Problem 4.4. | **PARTIALLY SOLVED**: general trace reduction is classical; explicit low-genus coefficient criteria are given by Nishimura and [C21b]. A structural characterization remains a broader question. | **PARTIALLY SOLVED**: `general-rh-criterion.md` gives a finite coefficient/Hermite-matrix criterion in all degrees, but deliberately does not claim the desired structural classification. |
+| C13 | Is there a normalized polynomial satisfying RH in that `q=6+2 sqrt(5)` invariant ring? [C17c], Problem 4.3. | **PARTIALLY SOLVED as literally phrased**: the quadratic generator has constant zeta polynomial, hence vacuous RH. The meaningful positive-genus/nonconstant-zeta version was not resolved by the checked sources. | **SOLVED, December 6**: [the sharp parameter obstruction](golden-invariant-nonexistence.md) proves that the only normalized positive-degree RH member is `G=x^2+(q-1)y^2`, with constant zeta polynomial 1. Thus the nonconstant-zeta existence question has a negative answer, including all degrees, first weights, nonextremals, and complex coefficients. |
+| C14 | Find an equivalent condition for a `sigma_q`-invariant polynomial to satisfy RH. [C17c], Problem 4.4. | **PARTIALLY SOLVED**: general trace reduction is classical; explicit low-genus coefficient criteria are given by Nishimura and [C21b]. A structural characterization remains a broader question. | **SOLVED as the stated equivalent-condition problem**: [the complete coefficient criterion](general-rh-criterion.md) handles all `q>0`, `q!=1`, initially complex coefficients, both signs and degree parities, and repeated roots. This applies classical Hermite–Sylvester theory; no new structural classification or priority is claimed. The original question does not require that stronger classification. |
 | C15 | Determinant recurrence `det A(n,q)=2(-1)^n q^(n/2) T_n(q^(-1/2)) det A(n-1,q)`. [C17a], Conjecture 6.1, attributed there to **Masakazu Yamagishi**. | **PARTIALLY SOLVED / literature status not fully verified**: [Y22] classifies existence using Chebyshev polynomials, but its full determinant statements were inaccessible. Its abstract does not establish the exact recurrence. | **SOLVED by the complete elementary proof in `determinant-chebyshev.md`**. Whether this duplicates a result of [Y22] remains unverified; no priority claim. |
 | C16 | Mallows–Sloane analogues for all six rings `q=4+-2 sqrt(2), 2+-2/sqrt(5), 8+-4 sqrt(3)`. [C17a], Problem 6.2(i). | **UNSOLVED** in the checked original source; later full-text status not fully verified. | **SOLVED by new internal proof**, `dihedral-bounds.md`, Theorem 1: respectively `d<=2 floor((n-8)/16)+2`, `d<=2 floor((n-10)/20)+2`, `d<=2 floor((n-12)/24)+2` for the anti-invariant sector, sharply. |
 | C17 | Existence of an RH formal weight enumerator, possibly extremal, in `R^-_(4+2 sqrt(2))`. [C17a], Problem 6.2(ii). | **UNSOLVED** in the checked literature. The primitive generator is known to fail RH, which does not decide the existence question. | **SOLVED NEGATIVELY**, December 6: [the complete nonexistence proof](nonexistence/chinen_c17_c19.md), Sections 3–5, reduces every first weight by the invariant Laplacian and then gives an all-degree odd-moment contradiction. It covers all normalized anti-invariants, including arbitrary complex coefficients and nonextremal forms. |
@@ -129,18 +135,19 @@ Chinen's notation denote determinants, not absolute values.
 | C21 | All extremal **invariants** at `q=4/3` satisfy RH. [C17b], Conjecture 4.5. | **SOLVED** in [L26b], with the finite certificate an essential part of the proof. | **SOLVED**. |
 | C22 | Anti-invariant first-weight bound `d<=2 floor((n-6)/12)+2` in all degrees. [C17b], remark after Example 4.3, p. 18. | **PARTIALLY SOLVED** in the preprint: some degree classes already handled; final 2020 text not fully inspected. | **SOLVED by new internal proof**, `dihedral-bounds.md`, Theorem 1 with `ell=6,j=1`. |
 | C23 | The anti-invariant extremal transport `12k+6 -> 12k+4`, with zeta multiplier `4T^2-6T+3`. [C17b], remark after Example 4.7, p. 19. | **UNSOLVED** in the checked preprint; final 2020 status not fully verified. | **SOLVED by new internal proof**, `dihedral-bounds.md`, Theorem 2. |
-| C24 | All extremal **anti-invariants** at `q=4/3` satisfy RH. [C18], unnumbered observation in §5, p. 9. | **PARTIALLY SOLVED**: primitive generator RH is known, including [KY22]. This is distinct from C21. | **PARTIALLY SOLVED**: the new reduction proves at most two off-circle zeros for every `k>=2`, with an explicit cubic Mellin residual. The remaining endpoint signs are unproved. |
-| C25 | All extremal anti-invariants at `q=4-2 sqrt(2)` satisfy RH. [C18], same observation. | **PARTIALLY SOLVED**: primitive generator is covered by [KY22]; no all-degree proof located. | **PARTIALLY SOLVED**: at most four off-circle zeros for every `k>=3`; full RH remains unproved. |
-| C26 | All extremal anti-invariants at `q=2-2/sqrt(5)` satisfy RH. Same observation. | **PARTIALLY SOLVED**, for the same reason. | **PARTIALLY SOLVED**: at most six off-circle zeros for every `k>=4`; full RH remains unproved. |
-| C27 | All extremal anti-invariants at `q=8-4 sqrt(3)` satisfy RH. Same observation. | **PARTIALLY SOLVED**, for the same reason. | **PARTIALLY SOLVED**: at most eight off-circle zeros for every `k>=5`; full RH remains unproved. |
-| C28 | All extremal anti-invariants at `q=6-2 sqrt(5)` satisfy RH. Same observation. | **PARTIALLY SOLVED**: the primitive degree-five generator is covered by [KY22]. | **PARTIALLY SOLVED**: at most two off-circle zeros for every `k>=2`; the remaining endpoint signs are unproved. |
+| C24 | All extremal **anti-invariants** at `q=4/3` satisfy RH. [C18], unnumbered observation in §5, p. 9. | **PARTIALLY SOLVED**: primitive generator RH is known, including [KY22]. This is distinct from C21. | **SOLVED, December 6**: [the negative q=4/3 RH proof](negative-q43-rh.md) establishes RH in every degree. A new endpoint-derivative identity and uniform estimates prove the tail `k>=160`; certified finite checks cover every `k<160`, all six residue classes. |
+| C25 | All extremal anti-invariants at `q=4-2 sqrt(2)` satisfy RH. [C18], same observation. | **PARTIALLY SOLVED**: primitive generator is covered by [KY22]; no all-degree proof located. | **PARTIALLY SOLVED**: at most four off-circle zeros for every `k>=3`. The [second pass](higher-small-parameter-obstruction.md) certifies every residue through `k=20` and shows that the initial residual bound is attained; the later Euler zero-loss step remains unproved. |
+| C26 | All extremal anti-invariants at `q=2-2/sqrt(5)` satisfy RH. Same observation. | **PARTIALLY SOLVED**, for the same reason. | **PARTIALLY SOLVED**: at most six off-circle zeros for every `k>=4`. The [second pass](higher-small-parameter-obstruction.md) certifies every residue through `k=20` and gives an exact obstruction to a proposed sharper initial residual bound; full RH remains unproved. |
+| C27 | All extremal anti-invariants at `q=8-4 sqrt(3)` satisfy RH. Same observation. | **PARTIALLY SOLVED**, for the same reason. | **PARTIALLY SOLVED**: at most eight off-circle zeros for every `k>=5`. The [second pass](higher-small-parameter-obstruction.md) certifies every residue through `k=20` and gives an exact obstruction to a proposed sharper initial residual bound; full RH remains unproved. |
+| C28 | All extremal anti-invariants at `q=6-2 sqrt(5)` satisfy RH. Same observation. | **PARTIALLY SOLVED**: the primitive degree-five generator is covered by [KY22]. | **PARTIALLY SOLVED, strengthened December 6**: [the endpoint proof](small-golden-endpoint.md) excludes every positive real off-circle zero and proves simplicity of the forced positive root in all degrees. The ten cases `k=0,1` satisfy RH. In every other degree, only one negative real reciprocal pair can remain; the uniform positive-measure moment comparison is unproved. |
 
 The new bounds in C24–C28 are proved in
 [small-parameter-rh-attempts.md](small-parameter-rh-attempts.md), where
 `n=ell+2ell*k+2r`, `0<=r<ell`, and `ell=6,8,10,12,5`, respectively. They count
-multiplicity and are uniform in `k`. The note gives the exact residual transform,
-the low-degree range still needing separate treatment, and the precise missing
-conditions. Its algebraic reductions and the explicit `q=4/3` residual formula
+multiplicity and are uniform in `k`. The note gives the exact residual transform
+and the precise missing conditions. The second pass supplies separate finite
+certificates for every initial degree below those thresholds, completes C24,
+and narrows C28 to the negative real pair. Its algebraic reductions and the explicit `q=4/3` residual formula
 are checked by [verify_small_parameter_reduction.py](verify_small_parameter_reduction.py).
 
 The sign qualification in C24–C28 is verified from the actual scanned pages of
@@ -172,7 +179,7 @@ Let `W_(m,q)=(x^2+(q-1)y^2)^m`, with `m>=2`, `q>0`, `q!=1`.
 | C36 | For `m=5`, RH holds precisely on an interval whose endpoints are approximately `0.4929` and `2.0436`. [C21b], unnumbered observation, p. 72. | **PARTIALLY SOLVED**: the paper gives an equivalent quartic criterion; the complete parameter interval is conjectural numerical evidence. | **SOLVED by new internal exact root-count proof** in `quadratic-power-intervals.md`, including algebraic endpoints and their inclusion. |
 | C37 | For `m=6`, RH holds precisely between a lower endpoint in `(0.515,0.516)` and an upper endpoint approximately `1.8045`. [C21b], unnumbered observation, p. 74. | **PARTIALLY SOLVED**: the suggested quintic criterion depends in that paper on Conjecture 6.2; the interval is numerical. | **SOLVED by new internal exact root-count proof** in `quadratic-power-intervals.md`. |
 | C38 | The five remaining fixed-parameter threshold observations listed below. [C21b], numerical table, p. 73. | **UNSOLVED** as complete assertions for all `m`, apart from the separately solved `q=2` row. | **SOLVED**, with two corrections: the exact ranges are `2<=m<=8` at `q=3/2`, `2<=m<=36` at `q=11/10`, `2<=m<=70` at `q=21/20`, `2<=m<=29` at `q=4/5`, and `3<=m<=5` at `q=1/2`. The last two all-degree exclusions are proved in `quadratic-power-small-q.md`. |
-| C39 | As `m` increases, the RH range in `q` becomes smaller. [C21b], qualitative observation introducing the table, p. 73. | **PARTIALLY SOLVED**: explicit low-degree ranges and the fixed-`m` neighborhood of 1 are known. The paper does not give a precise universal monotonicity theorem. | **PARTIALLY SOLVED / clarified**: uniform asymptotic concentration at `q=1` is now proved: for every `delta>0`, some `M` ensures that `m>=M` and RH imply `abs(q-1)<delta`. Literal nested inclusion is **disproved**, since `q=1/2` fails at `m=2` but holds at `m=3`. Monotonicity of widths is not claimed. |
+| C39 | As `m` increases, the RH range in `q` becomes smaller. [C21b], qualitative observation introducing the table, p. 73. | **PARTIALLY SOLVED**: explicit low-degree ranges and the fixed-`m` neighborhood of 1 are known. The paper does not give a precise universal monotonicity theorem. | **PARTIALLY SOLVED / clarified**: uniform asymptotic concentration at `q=1` is now proved: for every `delta>0`, some `M` ensures that `m>=M` and RH imply `abs(q-1)<delta`. Literal nested inclusion is **disproved**, since `q=1/2` fails at `m=2` but holds at `m=3`. The [second-pass Catalan theorem](quadratic-power-upper-envelope.md) gives exact strictly decreasing necessary upper bounds above one. Their sufficiency for RH and monotonicity of complete widths remain unproved. |
 
 The C38 table is:
 
@@ -232,6 +239,7 @@ generated by `phi_(n,q)` and the quadratic invariant. In particular, it neither
 settles C17–C19 nor the all-degree assertions C24–C28. The complete resolutions
 of C17–C19 now recorded above come from the separate argument [L26c], not from
 an extension of [KY22]'s theorem to arbitrary members of the rings.
+The complete C24 theorem likewise comes from the new endpoint proof [L26d].
 
 ## 3. Source-by-source bibliography and what was actually checked
 
@@ -378,6 +386,20 @@ Uninspected items are retained to make the remaining coverage gaps visible.
   then retrieved and integrated into this repository. The proof records
   independent internal mathematical and computational checks. It is not an
   external publication or external review, and no priority claim is made.
+- **[N21]** M. B. Nathanson, *The Hermite-Sylvester criterion for real-rooted
+  polynomials*, Math. Gazette **105** (2021), 122–125;
+  [arXiv:1911.01745v2](https://arxiv.org/abs/1911.01745v2).
+  The full proof by interpolation was checked. This supplies classical
+  machinery used in the C14 coefficient criterion; it is not presented
+  as a publication addressing Chinen's problem specifically.
+- **[L26d]** Second-pass repository research, December 6, 2026:
+  [sharp parameter obstruction and C13](golden-invariant-nonexistence.md),
+  [negative q=4/3 RH and C24](negative-q43-rh.md), and the
+  [full-scope classical coefficient criterion for C14](general-rh-criterion.md),
+  together with the partial results and exact certificates recorded in
+  [the audit](audit.md). Developed with ChatGPT under Christopher D. Long's
+  direction and independently checked internally. These are repository
+  research results, not external publications, and no priority claim is made.
 
 ## 4. Search provenance, limits, and unresolved bibliography checks
 
