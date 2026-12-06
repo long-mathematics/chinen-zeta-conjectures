@@ -5,6 +5,10 @@ It distinguishes proved reductions, finite certificates, exploratory
 computations, and missing universal statements. The two extremal `q=3/2`
 RH assertions are outside the new attempts.
 
+Updated December 6, 2026: C17--C19 have now been resolved negatively in
+a separate research context. Section 3 records that closure; the other
+remaining gaps retain their stated status.
+
 ## 1. Signed Type III
 
 The exact reduction and all-degree partial results are in
@@ -49,7 +53,7 @@ estimates cannot be substituted for the missing derivative inequalities.
 For the larger three orders, multiple real pairs or nonreal quartets
 may remain, so endpoint signs alone would not suffice.
 
-## 3. Existence in the three large conjugate negative-sign rings
+## 3. Closed on December 6: the three large-conjugate existence questions
 
 Chinen's Problem 6.2(ii) asks for an RH formal weight enumerator in each
 of the rings at
@@ -74,29 +78,31 @@ $$
        c_hG^{N-\ell h}A^{2h},\qquad c_0=1. \tag{1}
 $$
 
-Thus the existence problem in any fixed degree is a finite real algebraic
-feasibility problem. For each parameter choice, its actual first weight
-must be determined; using `d=2` after cancellation of the first coefficient
-would give the wrong zeta normalization. With that partition by first
-weight, the coefficient inversion and the two Hermite forms in
-[general-rh-criterion.md](general-rh-criterion.md) give exact conditions.
-This is a useful reduction, but it does not decide feasibility in
-unbounded degree.
+The [complete nonexistence theorem](nonexistence/chinen_c17_c19.md) now
+excludes every normalized member of these negative modules in every
+admissible degree, including nonextremals, arbitrary complex coefficients,
+and all first weights. The invariant Laplacian reduces a hypothetical RH
+member with first weight greater than two to one with first weight two,
+while preserving RH and the negative module.
 
-Kaneko–Yamagishi's Theorem 1.1 already proves that each primitive generator
-fails RH. A failed primitive generator does not rule out every linear
-combination in (1). Nor does a failed extremal enumerator rule out all
-nonextremal members. The new sharp first-weight bounds settle the extremal
-normalization and sign, not this existence question.
+For C17 and C19, odd logarithmic moments of the shifted reciprocal zeta
+roots contradict critical-circle support in every degree. For C18, a
+logarithmic root-circle inequality and a Cauchy estimate exclude every
+degree at least 100, while exact positive linear certificates exclude
+all 45 even degrees from 10 through 98 on their entire homogeneous spaces.
+The [package](nonexistence/README.md) includes both exact verifiers, all
+finite certificate data, successful logs, and provenance.
 
-As an exploratory attempt, the scripts in `probes/` examined the
-zero- and one-parameter sectors `0<=N<2ell`, with a finite coefficient
-grid and additional probes near endpoint and leading-coefficient events.
-They produced no RH candidate. These scans use high-precision coefficient
-construction followed by floating-point root estimates, and they are
-explicitly **not** a nonexistence proof or a certified exhaustive search.
-They are retained to document the attempted search, not as evidence for a
-universal mathematical assertion.
+These are negative answers to existence questions. They concern the
+anti-invariant component, not positive-sign elements of the larger ring.
+The separate positive-sign existence problem at `q=6+2sqrt(5)` below
+does not follow. C20 also remains partial because the all-degree RH
+assertions for the small conjugate parameters remain open.
+
+The earlier scripts in `probes/` are retained as historical exploratory
+work. Their finite floating-point scans are not premises of the complete
+nonexistence proof. The new theorem is independent of the sharp extremal
+bound and of the determinant identity.
 
 ## 4. Nonconstant-zeta existence at `q=6+2sqrt(5)`
 

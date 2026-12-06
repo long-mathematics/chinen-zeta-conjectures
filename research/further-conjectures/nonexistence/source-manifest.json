@@ -1,0 +1,34 @@
+{
+  "README.md": {
+    "bytes": 2601,
+    "sha256": "f14316599f7a74cf98b457e6c81c333d2a9daa8defa5a2e6003073cfd8f58f4e"
+  },
+  "c18_finite_certificates.json": {
+    "bytes": 299460,
+    "sha256": "a40f1c7f7355111666a4964a91f73e88c60bb1aa17a75e01c8121338bbdfe1f3"
+  },
+  "certificate_supports.md": {
+    "bytes": 4376,
+    "sha256": "54121d3e673e86ebbbf48ed8a8cf7d58fdda7ffd4a4cff46b94a3e6ee3dac62f"
+  },
+  "chinen_c17_c19.md": {
+    "bytes": 17582,
+    "sha256": "a5b9faceffa925790d802a793180d4f1364819904c1994fa4e8aa12159653fba"
+  },
+  "verification_finite.txt": {
+    "bytes": 3807,
+    "sha256": "1d4d219953fa9555882c525ad4980c811a3fed795a3ae56dfeb92035ad987fb4"
+  },
+  "verification_tail.txt": {
+    "bytes": 305,
+    "sha256": "61a3b2900db62dfd7a8f5f89965919b3fc094fd878248e0859a44e48968990de"
+  },
+  "verify_c18_finite.py": {
+    "bytes": 5831,
+    "sha256": "0183bd467e55c7508f5da93cb825235dd2b549d9aca2fc774f559bec78570988"
+  },
+  "verify_c18_tail.py": {
+    "bytes": 4671,
+    "sha256": "07ef968b73f6afed89954458c98c943925e5f567559009c4c59749dc62f5a5b8"
+  }
+}

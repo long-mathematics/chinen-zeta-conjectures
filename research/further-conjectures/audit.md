@@ -1,6 +1,8 @@
 # Audit and reproducibility record
 
 Research date: December 5, 2026 (America/New_York).
+Integration update: December 6, 2026, for the independently developed C17--C19
+nonexistence proof and its exact certificate package.
 
 This audit concerns the additive `research/further-conjectures/` notes.
 The submitted paper, its source archive, and the original proof packages
@@ -20,6 +22,7 @@ or independent external validation.
 | Fixed quadratic-power cutoffs above one | Differential recurrence; independent derivation from normalized weights; formal-degree reciprocity; endpoint recurrence and permanent negativity; eventual failure for every fixed `q>1`; exact finite Sturm certificates. | Complete classifications reviewed, including the corrected cutoff 70 at `q=21/20`. |
 | Fixed quadratic-power cutoffs below one | Generating function and square-root branches; pole coefficient and exact remainder; cancellation in its derivative; logarithmic-derivative obstruction; rational geometric tail bounds; Gaussian-integer witness recurrences and coverage; uniform estimates down to the compactness endpoint `q=0`. | Complete classifications reviewed at `q=1/2,4/5`, including all infinite negative tails. |
 | Uniform concentration of all quadratic-power RH parameters | Uniform below-one estimates; exact large-parameter obstruction at `4+2sqrt(3)`; continuity, finite open subcover and persistence on the compact remaining upper interval; all quantifiers and fixed-degree near-one nonemptiness. | Complete asymptotic theorem independently reviewed. No nestedness or width monotonicity is inferred. |
+| Complete negative answers to C17--C19 | The original separate-context audit checked the moment obstruction, differential descent, C18 tail inequalities, and finite-certificate logic. The integration pass read the full proof, independently rechecked the negative module, complex-to-real reduction, all first weights, and all-degree coverage, and reran both exact verifiers. | Complete nonexistence for every normalized anti-invariant. C18 is computer-assisted; C17 and C19 have elementary all-degree proofs. No external review is claimed. |
 | Signed Type III partial theorem | Exact transformed residual; circle insertion count; reciprocal beta pairing; exclusion of other real roots and simplicity of forced endpoints; published degree transport. | Partial theorem reviewed. Elimination of a possible nonreal quartet remains unproved. |
 | Five small-parameter negative-sign families | Differential divisibility and all degree counts; fixed extra factor and its circle roots; Mellin symmetry and central shift; ordered Euler preservation; projective exceptional-zero count; explicit cubic and long coefficient formula. | Partial theorem reviewed. Required endpoint/interlacing signs remain unproved. |
 | General RH and positive-Weil criteria | Repeated-root interpolation argument; positive semidefinite rather than merely leading-principal-minor conditions; reciprocal-root integrality; even real-root multiplicities; Möbius inversion for Euler exponents; uniform positive tail. | Effective finite criteria reviewed. No structural classification is claimed. |
@@ -40,8 +43,12 @@ the Python standard library suffice for all commands in this table.
 | `python research/further-conjectures/verify_quadratic_power_small_q.py` | 514 exact Gaussian-integer exclusion certificates; every rational geometric bound and the two base inequalities for infinite tails beginning at `m=100,450`. Combined with the affirmative Sturm certificates, this proves the complete below-one cutoffs. | [quadratic-small-q.txt](logs/quadratic-small-q.txt) |
 | `python research/further-conjectures/verify_signed_type_iii.py` | 33 admissible degrees through 134; 1,188 certified zeta zeros; full defining identities and 11 differential transports. This is a finite certificate for an open all-degree assertion. | [signed-type-iii.txt](logs/signed-type-iii.txt) |
 | `python research/further-conjectures/verify_small_parameter_reduction.py` | Five exact fixed-factor counts; symbolic Mellin symmetry in degrees 1,3,5,7,9; 18 independent negative `q=4/3` differential constructions and residual-coefficient comparisons. | [small-parameter.txt](logs/small-parameter.txt) |
+| `python research/further-conjectures/nonexistence/verify_c18_finite.py` | All 45 even degrees 10--98; 125 exact field identities on complete harmonic bases and 125 positive multiplier certificates; independent constant-coefficient comparisons. | [verification_finite.txt](nonexistence/verification_finite.txt) |
+| `python research/further-conjectures/nonexistence/verify_c18_tail.py` | Exact rational certification of the logarithmic root-circle inequality and all constants excluding every first-weight-two C18 candidate in degree at least 100. | [verification_tail.txt](nonexistence/verification_tail.txt) |
 
-All nine archived commands exited successfully. The proof notes, rather
+All eleven archived commands exited successfully. The original nine were
+run on December 5; both imported nonexistence verifiers were independently
+rerun successfully during the December 6 integration. The proof notes, rather
 than the finite examples, supply the unbounded quantifiers in the complete
 algebraic theorems. The finite certificates are essential parts of the
 fixed-parameter classifications and the exact interval decompositions.
@@ -88,4 +95,9 @@ priority; they do not serve as mathematical hypotheses in the new proofs.
 The two original extremal `q=3/2` RH assertions were not resumed. The
 quadratic-power result at `q=3/2` is explicitly identified as a separate
 family throughout the research record. The final verifier sources and
-archived outputs are hashed in [manifest.json](logs/manifest.json).
+archived outputs of the original nine verifiers are hashed in
+[manifest.json](logs/manifest.json). The imported nonexistence package has
+its own [manifest](nonexistence/manifest.json) and
+[integration provenance](nonexistence/integration.md), including the original
+source manifest. Its C18 finite checks certify entire homogeneous spaces,
+not a finite collection of selected enumerators.

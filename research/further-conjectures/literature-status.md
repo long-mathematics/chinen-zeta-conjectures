@@ -1,6 +1,7 @@
 # Chinen's zeta and formal-weight-enumerator questions: literature inventory
 
-Research date: December 5, 2026 (America/New_York).
+Baseline research date: December 5, 2026 (America/New_York).
+Integration update: December 6, 2026 — complete negative resolutions of C17–C19.
 
 ## Scope and meaning of the status labels
 
@@ -18,13 +19,13 @@ version must be distinguished. **UNSOLVED** means that this audit has not identi
 a complete solution. In particular, an unsuccessful literature search is not a
 proof that a problem remains open worldwide.
 
-The two status columns separate the position before the present research turn
-from the new arguments developed during it. A result marked **new internal proof**
+The two status columns preserve the position before the December 5 research
+pass and record the current position, including the December 6 integration.
+A result marked **new internal proof**
 is a repository research result, not a claim of publication, peer review, or
 priority. The complete new proof notes and the stated partial-result theorems
 have received an independent internal mathematical audit; external review is
-still pending. The
-published text of Yamagishi's 2022 paper and the final Tokyo Journal of Mathematics
+still pending. The published text of Yamagishi's 2022 paper and the final Tokyo Journal of Mathematics
 2020 paper could not be read in full. Those access gaps prevent an unqualified
 novelty claim for some of the new results.
 
@@ -32,6 +33,26 @@ Numbering from the 2017/2018 arXiv papers refers to the stated preprint versions
 not to an unverified numbering in their final journal versions. The two
 divisible-by-three extremal RH assertions at `q=3/2` are inventoried but are
 excluded from the present proof attempts.
+
+### December 6 integration and provenance
+
+C17–C19 were unresolved at the end of the December 5 pass. The complete proof
+[Negative answers to Chinen's three irrational-parameter existence questions](nonexistence/chinen_c17_c19.md)
+was subsequently retrieved from a separate research context and integrated with
+its exact certificate package. This was research developed with ChatGPT under
+Christopher D. Long's direction, not a newly identified publication by another
+author. The proof record reports independent internal mathematical and
+computational checks; the repository integration does not convert those checks
+into external review or establish publication priority. See [L26c] below.
+
+The new theorem excludes every normalized homogeneous anti-invariant in each
+of the three rings, including nonextremal forms, every possible first weight,
+all admissible even degrees, and arbitrary complex coefficients. It does not
+assert nonexistence in the positive-sign sectors of the larger algebras.
+
+The current tally of the 39 grouped entries is **27 SOLVED, 12 PARTIALLY SOLVED,
+and 0 UNSOLVED**. The 12 partial entries still contain unresolved assertions;
+the tally does not mean that all 39 groups have been completely resolved.
 
 ## 1. Inventory of original assertions
 
@@ -86,10 +107,10 @@ is a formal-weight-enumerator family in the terminology of [C17a].
 | C14 | Find an equivalent condition for a `sigma_q`-invariant polynomial to satisfy RH. [C17c], Problem 4.4. | **PARTIALLY SOLVED**: general trace reduction is classical; explicit low-genus coefficient criteria are given by Nishimura and [C21b]. A structural characterization remains a broader question. | **PARTIALLY SOLVED**: `general-rh-criterion.md` gives a finite coefficient/Hermite-matrix criterion in all degrees, but deliberately does not claim the desired structural classification. |
 | C15 | Determinant recurrence `det A(n,q)=2(-1)^n q^(n/2) T_n(q^(-1/2)) det A(n-1,q)`. [C17a], Conjecture 6.1, attributed there to **Masakazu Yamagishi**. | **PARTIALLY SOLVED / literature status not fully verified**: [Y22] classifies existence using Chebyshev polynomials, but its full determinant statements were inaccessible. Its abstract does not establish the exact recurrence. | **SOLVED by the complete elementary proof in `determinant-chebyshev.md`**. Whether this duplicates a result of [Y22] remains unverified; no priority claim. |
 | C16 | Mallows–Sloane analogues for all six rings `q=4+-2 sqrt(2), 2+-2/sqrt(5), 8+-4 sqrt(3)`. [C17a], Problem 6.2(i). | **UNSOLVED** in the checked original source; later full-text status not fully verified. | **SOLVED by new internal proof**, `dihedral-bounds.md`, Theorem 1: respectively `d<=2 floor((n-8)/16)+2`, `d<=2 floor((n-10)/20)+2`, `d<=2 floor((n-12)/24)+2` for the anti-invariant sector, sharply. |
-| C17 | Existence of an RH formal weight enumerator, possibly extremal, in `R^-_(4+2 sqrt(2))`. [C17a], Problem 6.2(ii). | **UNSOLVED** in the checked literature. The primitive generator is known to fail RH, which does not decide the existence question. | **UNSOLVED**: neither a nontrivial example nor an all-degree nonexistence theorem has been established here. |
-| C18 | The same existence question in `R^-_(2+2/sqrt(5))`. Same problem. | **UNSOLVED** in the checked literature. | **UNSOLVED** for the same reason. |
-| C19 | The same existence question in `R^-_(8+4 sqrt(3))`. Same problem. | **UNSOLVED** in the checked literature. | **UNSOLVED** for the same reason. |
-| C20 | Explain the RH difference between the three pairs of conjugate irrational parameters. [C17a], Problem 6.2(iii). | **PARTIALLY SOLVED** by [KY22], Theorem 1.1, which gives a complete criterion for the primitive generators. | **PARTIALLY SOLVED**: the primitive classification must not be promoted to an all-degree statement about their rings. |
+| C17 | Existence of an RH formal weight enumerator, possibly extremal, in `R^-_(4+2 sqrt(2))`. [C17a], Problem 6.2(ii). | **UNSOLVED** in the checked literature. The primitive generator is known to fail RH, which does not decide the existence question. | **SOLVED NEGATIVELY**, December 6: [the complete nonexistence proof](nonexistence/chinen_c17_c19.md), Sections 3–5, reduces every first weight by the invariant Laplacian and then gives an all-degree odd-moment contradiction. It covers all normalized anti-invariants, including arbitrary complex coefficients and nonextremal forms. |
+| C18 | The same existence question in `R^-_(2+2/sqrt(5))`. Same problem. | **UNSOLVED** in the checked literature. | **SOLVED NEGATIVELY**, December 6: [the complete nonexistence proof](nonexistence/chinen_c17_c19.md), Sections 3 and 6–8, uses the same first-weight reduction, exact certificates for all 45 even degrees `10<=n<=98`, and an analytic exclusion for every `n>=100`. The finite certificates are essential; every normalized anti-invariant is covered. |
+| C19 | The same existence question in `R^-_(8+4 sqrt(3))`. Same problem. | **UNSOLVED** in the checked literature. | **SOLVED NEGATIVELY**, December 6: [the complete nonexistence proof](nonexistence/chinen_c17_c19.md), Sections 3–5, gives the all-degree Laplacian reduction and odd-moment obstruction, with the same full scope as C17. |
+| C20 | Explain the RH difference between the three pairs of conjugate irrational parameters. [C17a], Problem 6.2(iii). | **PARTIALLY SOLVED** by [KY22], Theorem 1.1, which gives a complete criterion for the primitive generators. | **PARTIALLY SOLVED**: [L26c] now proves complete nonexistence in all three large-conjugate negative sectors, strengthening the primitive classification. The small-conjugate all-degree extremal RH assertions C25–C27 remain unproved. |
 
 For completeness, the binary moment matrix in C15 is
 
@@ -127,7 +148,8 @@ The sign qualification in C24–C28 is verified from the actual scanned pages of
 `W^(sigma_q)=-W`; it then lists the generators and makes the observation. The
 passage is not evidence for an assertion about both signs in every ring. It
 also expresses an expectation of failure for the three large conjugate
-parameters; this overlaps C17–C20 and is not a separate proof of nonexistence.
+parameters; this overlaps C17–C20 and is not itself a proof of nonexistence.
+The later proof [L26c] supplies the complete negative answers to C17–C19.
 
 ### 1.5 Divisibility by three at `q=3/2`
 
@@ -207,7 +229,9 @@ pair of distinct positive real zeros, with product `1/q`; RH holds exactly when
 `j` is odd and `n>=C_j`. This explains the primitive minus/plus examples in
 Chinen's tables. It is not a theorem for every homogeneous extremal in the ring
 generated by `phi_(n,q)` and the quadratic invariant. In particular, it neither
-settles C17–C19 nor the all-degree assertions C24–C28.
+settles C17–C19 nor the all-degree assertions C24–C28. The complete resolutions
+of C17–C19 now recorded above come from the separate argument [L26c], not from
+an extension of [KY22]'s theorem to arbitrary members of the rings.
 
 ## 3. Source-by-source bibliography and what was actually checked
 
@@ -347,6 +371,13 @@ Uninspected items are retained to make the remaining coverage gaps visible.
   [repository manuscript](../../paper/main.tex). The repository and Hexagon
   catalog explicitly exclude both all-degree `q=3/2` RH assertions. Submission
   does not establish peer review or independent acceptance of the proofs.
+- **[L26c]** *Negative answers to Chinen's three irrational-parameter existence
+  questions*, complete proof and exact certificate package, December 6, 2026.
+  [Repository proof](nonexistence/chinen_c17_c19.md). Research developed with
+  ChatGPT under Christopher D. Long's direction in a separate research context,
+  then retrieved and integrated into this repository. The proof records
+  independent internal mathematical and computational checks. It is not an
+  external publication or external review, and no priority claim is made.
 
 ## 4. Search provenance, limits, and unresolved bibliography checks
 

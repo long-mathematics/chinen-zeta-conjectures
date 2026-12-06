@@ -1,6 +1,8 @@
 # Further conjectures of Chinen: literature audit and research results
 
 Research date: December 5, 2026 (America/New_York).
+Updated December 6, 2026 to integrate the complete C17--C19 nonexistence proof
+developed in a separate research context.
 
 The [source-by-source inventory](literature-status.md) lists the conjectures,
 problems, and explicit numerical predictions found in Chinen's formal-weight-
@@ -33,6 +35,7 @@ available in full.
 | Determinant–Chebyshev recurrence, Conjecture 6.1 attributed to Yamagishi | Exact product and recurrence proved for every `n`; prior publication status still qualified. | [Determinant proof](determinant-chebyshev.md), [verifier](verify_determinant_chebyshev.py) |
 | Six irrational-parameter first-weight bounds, Problem 6.2(i) | Sharp bounds, uniqueness, and first-coefficient signs in every admissible degree. | [Dihedral proof](dihedral-bounds.md), [verifier](verify_dihedral_bounds.py) |
 | Odd-degree bound at `q=6+2sqrt(5)`, Problem 4.2 | Sharp bound and uniqueness; additionally every odd-degree extremal fails RH with a positive real reciprocal pair. | [Same proof](dihedral-bounds.md) |
+| Existence at `q=4+2sqrt(2), 2+2/sqrt(5), 8+4sqrt(3)`, Problem 6.2(ii), C17--C19 | **All three questions answered negatively:** no normalized negative-sign member satisfies RH, in any admissible degree, for any first weight or complex coefficients. | [Complete proof and certificates](nonexistence/README.md) |
 | Negative-sign `q=4/3` full bound and differential transport | Both proved in all indicated degrees; the transport multiplier is `4T^2-6T+3`. | [Same proof](dihedral-bounds.md) |
 | Exact RH intervals for fifth and sixth quadratic powers | Both numerical interval predictions proved, with algebraic endpoints and exact inclusion of their boundaries. | [Interval proof](quadratic-power-intervals.md), [verifier](verify_quadratic_power_intervals.py) |
 | Quadratic-power cutoffs at `q=3/2` and `q=11/10` | RH holds exactly for `2<=m<=8` and `2<=m<=36`, respectively. | [Recurrence and cutoff proof](quadratic-power-thresholds.md), [verifier](verify_quadratic_power_thresholds.py) |
@@ -79,10 +82,11 @@ not contradict its numbered conjectures, which are separate statements.
   uniform exceptional-zero bounds of 2, 2, 4, 6, and 8 for the respective
   dihedral orders 5, 6, 8, 10, and 12. The missing endpoint or interlacing
   arguments are explicit. These are not all-degree RH proofs.
-- The three large-conjugate anti-invariant existence questions remain
-  open in the checked literature. The primitive-generator classification
-  does not decide existence of other members of their rings. See the
-  inventory and [remaining research record](remaining-open-questions.md).
+- The conjugate-parameter comparison C20 remains partial. The
+  [December 6 proof](nonexistence/chinen_c17_c19.md) gives complete
+  nonexistence on the large-conjugate negative side, while the corresponding
+  small-conjugate all-degree RH assertions remain open. Positive-sign
+  elements of the larger rings are outside the nonexistence theorem.
 - The intended nonconstant-zeta existence question at `q=6+2sqrt(5)`
   remains open here. The new odd-degree extremal obstruction excludes an
   entire subfamily, without deciding all nonextremals or all even degrees.
@@ -101,7 +105,13 @@ The [audit record](audit.md) gives the scope of the independent checks,
 commands, and archived outputs. Each verifier is a standalone Python script
 using SymPy and the standard library; the fixed-parameter cutoff verifier
 uses primitive integer Sturm chains and does not require FLINT or numerical
-root approximations. Assertions are essential and must not be disabled.
+root approximations. Assertions in the original nine verifiers are essential
+and must not be disabled. The two new nonexistence verifiers use only the
+standard library and explicit checks that remain active under `python -O`.
+Their proof, data, logs, and separate manifest are in [nonexistence/](nonexistence/README.md).
+
+The [publication plan](publication-plan.md) recommends five additional papers,
+including a standalone paper for the complete nonexistence theorem.
 
 The submitted paper, its source ZIP, and its existing finite certificates
 are unchanged. This directory is an additive research record for the

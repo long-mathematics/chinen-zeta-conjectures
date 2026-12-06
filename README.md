@@ -46,6 +46,14 @@ and both product extensions, binary and ternary Hamming symmetrizations,
 the determinant–Chebyshev identity, sharp dihedral first-weight bounds,
 and further quadratic-power interval and cutoff questions.
 
+The December 6 followup also gives **complete negative answers to C17--C19**:
+no normalized anti-invariant in any admissible degree satisfies RH at
+$q=4+2\sqrt2$, $2+2/\sqrt5$, or $8+4\sqrt3$.
+The [nonexistence proof and exact certificates](research/further-conjectures/nonexistence/README.md)
+cover arbitrary complex coefficients, all first weights, and nonextremal
+forms. C18 combines a complete exact finite certificate with an analytic
+tail; C17 and C19 have elementary all-degree moment obstructions.
+
 Two numerical entries in Chinen–Imamura's 2021 table are corrected:
 at $q=21/20$ the exact quadratic-power cutoff is **$m=70$, not 71**;
 at $q=1/2,m=2$, the polynomial $(T+1)(T+2)/6$ fails RH, and the complete
@@ -61,6 +69,8 @@ The two divisible-by-three extremal RH assertions at $q=3/2$ were excluded
 from this followup. These new research notes received internal independent
 checks and await external review; literature-priority qualifications are
 recorded explicitly. The submitted paper and source archive remain unchanged.
+The [publication plan](research/further-conjectures/publication-plan.md)
+groups the completed followup results into five proposed papers.
 
 ## Status of the original four groups
 
