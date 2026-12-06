@@ -1,0 +1,10 @@
+Run: python q-3-2/verify_rational_polar.py
+Python: 3.12.16
+SymPy: 1.14.0
+Script SHA-256: 2333bfab359358cbb741437bb139bf3b87e82871bd38bd9b33ca438c2eb2e299
+
+PASS: exact rational-polar algebra and all-degree scalar identities
+
+Scope: local polar algebra, scalar identities, degree-two contraction,
+and the exact fixed-quadratic example. The all-degree stability and
+mixed-polar arguments are mathematical proofs in the accompanying note.

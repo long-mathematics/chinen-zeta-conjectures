@@ -233,3 +233,69 @@ convention; its symbolic verification also passed.
 Source-space positivity has not been identified with the required trace
 Bezoutian. Conditions (4) and (5), and therefore both full RH assertions,
 remain open.
+
+## Follow-up: rational preservation and a failed weighted Euler certificate
+
+The [support-and-residues theorem](../q-3-2/support-and-residues.md) proves
+that two explicitly localized Bezoutians are positive definite if and only
+if the canceled auxiliary polynomial has simple roots in the required
+interval and the mixed residues have the required strict signs. The proof
+does not assume real-rootedness before applying positivity. This is an
+equivalent target, not a proof that those particular matrices are positive.
+The note also records which additional spectral and Gram constructions
+would be needed to transfer the recent classical and finite-field RH
+mechanisms. A separate read-only review checked its signs, indexing,
+common-factor cancellation, and primary-source descriptions.
+
+The [rational polar theorem](../q-3-2/rational-polar-preserver.md) is a new
+all-degree result. For $a=2s-n>0$, interval-rootedness of the weighted Euler
+polynomial $\mathcal L_aF$ implies real-root preservation by the complete
+operator $D^{s+\deg F}F(x\partial_x)[p/D^s]$, for every real-rooted input
+of degree at most $n$ and every positive quadratic $D$. The proof uses a
+convex reciprocal-disk argument and an exact simultaneous polar-derivative
+identity. It permits nonreal zeros of $F$ itself. The note proves
+nonvanishing, the full output degree under interior hypotheses, and
+simplicity for simple input when $n\ge\deg F$.
+
+Two independent internal reviews checked the disk argument, degree drops,
+homogenization, mixed-polar identity, endpoint limits, and strictness.
+The [SymPy verifier](../q-3-2/verify_rational_polar.py) checks the local
+algebra, scalar identities, degree-two contraction, and a fixed-quadratic
+example demonstrating that the sufficient condition is not necessary at
+one fixed quadratic. Its [recorded output](rational-polar-verification.txt)
+includes the script hash. The all-degree proof is in the note; it is not
+inferred from these algebra checks.
+
+The proposed certificate for applying that theorem to every octic residual
+is **false**. At base exponent $m=200$, the degree-200 polynomial
+$\mathcal L_{1602}[M_{200}((t+1)/4)]$ has two nonreal roots. The
+[counterexample note](../q-3-2/weighted-euler-obstruction.md) gives its exact
+normalization and recurrence. The
+[standalone verifier](../q-3-2/verify_q32_weighted_euler_obstruction.py)
+constructs coefficients exactly over $\mathbb Q(\sqrt3)$, verifies the
+weighted Euler recurrence independently at $m=1,2,5$, and then uses Arb
+with 2200-bit coefficient precision. It certifies the conjugate pair by
+complex root enclosures whose imaginary parts exclude zero, and certifies
+the other 198 roots by disjoint real sign-change intervals in $(-1,0)$.
+An independent execution reproduced this counterexample and the exact
+coefficient hash.
+
+The [JSON certificate](weighted-euler-obstruction.json) also records a
+logically separate control for the actual pair $M=200$, $k=67$,
+$\nu=\epsilon=0$. This uses exact rational traces of degrees 600 and 603,
+600 disjoint real sign-change intervals, and interval evaluations of the
+mixed residues, all with the required strict signs. The
+[dyadic candidate file](weighted-euler-control-centers.json) supplies
+600-bit centers and is treated as untrusted input: every sign and support
+bound is rechecked on intervals of half-width $2^{-500}$. Degree-seven
+Taylor enclosures with explicit eighth-derivative remainder bounds control
+interval overestimation. A separate mathematical review checked this
+enclosure and the degree-exhaustion argument. The control is finite evidence for the original
+hypotheses, whereas the degree-200 calculation disproves a different,
+stronger sufficient certificate. Neither calculation settles the full
+operator at the fixed octic quadratic or either all-degree RH assertion.
+
+An independent complete execution using the untrusted dyadic candidates
+reproduced every coefficient hash, both nonreal enclosures, all 198 real
+weighted-Euler intervals, and all 600 original support and residue
+certificates. The final script hash agrees with the published JSON.

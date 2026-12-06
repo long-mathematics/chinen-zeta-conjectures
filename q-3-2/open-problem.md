@@ -209,8 +209,10 @@ Here $\rho_\pm=(3\pm\sqrt3)/2$; the known common quadratic is first
 canceled when $\nu=3$. The implication is proved. The
 [uniform endpoint theorem](endpoint-signs.md) now proves the endpoint
 hypotheses in every actual degree, while auxiliary support and the strict
-residue law remain unproved uniformly. Twenty-nine finite cases satisfy
-all of them, with the largest auxiliary degree 170.
+residue law remain unproved uniformly. The original 29 finite diagnostics
+satisfy all of them, with largest auxiliary degree 170. The later
+[weighted Euler audit](../audit/weighted-euler-obstruction.json) records a
+separate control at auxiliary degree 600.
 
 The endpoint theorem establishes the stronger inequalities
 
@@ -252,3 +254,42 @@ algebraic certificates from its finite Arb diagnostics. The
 48 rational source checks that, with the degree bound in the note, certify
 the source identity for every $M\ge3$. They do not prove the uniform
 zero-location inequalities. Both RH assertions remain unresolved.
+
+## A positive-matrix target and a failed weighted Euler certificate
+
+The [support-and-residues note](support-and-residues.md) replaces the two
+remaining hypotheses by an equivalent pair of positive definite localized
+Bezoutians. The equivalence proves real-rootedness as a conclusion; it does
+not assume it before using the matrices. Positive factorizations of these
+specific matrices are still missing from the source Fischer argument.
+The same note explains the additional spectral construction required by
+the recent finite-field tensor-power method.
+
+The [rational polar theorem](rational-polar-preserver.md) proves a general
+all-degree preservation result. If $a=2s-n>0$ and
+$\mathcal L_aF(y)=\sum_j b_j(a)_jy^j$ has its roots in $[-1,0]$, where
+$F(t)=\sum_j b_jt^{\underline j}$, then
+
+$$
+D^{s+\deg F}F(x\partial_x)[p/D^s]
+$$
+
+is real-rooted whenever $p$ is real-rooted of degree at most $n$ and $D$
+is a positive quadratic. The proof acts on the whole polynomial $F$ and
+allows $F$ itself to have nonreal roots.
+
+For the octic residual, the resulting sufficient hypothesis would be
+that $\mathcal L_{8m+2}[M_m((t+1)/4)]$ has all roots in $[-1,0]$.
+This hypothesis is false. At $m=200$, its nonreal pair is approximately
+
+$$
+-0.3515141952844676694\ \pm\ 0.0010792027145187314\,i.
+$$
+
+The [verifier](verify_q32_weighted_euler_obstruction.py) constructs its
+coefficients exactly over $\mathbb Q(\sqrt3)$ and uses rigorous Arb root
+enclosures. It separately checks the actual auxiliary pair at $M=200$,
+$k=67$, $\nu=\epsilon=0$, so that the failed certificate is not confused
+with a failure of the original support or residue conditions.
+The counterexample also does not settle preservation for the fixed octic
+quadratic; the theorem's cone is a sufficient condition.

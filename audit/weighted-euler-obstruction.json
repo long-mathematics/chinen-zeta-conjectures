@@ -1,0 +1,49 @@
+{
+  "scope": "Counterexample to an auxiliary weighted-Euler hypothesis only; not a counterexample to Chinen RH.",
+  "exact_intertwining_checks": [
+    1,
+    2,
+    5
+  ],
+  "weighted_euler_counterexample": {
+    "M": 200,
+    "weighted_parameter": 1602,
+    "exact_coefficient_field": "Q(sqrt(3))",
+    "exact_coefficient_sha256": "29b04174ec3c985fbcecf9b9c0232b06feff9e8cb7f9485fe99c8ae10b331a0f",
+    "degree": 200,
+    "isolated_nonreal_roots": 2,
+    "isolated_real_roots_in_minus_one_zero": 198,
+    "disjoint_real_sign_change_intervals": 198,
+    "coefficient_precision_bits": 2200,
+    "nonreal_root_enclosures": [
+      {
+        "real": "[-0.3515141952844676694355459835857251818118847002450201986 +/- 3.94e-56]",
+        "imaginary": "[-0.001079202714518731416468066844429319206062151304316839613 +/- 1.21e-58]"
+      },
+      {
+        "real": "[-0.3515141952844676694355459835857251818118847002450201986 +/- 3.94e-56]",
+        "imaginary": "[0.001079202714518731416468066844429319206062151304316839613 +/- 1.21e-58]"
+      }
+    ]
+  },
+  "actual_auxiliary_control": {
+    "M": 200,
+    "k": 67,
+    "nu": 0,
+    "epsilon": 0,
+    "A_degree": 600,
+    "H_degree": 603,
+    "exact_A_sha256": "96ea2e6a41d92d5762ca5061027aa62ebd761b846d4c97266e11c6129bbe1241",
+    "exact_H_sha256": "714cf49eece1bf5107454b16a1e940349179e3979a9fd969fe0ccf21d646fafa",
+    "disjoint_real_sign_change_intervals": 600,
+    "support": "(-sqrt(6), (3+sqrt(3))/2)",
+    "positive_values_of_minus_K0_H_over_Aprime": 600,
+    "coefficient_precision_bits": 5200,
+    "candidate_center_bits": 600,
+    "interval_halfwidth": "2^-500",
+    "interval_evaluation": "Taylor degree7 with a rigorous absolute-coefficient eighth-derivative remainder",
+    "scope": "This actual-index control is finite, not an all-degree proof."
+  },
+  "elapsed_seconds": 279.90939892200004,
+  "script_sha256": "aacf3c622e789028768f5de5cbace304b47b14f0450bdb758918026a78bc60a9"
+}

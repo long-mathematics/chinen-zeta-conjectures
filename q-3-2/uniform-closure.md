@@ -8,6 +8,8 @@ be presented as consequences of the transvectant identity or finite checks.
 The two endpoint conditions are now proved in every actual degree by the
 [uniform endpoint theorem](endpoint-signs.md). Thus only the auxiliary
 root-support and mixed residue-sign hypotheses remain open in this criterion.
+The [localized Bezoutian theorem](support-and-residues.md) gives an
+unconditional equivalent positive-matrix target for these two hypotheses.
 
 Use the forms and normalization from the repository:
 
@@ -623,6 +625,21 @@ operator: later factors can restore real zeros. Nor does the example rule
 out an argument restricted to the particular numerator produced by the
 integer Euler block. The verifier checks the cubic identity and threshold
 symbolically.
+
+## A whole-block preservation theorem and its application limit
+
+The [rational polar theorem](rational-polar-preserver.md) supplies a valid
+sufficient criterion for the completed operator: the weighted Euler
+polynomial $\mathcal L_{8m+2}[M_m((t+1)/4)]$ must have its roots in
+$[-1,0]$. The theorem is proved by simultaneous polar differentiation and
+does not assume that the intermediate Krawtchouk continuants preserve
+real-rootedness.
+
+This particular sufficient condition is false at $m=200$, as shown by the
+[exact-coefficient, Arb-certified counterexample](../audit/weighted-euler-obstruction.json).
+It therefore cannot be used to close the argument in every degree.
+This is not a counterexample to the auxiliary hypotheses (4)--(5), the
+completed operator at its fixed quadratic, or either RH assertion.
 
 ## Reproduction and scope
 

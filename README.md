@@ -112,6 +112,20 @@ also gives explicit positive weights orthogonal to the base trace polynomial.
 These results do not exhaust its zeros or prove the missing interlacing law.
 [LaTeX](q-3-2/mellin-localization.tex)
 
+The [support-and-residues note](q-3-2/support-and-residues.md) gives an exact
+equivalence between the two remaining hypotheses and positive definiteness
+of two localized Bezoutians. It also identifies the missing spectral and
+Gram constructions needed to transfer the recent RH methods. A new
+[rational polar preservation theorem](q-3-2/rational-polar-preserver.md)
+is proved in all degrees. Its proposed weighted Euler certificate for the
+base octic residual, however, is **false at exponent 200**: the certificate
+polynomial has a rigorously isolated nonreal pair. This is an auxiliary
+obstruction, not a counterexample to either Chinen RH assertion.
+At the same base exponent, a separate finite control certifies all 600
+auxiliary roots and mixed residue signs for $\nu=\epsilon=0$.
+[Reproducible certificate](q-3-2/verify_q32_weighted_euler_obstruction.py) ·
+[Recorded result](audit/weighted-euler-obstruction.json)
+
 **Open:** prove the circle property for every zero in unbounded degree for each
 sign. See the [precise remaining problem and method obstructions](q-3-2/open-problem.md).
 The new results below do not close this case.
