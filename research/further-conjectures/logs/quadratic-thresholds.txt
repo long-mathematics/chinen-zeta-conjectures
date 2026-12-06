@@ -1,0 +1,23 @@
+q=2: through m=6, elapsed 0.02s
+{'q': '2', 'rh_m': '1..5', 'first_negative_endpoint_m': 6, 'independent_definition_checks': 5, 'seconds': 0.02}
+q=3/2: through m=9, elapsed 0.04s
+{'q': '3/2', 'rh_m': '1..8', 'first_negative_endpoint_m': 9, 'independent_definition_checks': 6, 'seconds': 0.035}
+q=11/10: through m=10, elapsed 0.04s
+q=11/10: through m=20, elapsed 0.11s
+q=11/10: through m=30, elapsed 0.23s
+q=11/10: through m=37, elapsed 0.37s
+{'q': '11/10', 'rh_m': '1..36', 'first_negative_endpoint_m': 37, 'independent_definition_checks': 6, 'seconds': 0.369}
+q=21/20: through m=10, elapsed 0.04s
+q=21/20: through m=20, elapsed 0.08s
+q=21/20: through m=30, elapsed 0.21s
+q=21/20: through m=40, elapsed 0.63s
+q=21/20: through m=50, elapsed 1.62s
+q=21/20: through m=60, elapsed 3.81s
+q=21/20: through m=70, elapsed 9.00s
+q=21/20: through m=71, elapsed 9.00s
+{'q': '21/20', 'rh_m': '1..70', 'first_negative_endpoint_m': 71, 'independent_definition_checks': 6, 'seconds': 9.004}
+Independent Fraction/isqrt interval: -823/1000 < Y_71 < -822/1000 at q=21/20.
+Independent q=1/2,m=2 counterexample: P=(T+1)(T+2)/6; roots -1,-2.
+{'q': '1/2', 'tested_m': '2..30', 'RH_passes': [3, 4, 5], 'RH_failures': [2, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], 'claim_beyond_tested_range': 'none'}
+{'q': '4/5', 'tested_m': '2..40', 'RH_passes': [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29], 'RH_failures': [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40], 'claim_beyond_tested_range': 'none'}
+All fixed-q cutoff certificates passed. Infinite exclusion uses the proved endpoint recurrence.

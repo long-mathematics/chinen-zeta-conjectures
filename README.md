@@ -1,6 +1,7 @@
 # Chinen's zeta conjectures for weight enumerators
 
-This repository studies four groups of questions about Duursma zeta polynomials.
+This repository studies conjectures about Duursma zeta polynomials, including
+the original four groups of questions and a broader source-by-source survey.
 For an enumerator with parameter $q$, the Riemann hypothesis (RH) means that every
 zero of its zeta polynomial $P(T)$ lies on $|T|=1/\sqrt q$.
 
@@ -35,7 +36,33 @@ submission was queued for processing; moderator approval and publication had
 not yet been confirmed. See the [submission record](paper/submission-metadata.md)
 for the license, disclosures, and receipt details.
 
-## Status of the conjectures
+## Broader literature survey and further results
+
+The **[further-conjectures research record](research/further-conjectures/README.md)**
+now includes a **[conjecture-by-conjecture status inventory](research/further-conjectures/literature-status.md)**,
+complete new proofs, exact verifiers, and explicit accounts of the remaining
+gaps. The complete results cover the three 2006 kernel-power RH assertions
+and both product extensions, binary and ternary Hamming symmetrizations,
+the determinant–Chebyshev identity, sharp dihedral first-weight bounds,
+and further quadratic-power interval and cutoff questions.
+
+Two numerical entries in Chinen–Imamura's 2021 table are corrected:
+at $q=21/20$ the exact quadratic-power cutoff is **$m=70$, not 71**;
+at $q=1/2,m=2$, the polynomial $(T+1)(T+2)/6$ fails RH, and the complete
+corrected range at that parameter is $m=3,4,5$. All six fixed-parameter
+rows are now classified in unbounded degree. The admissible parameters
+also concentrate uniformly at $q=1$ as the degree grows.
+The [cutoff proof](research/further-conjectures/quadratic-power-thresholds.md)
+contains the exact counterexamples and infinite-tail argument.
+
+Signed Type III and five additional negative-sign RH families remain
+partially solved, with new degree-independent exceptional-zero bounds.
+The two divisible-by-three extremal RH assertions at $q=3/2$ were excluded
+from this followup. These new research notes received internal independent
+checks and await external review; literature-priority qualifications are
+recorded explicitly. The submitted paper and source archive remain unchanged.
+
+## Status of the original four groups
 
 | Question | Result | Proof and verification |
 |---|---|---|

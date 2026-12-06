@@ -1,0 +1,12 @@
+Both trace formulas independently match the defining zeta equations.
+All positive critical values isolated; simple and pairwise disjoint.
+m=5, q=1/4: real=0, in interval=0.
+m=5, q=9/25: real=2, in interval=2.
+m=5, q=9/16: real=4, in interval=4.
+m=5, q=9/4: real=4, in interval=3.
+m=6, q=1/4: real=1, in interval=0.
+m=6, q=121/400: real=1, in interval=1.
+m=6, q=9/25: real=3, in interval=3.
+m=6, q=9/16: real=5, in interval=5.
+m=6, q=9/4: real=5, in interval=4.
+All exact certificates passed; quadratic-power-intervals.md explains why they cover all q>0.

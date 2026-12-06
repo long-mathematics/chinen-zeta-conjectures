@@ -1,0 +1,26 @@
+Symbolic adjacent-coefficient identity: verified.
+{
+  "q=2,m=6": {
+    "bound": "43150175/63412811",
+    "less_than": "7/10"
+  },
+  "q=2,m=14": {
+    "bound": "93528874134650225/246887441201565829",
+    "less_than": "2/5"
+  },
+  "q=2,m=30": {
+    "bound": "57672353364700035528065294495860681240925/263336041861109588328577717138934327465569",
+    "less_than": "1/4"
+  },
+  "q=3,m=3": {
+    "bound": "10506/15625",
+    "less_than": "7/10"
+  },
+  "q=3,m=12": {
+    "bound": "13717141059535233/48319055175781250",
+    "less_than": "3/10"
+  }
+}
+Analytic-tail starting bounds: binary 22575/30256; ternary 122931/242372.
+Full code enumerators versus defining zeta equations: (q,r)=(2,3),(2,4),(3,3),(3,4).
+All exact checks passed. The all-degree argument is in hamming-rh.md.

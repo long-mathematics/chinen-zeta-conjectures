@@ -1,0 +1,10 @@
+n=0: product and recurrence verified exactly over Q[q]
+n=1: product and recurrence verified exactly over Q[q]
+n=2: product and recurrence verified exactly over Q[q]
+n=3: product and recurrence verified exactly over Q[q]
+n=4: product and recurrence verified exactly over Q[q]
+n=5: product and recurrence verified exactly over Q[q]
+n=6: product and recurrence verified exactly over Q[q]
+n=7: product and recurrence verified exactly over Q[q]
+n=8: product and recurrence verified exactly over Q[q]
+PASS: every n=0,...,8; the note proves the unrestricted identity.

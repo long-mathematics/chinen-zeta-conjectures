@@ -1,0 +1,25 @@
+{
+  "research_date": "2026-12-05 (America/New_York)",
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "files": {
+    "verify_determinant_chebyshev.py": "c3fe0360f3a95dfcb14567ddc9ef99ede140eaf09d2befa04f6a4997d02a0a2e",
+    "verify_dihedral_bounds.py": "5045f5b4bf0eea65f55b0637f720fc18637194fccea8dd5d9d0b992ccfa6f38c",
+    "verify_hamming_rh.py": "cdad18f8ed5cb1d7e88205bdfd150743e8452e32f5a1f6b7afb60edd9d66fc41",
+    "verify_kernel_powers.py": "52d747fbd312ceef85bff11b85df825b167bed8542d1048a3a2f6c26e868e2f3",
+    "verify_quadratic_power_intervals.py": "18dd91de855f0c1aeec302987cc55f8379bd138cc51d833d4927948d3ab738e7",
+    "verify_quadratic_power_small_q.py": "0f611e4ee19466e98da15d1f9a39527110e062515c98ba254d82fae4c8dd8a1a",
+    "verify_quadratic_power_thresholds.py": "dbc3578b2d3164b849a75f3f398f8d6c3102ca4f3ec65e8516695b64f685ae98",
+    "verify_signed_type_iii.py": "b90740dc2d2fd0d00b1a81f1d1a448ace1a0d7aa949f8b3313ad7083401ff672",
+    "verify_small_parameter_reduction.py": "48de3e7b7d5318f28824cdec38cdffe1b3b1f57b63100f7fcb54297f9cba20c5",
+    "logs/determinant.txt": "60f8d46877de17f2b228781170dd09effad937f46a706848d635e1c706642b91",
+    "logs/dihedral.txt": "0d5555a1c92c6db2567e2301371337fc3b104b0f70051806426cbc9116b4eb56",
+    "logs/hamming.txt": "5c3ebeb1ac26e73e22d3a880881c8bf6114117e7851afdfe07b6fd0d0aa956be",
+    "logs/kernel.txt": "64f7318ac476e773155410e33c83b748d64fc6480fdb0bb4fc0f6aef6476cc92",
+    "logs/quadratic-intervals.txt": "f1e27e145f99df7b8fe93008a2bacb51c0f5426400d03b63943a7d395419a2c4",
+    "logs/quadratic-small-q.txt": "f546ef4f39950024a280b2f4e900d81ff4ffca2ee7d672c7f1cd3458980c969c",
+    "logs/quadratic-thresholds.txt": "5c8e24b22dcfee6b065f5168fb944c6d943ace6cf2083fd24fc5c9148a933ece",
+    "logs/signed-type-iii.txt": "a618b06af6ebcb975936eab1d7f4a6fa31dc499f0d1e24255bca24fe5d9c7c4d",
+    "logs/small-parameter.txt": "b580d782784836bb3a56f56390ba2a9ed725f5ec7dd68ca24f1a50437c928897"
+  }
+}

@@ -1,0 +1,8 @@
+ell=5: fixed factor degree, simplicity, real roots and circle gcd verified
+ell=6: fixed factor degree, simplicity, real roots and circle gcd verified
+ell=8: fixed factor degree, simplicity, real roots and circle gcd verified
+ell=10: fixed factor degree, simplicity, real roots and circle gcd verified
+ell=12: fixed factor degree, simplicity, real roots and circle gcd verified
+Mellin reflection and central factor: symbolic degrees 1,3,5,7,9; cubic exact
+q=4/3: 18 independent extremals verify full differential identity and lambda (18)
+PASS: exact algebraic reductions; the remaining RH sign conditions are unproved.

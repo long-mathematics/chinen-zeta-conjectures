@@ -1,0 +1,35 @@
+n=6: defining identity, trace reconstruction, and 0 interior trace roots certified
+n=10: defining identity, trace reconstruction, and 2 interior trace roots certified
+n=14: defining identity, trace reconstruction, and 4 interior trace roots certified
+n=18: defining identity, trace reconstruction, and 3 interior trace roots certified
+n=22: defining identity, trace reconstruction, and 5 interior trace roots certified
+n=26: defining identity, trace reconstruction, and 7 interior trace roots certified
+n=30: defining identity, trace reconstruction, and 6 interior trace roots certified
+n=34: defining identity, trace reconstruction, and 8 interior trace roots certified
+n=38: defining identity, trace reconstruction, and 10 interior trace roots certified
+n=42: defining identity, trace reconstruction, and 9 interior trace roots certified
+n=46: defining identity, trace reconstruction, and 11 interior trace roots certified
+n=50: defining identity, trace reconstruction, and 13 interior trace roots certified
+n=54: defining identity, trace reconstruction, and 12 interior trace roots certified
+n=58: defining identity, trace reconstruction, and 14 interior trace roots certified
+n=62: defining identity, trace reconstruction, and 16 interior trace roots certified
+n=66: defining identity, trace reconstruction, and 15 interior trace roots certified
+n=70: defining identity, trace reconstruction, and 17 interior trace roots certified
+n=74: defining identity, trace reconstruction, and 19 interior trace roots certified
+n=78: defining identity, trace reconstruction, and 18 interior trace roots certified
+n=82: defining identity, trace reconstruction, and 20 interior trace roots certified
+n=86: defining identity, trace reconstruction, and 22 interior trace roots certified
+n=90: defining identity, trace reconstruction, and 21 interior trace roots certified
+n=94: defining identity, trace reconstruction, and 23 interior trace roots certified
+n=98: defining identity, trace reconstruction, and 25 interior trace roots certified
+n=102: defining identity, trace reconstruction, and 24 interior trace roots certified
+n=106: defining identity, trace reconstruction, and 26 interior trace roots certified
+n=110: defining identity, trace reconstruction, and 28 interior trace roots certified
+n=114: defining identity, trace reconstruction, and 27 interior trace roots certified
+n=118: defining identity, trace reconstruction, and 29 interior trace roots certified
+n=122: defining identity, trace reconstruction, and 31 interior trace roots certified
+n=126: defining identity, trace reconstruction, and 30 interior trace roots certified
+n=130: defining identity, trace reconstruction, and 32 interior trace roots certified
+n=134: defining identity, trace reconstruction, and 34 interior trace roots certified
+PASS: symbolic identities; 33 exact RH cases; 1188 zeta roots including forced endpoints; 11 W/P transport identities.
+Finite verification only: the all-degree signed Type III RH remains unresolved here.
